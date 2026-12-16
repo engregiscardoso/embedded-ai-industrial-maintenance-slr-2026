@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 met; C4 and C6 NR",
+  "justification": "The study implements a GNN for fault diagnosis and remaining-life prediction, evaluated using data from a chemical-plant compressor, so industrial maintenance is central. The text does not report where inference runs or explicitly state peer-review status; neither is evidence of non-compliance under the decision rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Compressor unit in a chemical plant",
+  "sensors": "NR (22-dimensional sensor features are reported, but sensor models are not given)",
+  "signals": "Temperature, vibration, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:25-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "560",
+  "title": "research on fault diagnosis and predictive maintenance algorithm of complex industrial system based on graph neural network",
+  "file": "Research_on_Fault_Diagnosis_and_Predictive_Maintenance_Algorithm_of_Complex_Industrial_System_Based_on_Graph_Neural_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: A. Structural modeling of industrial system diagram",
+    "method: B. Fault diagnosis based on GNN",
+    "method: C. Predictive maintenance decision",
+    "method: A. Experimental setup",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 19743,
+  "truncated": false,
+  "input_tokens": 4965,
+  "output_tokens": 520,
+  "usage": {
+    "input_tokens": 4965,
+    "output_tokens": 520,
+    "estimated_cost_usd": 0.000757,
+    "latency_s": 4.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 met; C4 and C6 NR\",\"justification\":\"The study implements a GNN for fault diagnosis and remaining-life prediction, evaluated using data from a chemical-plant compressor, so industrial maintenance is central. The text does not report where inference runs or explicitly state peer-review status; neither is evidence of non-compliance under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Compressor unit in a chemical plant\",\"sensors\":\"NR (22-dimensional sensor features are reported, but sensor models are not given)\",\"signals\":\"Temperature, vibration, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

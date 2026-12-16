@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NR)",
+  "justification": "The title and abstract describe a multi-microcontroller data acquisition architecture applied equally to UAV attitude control, predictive maintenance, and human fall detection. Maintenance is presented as one of three applications with an MLP classifier but is not the central focus of the study, which centers on the five-layered acquisition system and GUI (C2: NR). C4 is also NR as MCUs (STM32 L475/L485I) are explicitly for sensor data capture and pre-processing before feeding to ML models, with no indication of on-device inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32 L475 and L485I microcontrollers",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T20:34:59-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1208,
+  "output_tokens": 265,
+  "article_id": "1151",
+  "doi": "10.1109/UEMCON59035.2023.10316083",
+  "title": "multi-microcontroller sensor data acquisition to enhance uav attitude control, predictive maintenance, and healthcare solutions",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2 (NR)\",\n  \"justification\": \"The title and abstract describe a multi-microcontroller data acquisition architecture applied equally to UAV attitude control, predictive maintenance, and human fall detection. Maintenance is presented as one of three applications with an MLP classifier but is not the central focus of the study, which centers on the five-layered acquisition system and GUI (C2: NR). C4 is also NR as MCUs (STM32 L475/L485I) are explicitly for sensor data capture and pre-processing before feeding to ML models, with no indication of on-device inference.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"NR\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"NR\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"STM32 L475 and L485I microcontrollers\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

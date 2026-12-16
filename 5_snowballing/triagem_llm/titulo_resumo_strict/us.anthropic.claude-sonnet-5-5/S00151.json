@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements deep learning (CNN, ANN) for pipeline leak detection from acoustic emission signals, which falls under industrial fault detection. However, the abstract never mentions embedded, edge or on-device inference. It only says the approach is promising for 'real-time' detection, so C4 is NR. Because the abstract does not show maintenance as the central focus beyond leak detection, C2 is only partly supported, and the data origin is unclear.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "pipeline (fluid transportation)",
+  "sensors": "acoustic emission sensors",
+  "signals": "acoustic emission (STFT spectrograms, CWT scalograms)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:12:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1968,
+  "output_tokens": 355,
+  "article_id": "S00151",
+  "doi": "10.3390/s23198079",
+  "title": "A Hybrid Deep Learning Approach: Integrating Short-Time Fourier Transform and Continuous Wavelet Transform for Improved Pipeline Leak Detection",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements deep learning (CNN, ANN) for pipeline leak detection from acoustic emission signals, which falls under industrial fault detection. However, the abstract never mentions embedded, edge or on-device inference. It only says the approach is promising for 'real-time' detection, so C4 is NR. Because the abstract does not show maintenance as the central focus beyond leak detection, C2 is only partly supported, and the data origin is unclear.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"pipeline (fluid transportation)\",\"sensors\":\"acoustic emission sensors\",\"signals\":\"acoustic emission (STFT spectrograms, CWT scalograms)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

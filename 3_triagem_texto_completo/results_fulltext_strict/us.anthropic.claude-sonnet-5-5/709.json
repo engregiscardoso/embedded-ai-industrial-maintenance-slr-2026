@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study covers 23 real CNC milling machines in an IIoT setting. It implements a TCN plus gradient-boosting model for fault classification and RUL prediction, with inference run on a Raspberry Pi 4 edge device (42.7 ms latency). Data come from 9 months of real plant telemetry. Peer-review status is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (ARM Cortex-A53, 4 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC milling machines (also pumps, compressors, bearings in the generalization tests)",
+  "sensors": "118 sensors per machine (vibration, temperature, acoustic emission, electrical load, spindle speed); models not given",
+  "signals": "vibration, temperature, acoustic, current/electrical load, spindle speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "709",
+  "title": "hybrid machine learning and ai model for predictive maintenance in industrial iot environments",
+  "file": "Hybrid_Machine_Learning_and_AI_Model_for_Predictive_Maintenance_in_Industrial_IoT_Environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 15966,
+  "truncated": false,
+  "input_tokens": 7492,
+  "output_tokens": 408,
+  "usage": {
+    "input_tokens": 7492,
+    "output_tokens": 408,
+    "estimated_cost_usd": 0.019064,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study covers 23 real CNC milling machines in an IIoT setting. It implements a TCN plus gradient-boosting model for fault classification and RUL prediction, with inference run on a Raspberry Pi 4 edge device (42.7 ms latency). Data come from 9 months of real plant telemetry. Peer-review status is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (ARM Cortex-A53, 4 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC milling machines (also pumps, compressors, bearings in the generalization tests)\",\"sensors\":\"118 sensors per machine (vibration, temperature, acoustic emission, electrical load, spindle speed); models not given\",\"signals\":\"vibration, temperature, acoustic, current/electrical load, spindle speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

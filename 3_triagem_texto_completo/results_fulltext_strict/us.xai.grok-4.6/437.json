@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements a hybrid CNN-LSTM (plus SVM/RF/CNN/LSTM baselines) for tool-wear prediction on real CNC drilling experiments of Inconel 718, which is industrial machining health monitoring. Methodology states that a smart machining environment with edge computing is deployed to run real-time predictions (18.2 ms), so C4 is indicated even without naming a specific board.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "cutting tool (high-speed drilling of Inconel 718 on CNC)",
+  "sensors": "force sensors, vibration sensors/accelerometers, acoustic emission sensors, IR thermal imaging",
+  "signals": "cutting force, vibration, acoustic emission, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:32:10-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "437",
+  "title": "deep hybrid cnn–lstm framework for accurate tool wear prediction in machining inconel 718",
+  "file": "deep hybrid cnnlstm framework for accurate tool wear prediction in machining inconel 718.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATED WORKS",
+    "conclusion: IV. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 24500,
+  "truncated": false,
+  "input_tokens": 6392,
+  "output_tokens": 3065,
+  "usage": {
+    "input_tokens": 6392,
+    "output_tokens": 3065,
+    "estimated_cost_usd": 0.034291,
+    "latency_s": 35.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements a hybrid CNN-LSTM (plus SVM/RF/CNN/LSTM baselines) for tool-wear prediction on real CNC drilling experiments of Inconel 718, which is industrial machining health monitoring. Methodology states that a smart machining environment with edge computing is deployed to run real-time predictions (18.2 ms), so C4 is indicated even without naming a specific board.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"cutting tool (high-speed drilling of Inconel 718 on CNC)\",\n  \"sensors\": \"force sensors, vibration sensors/accelerometers, acoustic emission sensors, IR thermal imaging\",\n  \"signals\": \"cutting force, vibration, acoustic emission, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

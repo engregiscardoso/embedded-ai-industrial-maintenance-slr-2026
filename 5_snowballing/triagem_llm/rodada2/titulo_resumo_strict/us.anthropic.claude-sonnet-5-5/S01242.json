@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study benchmarks compact AI models (TCN, CNN, GRU, Transformer, etc.) for bearing anomaly detection/condition monitoring on the Paderborn and CWRU real bearing datasets. Three representative models were deployed on an STM32H755 Cortex-M7 microcontroller, which indicates embedded inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32H755 Cortex-M7 microcontroller (also x86-64 Intel Core i7 CPU for latency proxy)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings",
+  "sensors": "NR",
+  "signals": "multivariate time series (bearing vibration/current signals, Paderborn and CWRU)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:43:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2104,
+  "output_tokens": 356,
+  "article_id": "S01242",
+  "doi": "10.1109/access.2026.3759153",
+  "title": "Resource-Aware Compact Anomaly Detection for Bearing Condition Monitoring: A Family-Level Pareto Study With Lightweight TCN Forecasting",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study benchmarks compact AI models (TCN, CNN, GRU, Transformer, etc.) for bearing anomaly detection/condition monitoring on the Paderborn and CWRU real bearing datasets. Three representative models were deployed on an STM32H755 Cortex-M7 microcontroller, which indicates embedded inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32H755 Cortex-M7 microcontroller (also x86-64 Intel Core i7 CPU for latency proxy)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings\",\"sensors\":\"NR\",\"signals\":\"multivariate time series (bearing vibration/current signals, Paderborn and CWRU)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

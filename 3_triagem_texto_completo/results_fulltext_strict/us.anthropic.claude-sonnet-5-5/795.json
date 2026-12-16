@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Motor bearing fault diagnosis in an IIoT context, using an implemented CNN-BiGRU+Adaboost+transfer learning model. The architecture states the model runs in an edge computing module, and Table 3 lists an STM32H743 microcontroller. Validation uses the public Jiangnan University real bearing dataset. The conclusion defers embedded deployment tests to future work, so C4 is weakly supported, but the text does not rule it out.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H743 microcontroller listed in the setup (edge computing module); Raspberry Pi and Jetson Nano only as future work",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearings (outer ring, inner ring, ball faults)",
+  "sensors": "three-axis accelerometer, current sensor, temperature sensor (models not given); acoustic signals also mentioned",
+  "signals": "vibration, temperature, sound, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "795",
+  "title": "motor bearing fault diagnosis based on industrial internet of things and transfer learning",
+  "file": "motor bearing fault diagnosis based on industrial internet of things and transfer learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 3 Motor bearing fault diagnosis model development using IIoT and transfer learning",
+    "results: 4 Performance validation of IIoT-TL motor bearing fault diagnosis model",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 31816,
+  "truncated": false,
+  "input_tokens": 13284,
+  "output_tokens": 428,
+  "usage": {
+    "input_tokens": 13284,
+    "output_tokens": 428,
+    "estimated_cost_usd": 0.030848,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Motor bearing fault diagnosis in an IIoT context, using an implemented CNN-BiGRU+Adaboost+transfer learning model. The architecture states the model runs in an edge computing module, and Table 3 lists an STM32H743 microcontroller. Validation uses the public Jiangnan University real bearing dataset. The conclusion defers embedded deployment tests to future work, so C4 is weakly supported, but the text does not rule it out.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H743 microcontroller listed in the setup (edge computing module); Raspberry Pi and Jetson Nano only as future work\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"motor bearings (outer ring, inner ring, ball faults)\",\"sensors\":\"three-axis accelerometer, current sensor, temperature sensor (models not given); acoustic signals also mentioned\",\"signals\":\"vibration, temperature, sound, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

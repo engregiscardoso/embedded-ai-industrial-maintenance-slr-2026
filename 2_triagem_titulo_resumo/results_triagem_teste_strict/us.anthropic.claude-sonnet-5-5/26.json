@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a multimodal deep learning model (TEA-Net) to tool wear classification in biomedical machining, using experimental data, so C1, C2, C3 and C5 are met. Nothing in the abstract indicates embedded or edge deployment. The word 'edge' in 'thermo-edge attention network' refers to image edges, not edge computing. C4 is NR, which on its own would not force exclusion, but the strict review judges the embedded focus unsupported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "cutting tools in machining of SS316L and ZrO2",
+  "sensors": "thermal camera",
+  "signals": "thermal images, line maps, statistical wear features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:25:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "26",
+  "doi": "10.1016/j.wear.2025.206484",
+  "title": "tea-net: a multimodal deep learning framework for tool wear classification in biomedical machining"
+}

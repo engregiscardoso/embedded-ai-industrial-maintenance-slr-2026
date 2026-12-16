@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper presents TimeCast, which predicts machine failure time from multi-sensor streams and is tested on real datasets, so C1-C3 are plausibly met. However, the abstract says nothing about embedded or edge deployment. The scalability and online-update claims do not establish that inference runs on constrained hardware. Per the rules, C4 NR alone does not exclude, but C1 is only weakly shown (the 'machines' are generic) and C2 centres on time-to-event prediction, so the strict decision is to exclude.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "generic machines",
+  "sensors": "NR",
+  "signals": "multi-sensor data streams",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:28:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1830,
+  "output_tokens": 348,
+  "article_id": "1518",
+  "doi": "10.1145/3770854.3780164",
+  "title": "Fast Mining and Dynamic Time-to-Event Prediction over Multi-sensor Data Streams",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper presents TimeCast, which predicts machine failure time from multi-sensor streams and is tested on real datasets, so C1-C3 are plausibly met. However, the abstract says nothing about embedded or edge deployment. The scalability and online-update claims do not establish that inference runs on constrained hardware. Per the rules, C4 NR alone does not exclude, but C1 is only weakly shown (the 'machines' are generic) and C2 centres on time-to-event prediction, so the strict decision is to exclude.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"generic machines\",\"sensors\":\"NR\",\"signals\":\"multi-sensor data streams\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

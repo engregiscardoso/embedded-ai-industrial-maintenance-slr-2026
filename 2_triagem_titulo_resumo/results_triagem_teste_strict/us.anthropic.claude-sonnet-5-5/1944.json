@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies TCNs to turbofan RUL prognosis, which is a predictive maintenance focus with ML implemented. Nothing in the abstract indicates embedded or edge inference, so C4 is NR. The turbofan data is most likely the public C-MAPSS dataset, which is simulated, but the abstract does not say this. C1 is also doubtful, since turbofan engines are not clearly an industrial setting. Under the decision rule, C1 is NR, which gives EXCLUDE.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Turbofan engines",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:45:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1982,
+  "output_tokens": 337,
+  "article_id": "1944",
+  "doi": "10.1016/j.cie.2022.108213",
+  "title": "Data driven predictive maintenance applications for industrial systems with temporal convolutional networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies TCNs to turbofan RUL prognosis, which is a predictive maintenance focus with ML implemented. Nothing in the abstract indicates embedded or edge inference, so C4 is NR. The turbofan data is most likely the public C-MAPSS dataset, which is simulated, but the abstract does not say this. C1 is also doubtful, since turbofan engines are not clearly an industrial setting. Under the decision rule, C1 is NR, which gives EXCLUDE.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Turbofan engines\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

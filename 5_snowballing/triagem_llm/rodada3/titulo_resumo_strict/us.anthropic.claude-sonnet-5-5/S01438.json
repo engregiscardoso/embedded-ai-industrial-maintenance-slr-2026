@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial/IIoT context and implements an unsupervised AE-AnoWGAN for bearing anomaly detection (C1-C3 met), validated on the real PU and IMS bearing datasets. The abstract does not state edge or embedded deployment. It only claims suitability for real-time monitoring, so C4 is NR. Under the decision rule, NR on C4 alone does not exclude, but the study is an IIoT-titled method with no hardware evidence; being strict, I rate C4 as not shown. However, the rule says to INCLUDE when C1-C3 are MET and none of C4-C6 is NOT_MET, so this should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (rotating machinery)",
+  "sensors": "NR",
+  "signals": "vibration (converted to time-frequency representations via CWT)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:12:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1994,
+  "output_tokens": 419,
+  "article_id": "S01438",
+  "doi": "10.1109/jiot.2024.3358871",
+  "title": "Intelligent Bearing Anomaly Detection for Industrial Internet of Things Based on Auto-Encoder Wasserstein Generative Adversarial Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial/IIoT context and implements an unsupervised AE-AnoWGAN for bearing anomaly detection (C1-C3 met), validated on the real PU and IMS bearing datasets. The abstract does not state edge or embedded deployment. It only claims suitability for real-time monitoring, so C4 is NR. Under the decision rule, NR on C4 alone does not exclude, but the study is an IIoT-titled method with no hardware evidence; being strict, I rate C4 as not shown. However, the rule says to INCLUDE when C1-C3 are MET and none of C4-C6 is NOT_MET, so this should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (rotating machinery)\",\"sensors\":\"NR\",\"signals\":\"vibration (converted to time-frequency representations via CWT)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

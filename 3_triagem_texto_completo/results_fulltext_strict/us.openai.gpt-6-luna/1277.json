@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR allowed),C5,C6",
+  "justification": "The study centers on implemented VAE-based bearing fault diagnosis and classification, evaluated on real vibration data from the CWRU and IMS physical test benches. The text does not report embedded or edge inference, so C4 is NR; under the stated decision rule, this does not require exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Bearings in an induction motor dyno setup and an experimental bearing test stand",
+  "sensors": "Accelerometers; IMS subset 1 specifies PCB 253B33 Quart ICP accelerometers",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:19:22-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1277",
+  "title": "semi-supervised bearing fault diagnosis and classification using variational autoencoder-based deep generative models",
+  "file": "semi-supervised bearing fault diagnosis and classification using variational autoencoder-based deep generative models.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SEMI-SUPERVISED DEEP GENERATIVE MODELS BASED ON VARIATIONAL AUTOENCODERS",
+    "results: IV. EXPERIMENTAL RESULTS USING THE CWRU DATASET",
+    "results: V. EXPERIMENTAL RESULTS USING THE IMS DATASET",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 41712,
+  "truncated": false,
+  "input_tokens": 10474,
+  "output_tokens": 492,
+  "usage": {
+    "input_tokens": 10474,
+    "output_tokens": 492,
+    "estimated_cost_usd": 0.001293,
+    "latency_s": 4.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (NR allowed),C5,C6\",\"justification\":\"The study centers on implemented VAE-based bearing fault diagnosis and classification, evaluated on real vibration data from the CWRU and IMS physical test benches. The text does not report embedded or edge inference, so C4 is NR; under the stated decision rule, this does not require exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Bearings in an induction motor dyno setup and an experimental bearing test stand\",\"sensors\":\"Accelerometers; IMS subset 1 specifies PCB 253B33 Quart ICP accelerometers\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

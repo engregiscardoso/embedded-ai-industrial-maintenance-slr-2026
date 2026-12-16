@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study addresses industrial machine-failure prediction for proactive maintenance, implements and evaluates an RF+LSTM model, and states that the model was implemented on an edge computing device. It reports AI4I 2020 data as artificially generated, but also states that experimental data were gathered from a smart-manufacturing setup; therefore, the text does not establish that validation used exclusively synthetic data. Peer review is not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge computing device (unspecified); a high-performance server with Intel Xeon processors and NVIDIA Tesla GPUs is also reported",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench; AI4I 2020 artificially generated",
+  "monitored_equipment": "Industrial machine (specific machine type NR)",
+  "sensors": "Temperature, vibration, and pressure sensors are reported; sensor models NR",
+  "signals": "Air temperature, process temperature, rotational speed, torque, tool wear; vibration and pressure are also reported",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:49-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "308",
+  "title": "edge analytics for real-time process optimization in smart manufacturing: a hybrid machine learning approach",
+  "file": "edge analytics for real-time process optimization in smart manufacturing a hybrid machine learning approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. METHODS AND MATERIALS",
+    "results: IV. RESULT AND DISCUSSION",
+    "results: ABLATION STUDY RESULTS FOR THE RF + LSTM HYBRID MODEL USING REGRESSION METRICS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 23708,
+  "truncated": false,
+  "input_tokens": 6109,
+  "output_tokens": 1644,
+  "usage": {
+    "input_tokens": 6109,
+    "output_tokens": 1644,
+    "estimated_cost_usd": 0.001433,
+    "latency_s": 13.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study addresses industrial machine-failure prediction for proactive maintenance, implements and evaluates an RF+LSTM model, and states that the model was implemented on an edge computing device. It reports AI4I 2020 data as artificially generated, but also states that experimental data were gathered from a smart-manufacturing setup; therefore, the text does not establish that validation used exclusively synthetic data. Peer review is not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge computing device (unspecified); a high-performance server with Intel Xeon processors and NVIDIA Tesla GPUs is also reported\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench; AI4I 2020 artificially generated\",\"monitored_equipment\":\"Industrial machine (specific machine type NR)\",\"sensors\":\"Temperature, vibration, and pressure sensors are reported; sensor models NR\",\"signals\":\"Air temperature, process temperature, rotational speed, torque, tool wear; vibration and pressure are also reported\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

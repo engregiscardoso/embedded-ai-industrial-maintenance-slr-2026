@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The model is trained and evaluated only on GPUs with PyTorch, and MCU deployment is merely claimed from parameter count (37k) with no on-device inference reported. Validation uses the NASA C-MAPSS FD001 subset, which the text itself describes as simulated turbofan degradation data, so C5 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines (NASA C-MAPSS FD001)",
+  "sensors": "NR",
+  "signals": "14 multivariate sensor telemetry channels (simulated), with GAF images derived for the teacher",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "292",
+  "title": "edge-visualign: a lightweight virtual sensor for rul estimation via cross-modal knowledge distillation",
+  "file": "Edge-VisuAlign_A_Lightweight_Virtual_Sensor_for_RUL_Estimation_via_Cross-Modal_Knowledge_Distillation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTAL VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 18229,
+  "truncated": false,
+  "input_tokens": 8234,
+  "output_tokens": 328,
+  "usage": {
+    "input_tokens": 8234,
+    "output_tokens": 328,
+    "estimated_cost_usd": 0.019748,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The model is trained and evaluated only on GPUs with PyTorch, and MCU deployment is merely claimed from parameter count (37k) with no on-device inference reported. Validation uses the NASA C-MAPSS FD001 subset, which the text itself describes as simulated turbofan degradation data, so C5 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engines (NASA C-MAPSS FD001)\",\"sensors\":\"NR\",\"signals\":\"14 multivariate sensor telemetry channels (simulated), with GAF images derived for the teacher\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

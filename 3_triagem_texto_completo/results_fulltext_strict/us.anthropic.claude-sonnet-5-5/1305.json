@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper presents an IIoT edge architecture for predictive diagnostics and maintenance of the Scania truck air pressure system. It uses a Decision Tree classifier that runs on Raspberry Pi 3 edge nodes, which classify the data and retrain locally. Validation uses a real public dataset, and the edge-cloud setup is a lab testbed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3 Model B (edge nodes); Raspberry Pi Zero W (sensor emulation nodes)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "Air Pressure System (APS) of Scania trucks",
+  "sensors": "NR (dataset emulated by Raspberry Pi Zero W nodes replaying CSV records)",
+  "signals": "APS operational/monitoring indicators (170 anonymized features, e.g. temperature-type indicators)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1305",
+  "title": "machine learning for predictive diagnostics at the edge: an iiot practical example",
+  "file": "Machine Learning for Predictive Diagnostics at the Edge an IIoT Practical Example.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DISTRIBUTED ARCHITECTURE",
+    "method: IV. USE CASE & IMPLEMENTATION DETAILS",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 23606,
+  "truncated": false,
+  "input_tokens": 8885,
+  "output_tokens": 412,
+  "usage": {
+    "input_tokens": 8885,
+    "output_tokens": 412,
+    "estimated_cost_usd": 0.02189,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper presents an IIoT edge architecture for predictive diagnostics and maintenance of the Scania truck air pressure system. It uses a Decision Tree classifier that runs on Raspberry Pi 3 edge nodes, which classify the data and retrain locally. Validation uses a real public dataset, and the edge-cloud setup is a lab testbed.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 3 Model B (edge nodes); Raspberry Pi Zero W (sensor emulation nodes)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Air Pressure System (APS) of Scania trucks\",\"sensors\":\"NR (dataset emulated by Raspberry Pi Zero W nodes replaying CSV records)\",\"signals\":\"APS operational/monitoring indicators (170 anonymized features, e.g. temperature-type indicators)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

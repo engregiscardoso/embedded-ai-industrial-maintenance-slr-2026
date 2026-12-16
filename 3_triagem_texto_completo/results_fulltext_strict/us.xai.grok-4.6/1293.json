@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper focuses on online tool condition monitoring and fault detection (healthy vs clogged nozzle) for 3D-printing in manufacturing, implementing and experimentally evaluating a pair of self-evolving mutually-operative RNNs (SERMON) on real industrial extrudate data. C4 is unreported rather than violated, C5 uses real data, and C6 is a 2020 KDD conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "3D printer nozzle",
+  "sensors": "cross-sectional geometric measurements of extrudate (12 sample points / 13 shape features)",
+  "signals": "geometric/shape features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:31:23-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1293",
+  "title": "a self-evolving mutually-operative recurrent network-based model for online tool condition monitoring in delay scenario",
+  "file": "a self-evolving mutually-operative recurrent network-based model for online tool condition monitoring in delay scenario.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 SERMON: PROPOSED SELF-EVOLVING MUTUALLY-OPERATIVE RECURRENT NETWORK-BASED LEARNING MODEL",
+    "results: 3 EXPERIMENTAL EVALUATION",
+    "conclusion: 4 CONCLUSIONS"
+  ],
+  "chars_sent": 53216,
+  "truncated": false,
+  "input_tokens": 14262,
+  "output_tokens": 2265,
+  "usage": {
+    "input_tokens": 14262,
+    "output_tokens": 2265,
+    "estimated_cost_usd": 0.046325,
+    "latency_s": 15.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper focuses on online tool condition monitoring and fault detection (healthy vs clogged nozzle) for 3D-printing in manufacturing, implementing and experimentally evaluating a pair of self-evolving mutually-operative RNNs (SERMON) on real industrial extrudate data. C4 is unreported rather than violated, C5 uses real data, and C6 is a 2020 KDD conference paper.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"3D printer nozzle\",\n  \"sensors\": \"cross-sectional geometric measurements of extrudate (12 sample points / 13 shape features)\",\n  \"signals\": \"geometric/shape features\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

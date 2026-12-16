@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "Fault diagnosis (broken rotor bar) of industrial electrical motors via MCSA, using DT/RF/SVM models trained on the public USP dataset and deployed on an Arduino Mega that runs FFT, feature extraction and classification locally. It was tested on a lathe and a milling machine motor in a laboratory. Published in Sensors 2023 (peer-reviewed).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Mega 2560 (Arduino Uno also considered)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "three-phase induction motors (lathe AEG AM 100 LZ 4, milling machine Siemens 1LA3 106-4AA20); broken rotor bars",
+  "sensors": "YHDC SCT-013-030 clamp current transformer with AD623 and OP113 signal conditioning",
+  "signals": "motor stator current (MCSA, FFT spectrum features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00127",
+  "title": "the edge application of machine learning techniques for fault diagnosis in electrical machines",
+  "file": "S00127 - the edge application of machine learning techniques for fault diagnosis in electrical machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. State of the Art",
+    "method: 3. Proposal",
+    "method: 4. Case Study",
+    "conclusion: 5. Conclusions",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 51667,
+  "truncated": false,
+  "input_tokens": 19558,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 19558,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.043416,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"Fault diagnosis (broken rotor bar) of industrial electrical motors via MCSA, using DT/RF/SVM models trained on the public USP dataset and deployed on an Arduino Mega that runs FFT, feature extraction and classification locally. It was tested on a lathe and a milling machine motor in a laboratory. Published in Sensors 2023 (peer-reviewed).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Mega 2560 (Arduino Uno also considered)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"three-phase induction motors (lathe AEG AM 100 LZ 4, milling machine Siemens 1LA3 106-4AA20); broken rotor bars\",\"sensors\":\"YHDC SCT-013-030 clamp current transformer with AD623 and OP113 signal conditioning\",\"signals\":\"motor stator current (MCSA, FFT spectrum features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

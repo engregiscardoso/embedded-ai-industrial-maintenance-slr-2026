@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper uses industrial CNC milling machines and IoT/SCADA data with four implemented ML models evaluated for failure prediction, downtime reduction and predictive maintenance inside a digital twin. C4 is unspecified (no cloud-only statement) while C5 and C6 are satisfied by the claimed real industrial records and the 2025 AECE conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC milling machine",
+  "sensors": "NR",
+  "signals": "vibration, cutting force, motor temperature, energy consumption, spindle speed, humidity, dust",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:34:46-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "841",
+  "title": "ai-driven simulation and digital twin technologies for smart business planning",
+  "file": "ai-driven simulation and digital twin technologies for smart business planning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. DATA PREPROCESSING",
+    "method: V. MACHINE LEARNING MODELS",
+    "results: VI. RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 28199,
+  "truncated": false,
+  "input_tokens": 5994,
+  "output_tokens": 4172,
+  "usage": {
+    "input_tokens": 5994,
+    "output_tokens": 4172,
+    "estimated_cost_usd": 0.040722,
+    "latency_s": 33.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper uses industrial CNC milling machines and IoT/SCADA data with four implemented ML models evaluated for failure prediction, downtime reduction and predictive maintenance inside a digital twin. C4 is unspecified (no cloud-only statement) while C5 and C6 are satisfied by the claimed real industrial records and the 2025 AECE conference paper.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"CNC milling machine\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration, cutting force, motor temperature, energy consumption, spindle speed, humidity, dust\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

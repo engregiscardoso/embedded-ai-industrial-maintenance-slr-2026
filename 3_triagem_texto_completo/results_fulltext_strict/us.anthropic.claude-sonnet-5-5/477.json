@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper proposes an online multi-label ensemble of Hoeffding adaptive trees for simultaneous fault prediction in PdM (C1, C2, C3 met). It never reports deploying or running inference on an embedded or edge device. It mentions only 'resource-constrained systems' and computational complexity, and all experiments run on Python/River on a workstation or HPC. The datasets are simulated or synthetic (Ai4i synthetic, NPS from a numerical simulator validated with real data), with only ALPI being real machine alarm logs, so C5 is uncertain.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Industrial rotors/machining (Ai4i, synthetic), naval propulsion system (NPS simulator), packaging machines (ALPI alarm logs)",
+  "sensors": "NR",
+  "signals": "process variables (temperature, speed, torque, pressure), alarm logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "477",
+  "title": "simultaneous fault prediction in evolving industrial environments with ensembles of hoeffding adaptive trees",
+  "file": "simultaneous fault prediction in evolving industrial environments with ensembles of hoeffding adaptive trees.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 The proposed method",
+    "method: 4 Simultaneous fault detection case study",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 101181,
+  "truncated": false,
+  "input_tokens": 39280,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 39280,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.08286,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper proposes an online multi-label ensemble of Hoeffding adaptive trees for simultaneous fault prediction in PdM (C1, C2, C3 met). It never reports deploying or running inference on an embedded or edge device. It mentions only 'resource-constrained systems' and computational complexity, and all experiments run on Python/River on a workstation or HPC. The datasets are simulated or synthetic (Ai4i synthetic, NPS from a numerical simulator validated with real data), with only ALPI being real machine alarm logs, so C5 is uncertain.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Industrial rotors/machining (Ai4i, synthetic), naval propulsion system (NPS simulator), packaging machines (ALPI alarm logs)\",\"sensors\":\"NR\",\"signals\":\"process variables (temperature, speed, torque, pressure), alarm logs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

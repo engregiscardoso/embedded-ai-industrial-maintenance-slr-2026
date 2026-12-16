@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial and covers induction motor fault diagnosis from current signals, using PCA and fuzzy logic. However, the PIC18F4553 nodes only acquire and transmit the signals. The conclusion states the data are sent to a computer, where the intelligent techniques are run in MATLAB, so inference is not on the embedded device. The acquisition nodes are edge-side only, which makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "PIC18F4553 microcontroller with XBee wireless module (acquisition/transmission only)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (0.37 kW) with bearing and stator faults",
+  "sensors": "ABB EL25P1 current sensors",
+  "signals": "three-phase motor current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00761",
+  "title": "wireless sensor network based fault diagnosis approaches",
+  "file": "S00761 - wireless sensor network based fault diagnosis approaches.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: I. GIRIS",
+    "method: II. ARIZA TESHISI VE ONERILEN YAKLASIMLAR",
+    "method: III. DENEYSEL SONUCLAR",
+    "method: IV. SONUCLAR"
+  ],
+  "chars_sent": 17517,
+  "truncated": false,
+  "input_tokens": 10594,
+  "output_tokens": 379,
+  "usage": {
+    "input_tokens": 10594,
+    "output_tokens": 379,
+    "estimated_cost_usd": 0.024978,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial and covers induction motor fault diagnosis from current signals, using PCA and fuzzy logic. However, the PIC18F4553 nodes only acquire and transmit the signals. The conclusion states the data are sent to a computer, where the intelligent techniques are run in MATLAB, so inference is not on the embedded device. The acquisition nodes are edge-side only, which makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"PIC18F4553 microcontroller with XBee wireless module (acquisition/transmission only)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (0.37 kW) with bearing and stator faults\",\"sensors\":\"ABB EL25P1 current sensors\",\"signals\":\"three-phase motor current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

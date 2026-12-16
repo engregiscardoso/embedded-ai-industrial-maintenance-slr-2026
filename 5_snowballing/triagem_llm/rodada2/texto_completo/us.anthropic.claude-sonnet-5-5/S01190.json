@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper addresses wind turbine predictive maintenance (RUL) with a CNN-LSTM model whose pruned/quantized version was benchmarked on a Jetson AGX Orin edge node. It was validated on the real PRONOSTIA bearing dataset plus simulated data, so the real-data criterion is met through the public dataset. The peer-review status is not clearly stated, but that is not an exclusion reason.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson AGX Orin (also Intel NUC mentioned)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "wind turbine components (gearbox, generator and main bearings, blades); PRONOSTIA bearings",
+  "sensors": "ICP accelerometer, acoustic emission, strain gauge, PT100 RTD/thermocouples, ultrasonic transducer, visual/thermographic camera",
+  "signals": "vibration, acoustic emission, strain, temperature, SCADA, images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01190",
+  "title": "a federated hybrid artificial intelligence framework for predictive maintenance of wind turbines: integrating iot, edge, and cloud computing architectures",
+  "file": "S01190 - a federated hybrid artificial intelligence framework for predictive maintenance of wind turbines integrating iot, edge, and cloud computing architectu.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHODOLOGY: THE FEDHYWIND-PDM FRAMEWORK",
+    "results: 3. RESULTS AND EXPERIMENTAL VALIDATION",
+    "results: 4. DISCUSSION",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 42925,
+  "truncated": false,
+  "input_tokens": 17710,
+  "output_tokens": 447,
+  "usage": {
+    "input_tokens": 17710,
+    "output_tokens": 447,
+    "estimated_cost_usd": 0.03989,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper addresses wind turbine predictive maintenance (RUL) with a CNN-LSTM model whose pruned/quantized version was benchmarked on a Jetson AGX Orin edge node. It was validated on the real PRONOSTIA bearing dataset plus simulated data, so the real-data criterion is met through the public dataset. The peer-review status is not clearly stated, but that is not an exclusion reason.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson AGX Orin (also Intel NUC mentioned)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"wind turbine components (gearbox, generator and main bearings, blades); PRONOSTIA bearings\",\"sensors\":\"ICP accelerometer, acoustic emission, strain gauge, PT100 RTD/thermocouples, ultrasonic transducer, visual/thermographic camera\",\"signals\":\"vibration, acoustic emission, strain, temperature, SCADA, images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements an SVM-based bearing fault detection accelerator on a Zynq-7020 FPGA (Zedboard) and as a synthesized 65-nm ASIC, so inference runs on resource-constrained hardware. It is evaluated on the real CWRU bench dataset, and the focus is on fault detection for industrial predictive maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Zynq-7020 (Zedboard) FPGA; ASIC synthesized in TSMC 65-nm (pre-layout)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU test rig, rotating machinery)",
+  "sensors": "accelerometers (drive-end and fan-end) in the CWRU dataset; sampled at 12 kHz and quantized to 8 bits to mimic an ADC",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:53:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01066",
+  "title": "a low-resource hardware design for bearing fault detection using support vector machines",
+  "file": "S01066 - a low-resource hardware design for bearing fault detection using support vector machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 31939,
+  "truncated": false,
+  "input_tokens": 12381,
+  "output_tokens": 413,
+  "usage": {
+    "input_tokens": 12381,
+    "output_tokens": 413,
+    "estimated_cost_usd": 0.028892,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper implements an SVM-based bearing fault detection accelerator on a Zynq-7020 FPGA (Zedboard) and as a synthesized 65-nm ASIC, so inference runs on resource-constrained hardware. It is evaluated on the real CWRU bench dataset, and the focus is on fault detection for industrial predictive maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Zynq-7020 (Zedboard) FPGA; ASIC synthesized in TSMC 65-nm (pre-layout)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU test rig, rotating machinery)\",\"sensors\":\"accelerometers (drive-end and fan-end) in the CWRU dataset; sampled at 12 kHz and quantized to 8 bits to mimic an ADC\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

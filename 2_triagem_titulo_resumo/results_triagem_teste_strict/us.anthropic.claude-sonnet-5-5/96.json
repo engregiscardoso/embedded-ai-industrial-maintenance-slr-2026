@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study targets industrial conveyor belts and detects anomalies and conveyor states from vibration, motor current and belt speed. It trains MLP, CNN, LSTM and GRU models, and quantized CNNs run on an STM32 microcontroller (TinyML). Data come from sensors on a physical system; the abstract does not say explicitly whether the data are real, though this is implied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 microcontroller (MCU)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial conveyor belt system (pallet weight and position, conveyor state)",
+  "sensors": "vibration sensor, motor current sensor, belt speed sensor (models NR)",
+  "signals": "vibration, motor current, belt speed (high-frequency time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:28:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "96",
+  "doi": "10.1063/5.0309148",
+  "title": "real-time anomaly detection for industrial conveyors using multi-task deep learning and tinyml"
+}

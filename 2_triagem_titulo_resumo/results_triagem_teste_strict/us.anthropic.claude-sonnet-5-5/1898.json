@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The study applies ML to telematics data from shared EV batteries for predictive maintenance, but the context is automotive fleet mobility rather than industrial machinery or manufacturing, and no edge or embedded inference is reported (analysis appears to be offline on collected data). C1 is borderline, and the review core is not clearly satisfied.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "shared electric vehicle battery",
+  "sensors": "telematics device (CAN and GPS data)",
+  "signals": "CAN bus data, GPS, battery temperature, SOC",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:43:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2044,
+  "output_tokens": 318,
+  "article_id": "1898",
+  "doi": "10.1049/icp.2023.2847",
+  "title": "Predictive Maintenance of Shared Electric Vehicle Battery Using Telematics Data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4\",\"justification\":\"The study applies ML to telematics data from shared EV batteries for predictive maintenance, but the context is automotive fleet mobility rather than industrial machinery or manufacturing, and no edge or embedded inference is reported (analysis appears to be offline on collected data). C1 is borderline, and the review core is not clearly satisfied.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"shared electric vehicle battery\",\"sensors\":\"telematics device (CAN and GPS data)\",\"signals\":\"CAN bus data, GPS, battery temperature, SOC\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The framework uses signals derived from the NASA C-MAPSS dataset and sends them through a simulator for real-time emulation; no validation on physical equipment or real industrial data is reported. The abstract describes edge inference using a CatBoost model for turbofan health-index construction and remaining-useful-life prediction.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Nvidia Jetson AGX Orin",
+  "inference_location": "edge",
+  "training_location": "edge and workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "14 critical sensor signals; types and models NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:59:15-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1156,
+  "output_tokens": 857,
+  "article_id": "S00398",
+  "doi": "10.36001/phmap.2025.v5i1.4646",
+  "title": "Real-time Sensor Data Streaming for deployment in Edge AI for Health Index Construction and Remaining Useful Life Prediction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The framework uses signals derived from the NASA C-MAPSS dataset and sends them through a simulator for real-time emulation; no validation on physical equipment or real industrial data is reported. The abstract describes edge inference using a CatBoost model for turbofan health-index construction and remaining-useful-life prediction.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Nvidia Jetson AGX Orin\",\"inference_location\":\"edge\",\"training_location\":\"edge and workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engine\",\"sensors\":\"14 critical sensor signals; types and models NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

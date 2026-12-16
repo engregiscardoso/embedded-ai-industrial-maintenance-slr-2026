@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The system targets an industrial capping machine (AROL) and uses an LSTM, converted to TFLite, to forecast temperature and detect anomalies for predictive maintenance. Inference runs locally on a Raspberry Pi 4 concentrator (fog/edge), and validation used real sensor data from a laboratory bench and a real machine in a thermal chamber. Maintenance is somewhat thin, since the system only forecasts temperature, but anomaly detection was evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (concentrator) with Arduino Nicla Sense ME sensor nodes",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Capping machine (AROL Closure Systems) heads, tested in a thermal chamber, plus a laboratory bench with 50 nodes",
+  "sensors": "Arduino Nicla Sense ME (Bosch Sensortec), 50 nodes, BLE 4.2",
+  "signals": "temperature (also humidity and pressure transmitted)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00273",
+  "title": "a scalable fog computing solution for industrial predictive maintenance and customization",
+  "file": "S00273 - a scalable fog computing solution for industrial predictive maintenance and customization.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. State of Art",
+    "method: 3. Methodology and Architecture",
+    "method: 5. Comparison with Existing Approaches",
+    "results: 4. Experiment and Discussion",
+    "conclusion: 6. Conclusions and Future Works"
+  ],
+  "chars_sent": 60709,
+  "truncated": false,
+  "input_tokens": 21531,
+  "output_tokens": 471,
+  "usage": {
+    "input_tokens": 21531,
+    "output_tokens": 471,
+    "estimated_cost_usd": 0.047772,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The system targets an industrial capping machine (AROL) and uses an LSTM, converted to TFLite, to forecast temperature and detect anomalies for predictive maintenance. Inference runs locally on a Raspberry Pi 4 concentrator (fog/edge), and validation used real sensor data from a laboratory bench and a real machine in a thermal chamber. Maintenance is somewhat thin, since the system only forecasts temperature, but anomaly detection was evaluated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (concentrator) with Arduino Nicla Sense ME sensor nodes\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Capping machine (AROL Closure Systems) heads, tested in a thermal chamber, plus a laboratory bench with 50 nodes\",\"sensors\":\"Arduino Nicla Sense ME (Bosch Sensortec), 50 nodes, BLE 4.2\",\"signals\":\"temperature (also humidity and pressure transmitted)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

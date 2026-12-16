@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial-motor fault diagnosis using DT and MLP on real bench data. However, the classifiers ran in MATLAB on a PC with an NI USB-6221 acquisition system, so inference was not on embedded or edge hardware. Embedding is mentioned only as a future consideration.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation (MATLAB on PC); not edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motors (0.74 kW and 1.48 kW), stator winding short circuits",
+  "sensors": "current sensors via NI USB-6221 DAQ",
+  "signals": "stator phase currents (mutual information features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00574",
+  "title": "stator short-circuit diagnosis in induction motors using mutual information and intelligent systems",
+  "file": "S00574 - stator short-circuit diagnosis in induction motors using mutual information and intelligent systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 37405,
+  "truncated": false,
+  "input_tokens": 14497,
+  "output_tokens": 338,
+  "usage": {
+    "input_tokens": 14497,
+    "output_tokens": 338,
+    "estimated_cost_usd": 0.032374,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial-motor fault diagnosis using DT and MLP on real bench data. However, the classifiers ran in MATLAB on a PC with an NI USB-6221 acquisition system, so inference was not on embedded or edge hardware. Embedding is mentioned only as a future consideration.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation (MATLAB on PC); not edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motors (0.74 kW and 1.48 kW), stator winding short circuits\",\"sensors\":\"current sensors via NI USB-6221 DAQ\",\"signals\":\"stator phase currents (mutual information features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

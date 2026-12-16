@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study deploys a quantized LSTM-autoencoder with a LightGBM classifier on an NVIDIA Jetson Orin Nano, with 28 ms inference at the rig site. It is evaluated on real field data from 12 drilling wells for predictive maintenance and failure detection of downhole tools. It appears as a CEUR workshop paper (2026), which is acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin Nano",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Downhole drilling tools (PDC/roller-cone bits, bearings, drilling motors, drill string) on uranium ISR and water wells",
+  "sensors": "Triaxial accelerometer on top drive, torque sub, weight-on-bit from hookload (Martin-Decker), RPM encoder (Banner), standpipe and discharge pressure transducers",
+  "signals": "Vibration, torque, weight on bit, RPM, flow rate, standpipe pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00480",
+  "title": "real-time anomaly detection for downhole tool failure using edge ai",
+  "file": "S00480 - Real-time Anomaly Detection for Downhole Tool Failure Using Edge AI.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Relevance of Research",
+    "method: 3. Statement of the Problem",
+    "results: 4. Research Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 43861,
+  "truncated": false,
+  "input_tokens": 17254,
+  "output_tokens": 456,
+  "usage": {
+    "input_tokens": 17254,
+    "output_tokens": 456,
+    "estimated_cost_usd": 0.039068,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study deploys a quantized LSTM-autoencoder with a LightGBM classifier on an NVIDIA Jetson Orin Nano, with 28 ms inference at the rig site. It is evaluated on real field data from 12 drilling wells for predictive maintenance and failure detection of downhole tools. It appears as a CEUR workshop paper (2026), which is acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Orin Nano\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Downhole drilling tools (PDC/roller-cone bits, bearings, drilling motors, drill string) on uranium ISR and water wells\",\"sensors\":\"Triaxial accelerometer on top drive, torque sub, weight-on-bit from hookload (Martin-Decker), RPM encoder (Banner), standpipe and discharge pressure transducers\",\"signals\":\"Vibration, torque, weight on bit, RPM, flow rate, standpipe pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

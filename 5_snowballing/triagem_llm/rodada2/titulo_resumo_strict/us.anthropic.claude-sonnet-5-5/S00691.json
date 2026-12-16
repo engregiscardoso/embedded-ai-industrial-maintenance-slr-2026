@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper runs a TinyML XGBoost classifier on an ARM Cortex-M4F sensor node to detect blade damage on wind turbines, which is structural health monitoring in an industrial energy context. It was evaluated on experimental wind tunnel data from 40 MEMS barometers across 6 damage conditions.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Low-power ARM Cortex-M4F at 48 MHz (3 kB RAM, 35 kB Flash)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "wind turbine blade (airfoil)",
+  "sensors": "40 MEMS barometers (pressure sensors)",
+  "signals": "pressure (aerodynamic)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:19:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1911,
+  "output_tokens": 353,
+  "article_id": "S00691",
+  "doi": "10.1109/sas60918.2024.10636460",
+  "title": "Tiny On-Device Structural Health Monitoring for Wind Turbines Using MEMS Pressure Sensors",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper runs a TinyML XGBoost classifier on an ARM Cortex-M4F sensor node to detect blade damage on wind turbines, which is structural health monitoring in an industrial energy context. It was evaluated on experimental wind tunnel data from 40 MEMS barometers across 6 damage conditions.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Low-power ARM Cortex-M4F at 48 MHz (3 kB RAM, 35 kB Flash)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wind turbine blade (airfoil)\",\"sensors\":\"40 MEMS barometers (pressure sensors)\",\"signals\":\"pressure (aerodynamic)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A light-weight CNN classifies bearing faults from vibration spectrograms (CWRU and IMS public datasets) for condition-based monitoring. The trained model was deployed and tested on a Raspberry Pi 4 for edge inference, at about 1 s per inference. Data are real bench data from public datasets.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (8 GB RAM, quad-core Cortex-A72)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (motor test rigs, CWRU and IMS run-to-failure)",
+  "sensors": "accelerometers (quartz ICP accelerometers in IMS; DE/FE/BE accelerometers in CWRU)",
+  "signals": "vibration (converted to spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00794",
+  "title": "light-weight cnn enabled edge-based framework for machine health diagnosis",
+  "file": "S00794 - light-weight cnn enabled edge-based framework for machine health diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. BRIEF REVIEW OF MACHINE LEARNING",
+    "method: III. PROPOSED MODEL - CNN BASED MACHINE HEALTH STATE CLASSIFIER",
+    "method: V. EDGE IMPLEMENTATION ON RASPBERRY PI",
+    "results: IV. EXPERIMENTAL VALIDATION AND RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 43333,
+  "truncated": false,
+  "input_tokens": 16737,
+  "output_tokens": 389,
+  "usage": {
+    "input_tokens": 16737,
+    "output_tokens": 389,
+    "estimated_cost_usd": 0.037364,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A light-weight CNN classifies bearing faults from vibration spectrograms (CWRU and IMS public datasets) for condition-based monitoring. The trained model was deployed and tested on a Raspberry Pi 4 for edge inference, at about 1 s per inference. Data are real bench data from public datasets.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (8 GB RAM, quad-core Cortex-A72)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (motor test rigs, CWRU and IMS run-to-failure)\",\"sensors\":\"accelerometers (quartz ICP accelerometers in IMS; DE/FE/BE accelerometers in CWRU)\",\"signals\":\"vibration (converted to spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Quantized DNN fault diagnosis for induction motors and PMSMs was validated on real experimental test benches. Models were deployed on a Xilinx PYNQ-Z2 FPGA for inference, with hardware resource and accuracy evaluation. Fault diagnosis is the central focus, so C2 is met. Peer-review status of the IEEE Sensors Journal paper is not stated in the text, so C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx PYNQ-Z2 FPGA",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (with planetary gearbox) and permanent magnet synchronous motor",
+  "sensors": "CT1002LS tri-axial vibration sensor (IM); Coliy AMS-2K ac magnetic field sensor (PMSM)",
+  "signals": "vibration and magnetic leakage signals converted to SDP images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00991",
+  "title": "an adaptive quantization method for edge computing-based fault diagnosis",
+  "file": "S00991 - an adaptive quantization method for edge computing-based fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "results: V. EXPERIMENTAL ANALYSIS ON PMSM",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 38290,
+  "truncated": false,
+  "input_tokens": 15588,
+  "output_tokens": 423,
+  "usage": {
+    "input_tokens": 15588,
+    "output_tokens": 423,
+    "estimated_cost_usd": 0.035406,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Quantized DNN fault diagnosis for induction motors and PMSMs was validated on real experimental test benches. Models were deployed on a Xilinx PYNQ-Z2 FPGA for inference, with hardware resource and accuracy evaluation. Fault diagnosis is the central focus, so C2 is met. Peer-review status of the IEEE Sensors Journal paper is not stated in the text, so C6 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx PYNQ-Z2 FPGA\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (with planetary gearbox) and permanent magnet synchronous motor\",\"sensors\":\"CT1002LS tri-axial vibration sensor (IM); Coliy AMS-2K ac magnetic field sensor (PMSM)\",\"signals\":\"vibration and magnetic leakage signals converted to SDP images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies LSTM/CNN models to predictive maintenance of renewable energy equipment and to grid stability, and presents case studies. The abstract never states that inference runs on an embedded or edge device; 'real-time prediction' is not evidence of this. The critical decision rule is met only if C1-C3 are MET and C4-C6 are not NOT_MET. C1 is uncertain because the context is power grids rather than clearly industrial machines. Maintenance is only one of two foci, and the real-data validation is not clearly stated.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "renewable energy systems equipment (solar/wind), power grid",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:20:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1936,
+  "output_tokens": 360,
+  "article_id": "S00704",
+  "doi": "10.55248/gengpi.5.1124.3434",
+  "title": "Leveraging Deep Learning for Predictive Maintenance and Grid Stability in Renewable Energy-Integrated Power Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies LSTM/CNN models to predictive maintenance of renewable energy equipment and to grid stability, and presents case studies. The abstract never states that inference runs on an embedded or edge device; 'real-time prediction' is not evidence of this. The critical decision rule is met only if C1-C3 are MET and C4-C6 are not NOT_MET. C1 is uncertain because the context is power grids rather than clearly industrial machines. Maintenance is only one of two foci, and the real-data validation is not clearly stated.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"renewable energy systems equipment (solar/wind), power grid\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

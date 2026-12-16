@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A standalone tool condition monitoring system on a Raspberry Pi 4 uses k-means and ridge regression for tool wear estimation, supporting both training and inference on-device. The case study was on an industrial lathe with real tool inserts, so the industrial context, maintenance focus, ML and edge criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 with data acquisition card",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial lathe cutting tool inserts",
+  "sensors": "PVDF-based accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:22:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1821,
+  "output_tokens": 315,
+  "article_id": "S01646",
+  "doi": "10.1016/j.measurement.2025.117183",
+  "title": "Development of a resource-efficient real-time vibration-based tool condition monitoring system using PVDF accelerometers",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A standalone tool condition monitoring system on a Raspberry Pi 4 uses k-means and ridge regression for tool wear estimation, supporting both training and inference on-device. The case study was on an industrial lathe with real tool inserts, so the industrial context, maintenance focus, ML and edge criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 with data acquisition card\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial lathe cutting tool inserts\",\"sensors\":\"PVDF-based accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

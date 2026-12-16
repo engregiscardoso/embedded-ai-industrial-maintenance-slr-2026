@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study implements a lightweight CNN for bearing fault diagnosis in predictive maintenance of rotating machinery, validated on the CWRU and Paderborn real bearing datasets. It is edge-oriented, but measurements were taken only on a development CPU and no physical edge device was profiled, so C4 is only weakly supported. Nothing in the abstract is NOT_MET, so it is included.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (only a development CPU single thread; physical edge device not profiled)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearings (rotating machinery)",
+  "sensors": "NR",
+  "signals": "vibration (FFT spectrum, 1024-sample segments)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:40:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2382,
+  "output_tokens": 357,
+  "article_id": "S01181",
+  "doi": "10.3390/s26185861",
+  "title": "Frequency-Aware Lightweight Convolutional Neural Network for Edge-Enabled Intelligent Bearing Fault Diagnosis and Health Management",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study implements a lightweight CNN for bearing fault diagnosis in predictive maintenance of rotating machinery, validated on the CWRU and Paderborn real bearing datasets. It is edge-oriented, but measurements were taken only on a development CPU and no physical edge device was profiled, so C4 is only weakly supported. Nothing in the abstract is NOT_MET, so it is included.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (only a development CPU single thread; physical edge device not profiled)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling-element bearings (rotating machinery)\",\"sensors\":\"NR\",\"signals\":\"vibration (FFT spectrum, 1024-sample segments)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

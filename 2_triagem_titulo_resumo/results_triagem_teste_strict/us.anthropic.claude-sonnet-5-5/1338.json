@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper addresses predictive maintenance of induction motors, detecting vibration faults on an experimental setup. It implements a supervised learning model on two architectures, an NI acquisition board and an Arduino with an EtherCAT shield, which suggests embedded or constrained hardware. Where the inference runs is not explicit, so C4 is only weakly supported. C5 and C6 are not clearly stated, but the experimental study points to real bench data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino board with EtherCAT shield (also NI acquisition board)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "NR (vibration sensing)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:39:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1768,
+  "output_tokens": 350,
+  "article_id": "1338",
+  "doi": "20",
+  "title": "predictive maintenance of induction motors in the context of industry 4.0",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper addresses predictive maintenance of induction motors, detecting vibration faults on an experimental setup. It implements a supervised learning model on two architectures, an NI acquisition board and an Arduino with an EtherCAT shield, which suggests embedded or constrained hardware. Where the inference runs is not explicit, so C4 is only weakly supported. C5 and C6 are not clearly stated, but the experimental study points to real bench data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino board with EtherCAT shield (also NI acquisition board)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"NR (vibration sensing)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

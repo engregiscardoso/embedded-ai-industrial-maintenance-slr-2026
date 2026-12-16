@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C6 (NR)",
+  "justification": "The study is in an industrial context (centrifugal pump), focuses on maintenance and uses AI-based anomaly detection with real machinery. However, the abstract does not say that inference runs on embedded or edge hardware, and it describes a book chapter rather than clearly a peer-reviewed paper. Under the strict rule, C4 and C6 are NR and not NOT_MET, so they would not alone exclude; but C3 is not clearly shown because the AI implementation and evaluation are only vaguely described, and C2 is only partly central (AR/VR remote repair).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "centrifugal pump",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:24:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1795,
+  "output_tokens": 365,
+  "article_id": "S00452",
+  "doi": "10.4018/979-8-2600-2701-1.ch009",
+  "title": "AI-Driven Digital Twin Maintenance Automation in AR/VR: A Centrifugal Pump Case Study",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C6 (NR)\",\"justification\":\"The study is in an industrial context (centrifugal pump), focuses on maintenance and uses AI-based anomaly detection with real machinery. However, the abstract does not say that inference runs on embedded or edge hardware, and it describes a book chapter rather than clearly a peer-reviewed paper. Under the strict rule, C4 and C6 are NR and not NOT_MET, so they would not alone exclude; but C3 is not clearly shown because the AI implementation and evaluation are only vaguely described, and C2 is only partly central (AR/VR remote repair).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"centrifugal pump\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

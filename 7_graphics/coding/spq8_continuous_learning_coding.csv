@@ -1,0 +1,261 @@
+﻿study_id,bib_key,spq8_category,spq8_answer
+20,wei2026tfgmamba,Not addressed or not reported,Not reported.
+32,rajasekar2026smart,Future work only,Not implemented; auto-retraining on new operational data to handle machine behaviour drift proposed as future work.
+41,janani2026hybrid,Not addressed or not reported,Not reported.
+44,sanchez2026framework,Edge updating implemented and evaluated,"Implemented via TTFL: weekly conditional federated on-device retraining starting from transferred centralized weights. Eligibility per week: the machine must have been active and, after preprocessing, have ≥100 training and ≥30 test entries; FL occurs only if at least two machines in total meet the training requirement — if only one machine qualifies, it performs only local testing. Scenario 3 adds sliding-window (4-week) adaptive threshold updates to track changing machine behaviour."
+57,qiao2026lightweight,Proposed at architecture level,Not reported beyond the cloud periodically refining and pushing updated parameters to the edge as operational data accumulate.
+72,fahmy2026predictive,Proposed at architecture level,Human-in-the-loop active learning: technician feedback/override logs fed back into training; monthly retraining protocol to mitigate concept drift; federated learning proposed for continuous adaptation.
+155,huang2026lmsconvnet,Not addressed or not reported,Not reported.
+157,zhezherya2026lightweight,Not addressed or not reported,Not reported.
+239,venkateswarlu2025hybrid,Proposed at architecture level,Not reported (cloud retraining with aggregated data mentioned optionally).
+309,hakam2026edge,Future work only,Not implemented (adaptive learning proposed as future work).
+337,tran2026design,Not addressed or not reported,Not reported.
+345,wang2026cryoformer,Proposed at architecture level,Not on-device. Proposed (not evaluated): closed loop of online edge diagnosis with offline cloud retraining and model redistribution.
+361,badour2026calibrated,Pre-deployment adaptation only,Not on-device; few-shot fine-tuning (~10% target data) for cross-printer transfer.
+363,shoba2026whispernet,Not addressed or not reported,Not reported.
+411,kadechkar2025connected,Not addressed or not reported,Not reported.
+455,chen2025design,Not addressed or not reported,Not reported.
+552,kim2025edge,Future work only,Not reported (federated learning considered as future direction).
+567,martins2025edge,Future work only,Not implemented (on-device training/adaptation noted as limitation and future work).
+604,delafuente2025enhancing,Proposed at architecture level,"Not implemented (adaptation is of inference location, not model learning; models can be updated remotely)."
+641,li2025fl,"On-device training implemented, adaptation not evaluated",Incremental fine-tuning with newly acquired data on edge plus periodic federated updates from cloud; model rollback/version control.
+866,senthilkumar2025ai,Future work only,Not reported (transfer and federated learning as future work).
+692,barbadekar2025optimized,Future work only,Not implemented (incremental learning on the edge proposed as future work).
+694,velasco2025interpretable,Future work only,Not reported (adaptability via data-driven structure learning; real-time feedback loops as future work).
+696,Montes_S_nchez_2025,Not addressed or not reported,Not reported.
+709,prakash2025hybrid,Proposed at architecture level,Claimed continuous adaptation to streaming data; adaptive retraining and federated fine-tuning proposed as future work.
+746,vashishth2025device,Not addressed or not reported,Not reported.
+747,martinezrau2025ondevice,Not addressed or not reported,Not reported.
+68,tran2026secure,Future work only,Not reported (adaptive site-specific learning proposed as future work).
+855,safiullin2025investigation,Edge updating implemented and evaluated,Yes: periodic local fine-tuning on edge (five local epochs every six hours) with FedProx aggregation; confidence-triggered pseudo-labelling and replay (20% synthetic twin samples) for concept drift. The 60% reduction in catastrophic forgetting vs naïve fine-tuning was obtained in a six-month simulated ageing study; forgetting rate <2.8% vs 7–11% under induced load-profile shifts.
+894,chen2025uav,Not addressed or not reported,Not reported.
+898,keshavarz2025containerized,Proposed at architecture level,"Not implemented: data drift detection, cloud retraining and automatic redeployment of updated models/normalization coefficients to edges (CI/CD MLOps with MLflow) are described as a proposed workflow — the 'Data Drift Detection' function 'will be implemented'."
+899,mayaluri2025computational,Not addressed or not reported,Not reported (periodic retraining mentioned as requirement).
+958,artiushenko2024resource,Not addressed or not reported,Not reported.
+972,Zhao_2024_I2MTC,Future work only,Not reported (federated learning proposed as future work).
+973,lazzaro2024edgepd,Future work only,Not reported (MLOps automated retraining proposed as future work).
+981,bonci2024echo,Proposed at architecture level,Proposed: ESN can be continuously updated at the edge as a replay-based continual learning technique; continuous learning pipeline planned as future work.
+1015,dagostino2024optimizing,Future work only,Not reported (model retrained offline with spike patterns; transfer learning proposed).
+1144,Mian_2023,Not addressed or not reported,Not reported.
+1162,Ringler_2023,Proposed at architecture level,Partially: the paper states models can be trained online or offline (70% training) and are tested online in real time on sliding windows (30%); edge devices can learn local ML models. The 65 ms measurement supports diagnosis (inference) time only; the cost of online model updating is not demonstrated.
+1176,Chen_2023_ISLPED,Not addressed or not reported,Not reported.
+1214,puertosantana2022asymmetric,Edge updating implemented and evaluated,"Yes: online As-HMM updates itself as data arrive, adding hidden states when the Page test/Chernoff bounds detect concept drift (novel trends) in the data stream."
+1216,Becker_2022,Edge updating implemented and evaluated,"Simulated arrival of new measurements in a cold-start scenario: the number of available training windows grows each federated round/epoch (64 more windows each time, e.g., 640 in round 10 and 6,400 in round 100), reproducing continuous data acquisition on Raspberry Pi workers; periodic federated rounds update the global model."
+1219,Bertocco_2022,Future work only,Not implemented (online learning on embedded devices described as open research topic).
+1265,xu2021multi,Not addressed or not reported,Not reported.
+1316,akhtari2019intelligent,Not addressed or not reported,Not reported.
+1332,burresi2019machine,Proposed at architecture level,Proposed retraining the model at the edge whenever normal operating conditions vary (training is fast with few samples).
+1342,panfilov2018building,Not addressed or not reported,Not reported.
+1357,sui2026eclad,Not addressed or not reported,"Not reported (self-evolving classification tree expands anomaly taxonomy, but models not retrained online)."
+1411,lee2026rt,Not addressed or not reported,Not reported.
+1468,garay2026multimodal,Pre-deployment adaptation only,"No on-device weight retraining. Tested: per-installation recalibration of the input scaler and 95th-percentile threshold on a healthy baseline after sensor remount (frozen weights; restores F1 0.975 at window level with a 12 min baseline, 0.852 at event level). Proposed (architecture, not evaluated): cloud MLOps loop in which SageMaker periodically retrains on accumulated data and pushes INT8 TFLite models to the nodes via OTA updates."
+1480,xu2026research,Not addressed or not reported,Not reported.
+1483,xu2026multimodal,Cloud or fog retraining with redeployment implemented,"No on-device online learning. Periodic updating: the Bio-BERT text encoder is fine-tuned every quarter to handle language drift in maintenance logs; models are pushed to the gateway via OTA updates (45 s, ECDSA-signed); transfer to new machine types by fine-tuning on two new run-to-failure trajectories (recovers 90% of accuracy). Future: self-supervised pretraining and human-in-the-loop active learning."
+1493,elboughardini2026effective,Future work only,Not implemented (future online/continual learning to adapt to concept drift without catastrophic forgetting).
+1554,markovic2025hybrid,Not addressed or not reported,Not reported.
+1623,congzhong2025research,Future work only,"Mentioned as future/long-term support (continuous data accumulation, fine-tuning, online learning), not implemented."
+1819,bengherbia2024design,Not addressed or not reported,Not reported.
+1956,delasmorenas2022predictive,Not addressed or not reported,Not reported.
+2000,chen2021embedded,Not addressed or not reported,Not reported.
+S00002,camarenamartinez2014empirical,Not addressed or not reported,NA
+S00005,hou2012novel,Not addressed or not reported,NA
+S00008,uhlmann2015condition,Not addressed or not reported,NA
+S00026,park2018lired,Not addressed or not reported,NA
+S00039,lu2019situ,Not addressed or not reported,NA
+S00041,liang2019fog,Cloud or fog retraining with redeployment implemented,CNN is retrained in the cloud when new reference signals arrive and then redeployed
+S00043,ke2019single,Not addressed or not reported,NA
+S00050,markiewicz2019predictive,Not addressed or not reported,NA
+S00077,v2021fog,Not addressed or not reported,NA
+S00081,huang2021digital,Proposed at architecture level,Model is retrained and redeployed when new labelled data arrive
+S00096,shi2021cloud,Not addressed or not reported,NA
+S00099,mostafavi2021novel,"On-device training implemented, adaptation not evaluated",Autoencoder is trained on-device with the machine's own data (online learning)
+S00105,gultekin2022real,Not addressed or not reported,NA
+S00126,antonini2023adaptable,"On-device training implemented, adaptation not evaluated",Model is trained locally on the device using data from the target equipment
+S00127,delasmorenas2023edge,Not addressed or not reported,NA
+S00133,an2023edge,Not addressed or not reported,NA
+S00135,chung2023cnn,Not addressed or not reported,NA
+S00142,chen2023lopdm,Future work only,NA (on-device learning suggested)
+S00147,wang2023structurally,Not addressed or not reported,NA
+S00157,liao2023bearingpga,Not addressed or not reported,NA
+S00162,aung2024embedded,Not addressed or not reported,NA
+S00173,wang2024adaptive,Not addressed or not reported,Transfer learning to adapt the edge model
+S00176,chen2024novel,Not addressed or not reported,NA
+S00188,martinezrau2024tinyml,Not addressed or not reported,NA
+S00218,li2025msdf,Future work only,NA (lack of incremental online updating is noted as a limitation)
+S00244,bolat2025decentralized,Not addressed or not reported,NA
+S00259,gao2025edge,Pre-deployment adaptation only,"Not implemented as continuous learning. Transfer learning is used only offline, before deployment, to adapt a pre-trained model to the target bearings; no online updates after deployment."
+S00264,jebari2025vision,Not addressed or not reported,NA
+S00270,strantzalis2022operational,Not addressed or not reported,NA
+S00273,dagostino2024scalable,Not addressed or not reported,NA
+S00277,arciniegas2025iot,Pre-deployment adaptation only,Not implemented as continuous learning. Transfer learning is used offline to adapt the model before deployment; no online updates on the device.
+S00295,ding2023edge,Not addressed or not reported,NA
+S00299,mp2023nn,Not addressed or not reported,NA
+S00323,cong2024real,Not addressed or not reported,NA
+S00326,liang2024one,Not addressed or not reported,NA
+S00333,li2025litediagnet,Not addressed or not reported,NA
+S00361,martinezrau2025device,Not addressed or not reported,NA
+S00368,uselis2025signal,Not addressed or not reported,NA
+S00385,araujo2025evaluating,Not addressed or not reported,NA
+S00402,linaresbarranco2025chiller,"On-device training implemented, adaptation not evaluated",Accelerator supports on-chip training of the RSNN
+S00440,aasa2026physics,Pre-deployment adaptation only,Not implemented as continuous learning. A short transfer-learning (offline adaptation) period is needed for each new robot configuration; no online updating after deployment.
+S00445,arivazhagi2026pidl,Not addressed or not reported,NA
+S00450,oleslav2026edge,Not addressed or not reported,NA
+S00480,hnatushenko2026real,Future work only,NA (semi-supervised adaptation planned)
+S00496,alhusaini2025ai,Future work only,NA (online/federated retraining suggested)
+S00497,carvalho2026edge,Future work only,NA (incremental learning planned)
+S00498,reyesmartinez2026edge,Not addressed or not reported,NA
+S00535,lin2026real,Future work only,NA (federated learning planned)
+S00544,uselis2026reducing,Not addressed or not reported,NA
+S00553,cabalyepez2012fpga,Not addressed or not reported,NA
+S00563,garciaramirez2012smart,Not addressed or not reported,NA
+S00612,pham2020deep,Not addressed or not reported,NA
+S00620,abbasi2021outliernets,Not addressed or not reported,NA
+S00639,antonini2022tiny,Cloud or fog retraining with redeployment implemented,Models can be retrained and redeployed through the Tiny-MLOps loop
+S00642,ren2022lm,Pre-deployment adaptation only,Adaptive fine-tuning per edge scene
+S00644,antonini2022tinyml,"On-device training implemented, adaptation not evaluated",Model is trained on-device with the asset's own data
+S00668,chen2023self,Not addressed or not reported,NA
+S00691,vondaniken2024tiny,Not addressed or not reported,NA
+S00695,ren2024lightweight,Not addressed or not reported,NA
+S00730,ciobotaru2025explainable,Not addressed or not reported,NA
+S00748,fu2022lightfd,Not addressed or not reported,NA
+S00751,huang2023ffkd,Not addressed or not reported,NA
+S00757,kayan2025real,Future work only,NA (online learning considered for future)
+S00763,neuzil2013distributed,Not addressed or not reported,NA
+S00773,wei2018machine,Not addressed or not reported,NA
+S00778,khan2019system,Not addressed or not reported,NA
+S00780,zamudioramirez2020smart,Not addressed or not reported,NA
+S00790,perminov2020fault,Not addressed or not reported,NA
+S00794,mukherjee2021light,Not addressed or not reported,NA
+S00799,liu2021automatically,Pre-deployment adaptation only,Transfer learning from a source domain to new working conditions
+S00802,zamudioramirez2021smart,Not addressed or not reported,NA
+S00808,bazan2022embedded,Not addressed or not reported,NA
+S00815,shim2022unsupervised,Not addressed or not reported,NA
+S00816,shan2022fast,Not addressed or not reported,NA
+S00821,hou2022machine,Not addressed or not reported,NA
+S00827,chen2022noise,Not addressed or not reported,NA
+S00829,li2023distributed,Not addressed or not reported,NA
+S00831,failing2023tool,"On-device training implemented, adaptation not evaluated",Model can be retrained on the device by adding new training data
+S00847,xie2023online,Not addressed or not reported,NA
+S00861,kozovsky2023implementation,Not addressed or not reported,NA
+S00873,osorniorios2024fpga,Not addressed or not reported,NA
+S00883,hu2024fast,Pre-deployment adaptation only,Domain adaptation with target retraining for new conditions
+S00892,mehrabi2024real,Edge updating implemented and evaluated,Online unsupervised training adapts to normal operation
+S00897,huang2024edge,Not addressed or not reported,NA
+S00901,lee2024frfconv,Future work only,NA (on-device training planned)
+S00902,han2024mkd,Not addressed or not reported,NA
+S00920,prasetio2024sound,Not addressed or not reported,NA
+S00921,mascolini2024varade,Not addressed or not reported,NA
+S00922,wang2024edge,Edge updating implemented and evaluated,Classifier fine-tuning with few-shot samples from target equipment
+S00931,Zhou_2024,Not addressed or not reported,NA
+S00939,ma2024predictive,Not addressed or not reported,NA
+S00948,li2025sdmc,Not addressed or not reported,NA
+S00950,lu2025unknown,Edge updating implemented and evaluated,Automatic incremental learning at the edge (edge joint training) to add new fault classes
+S00953,chen2024application,Not addressed or not reported,NA
+S00958,jiao2025lightweight,Pre-deployment adaptation only,Domain adaptation for varying operating conditions
+S00959,delasmorenas2025streamlined,Cloud or fog retraining with redeployment implemented,Fog layer retrains the model with fleet data
+S00964,walani2025edge,Not addressed or not reported,NA
+S00968,lee2025hybrid,Not addressed or not reported,NA
+S00970,zhu2025black,Edge updating implemented and evaluated,On-device training on unlabeled target data
+S00991,bao2025adaptive,Not addressed or not reported,NA
+S01002,zhu2025embedded,Not addressed or not reported,NA
+S01008,luo2025multimodal,Proposed at architecture level,Bidirectional cloud–edge optimization keeps models co-evolving
+S01025,shukla2025intelligent,Not addressed or not reported,NA
+S01027,jumaa2025deep,Future work only,NA (adaptive retraining proposed)
+S01029,li2025physics,Not addressed or not reported,NA
+S01035,ayadi2025leveraging,Not addressed or not reported,NA
+S01036,huang2025mobikanvit,Not addressed or not reported,NA
+S01051,ji2026explainable,Not addressed or not reported,NA
+S01066,timmer2026low,Not addressed or not reported,NA
+S01067,zhu2026efficient,Future work only,NA (online learning on FPGA planned)
+S01083,li2026segmn,Not addressed or not reported,NA
+S01101,zhu2026selfpowered,Not addressed or not reported,NA
+S01102,dsa2025wireless,Not addressed or not reported,NA
+S01103,han2026fedakd,"On-device training implemented, adaptation not evaluated",Federated rounds update local models (in simulation)
+S01114,tan2026array,Not addressed or not reported,NA
+S01117,zhan2026edge,Not addressed or not reported,NA
+S01124,bao2026adaptive,Not addressed or not reported,NA
+S01129,matoscarvalho2026embedded,Not addressed or not reported,NA
+S01132,lu2026novel,Future work only,NA (incremental learning planned)
+S01142,pryma2026deployment,Not addressed or not reported,NA
+S01149,fei2026lightweight,Not addressed or not reported,NA
+S01150,wkoodtalang2026real,Not addressed or not reported,NA
+S01151,savu2026low,Not addressed or not reported,NA
+S01152,zhu2026edge,Not addressed or not reported,NA
+S01164,xu2026cpunpu,Not addressed or not reported,NA
+S01165,zhou2026robust,Not addressed or not reported,NA
+S01169,rokohl2026design,Not addressed or not reported,NA
+S01173,mascolini2026varade,Not addressed or not reported,NA
+S01174,zhu2026energy,Not addressed or not reported,NA
+S01176,knap2026edge,Not addressed or not reported,NA
+S01177,sewioo2026assembly,Not addressed or not reported,NA
+S01189,yang2026kd,Pre-deployment adaptation only,Label-free distillation adapts to unlabeled new conditions
+S01211,fukuda2026proposal,Not addressed or not reported,NA
+S01216,shukla2026real,Not addressed or not reported,NA
+S01217,silvajuarez2026fpga,Not addressed or not reported,NA
+S01218,zheng2026ewc,Edge updating implemented and evaluated,Sliding-window incremental learning with EWC to keep old knowledge
+S01220,wu2026physical,Future work only,NA (lightweight fine-tuning for speed changes planned)
+S01221,smaali2026secure,Cloud or fog retraining with redeployment implemented,Models must be retrained and securely updated with the node's own data
+S01223,li2026directhf,Pre-deployment adaptation only,Domain adaptation to new operating conditions
+S01225,brigadoi2026tinyml,Not addressed or not reported,NA
+S01231,aziz2026iot,Future work only,NA (on-device drift detection and retraining planned)
+S01242,andrianov2026resource,Not addressed or not reported,NA
+S01247,hou2011induction,Not addressed or not reported,NA
+S01290,bose2019adepos,"On-device training implemented, adaptation not evaluated",Online learning (OSELM/OPIUM) on the node
+S01301,li2020edge,"On-device training implemented, adaptation not evaluated",Database update and retraining with newly found defects
+S01311,qiao2020tool,Proposed at architecture level,Models are retrained when new samples are stored
+S01316,wang2020mbnn,Not addressed or not reported,NA
+S01337,guerreirocarvalhocunha2021machine,Not addressed or not reported,NA
+S01341,tan2021fpga,Not addressed or not reported,NA
+S01356,wang2021fast,Not addressed or not reported,NA
+S01387,loukatos2023device,Not addressed or not reported,NA
+S01388,shubita2023fault,Not addressed or not reported,NA
+S01390,lu2023physics,Not addressed or not reported,NA
+S01392,ji2023iterative,Not addressed or not reported,NA
+S01395,knap2023boosted,Not addressed or not reported,Transfer learning used for the image baseline
+S01398,he2023network,Not addressed or not reported,NA
+S01407,fu2023edgecog,Not addressed or not reported,NA
+S01418,lu2023compressed,Not addressed or not reported,NA
+S01422,wu2023hardware,Not addressed or not reported,NA
+S01430,liang2023multiplier,Not addressed or not reported,NA
+S01431,hoyer2023hardware,Not addressed or not reported,NA
+S01434,syu2023one,Not addressed or not reported,NA
+S01443,rui2024signal,Not addressed or not reported,NA
+S01461,pietrzak2024low,Not addressed or not reported,NA
+S01488,kong2025online,Not addressed or not reported,NA
+S01505,qian2025real,Not addressed or not reported,NA
+S01522,fang2023lightweight,Not addressed or not reported,NA
+S01524,yao2024online,Not addressed or not reported,NA
+S01531,nguyen2025efficient,Not addressed or not reported,NA
+S01533,luo2026novel,Proposed at architecture level,Portable algorithm updates on the instrument
+S01534,lu2026tinylsn,Future work only,NA (continuous learning planned)
+S01535,chen2026ltfanet,Not addressed or not reported,NA
+S01536,cabalyepez2014realtime,Not addressed or not reported,NA
+S01542,amezquitasanchez2016fractal,Not addressed or not reported,NA
+S01546,contrerashernandez2019motor,Not addressed or not reported,NA
+S01550,pham2021efficient,Not addressed or not reported,NA
+S01555,zhu2022improved,Not addressed or not reported,Transfer learning cited as related approach
+S01589,wu2024iot,Not addressed or not reported,Adaptive filters adjust to time-varying features
+S01592,kim2024voltage,Not addressed or not reported,NA
+S01610,zhu2024cloud,Edge updating implemented and evaluated,On-device adaptation with unlabeled target data
+S01623,shim2024fault,Proposed at architecture level,Model can be retrained to add new fault targets
+S01636,xiao2025fault,Not addressed or not reported,Transfer learning ideas for variable conditions
+S01637,kim2024unsupervised,Not addressed or not reported,NA
+S01643,kozovsky2024pmsm,Not addressed or not reported,NA
+S01645,garciarodriguez2025detection,Not addressed or not reported,NA
+S01646,kodric2025development,"On-device training implemented, adaptation not evaluated",Models can be retrained locally when machining parameters or machines change
+S01650,chen2025research,Not addressed or not reported,NA
+S01654,ma2025real,Not addressed or not reported,NA
+S01657,hu2025interpretable,Not addressed or not reported,NA
+S01682,wang2025sample,Not addressed or not reported,NA
+S01711,lv2026real,Not addressed or not reported,NA
+S01714,kuang2025design,Not addressed or not reported,NA
+S01723,kothandaramaiah2026edge,Not addressed or not reported,NA
+S01737,zhou2026extended,Not addressed or not reported,NA
+S01746,wu2026ldemf,Not addressed or not reported,NA
+S01747,lin2026anomaly,Proposed at architecture level,Cloud–edge updates handle concept drift
+S01751,hu2026multilevel,Not addressed or not reported,NA
+S01754,knoll2026predicting,Future work only,NA (federated learning suggested)
+S01768,jorge2026multi,Future work only,NA (continual learning suggested)
+S01773,hadjirahim2026benchmark,Future work only,NA (federated/reinforcement learning suggested)
+S01782,chillab2026efficient,Future work only,NA (online learning planned)
+S01801,alhusaini2025hybrid,Future work only,NA (incremental learning suggested)

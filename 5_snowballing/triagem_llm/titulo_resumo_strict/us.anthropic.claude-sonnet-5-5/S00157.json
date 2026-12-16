@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A lightweight CNN for bearing fault diagnosis, trained with decoupled knowledge distillation, is deployed on an FPGA for industrial use and runs over 200x faster than on a CPU. It was validated on an independently collected bearing dataset, which implies real bench data. Peer-review status is not stated in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (Verilog implementation)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "NR (bearing vibration presumed)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:12:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1979,
+  "output_tokens": 303,
+  "article_id": "S00157",
+  "doi": "10.1109/tim.2023.3346517",
+  "title": "BearingPGA-Net: A Lightweight and Deployable Bearing Fault Diagnosis Network via Decoupled Knowledge Distillation and FPGA Acceleration",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A lightweight CNN for bearing fault diagnosis, trained with decoupled knowledge distillation, is deployed on an FPGA for industrial use and runs over 200x faster than on a CPU. It was validated on an independently collected bearing dataset, which implies real bench data. Peer-review status is not stated in the abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA (Verilog implementation)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"NR (bearing vibration presumed)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

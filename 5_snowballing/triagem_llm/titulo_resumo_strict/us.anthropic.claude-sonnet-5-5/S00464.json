@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A multimodal FeatherCNN, quantized to INT4, runs on an ARM edge controller in a high-speed liquid packaging line. It detects anomalies and condition from vibration, acoustic and thermal signals, and the reported accuracy and latency come from experiments on the production line. Maintenance is framed as anomaly and condition monitoring coupled with energy optimization, so C2 is only moderately strong, but it is satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ARM edge controller (Tech-Long production controller)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "high-speed liquid packaging production line (bottle blowing, filling, packaging sections)",
+  "sensors": "vibration, acoustic and thermal sensors (models NR)",
+  "signals": "vibration, acoustic, thermal",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:25:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2278,
+  "output_tokens": 388,
+  "article_id": "S00464",
+  "doi": "10.1038/s41598-026-74348-z",
+  "title": "Deployment of edge-lightweight AI vertical models in multimodal anomaly detection and energy optimization of tech-long production line",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A multimodal FeatherCNN, quantized to INT4, runs on an ARM edge controller in a high-speed liquid packaging line. It detects anomalies and condition from vibration, acoustic and thermal signals, and the reported accuracy and latency come from experiments on the production line. Maintenance is framed as anomaly and condition monitoring coupled with energy optimization, so C2 is only moderately strong, but it is satisfied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ARM edge controller (Tech-Long production controller)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"high-speed liquid packaging production line (bottle blowing, filling, packaging sections)\",\"sensors\":\"vibration, acoustic and thermal sensors (models NR)\",\"signals\":\"vibration, acoustic, thermal\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

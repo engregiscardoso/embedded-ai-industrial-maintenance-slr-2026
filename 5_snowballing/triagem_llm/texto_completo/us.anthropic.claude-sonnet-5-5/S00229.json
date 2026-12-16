@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The model is a bearing fault diagnosis network trained and tested on lab and Paderborn data, so C1, C2, C3 and C5 are met. Inference time was measured only on an NVIDIA RTX 3060 GPU workstation. Edge/embedded deployment is only claimed as feasible (small model) and listed as future work, so no embedded or edge inference was actually implemented. Because the workstation GPU is the only hardware used and the paper itself defers edge deployment, C4 is judged NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an NVIDIA RTX 3060 GPU workstation was used for the latency test)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (FAG NJ206 on UIAI testbed; Paderborn test rig bearings)",
+  "sensors": "PCB-622B01 accelerometer, R15I-AST AE sensor, NI-9234 DAQ; Paderborn PCB 336C04 accelerometer",
+  "signals": "vibration, acoustic emission (CWT scalograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00229",
+  "title": "a hybrid deep learning approach for bearing fault diagnosis using continuous wavelet transform and attention-enhanced spatiotemporal feature extraction",
+  "file": "S00229 - a hybrid deep learning approach for bearing fault diagnosis using continuous wavelet transform and attention-enhanced spatiotemporal feature.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Proposed Method for Fault Diagnosis in Bearings",
+    "results: 3. Results and Performance Evaluation",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 55764,
+  "truncated": false,
+  "input_tokens": 21981,
+  "output_tokens": 472,
+  "usage": {
+    "input_tokens": 21981,
+    "output_tokens": 472,
+    "estimated_cost_usd": 0.048682,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The model is a bearing fault diagnosis network trained and tested on lab and Paderborn data, so C1, C2, C3 and C5 are met. Inference time was measured only on an NVIDIA RTX 3060 GPU workstation. Edge/embedded deployment is only claimed as feasible (small model) and listed as future work, so no embedded or edge inference was actually implemented. Because the workstation GPU is the only hardware used and the paper itself defers edge deployment, C4 is judged NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an NVIDIA RTX 3060 GPU workstation was used for the latency test)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (FAG NJ206 on UIAI testbed; Paderborn test rig bearings)\",\"sensors\":\"PCB-622B01 accelerometer, R15I-AST AE sensor, NI-9234 DAQ; Paderborn PCB 336C04 accelerometer\",\"signals\":\"vibration, acoustic emission (CWT scalograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

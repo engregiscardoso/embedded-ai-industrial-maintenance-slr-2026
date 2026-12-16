@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study covers CNC tool wear diagnosis in an industrial IoT setting, using a deep learning model (IMSNet) trained on real vibration data from a CNC test bench and on the public PHM dataset. A cloud-edge-device framework runs inference at the edge, with the model trained in the cloud. The edge/device latency evaluation is simulated and no specific embedded hardware is named, but this does not violate C4 as defined.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (generic edge server/device layers; offloading evaluated in simulation)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC milling machine cutting tool (VDF-850 vertical machining center)",
+  "sensors": "KS903 triaxial accelerometer (10 kHz) on the spindle",
+  "signals": "vibration (X, Y, Z axes)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01729",
+  "title": "improved multiscale networks and collaborative edge computing for precise and real-time tool fault diagnosis in industrial iot",
+  "file": "S01729 - improved multiscale networks and collaborative edge computing for precise and real-time tool fault diagnosis in industrial iot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. IMSNET-BASED TOOL FAULT DIAGNOSIS METHOD",
+    "method: III. CLOUD-EDGE-DEVICE COLLABORATIVE FRAMEWORK FOR TOOL FAULT DIAGNOSIS",
+    "results: IV. EXPERIMENTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 67703,
+  "truncated": false,
+  "input_tokens": 26326,
+  "output_tokens": 396,
+  "usage": {
+    "input_tokens": 26326,
+    "output_tokens": 396,
+    "estimated_cost_usd": 0.056612,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study covers CNC tool wear diagnosis in an industrial IoT setting, using a deep learning model (IMSNet) trained on real vibration data from a CNC test bench and on the public PHM dataset. A cloud-edge-device framework runs inference at the edge, with the model trained in the cloud. The edge/device latency evaluation is simulated and no specific embedded hardware is named, but this does not violate C4 as defined.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (generic edge server/device layers; offloading evaluated in simulation)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC milling machine cutting tool (VDF-850 vertical machining center)\",\"sensors\":\"KS903 triaxial accelerometer (10 kHz) on the spindle\",\"signals\":\"vibration (X, Y, Z axes)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

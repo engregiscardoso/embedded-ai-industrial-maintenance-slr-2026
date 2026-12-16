@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper diagnoses single-submodule open-circuit faults in an MMC for industrial MV drives. An ANN is implemented on an FPGA controller (Cyclone IV) and trained offline in Matlab. It is validated experimentally on a 1-MVA MMC test bench. Fault detection and diagnosis count as maintenance-related health monitoring, so no criterion is NOT_MET. Peer-review status (C6) is not stated, but the IEEE 2019 conference format suggests a conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA Altera Cyclone IV EP4CE115F29C7N (with DSP TMS320F28377D controller)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Modular multilevel converter (36 half-bridge submodules, SiC MOSFETs) for MV drives",
+  "sensors": "Submodule capacitor voltage measurements (models NR)",
+  "signals": "Submodule capacitor voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00043",
+  "title": "single-submodule open-circuit fault diagnosis for a modular multi-level converter using artificial intelligent-based techniques",
+  "file": "S00043 - single-submodule open-circuit fault diagnosis for a modular multi-level converter using artificial intelligent-based techniques.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RIVEW OF MMC CIRCUIT AND MODELING",
+    "method: V. EXPERIMENTAL VERIFICATIONS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 27066,
+  "truncated": false,
+  "input_tokens": 11600,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 11600,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.02763,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper diagnoses single-submodule open-circuit faults in an MMC for industrial MV drives. An ANN is implemented on an FPGA controller (Cyclone IV) and trained offline in Matlab. It is validated experimentally on a 1-MVA MMC test bench. Fault detection and diagnosis count as maintenance-related health monitoring, so no criterion is NOT_MET. Peer-review status (C6) is not stated, but the IEEE 2019 conference format suggests a conference paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA Altera Cyclone IV EP4CE115F29C7N (with DSP TMS320F28377D controller)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Modular multilevel converter (36 half-bridge submodules, SiC MOSFETs) for MV drives\",\"sensors\":\"Submodule capacitor voltage measurements (models NR)\",\"signals\":\"Submodule capacitor voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

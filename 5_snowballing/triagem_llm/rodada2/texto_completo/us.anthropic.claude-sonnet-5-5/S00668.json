@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The system is a piezoelectric self-powered vibration sensor with a TinyML DNN running on-device on an ESP32 for machine anomaly and condition monitoring. Data were collected on a physical vibration platform that simulates a working machine. Maintenance is the central motivation (anomaly detection, condition-based monitoring), although the evaluated cases are only simulated machine states at set frequencies.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 MCU (Xtensa LX6, 240 MHz, 512 KB RAM) with PVDF piezoelectric sensor",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "vibration platform simulating a working machine (generic machinery)",
+  "sensors": "PVDF piezoelectric self-powered sensor; MPU6050 IMU used for comparison",
+  "signals": "vibration (piezoelectric voltage sampled at 20 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:43:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00668",
+  "title": "a self-powered sensing system with embedded tinyml for anomaly detection",
+  "file": "S00668 - a self-powered sensing system with embedded tinyml for anomaly detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM OVERVIEW",
+    "method: III. WORKING PRINCIPLE",
+    "results: IV. EXPERIMENTAL EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 25675,
+  "truncated": false,
+  "input_tokens": 10739,
+  "output_tokens": 420,
+  "usage": {
+    "input_tokens": 10739,
+    "output_tokens": 420,
+    "estimated_cost_usd": 0.025678,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The system is a piezoelectric self-powered vibration sensor with a TinyML DNN running on-device on an ESP32 for machine anomaly and condition monitoring. Data were collected on a physical vibration platform that simulates a working machine. Maintenance is the central motivation (anomaly detection, condition-based monitoring), although the evaluated cases are only simulated machine states at set frequencies.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 MCU (Xtensa LX6, 240 MHz, 512 KB RAM) with PVDF piezoelectric sensor\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"vibration platform simulating a working machine (generic machinery)\",\"sensors\":\"PVDF piezoelectric self-powered sensor; MPU6050 IMU used for comparison\",\"signals\":\"vibration (piezoelectric voltage sampled at 20 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

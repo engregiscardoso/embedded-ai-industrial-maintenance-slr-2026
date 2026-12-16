@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper centers on a DRL (PPO) framework integrated with a digital twin for maintenance task prioritization in a physical lab-scale drone assembly line (manufacturing testbed). PPO is trained and evaluated with reported learning curves and comparisons, satisfying industrial context, maintenance focus and actual AI implementation. Edge/embedded inference location is unreported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "drone assembly stations (AS1/AS3/AS4), quality-control station, conveyor",
+  "sensors": "NR",
+  "signals": "cycle time, availability, throughput, first-pass yield, utilization, failure events",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:58:12-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "608",
+  "title": "enhancing digital twins with deep reinforcement learning: a use case in maintenance prioritization",
+  "file": "enhancing digital twins with deep reinforcement learning a use case in maintenance prioritization.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 METHODOLOGY",
+    "method: 5 DISCUSSION & FUTURE WORK",
+    "results: 4 RESULT",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 27549,
+  "truncated": false,
+  "input_tokens": 6896,
+  "output_tokens": 5469,
+  "usage": {
+    "input_tokens": 6896,
+    "output_tokens": 5469,
+    "estimated_cost_usd": 0.051267,
+    "latency_s": 38.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper centers on a DRL (PPO) framework integrated with a digital twin for maintenance task prioritization in a physical lab-scale drone assembly line (manufacturing testbed). PPO is trained and evaluated with reported learning curves and comparisons, satisfying industrial context, maintenance focus and actual AI implementation. Edge/embedded inference location is unreported.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"drone assembly stations (AS1/AS3/AS4), quality-control station, conveyor\",\n  \"sensors\": \"NR\",\n  \"signals\": \"cycle time, availability, throughput, first-pass yield, utilization, failure events\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

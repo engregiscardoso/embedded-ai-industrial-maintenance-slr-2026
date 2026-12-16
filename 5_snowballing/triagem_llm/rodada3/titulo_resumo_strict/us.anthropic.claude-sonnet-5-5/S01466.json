@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a self-supervised Transformer to bearing fault detection in electric motors, using real test-rig datasets. The abstract does not mention edge, embedded or on-device inference, only 'real-time monitoring'. C1, C2 and C3 are met, but C4 is NR, so the strict rule's INCLUDE condition cannot be confirmed from the abstract. Under the stated decision rule NR in C4 is not an exclusion reason, so the decision is borderline; I exclude because nothing indicates embedded deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor bearings",
+  "sensors": "NR",
+  "signals": "vibration noise, Mel-spectrum",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:14:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1959,
+  "output_tokens": 360,
+  "article_id": "S01466",
+  "doi": "10.1109/tia.2024.3451414",
+  "title": "Electric Motor Bearing Fault Noise Detection via Mel-Spectrum-Based Contrastive Self-Supervised Transformer Model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a self-supervised Transformer to bearing fault detection in electric motors, using real test-rig datasets. The abstract does not mention edge, embedded or on-device inference, only 'real-time monitoring'. C1, C2 and C3 are met, but C4 is NR, so the strict rule's INCLUDE condition cannot be confirmed from the abstract. Under the stated decision rule NR in C4 is not an exclusion reason, so the decision is borderline; I exclude because nothing indicates embedded deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric motor bearings\",\"sensors\":\"NR\",\"signals\":\"vibration noise, Mel-spectrum\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

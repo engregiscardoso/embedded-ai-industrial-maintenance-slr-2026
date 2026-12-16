@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The paper addresses predictive maintenance of industrial air compressors and implements feed-forward neural-network models. However, the described microcontroller collects sensor inputs and sends data onward; the analysis and predictive models are described on the user’s computer/server side, not running on the embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Unspecified microcontroller for sensor input and data transmission; no AI deployment on it reported",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Industrial air compressor; bearings and radiator",
+  "sensors": "Speed, engine power, torque, pressure, air flow, noise, and water/oil temperature sensors; models not reported",
+  "signals": "Speed, power, torque, outlet pressure, air flow, noise, outlet temperature, and water/oil pressure and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:45:59-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1861",
+  "title": "Predictive Maintenance of Industrial Equipments combining IoT and Data Science Techniques using Feed Forward Neural Network",
+  "file": "Predictive_Maintenance_of_Industrial_Equipments_combining_IoT_and_Data_Science_Techniques_using_Feed_Forward_Neural_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DESIGN SPECIFICS",
+    "method: IV. METHODOLOGY",
+    "results: V. RESULT AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 18085,
+  "truncated": false,
+  "input_tokens": 4212,
+  "output_tokens": 777,
+  "usage": {
+    "input_tokens": 4212,
+    "output_tokens": 777,
+    "estimated_cost_usd": 0.00081,
+    "latency_s": 6.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The paper addresses predictive maintenance of industrial air compressors and implements feed-forward neural-network models. However, the described microcontroller collects sensor inputs and sends data onward; the analysis and predictive models are described on the user’s computer/server side, not running on the embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Unspecified microcontroller for sensor input and data transmission; no AI deployment on it reported\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Industrial air compressor; bearings and radiator\",\"sensors\":\"Speed, engine power, torque, pressure, air flow, noise, and water/oil temperature sensors; models not reported\",\"signals\":\"Speed, power, torque, outlet pressure, air flow, noise, outlet temperature, and water/oil pressure and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

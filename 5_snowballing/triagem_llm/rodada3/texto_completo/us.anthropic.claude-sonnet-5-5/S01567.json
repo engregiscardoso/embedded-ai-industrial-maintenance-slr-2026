@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements a lightweight CNN for gearbox and bearing fault diagnosis on real bench and public data (C1, C2, C3 and C5 are met). However, training and testing ran on a Dell workstation with a GPU. Embedded deployment is only motivated through parameter and FLOP counts and is never implemented or tested on a device, so the model is not shown to run on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing (SKF N205) and planetary gearbox",
+  "sensors": "accelerometers RH103 (three directions), acquisition RH1000V4",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01567",
+  "title": "fault diagnosis with robustness and lightweight synergy under noisy environment",
+  "file": "S01567 - fault diagnosis with robustness and lightweight synergy under noisy environment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED LI-MDCCAN FOR GEARBOX FAULT DIAGNOSIS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 43472,
+  "truncated": false,
+  "input_tokens": 16937,
+  "output_tokens": 345,
+  "usage": {
+    "input_tokens": 16937,
+    "output_tokens": 345,
+    "estimated_cost_usd": 0.037324,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements a lightweight CNN for gearbox and bearing fault diagnosis on real bench and public data (C1, C2, C3 and C5 are met). However, training and testing ran on a Dell workstation with a GPU. Embedded deployment is only motivated through parameter and FLOP counts and is never implemented or tested on a device, so the model is not shown to run on embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing (SKF N205) and planetary gearbox\",\"sensors\":\"accelerometers RH103 (three directions), acquisition RH1000V4\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

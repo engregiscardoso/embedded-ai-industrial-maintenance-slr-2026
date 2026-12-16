@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper centers on bearing fault diagnosis for a motor test bench intended for train-traction cooling systems, and the abstract explicitly states that supervised learning with convolutional neural networks performs fault classification. The text reports experiments using physical motors and faulty bearings; embedded inference is not explicitly linked to the AI model, so C4 is NR, which does not require exclusion under the stated rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "CompactRIO 9039 with Xilinx Kintex-7 FPGA is described for the test bench/data acquisition; the embedded hardware for the reported real-time implementation is not specified.",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Dahlander induction motor bearings (drive-end and non-drive-end)",
+  "sensors": "Three microphones; microphone models not reported. CompactRIO acquisition system.",
+  "signals": "Acoustic signals; vibration, current, and electric-power characteristic frequencies are also discussed.",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:23:58-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1359",
+  "title": "Microphone Array-Driven Acoustic Emission Analysis for Advanced Bearing Fault Detection",
+  "file": "microphone array-driven acoustic emission analysis for advanced bearing fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: II. RELIABLE DATA FOR BEARIG FAULT DETECTION",
+    "method: III. CHARACTERISTIC FREQUENCIES OF THE VIBRATION SIGNALS",
+    "results: Microphone Array-Driven Acoustic Emission Analysis for Advanced Bearing Fault Detection",
+    "results: V. INDICATOR EVALUATION METHODS FOR FAULT DETECTION IN FREQUENCY DOMAIN",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19968,
+  "truncated": false,
+  "input_tokens": 5314,
+  "output_tokens": 2052,
+  "usage": {
+    "input_tokens": 5314,
+    "output_tokens": 2052,
+    "estimated_cost_usd": 0.001557,
+    "latency_s": 17.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper centers on bearing fault diagnosis for a motor test bench intended for train-traction cooling systems, and the abstract explicitly states that supervised learning with convolutional neural networks performs fault classification. The text reports experiments using physical motors and faulty bearings; embedded inference is not explicitly linked to the AI model, so C4 is NR, which does not require exclusion under the stated rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"CompactRIO 9039 with Xilinx Kintex-7 FPGA is described for the test bench/data acquisition; the embedded hardware for the reported real-time implementation is not specified.\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Dahlander induction motor bearings (drive-end and non-drive-end)\",\"sensors\":\"Three microphones; microphone models not reported. CompactRIO acquisition system.\",\"signals\":\"Acoustic signals; vibration, current, and electric-power characteristic frequencies are also discussed.\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

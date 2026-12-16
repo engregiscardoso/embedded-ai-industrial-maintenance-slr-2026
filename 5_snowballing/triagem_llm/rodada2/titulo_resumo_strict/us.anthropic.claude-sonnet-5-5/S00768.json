@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The system is an embedded WSN for induction motor monitoring that estimates torque and efficiency locally. The estimation uses the air-gap torque method, which is physics-based, and the abstract reports no AI/ML model. Maintenance focus is also weak, since the analysis covers efficiency and energy loss from oversizing rather than fault diagnosis or prognosis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (custom embedded systems)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "three-phase induction motors",
+  "sensors": "current and voltage sensors at motor terminals",
+  "signals": "current, voltage",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:22:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1804,
+  "output_tokens": 321,
+  "article_id": "S00768",
+  "doi": "10.1115/1.4037167",
+  "title": "Implementation and Deployment of an Intelligent Industrial Wireless System for Induction Motor Monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The system is an embedded WSN for induction motor monitoring that estimates torque and efficiency locally. The estimation uses the air-gap torque method, which is physics-based, and the abstract reports no AI/ML model. Maintenance focus is also weak, since the analysis covers efficiency and energy loss from oversizing rather than fault diagnosis or prognosis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (custom embedded systems)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"three-phase induction motors\",\"sensors\":\"current and voltage sensors at motor terminals\",\"signals\":\"current, voltage\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

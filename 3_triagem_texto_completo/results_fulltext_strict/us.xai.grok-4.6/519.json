@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements and evaluates EViT/CNN models for bearing fault diagnosis on a physical rotating-machine test bench using real event-camera data, satisfying C1–C3 and C5. However, all training and inference were performed on a GeForce RTX 4060ti GPU + Intel i7 workstation; the authors explicitly state that the model’s complexity makes real-time deployment impractical on resource-constrained edge devices, so the AI does not run on embedded/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling-element bearings (ER-16K) on rotating shaft/motor test rig",
+  "sensors": "Prophesee Gen 3.1 event camera (640×480), accelerometer (12.8 kHz)",
+  "signals": "asynchronous event streams (dynamic vision), vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:45:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "519",
+  "title": "dynamic vision-based non-contact rotating machine fault diagnosis with evit",
+  "file": "dynamic vision-based non-contact rotating machine fault diagnosis with evit.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Event-Based Fault Diagnosis Method",
+    "method: 4. Experiments",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 42976,
+  "truncated": false,
+  "input_tokens": 9495,
+  "output_tokens": 2847,
+  "usage": {
+    "input_tokens": 9495,
+    "output_tokens": 2847,
+    "estimated_cost_usd": 0.039679,
+    "latency_s": 18.8
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The study implements and evaluates EViT/CNN models for bearing fault diagnosis on a physical rotating-machine test bench using real event-camera data, satisfying C1–C3 and C5. However, all training and inference were performed on a GeForce RTX 4060ti GPU + Intel i7 workstation; the authors explicitly state that the model’s complexity makes real-time deployment impractical on resource-constrained edge devices, so the AI does not run on embedded/edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"rolling-element bearings (ER-16K) on rotating shaft/motor test rig\",\n  \"sensors\": \"Prophesee Gen 3.1 event camera (640×480), accelerometer (12.8 kHz)\",\n  \"signals\": \"asynchronous event streams (dynamic vision), vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

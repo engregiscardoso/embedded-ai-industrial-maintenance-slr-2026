@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; C4 is NR",
+  "justification": "The study evaluates an implemented federated neural-network method for battery RUL prediction, a central maintenance-related task, using real commercial lithium-ion cells cycled on physical test equipment. Federated training is performed at local clients and edge computing devices are described as the intended context, but actual inference hardware and inference location are not reported; this is NR, not evidence of cloud-only inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "Lithium-ion batteries (A123 Systems APR18650M1A cells)",
+  "sensors": "NR",
+  "signals": "Discharge voltage/capacity curves, charging time, temperature, internal resistance, and charging/discharging current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:09:25-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1010",
+  "title": "rul prediction of lithium-ion batteries using a federated and homomorphically encrypted learning method",
+  "file": "rul prediction of lithium-ion batteries using a federated and homomorphically encrypted learning method.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 PROPOSED METHOD",
+    "results: 4 EXPERIMENTS AND RESULTS",
+    "conclusion: 5 CONCLUSIONS"
+  ],
+  "chars_sent": 23771,
+  "truncated": false,
+  "input_tokens": 7458,
+  "output_tokens": 1449,
+  "usage": {
+    "input_tokens": 7458,
+    "output_tokens": 1449,
+    "estimated_cost_usd": 0.00147,
+    "latency_s": 12.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; C4 is NR\",\"justification\":\"The study evaluates an implemented federated neural-network method for battery RUL prediction, a central maintenance-related task, using real commercial lithium-ion cells cycled on physical test equipment. Federated training is performed at local clients and edge computing devices are described as the intended context, but actual inference hardware and inference location are not reported; this is NR, not evidence of cloud-only inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Lithium-ion batteries (A123 Systems APR18650M1A cells)\",\"sensors\":\"NR\",\"signals\":\"Discharge voltage/capacity curves, charging time, temperature, internal resistance, and charging/discharging current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

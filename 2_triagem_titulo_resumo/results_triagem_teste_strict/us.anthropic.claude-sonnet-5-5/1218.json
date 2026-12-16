@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper benchmarks edge AI platforms for predictive maintenance of industrial rotating equipment (motors) using vibration classification, with deployment on Arm Cortex-M4F MCUs. The ML models are actually implemented and compared. Data origin is not explicit, but C5 is NR, which does not exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arm Cortex-M4F-based MCUs (sensor with ML core)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "generic rotating equipment (motors)",
+  "sensors": "vibration sensor with ML core (model NR), temperature",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:34:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2225,
+  "output_tokens": 326,
+  "article_id": "1218",
+  "doi": "20",
+  "title": "edge ai platforms for predictive maintenance in industrial applications",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper benchmarks edge AI platforms for predictive maintenance of industrial rotating equipment (motors) using vibration classification, with deployment on Arm Cortex-M4F MCUs. The ML models are actually implemented and compared. Data origin is not explicit, but C5 is NR, which does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arm Cortex-M4F-based MCUs (sensor with ML core)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic rotating equipment (motors)\",\"sensors\":\"vibration sensor with ML core (model NR), temperature\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper develops an onboard edge ML model (H2O AutoML regression) for diagnosing railway catenary stagger amplitude, which is infrastructure condition monitoring. Candidate models were profiled in Docker containers on AWS EC2 instances sized to emulate constrained hardware, and the target is an onboard edge solution. Data come from accelerometers on in-service trains, and no criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "No physical edge device; resource-constrained profiling on AWS EC2 t2.nano to t2.large instances (Docker, Java MOJO)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Railway catenary (stagger amplitude), measured via pantograph accelerometers on a train",
+  "sensors": "Accelerometers (left and right on the pantograph); models NR",
+  "signals": "Vibration (acceleration), with wavelet power ratio features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00646",
+  "title": "edge intelligence-based proposal for onboard catenary stagger amplitude diagnosis",
+  "file": "S00646 - edge intelligence-based proposal for onboard catenary stagger amplitude diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. ML model selection methodology proposal for edge computing",
+    "method: 4. Use case: stagger amplitude diagnosis edge solution",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 31560,
+  "truncated": false,
+  "input_tokens": 11553,
+  "output_tokens": 426,
+  "usage": {
+    "input_tokens": 11553,
+    "output_tokens": 426,
+    "estimated_cost_usd": 0.027366,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper develops an onboard edge ML model (H2O AutoML regression) for diagnosing railway catenary stagger amplitude, which is infrastructure condition monitoring. Candidate models were profiled in Docker containers on AWS EC2 instances sized to emulate constrained hardware, and the target is an onboard edge solution. Data come from accelerometers on in-service trains, and no criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"No physical edge device; resource-constrained profiling on AWS EC2 t2.nano to t2.large instances (Docker, Java MOJO)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Railway catenary (stagger amplitude), measured via pantograph accelerometers on a train\",\"sensors\":\"Accelerometers (left and right on the pantograph); models NR\",\"signals\":\"Vibration (acceleration), with wavelet power ratio features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

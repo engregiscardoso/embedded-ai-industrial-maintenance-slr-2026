@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The SNN was trained and evaluated offline in PyTorch on recorded pump vibration data. Energy on x86, ARM and Loihi was only estimated analytically from literature per-operation values, and the authors say validation on physical neuromorphic hardware is future work. No inference was run on any embedded or edge device, so C4 is not met, even though C1, C2, C3 and C5 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Loihi, ARM Cortex-A5 and x86 only used as theoretical energy estimates)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Progressing cavity pump (NETZSCH NM021BY02S)",
+  "sensors": "Siemens SITRANS MS200 3-axis vibration sensor; IFM PG2453 pressure; Endress+Hauser Promag W flow; Omron E2B speed",
+  "signals": "vibration (3-axis, 6664 Hz), pressure, flow, pump speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "443",
+  "title": "spiking neural networks for low-power vibration-based predictive maintenance",
+  "file": "Spiking_Neural_Networks_for_Low-Power_Vibration-Based_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. USE CASE",
+    "method: III. METHODS",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION AND OUTLOOK"
+  ],
+  "chars_sent": 32606,
+  "truncated": false,
+  "input_tokens": 13524,
+  "output_tokens": 436,
+  "usage": {
+    "input_tokens": 13524,
+    "output_tokens": 436,
+    "estimated_cost_usd": 0.031408,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The SNN was trained and evaluated offline in PyTorch on recorded pump vibration data. Energy on x86, ARM and Loihi was only estimated analytically from literature per-operation values, and the authors say validation on physical neuromorphic hardware is future work. No inference was run on any embedded or edge device, so C4 is not met, even though C1, C2, C3 and C5 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Loihi, ARM Cortex-A5 and x86 only used as theoretical energy estimates)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Progressing cavity pump (NETZSCH NM021BY02S)\",\"sensors\":\"Siemens SITRANS MS200 3-axis vibration sensor; IFM PG2453 pressure; Endress+Hauser Promag W flow; Omron E2B speed\",\"signals\":\"vibration (3-axis, 6664 Hz), pressure, flow, pump speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The model is trained with AWS Rekognition Custom Labels AutoML and the images are uploaded to an AWS S3 bucket. This shows cloud-based training and use, and the text reports no embedded or edge inference. The industrial sound-based fault detection (MIMII/DCASE) and real public data are otherwise acceptable, but the deployment is cloud-only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "fans, pumps, slide rails, valves, ToyCar, ToyConveyor (MIMII and ToyADMOS)",
+  "sensors": "NR",
+  "signals": "acoustic (log-Mel spectrogram images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01446",
+  "title": "machine diagnosis by anomalous sound detection using ai techniques",
+  "file": "S01446 - machine diagnosis by anomalous sound detection using ai techniques.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. PROPOSED METHOD",
+    "results: III. EXPERIMENTS AND RESULTS",
+    "results: IV. DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 14413,
+  "truncated": false,
+  "input_tokens": 6595,
+  "output_tokens": 345,
+  "usage": {
+    "input_tokens": 6595,
+    "output_tokens": 345,
+    "estimated_cost_usd": 0.01664,
+    "latency_s": 4.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The model is trained with AWS Rekognition Custom Labels AutoML and the images are uploaded to an AWS S3 bucket. This shows cloud-based training and use, and the text reports no embedded or edge inference. The industrial sound-based fault detection (MIMII/DCASE) and real public data are otherwise acceptable, but the deployment is cloud-only.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"fans, pumps, slide rails, valves, ToyCar, ToyConveyor (MIMII and ToyADMOS)\",\"sensors\":\"NR\",\"signals\":\"acoustic (log-Mel spectrogram images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

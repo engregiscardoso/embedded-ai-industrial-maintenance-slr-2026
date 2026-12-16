@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study proposes a class imbalance-robust network (balanced sparse filtering with softmax regression) for bearing fault diagnosis using vibration signals. This meets C1-C3 and likely C5. The abstract never mentions edge, embedded or on-device inference, so C4 is NR. Under the decision rule NR in C4 is not a reason to exclude, but the decision is EXCLUDE because C1 (industrial context) is only implied, as bearing diagnosis in real-world applications is mentioned without an explicit industrial setting.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:06:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1811,
+  "output_tokens": 346,
+  "article_id": "S01298",
+  "doi": "10.1016/j.measurement.2020.107567",
+  "title": "A novel class imbalance-robust network for bearing fault diagnosis utilizing raw vibration signals",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study proposes a class imbalance-robust network (balanced sparse filtering with softmax regression) for bearing fault diagnosis using vibration signals. This meets C1-C3 and likely C5. The abstract never mentions edge, embedded or on-device inference, so C4 is NR. Under the decision rule NR in C4 is not a reason to exclude, but the decision is EXCLUDE because C1 (industrial context) is only implied, as bearing diagnosis in real-world applications is mentioned without an explicit industrial setting.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

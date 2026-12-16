@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The study evaluates EdgeAtten using a Tennessee Eastman process simulation, with cyberattacks synthetically applied to the sensor data; the text states that evaluation with real plant data is future work. The industrial maintenance focus, implemented AI models, and edge-inference architecture are otherwise reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "No edge gateway specified; experiments conducted on an Intel Core i7-11800H workstation with NVIDIA RTX A1000 GPU",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman simulated chemical process; specific equipment NR",
+  "sensors": "52 process variables (41 measured and 11 manipulated); sensor models NR",
+  "signals": "Process sensor time series and network traffic features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:55-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "291",
+  "title": "edgeatten: multi-stage attention for iiot anomaly detection, correction, and diagnosis",
+  "file": "EdgeAtten_Multi-Stage_Attention_for_IIoT_Anomaly_Detection_Correction_and_Diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED SOLUTION",
+    "method: IV. DESIGN OF EXPERIMENT",
+    "results: II. PRELIMINARY ANALYSIS",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 110751,
+  "truncated": false,
+  "input_tokens": 27999,
+  "output_tokens": 888,
+  "usage": {
+    "input_tokens": 27999,
+    "output_tokens": 888,
+    "estimated_cost_usd": 0.003244,
+    "latency_s": 8.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The study evaluates EdgeAtten using a Tennessee Eastman process simulation, with cyberattacks synthetically applied to the sensor data; the text states that evaluation with real plant data is future work. The industrial maintenance focus, implemented AI models, and edge-inference architecture are otherwise reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"No edge gateway specified; experiments conducted on an Intel Core i7-11800H workstation with NVIDIA RTX A1000 GPU\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman simulated chemical process; specific equipment NR\",\"sensors\":\"52 process variables (41 measured and 11 manipulated); sensor models NR\",\"signals\":\"Process sensor time series and network traffic features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

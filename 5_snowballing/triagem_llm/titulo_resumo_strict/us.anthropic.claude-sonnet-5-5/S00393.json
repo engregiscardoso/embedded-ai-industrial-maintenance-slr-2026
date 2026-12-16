@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The abstract states the dataset is entirely synthetic (controlled fault injection, Gaussian noise) and evaluated by simulation, so C5 is NOT_MET. Edge is used only for preprocessing, while analytics run in the cloud, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "synthetic multivariate sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:22:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2026,
+  "output_tokens": 279,
+  "article_id": "S00393",
+  "doi": "10.57159/jcmm.4.5.25210",
+  "title": "Optimizing Predictive Maintenance in Industrial IoT Networks Using Machine Learning: A Comparative Study of SVM, DT and ANN",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The abstract states the dataset is entirely synthetic (controlled fault injection, Gaussian noise) and evaluated by simulation, so C5 is NOT_MET. Edge is used only for preprocessing, while analytics run in the cloud, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"synthetic multivariate sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

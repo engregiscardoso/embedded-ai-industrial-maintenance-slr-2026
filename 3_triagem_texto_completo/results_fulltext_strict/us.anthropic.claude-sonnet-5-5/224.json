@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study is in an industrial IIoT/smart factory context. It implements CNN/RNN/SVM models for fault detection, anomaly detection and maintenance-cost and uptime outcomes, with CNN inference deployed at the network edge and energy per inference measured on edge devices. The data come from both simulated and actual smart factories, so C5 is not clearly violated. Maintenance is somewhat secondary to process control, but fault detection accuracy and maintenance cost reduction are evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Unspecified edge devices (Edge Device 1-3)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "motors, heating systems, conveyor systems, valves, industrial machines",
+  "sensors": "temperature, vibration, pressure, flow rate sensors (models NR)",
+  "signals": "vibration, temperature, pressure, flow, speed, energy consumption time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "224",
+  "title": "improving iiot applications through process control using convolutional neural networks: smart factory technology incorporating deep learning",
+  "file": "Improving_IIoT_Applications_Through_Process_Control_Using_Convolutional_Neural_Networks_Smart_Factory_Technology_Incorporating_Deep_Learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM IMPLEMENTATION",
+    "results: IV. RESULT AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 18921,
+  "truncated": false,
+  "input_tokens": 7719,
+  "output_tokens": 417,
+  "usage": {
+    "input_tokens": 7719,
+    "output_tokens": 417,
+    "estimated_cost_usd": 0.019608,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study is in an industrial IIoT/smart factory context. It implements CNN/RNN/SVM models for fault detection, anomaly detection and maintenance-cost and uptime outcomes, with CNN inference deployed at the network edge and energy per inference measured on edge devices. The data come from both simulated and actual smart factories, so C5 is not clearly violated. Maintenance is somewhat secondary to process control, but fault detection accuracy and maintenance cost reduction are evaluated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Unspecified edge devices (Edge Device 1-3)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"motors, heating systems, conveyor systems, valves, industrial machines\",\"sensors\":\"temperature, vibration, pressure, flow rate sensors (models NR)\",\"signals\":\"vibration, temperature, pressure, flow, speed, energy consumption time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

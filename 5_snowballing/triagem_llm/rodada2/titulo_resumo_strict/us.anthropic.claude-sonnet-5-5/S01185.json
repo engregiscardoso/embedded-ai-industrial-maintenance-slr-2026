@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies a random forest with adaptive thresholding to NVH fault detection of NEV drive motors on a production line, and it runs on an ARM-based industrial PC. It uses real production-line data from 1000 motors. Fault detection is the central focus, although the setting is end-of-line quality control rather than in-service maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ARM-based industrial PC",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "new energy vehicle drive motors",
+  "sensors": "NR",
+  "signals": "NVH (noise and vibration) multi-domain features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:40:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1969,
+  "output_tokens": 312,
+  "article_id": "S01185",
+  "doi": "10.1088/2631-8695/aeaac5",
+  "title": "An edge-deployable adaptive threshold-guided random forest framework for end-of-line NVH fault detection in new energy vehicle drive motors",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies a random forest with adaptive thresholding to NVH fault detection of NEV drive motors on a production line, and it runs on an ARM-based industrial PC. It uses real production-line data from 1000 motors. Fault detection is the central focus, although the setting is end-of-line quality control rather than in-service maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ARM-based industrial PC\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"new energy vehicle drive motors\",\"sensors\":\"NR\",\"signals\":\"NVH (noise and vibration) multi-domain features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

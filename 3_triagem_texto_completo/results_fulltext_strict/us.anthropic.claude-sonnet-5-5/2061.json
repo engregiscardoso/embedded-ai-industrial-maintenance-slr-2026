@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study monitors the condition of a machine-tool ball screw on a physical axis test rig. It classifies damage classes with ML classifiers (NNC, Bayes, SVM, RF) trained on a computer and integrated on a Raspberry Pi 2 sensor node, which runs the analysis locally. Data are real vibration measurements from the bench; the text does not state the publication venue.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 2 Model B with LIS3DH MEMS accelerometer",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball screw of a machine tool axis test rig (centerless grinding machine)",
+  "sensors": "LIS3DH MEMS 3-axis accelerometer (also temperature)",
+  "signals": "vibration (acceleration), temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "2061",
+  "title": "Smart wireless sensor network and configuration of algorithms for condition monitoring applications",
+  "file": "smart wireless sensor network and configuration of algorithms for condition monitoring applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. INTRODUCTION",
+    "method: 2. CONDITION MONITORING IN THE CLOUD",
+    "method: 3. COMMUNICATION ARCHITECTURE",
+    "method: 4. ALGORITHMS CONFIGURATION",
+    "results: 5. EVALUATION",
+    "conclusion: 6. CONCLUSION"
+  ],
+  "chars_sent": 20226,
+  "truncated": false,
+  "input_tokens": 8224,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 8224,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.020318,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study monitors the condition of a machine-tool ball screw on a physical axis test rig. It classifies damage classes with ML classifiers (NNC, Bayes, SVM, RF) trained on a computer and integrated on a Raspberry Pi 2 sensor node, which runs the analysis locally. Data are real vibration measurements from the bench; the text does not state the publication venue.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 2 Model B with LIS3DH MEMS accelerometer\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball screw of a machine tool axis test rig (centerless grinding machine)\",\"sensors\":\"LIS3DH MEMS 3-axis accelerometer (also temperature)\",\"signals\":\"vibration (acceleration), temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

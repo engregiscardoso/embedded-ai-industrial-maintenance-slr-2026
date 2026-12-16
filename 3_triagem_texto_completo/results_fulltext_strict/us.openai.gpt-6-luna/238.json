@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; C4 and C6 are NR, with no criterion NOT_MET",
+  "justification": "The study evaluates an implemented ANFIS for anomaly detection and predictive maintenance of slurry pumps using vibration data collected from mining operations. Edge deployment is identified only as future work, so actual inference location is NR; the text does not explicitly report peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "slurry pumps",
+  "sensors": "vibration sensor; model NR",
+  "signals": "vibration-derived features: displacement, velocity, crest factor, kurtosis, skewness, peak, and peak-to-peak",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:58-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "238",
+  "title": "hybrid neuro-fuzzy approach for transparent anomaly detection in mining equipment",
+  "file": "hybrid neuro-fuzzy approach for transparent anomaly detection in mining equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Materials and Methods",
+    "results: 4 Results and Analysis",
+    "results: 5 Discussion",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 26099,
+  "truncated": false,
+  "input_tokens": 6791,
+  "output_tokens": 672,
+  "usage": {
+    "input_tokens": 6791,
+    "output_tokens": 672,
+    "estimated_cost_usd": 0.001015,
+    "latency_s": 6.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; C4 and C6 are NR, with no criterion NOT_MET\",\"justification\":\"The study evaluates an implemented ANFIS for anomaly detection and predictive maintenance of slurry pumps using vibration data collected from mining operations. Edge deployment is identified only as future work, so actual inference location is NR; the text does not explicitly report peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"slurry pumps\",\"sensors\":\"vibration sensor; model NR\",\"signals\":\"vibration-derived features: displacement, velocity, crest factor, kurtosis, skewness, peak, and peak-to-peak\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

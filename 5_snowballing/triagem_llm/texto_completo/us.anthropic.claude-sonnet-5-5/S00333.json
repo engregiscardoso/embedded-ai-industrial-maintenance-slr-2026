@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "LiteDiagNet is a lightweight CNN for bearing and gear fault diagnosis in rotating machinery in an IIoT cloud-edge framework. It was trained on a GPU workstation and inference was run on an edge board (HZ-ZYNQ7000, Cortex-A9 with NPU), with latency measured. It was validated on the real XJTU-Gearbox test-rig dataset with added synthetic noise.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "HZ-ZYNQ7000 edge board (dual Cortex-A9 666 MHz, 0.8 TOPS NPU, 1-2 GB DDR3)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "gearbox with bearings and gears (XJTU-Gearbox test rig)",
+  "sensors": "PCB333B32 accelerometers (12 1D)",
+  "signals": "vibration (acceleration), with synthetic Gaussian and Rayleigh noise added",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00333",
+  "title": "litediagnet: enhancing noise-resistant fault diagnosis in rotating machinery via iot-based cloud-edge collaboration",
+  "file": "S00333 - LiteDiagNet Enhancing noise-resistant fault diagnosis in rotating machinery via IoT-Based cloud-edge collaboration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. System overview",
+    "method: 3. Proposed deep learning model",
+    "method: 4. Experiments and evaluations",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 42907,
+  "truncated": false,
+  "input_tokens": 17905,
+  "output_tokens": 440,
+  "usage": {
+    "input_tokens": 17905,
+    "output_tokens": 440,
+    "estimated_cost_usd": 0.04021,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"LiteDiagNet is a lightweight CNN for bearing and gear fault diagnosis in rotating machinery in an IIoT cloud-edge framework. It was trained on a GPU workstation and inference was run on an edge board (HZ-ZYNQ7000, Cortex-A9 with NPU), with latency measured. It was validated on the real XJTU-Gearbox test-rig dataset with added synthetic noise.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"HZ-ZYNQ7000 edge board (dual Cortex-A9 666 MHz, 0.8 TOPS NPU, 1-2 GB DDR3)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"gearbox with bearings and gears (XJTU-Gearbox test rig)\",\"sensors\":\"PCB333B32 accelerometers (12 1D)\",\"signals\":\"vibration (acceleration), with synthetic Gaussian and Rayleigh noise added\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial context (C1) and centers on predictive maintenance with lubrication monitoring (C2). It uses k-means clustering for anomaly detection (C3). However, the abstract does not say where inference runs. It mentions only IoT sensors and data analysis, with no edge, embedded, or on-device deployment. The decision rule treats NR on C4 as not exclusionary, but the strict reading of the review's embedded/edge focus leaves no evidence for it, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial equipment with lubrication systems",
+  "sensors": "IoT sensors (unspecified)",
+  "signals": "operating conditions, lubrication efficacy",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:29:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1892,
+  "output_tokens": 366,
+  "article_id": "1546",
+  "doi": "10.1109/ICCSP64183.2025.11088440",
+  "title": "Enhancing Industrial Equipment Longevity with IoT-Enabled Smart Lubrication Systems Using k-Means Clustering",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial context (C1) and centers on predictive maintenance with lubrication monitoring (C2). It uses k-means clustering for anomaly detection (C3). However, the abstract does not say where inference runs. It mentions only IoT sensors and data analysis, with no edge, embedded, or on-device deployment. The decision rule treats NR on C4 as not exclusionary, but the strict reading of the review's embedded/edge focus leaves no evidence for it, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial equipment with lubrication systems\",\"sensors\":\"IoT sensors (unspecified)\",\"signals\":\"operating conditions, lubrication efficacy\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study implements a CNN-LSTM-attention model for fault warning and diagnosis of electrical equipment in industrial/smart-grid settings. It is deployed on edge nodes with TensorRT quantization, with 50-70 ms inference latency. Data come from sensors on equipment (vibration, thermal images, electrical parameters), though the early-warning experiment simulates fault evolution, and the data are not clearly stated as fully real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge computing node with TensorRT acceleration (CUDA-capable device, model NR)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Electrical equipment (smart grid substation equipment)",
+  "sensors": "Vibration accelerometer (10 kHz), infrared thermal imager (640x480), electrical parameter smart monitoring module",
+  "signals": "vibration, temperature field images, electrical parameters",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01000",
+  "title": "application of machine algorithm in electrical equipment fault warning and diagnosis",
+  "file": "S01000 - application of machine algorithm in electrical equipment fault warning and diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DESIGN AND IMPLEMENTATION OF FAULT DIAGNOSIS SYSTEM ARCHITECTURE",
+    "method: IV. IMPLEMENTATION DETAILS",
+    "method: VI. DISCUSS",
+    "results: V. EXPERIMENTAL SETUP AND RESULTS",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 28355,
+  "truncated": false,
+  "input_tokens": 11074,
+  "output_tokens": 413,
+  "usage": {
+    "input_tokens": 11074,
+    "output_tokens": 413,
+    "estimated_cost_usd": 0.026278,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study implements a CNN-LSTM-attention model for fault warning and diagnosis of electrical equipment in industrial/smart-grid settings. It is deployed on edge nodes with TensorRT quantization, with 50-70 ms inference latency. Data come from sensors on equipment (vibration, thermal images, electrical parameters), though the early-warning experiment simulates fault evolution, and the data are not clearly stated as fully real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge computing node with TensorRT acceleration (CUDA-capable device, model NR)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Electrical equipment (smart grid substation equipment)\",\"sensors\":\"Vibration accelerometer (10 kHz), infrared thermal imager (640x480), electrical parameter smart monitoring module\",\"signals\":\"vibration, temperature field images, electrical parameters\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

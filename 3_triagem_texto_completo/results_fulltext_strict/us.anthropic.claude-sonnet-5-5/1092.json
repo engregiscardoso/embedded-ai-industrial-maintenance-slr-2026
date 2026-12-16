@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies ML (CNN, LSTM, ARIMA, Isolation Forest, One-Class SVM) to predictive maintenance in an industrial context using IoT sensor data. However, it never states that inference runs on an embedded, edge or other constrained device. Edge computing is mentioned only generically, and the conclusion lists IoT integration as future work. The data is also vaguely described and may be synthetic. Because C4 is not reported, the study does not show the embedded/edge AI focus the review requires.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Generic industrial equipment (manufacturing, energy, transportation); 200 equipment IDs",
+  "sensors": "IoT sensors (models not given)",
+  "signals": "vibration, temperature, pressure, operational hours",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1092",
+  "title": "machine learning approaches for predictive maintenance in industrial operations",
+  "file": "machine learning approaches for predictive maintenance in industrial operations.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHODOLOGY",
+    "method: IV. DISCUSSIONS",
+    "results: III. RESULT",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 34891,
+  "truncated": false,
+  "input_tokens": 12489,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 12489,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.028848,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies ML (CNN, LSTM, ARIMA, Isolation Forest, One-Class SVM) to predictive maintenance in an industrial context using IoT sensor data. However, it never states that inference runs on an embedded, edge or other constrained device. Edge computing is mentioned only generically, and the conclusion lists IoT integration as future work. The data is also vaguely described and may be synthetic. Because C4 is not reported, the study does not show the embedded/edge AI focus the review requires.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Generic industrial equipment (manufacturing, energy, transportation); 200 equipment IDs\",\"sensors\":\"IoT sensors (models not given)\",\"signals\":\"vibration, temperature, pressure, operational hours\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NR), C4 (NR)",
+  "justification": "The study implements an unsupervised autoencoder (PR-UKAN) for anomaly detection on industrial robot grasping data (voraus-AD), which is industrial and AI-based. Anomaly detection in robot operation is not clearly framed as maintenance, diagnosis or equipment health monitoring, so C2 is not demonstrated. Edge constraints are mentioned only as a challenge, and the CPU timing was measured on a general CPU with real-time deployment explicitly not validated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial robot (grasping)",
+  "sensors": "NR",
+  "signals": "robot sensor signals (time series, 36 channels)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2126,
+  "output_tokens": 363,
+  "article_id": "S01797",
+  "doi": "10.1088/1361-6501/aeac78",
+  "title": "An unsupervised micro-anomaly detection method using U-KAN with physical residual decoupling for industrial robots",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NR), C4 (NR)\",\"justification\":\"The study implements an unsupervised autoencoder (PR-UKAN) for anomaly detection on industrial robot grasping data (voraus-AD), which is industrial and AI-based. Anomaly detection in robot operation is not clearly framed as maintenance, diagnosis or equipment health monitoring, so C2 is not demonstrated. Edge constraints are mentioned only as a challenge, and the CPU timing was measured on a general CPU with real-time deployment explicitly not validated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial robot (grasping)\",\"sensors\":\"NR\",\"signals\":\"robot sensor signals (time series, 36 channels)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

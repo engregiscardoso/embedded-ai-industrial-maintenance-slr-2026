@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates multiple deep learning models (CNN, AlexNet, ResNet18, etc.) to classify tool wear states from real chip images collected during CNC turning experiments in an industrial machining setting. C1-C3 are explicitly satisfied as the core contribution; C4 is unreported (no inference hardware or location stated) while C5-C6 hold.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "cutting tool / turning insert (CNC turning machine)",
+  "sensors": "camera (photographs of chips)",
+  "signals": "images (chip morphology)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:42:15-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "914",
+  "title": "chip analysis for tool wear monitoring in machining: a deep learning approach",
+  "file": "chip analysis for tool wear monitoring in machining a deep learning approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. PERFORMANCE EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 57007,
+  "truncated": false,
+  "input_tokens": 12031,
+  "output_tokens": 2515,
+  "usage": {
+    "input_tokens": 12031,
+    "output_tokens": 2515,
+    "estimated_cost_usd": 0.043067,
+    "latency_s": 17.8
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper implements and evaluates multiple deep learning models (CNN, AlexNet, ResNet18, etc.) to classify tool wear states from real chip images collected during CNC turning experiments in an industrial machining setting. C1-C3 are explicitly satisfied as the core contribution; C4 is unreported (no inference hardware or location stated) while C5-C6 hold.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"cutting tool / turning insert (CNC turning machine)\",\n \"sensors\": \"camera (photographs of chips)\",\n \"signals\": \"images (chip morphology)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

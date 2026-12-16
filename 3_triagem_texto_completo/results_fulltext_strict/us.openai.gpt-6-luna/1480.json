@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study diagnoses faults in physical automotive-engine test benches, explicitly centers predictive maintenance, and implements multimodal AI using a pruned ResNet18 and XGBoost. Inference is evaluated on an NVIDIA Jetson Xavier NX, and the text reports bench and real-vehicle validation; it is presented as a full English journal article published in 2026.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "1.5T gasoline engine, 2.0T diesel engine, and 1.2T range extender engine",
+  "sensors": "Rode NT5 condenser microphone; FLIR E8 infrared thermal imager; Phantom V2512 high-speed camera; Basler acA2040 industrial camera",
+  "signals": "audio, thermal images, crankcase vibration visualization, and internal valve images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:26:30-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1480",
+  "title": "Research on the Diagnosis of Abnormal Sound Defects in Automobile Engines Based on Fusion of Multi-Modal Images and Audio",
+  "file": "research on the diagnosis of abnormal sound defects in automobile engines based on fusion of multi-modal images and audi.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 77135,
+  "truncated": false,
+  "input_tokens": 16757,
+  "output_tokens": 511,
+  "usage": {
+    "input_tokens": 16757,
+    "output_tokens": 511,
+    "estimated_cost_usd": 0.001931,
+    "latency_s": 4.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study diagnoses faults in physical automotive-engine test benches, explicitly centers predictive maintenance, and implements multimodal AI using a pruned ResNet18 and XGBoost. Inference is evaluated on an NVIDIA Jetson Xavier NX, and the text reports bench and real-vehicle validation; it is presented as a full English journal article published in 2026.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1.5T gasoline engine, 2.0T diesel engine, and 1.2T range extender engine\",\"sensors\":\"Rode NT5 condenser microphone; FLIR E8 infrared thermal imager; Phantom V2512 high-speed camera; Basler acA2040 industrial camera\",\"signals\":\"audio, thermal images, crankcase vibration visualization, and internal valve images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

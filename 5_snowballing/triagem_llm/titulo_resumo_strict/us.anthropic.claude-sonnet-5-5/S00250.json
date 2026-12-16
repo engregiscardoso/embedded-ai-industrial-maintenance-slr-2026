@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Industrial machining context, tool condition monitoring and an AI classifier validated in real cutting experiments (C1, C2, C3, C5 met). However, the AI model is connected to LabVIEW through TCP/IP, which suggests a separate PC or server process. No embedded or edge device is indicated, so the edge-inference requirement is not shown. Strictly, the abstract does not support an edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "end mill tool on machine tool (titanium alloy machining)",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:16:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1785,
+  "output_tokens": 332,
+  "article_id": "S00250",
+  "doi": "10.7735/ksmte.2025.34.4.225",
+  "title": "Design and Development of a Real-Time AI-Based Tool Failure Prediction System for Machining Difficult-to-Cut Materials",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"Industrial machining context, tool condition monitoring and an AI classifier validated in real cutting experiments (C1, C2, C3, C5 met). However, the AI model is connected to LabVIEW through TCP/IP, which suggests a separate PC or server process. No embedded or edge device is indicated, so the edge-inference requirement is not shown. Strictly, the abstract does not support an edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"end mill tool on machine tool (titanium alloy machining)\",\"sensors\":\"accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A TinyML condition-monitoring system on an ESP32 MCU runs Isolation Forest anomaly detection locally (training and inference in MicroPython) for an industrial pump in a wastewater plant use case. It was validated on a physical test-bed (a DC fan on springs with an IMU and temperature sensor) with injected vibration anomalies, so the data are real bench data. The anomaly detection is aimed at failure anticipation and maintenance, so C2 is met, though the evaluation reports only latency, memory and blockchain costs, not detection accuracy.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 DEVKIT V4 (4MB SPIRAM, 4MB Flash) with ICM-20948 IMU, DS18B20, ST7540 PLC transceiver",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "submersible pump (wastewater plant use case); DC fan test-bed",
+  "sensors": "ICM-20948 IMU, Dallas DS18B20 temperature sensor",
+  "signals": "vibration (3-axis, 1.5 kHz), temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00644",
+  "title": "a tinyml approach to non-repudiable anomaly detection in extreme industrial environments",
+  "file": "S00644 - a tinyml approach to non-repudiable anomaly detection in extreme industrial environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED SYSTEM",
+    "method: III. SIMULATION ENVIRONMENT",
+    "results: IV. SYSTEM PERFORMANCE EVALUATION",
+    "results: V. BLOCKCHAIN EVALUATION",
+    "conclusion: VI. CONCLUSIONS"
+  ],
+  "chars_sent": 27321,
+  "truncated": false,
+  "input_tokens": 10672,
+  "output_tokens": 482,
+  "usage": {
+    "input_tokens": 10672,
+    "output_tokens": 482,
+    "estimated_cost_usd": 0.026164,
+    "latency_s": 4.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A TinyML condition-monitoring system on an ESP32 MCU runs Isolation Forest anomaly detection locally (training and inference in MicroPython) for an industrial pump in a wastewater plant use case. It was validated on a physical test-bed (a DC fan on springs with an IMU and temperature sensor) with injected vibration anomalies, so the data are real bench data. The anomaly detection is aimed at failure anticipation and maintenance, so C2 is met, though the evaluation reports only latency, memory and blockchain costs, not detection accuracy.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 DEVKIT V4 (4MB SPIRAM, 4MB Flash) with ICM-20948 IMU, DS18B20, ST7540 PLC transceiver\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"submersible pump (wastewater plant use case); DC fan test-bed\",\"sensors\":\"ICM-20948 IMU, Dallas DS18B20 temperature sensor\",\"signals\":\"vibration (3-axis, 1.5 kHz), temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

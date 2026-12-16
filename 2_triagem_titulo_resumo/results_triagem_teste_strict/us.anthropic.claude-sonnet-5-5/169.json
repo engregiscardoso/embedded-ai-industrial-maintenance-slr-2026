@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is on bearing fault diagnosis for induction motors using 1D-CNN and 2D-CNN models on the real Paderborn dataset, so C1, C2, C3 and C5 are met. However, the abstract says the deployment claims are limited to computational feasibility indicators and that validation on embedded hardware is still required. This shows the models were not run on embedded or edge hardware, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "induction motor bearings (Paderborn dataset)",
+  "sensors": "NR",
+  "signals": "vibration and phase current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:52:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2264,
+  "output_tokens": 322,
+  "article_id": "169",
+  "doi": "10.3390/s26123829",
+  "title": "iot-driven robust bearing fault diagnosis for induction motors under operating-condition shift",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is on bearing fault diagnosis for induction motors using 1D-CNN and 2D-CNN models on the real Paderborn dataset, so C1, C2, C3 and C5 are met. However, the abstract says the deployment claims are limited to computational feasibility indicators and that validation on embedded hardware is still required. This shows the models were not run on embedded or edge hardware, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"induction motor bearings (Paderborn dataset)\",\"sensors\":\"NR\",\"signals\":\"vibration and phase current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study concerns IGBT aging diagnosis for condition-based inverter maintenance, with a lightweight CNN actually trained and evaluated. However, the abstract says embedded deployment is only a footprint comparison and not a demonstrated implementation, so inference on constrained hardware is not shown (C4 NOT_MET). The data appear to be simulated (15,625 samples spanning all state combinations, with injected sensor noise), and no real-equipment data is mentioned.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "IGBT switches in a six-switch inverter",
+  "sensors": "NR",
+  "signals": "phase signals (symmetrical-component deviations) converted to CWT scalogram RGB images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:40:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2176,
+  "output_tokens": 368,
+  "article_id": "S01186",
+  "doi": "10.3390/electronics15184298",
+  "title": "Lightweight Multi-Task CNN for Simultaneous IGBT Switch Aging Diagnosis Using CWT-Based RGB Images",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study concerns IGBT aging diagnosis for condition-based inverter maintenance, with a lightweight CNN actually trained and evaluated. However, the abstract says embedded deployment is only a footprint comparison and not a demonstrated implementation, so inference on constrained hardware is not shown (C4 NOT_MET). The data appear to be simulated (15,625 samples spanning all state combinations, with injected sensor noise), and no real-equipment data is mentioned.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"IGBT switches in a six-switch inverter\",\"sensors\":\"NR\",\"signals\":\"phase signals (symmetrical-component deviations) converted to CWT scalogram RGB images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

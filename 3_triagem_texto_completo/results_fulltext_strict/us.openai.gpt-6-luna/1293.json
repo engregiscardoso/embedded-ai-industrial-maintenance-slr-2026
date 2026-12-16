@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR),C5,C6",
+  "justification": "The study implements recurrent neural networks for online tool-condition and nozzle-fault monitoring in a 3D-printing manufacturing process, and evaluates them using real-world process data. No embedded or edge inference hardware is reported; this is NR rather than evidence of cloud-only inference, so it does not exclude the study.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "3D-printing nozzle (healthy or clogged condition)",
+  "sensors": "NR",
+  "signals": "Extrudate cross-sectional geometry and derived nozzle-shape features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:20:18-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1293",
+  "title": "a self-evolving mutually-operative recurrent network-based model for online tool condition monitoring in delay scenario",
+  "file": "a self-evolving mutually-operative recurrent network-based model for online tool condition monitoring in delay scenario.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 SERMON: PROPOSED SELF-EVOLVING MUTUALLY-OPERATIVE RECURRENT NETWORK-BASED LEARNING MODEL",
+    "results: 3 EXPERIMENTAL EVALUATION",
+    "conclusion: 4 CONCLUSIONS"
+  ],
+  "chars_sent": 53216,
+  "truncated": false,
+  "input_tokens": 15533,
+  "output_tokens": 653,
+  "usage": {
+    "input_tokens": 15533,
+    "output_tokens": 653,
+    "estimated_cost_usd": 0.00188,
+    "latency_s": 5.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (NR),C5,C6\",\"justification\":\"The study implements recurrent neural networks for online tool-condition and nozzle-fault monitoring in a 3D-printing manufacturing process, and evaluates them using real-world process data. No embedded or edge inference hardware is reported; this is NR rather than evidence of cloud-only inference, so it does not exclude the study.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"3D-printing nozzle (healthy or clogged condition)\",\"sensors\":\"NR\",\"signals\":\"Extrudate cross-sectional geometry and derived nozzle-shape features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

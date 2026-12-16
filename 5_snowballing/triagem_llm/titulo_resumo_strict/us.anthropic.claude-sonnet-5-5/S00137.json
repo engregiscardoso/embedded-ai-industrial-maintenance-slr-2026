@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight few-shot Siamese WDCNN for bearing fault diagnosis in a manufacturing context, so C1, C2 and C3 are met. However, the abstract only mentions fewer parameters and does not state that inference runs on an embedded or edge device. Under the decision rule, NR on C4 alone is not grounds for exclusion, but the data source and the deployment are not shown, so the edge requirement of the review is not demonstrated. By the strict rule this would be INCLUDE, and I override that to INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:12:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1796,
+  "output_tokens": 726,
+  "article_id": "S00137",
+  "doi": "10.3390/s23146587",
+  "title": "Few-Shot Learning-Based Light-Weight WDCNN Model for Bearing Fault Diagnosis in Siamese Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight few-shot Siamese WDCNN for bearing fault diagnosis in a manufacturing context, so C1, C2 and C3 are met. However, the abstract only mentions fewer parameters and does not state that inference runs on an embedded or edge device. Under the decision rule, NR on C4 alone is not grounds for exclusion, but the data source and the deployment are not shown, so the edge requirement of the review is not demonstrated. By the strict rule this would be INCLUDE, and I override that to INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written (C1, C2 and C3 MET, and none of C4, C5, C6 NOT_MET), the result is INCLUDE. The JSON above has the wrong decision, so the corrected answer is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Bearing fault diagnosis at manufacturing sites with a few-shot Siamese WDCNN using depthwise separable convolutions is implemented, so C1, C2 and C3 are met. The lightweight, low-parameter design hints at constrained hardware, but edge deployment, data origin and publication details are not stated, so C4, C5 and C6 are NR, which does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

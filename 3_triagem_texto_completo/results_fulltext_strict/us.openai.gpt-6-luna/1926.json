@@ -1,0 +1,47 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 met; C4 and C6 NR",
+  "justification": "The study addresses predictive maintenance for CNC equipment and implements a Bi-LSTM model to predict spindle load and detect abnormal conditions, using data from an actual manufacturing company. The text does not specify where inference runs or state whether the journal paper was peer-reviewed; neither is evidence of non-compliance under the decision rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine cutting tool/spindle",
+  "sensors": "NR; spindle load data collected through the CNC PLC or controller",
+  "signals": "spindle load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:47:54-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1926",
+  "title": "A STUDY ON THE PREDICTIVE MAINTENANCE SYSTEM FOR CNC FACILITIES BASED ON INTELLIGENT CUTTING TOOL LOAD PREDICTION",
+  "file": "a study on the predictive maintenance system for cnc facilities based on intelligent cutting tool load prediction.pdf",
+  "sections_status": "full_text",
+  "sections_used": [
+    "full_text"
+  ],
+  "chars_sent": 18183,
+  "truncated": false,
+  "input_tokens": 4679,
+  "output_tokens": 666,
+  "usage": {
+    "input_tokens": 4679,
+    "output_tokens": 666,
+    "estimated_cost_usd": 0.000801,
+    "latency_s": 6.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 met; C4 and C6 NR\",\"justification\":\"The study addresses predictive maintenance for CNC equipment and implements a Bi-LSTM model to predict spindle load and detect abnormal conditions, using data from an actual manufacturing company. The text does not specify where inference runs or state whether the journal paper was peer-reviewed; neither is evidence of non-compliance under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine cutting tool/spindle\",\"sensors\":\"NR; spindle load data collected through the CNC PLC or controller\",\"signals\":\"spindle load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

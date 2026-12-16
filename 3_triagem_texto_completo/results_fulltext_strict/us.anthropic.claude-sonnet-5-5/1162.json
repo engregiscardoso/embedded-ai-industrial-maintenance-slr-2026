@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Supervised ML models (NN, DT, RF, KNN, SVM) diagnose faults on an industrial oil-injection screw compressor from vibration data. They run in real time on NVIDIA Jetson Nano edge boards, with measured execution times of 65 ms for the NN and 80 ms for decision trees. Validation uses real PHM 2021 challenge data streamed from a PC.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (also Raspberry Pi 4 as MQTT broker)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial oil-injection screw compressor (motor, screw, belt, bearing)",
+  "sensors": "two vibration sensors (CN0549 shown in architecture)",
+  "signals": "vibration (2 channels, 10544 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1162",
+  "title": "machine learning based real time predictive maintenance at the edge for manufacturing systems: a practical example",
+  "file": "Machine Learning based Real Time Predictive Maintenance at the Edge for Manufacturing Systems A Practical Example.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: IV. OBTAINED RESULTS OF IMPLEMENTED ALGORITHMS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 16776,
+  "truncated": false,
+  "input_tokens": 6945,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 6945,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.0178,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Supervised ML models (NN, DT, RF, KNN, SVM) diagnose faults on an industrial oil-injection screw compressor from vibration data. They run in real time on NVIDIA Jetson Nano edge boards, with measured execution times of 65 ms for the NN and 80 ms for decision trees. Validation uses real PHM 2021 challenge data streamed from a PC.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (also Raspberry Pi 4 as MQTT broker)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial oil-injection screw compressor (motor, screw, belt, bearing)\",\"sensors\":\"two vibration sensors (CN0549 shown in architecture)\",\"signals\":\"vibration (2 channels, 10544 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

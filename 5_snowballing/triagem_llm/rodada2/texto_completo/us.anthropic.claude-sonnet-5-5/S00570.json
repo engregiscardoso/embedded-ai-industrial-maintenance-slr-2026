@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is about bearing fault diagnosis with DWT features and an ANN, using data from a physical test bench. All processing (LabVIEW acquisition, MATLAB ANN training and testing) runs on a workstation, and there is no embedded or edge deployment. C4 is therefore NOT_MET because inference clearly runs on a PC.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling element bearing (SKF 6203 2RS) on a 0.25HP PMDC motor",
+  "sensors": "piezoelectric accelerometer, NI9232 DAQ",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00570",
+  "title": "bearing fault diagnosis using discrete wavelet transform and artificial neural network",
+  "file": "S00570 - bearing fault diagnosis using discrete wavelet transform and artificial neural network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SIGNAL DETECTION AND CLASSIFICATION",
+    "results: III. EXPERIMENTAL ANALYSIS",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 27900,
+  "truncated": false,
+  "input_tokens": 11465,
+  "output_tokens": 341,
+  "usage": {
+    "input_tokens": 11465,
+    "output_tokens": 341,
+    "estimated_cost_usd": 0.02634,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is about bearing fault diagnosis with DWT features and an ANN, using data from a physical test bench. All processing (LabVIEW acquisition, MATLAB ANN training and testing) runs on a workstation, and there is no embedded or edge deployment. C4 is therefore NOT_MET because inference clearly runs on a PC.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling element bearing (SKF 6203 2RS) on a 0.25HP PMDC motor\",\"sensors\":\"piezoelectric accelerometer, NI9232 DAQ\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

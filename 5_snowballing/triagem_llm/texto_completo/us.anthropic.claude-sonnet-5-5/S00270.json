@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "CNNs for operational state recognition (good/broken/heavy load) of a DC motor from sound run on an STM32 Cortex-M4 MCU, framed as industrial predictive maintenance. Validation uses the real IDMT-ISA-ELECTRIC-ENGINE audio dataset with real-time playback tests on the board. It is a peer-reviewed Sensors 2022 paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32 Discovery Kit IoT Node (ARM Cortex-M4, MP34DT01 MEMS microphones)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Brushless DC motor (ACT Motor 42BLF01, 24 V, 4000 RPM)",
+  "sensors": "Omnidirectional digital microphone (MP34DT01 on the board; the dataset was recorded with an improvised omnidirectional microphone)",
+  "signals": "acoustic (audio, LogMel spectrogram/MFCC)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00270",
+  "title": "operational state recognition of a dc motor using edge artificial intelligence",
+  "file": "S00270 - operational state recognition of a dc motor using edge artificial intelligence.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methods and Materials",
+    "method: 4. EDGE-AI Node Architecture and Operating Process",
+    "method: 5. Methodological ApproachesResults",
+    "method: 6. DiscussionEDGE AI Implementation vs. Cloud Computing for Predictive Maintenance",
+    "conclusion: 7. Conclusions"
+  ],
+  "chars_sent": 56540,
+  "truncated": false,
+  "input_tokens": 20167,
+  "output_tokens": 449,
+  "usage": {
+    "input_tokens": 20167,
+    "output_tokens": 449,
+    "estimated_cost_usd": 0.044824,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"CNNs for operational state recognition (good/broken/heavy load) of a DC motor from sound run on an STM32 Cortex-M4 MCU, framed as industrial predictive maintenance. Validation uses the real IDMT-ISA-ELECTRIC-ENGINE audio dataset with real-time playback tests on the board. It is a peer-reviewed Sensors 2022 paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32 Discovery Kit IoT Node (ARM Cortex-M4, MP34DT01 MEMS microphones)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Brushless DC motor (ACT Motor 42BLF01, 24 V, 4000 RPM)\",\"sensors\":\"Omnidirectional digital microphone (MP34DT01 on the board; the dataset was recorded with an improvised omnidirectional microphone)\",\"signals\":\"acoustic (audio, LogMel spectrogram/MFCC)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

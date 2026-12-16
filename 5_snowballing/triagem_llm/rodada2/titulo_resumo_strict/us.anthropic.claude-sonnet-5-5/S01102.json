@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies Edge AI on an STM32 for predictive maintenance of BLDC fans, with an industrial framing. It classifies fan states (normal, maintenance soon, critical fault) from GY-521 accelerometer/gyroscope data, with on-device inference. Data origin is not explicitly stated, but the sensor-based fan setup suggests a physical bench, so C5 is NR and does not exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 (inference), ESP32 (web server)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BLDC fan",
+  "sensors": "GY-521 gyroscope-accelerometer module (MPU6050)",
+  "signals": "vibration/acceleration and gyroscope",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:37:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1823,
+  "output_tokens": 361,
+  "article_id": "S01102",
+  "doi": "10.65521/intjournalrecadvengtech.v14i2s.1463",
+  "title": "Wireless Predictive Maintenance for BLDC Fans using STM32",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies Edge AI on an STM32 for predictive maintenance of BLDC fans, with an industrial framing. It classifies fan states (normal, maintenance soon, critical fault) from GY-521 accelerometer/gyroscope data, with on-device inference. Data origin is not explicitly stated, but the sensor-based fan setup suggests a physical bench, so C5 is NR and does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32 (inference), ESP32 (web server)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BLDC fan\",\"sensors\":\"GY-521 gyroscope-accelerometer module (MPU6050)\",\"signals\":\"vibration/acceleration and gyroscope\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

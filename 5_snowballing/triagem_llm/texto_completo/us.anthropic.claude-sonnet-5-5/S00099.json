@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements an autoencoder that is trained and run on an STM32H743 microcontroller for anomaly detection on a centrifugal pump test rig, using real accelerometer vibration data with introduced faults. This meets the industrial, maintenance (fault detection and condition monitoring), AI and edge criteria. Publication details are IEEE 2021 and are only partly visible, so C6 is NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32H743ZI2 (ARM Cortex-M7, 480 MHz, 1 MB RAM, 2 MB Flash) with Zigbee module",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "centrifugal pump (hydraulic test rig)",
+  "sensors": "LIS3DSH 3-axis digital accelerometer (1600 Hz, 16-bit)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00099",
+  "title": "a novel online machine learning approach for real-time condition monitoring of rotating machines",
+  "file": "S00099 - a novel online machine learning approach for real-time condition monitoring of rotating machines.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DEVICE ARCHITECTURE",
+    "method: IV. ANOMALY DETECTION ALGORITHM",
+    "results: V. EXPERIMENTAL RESULTS"
+  ],
+  "chars_sent": 26889,
+  "truncated": false,
+  "input_tokens": 10940,
+  "output_tokens": 415,
+  "usage": {
+    "input_tokens": 10940,
+    "output_tokens": 415,
+    "estimated_cost_usd": 0.02603,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper implements an autoencoder that is trained and run on an STM32H743 microcontroller for anomaly detection on a centrifugal pump test rig, using real accelerometer vibration data with introduced faults. This meets the industrial, maintenance (fault detection and condition monitoring), AI and edge criteria. Publication details are IEEE 2021 and are only partly visible, so C6 is NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32H743ZI2 (ARM Cortex-M7, 480 MHz, 1 MB RAM, 2 MB Flash) with Zigbee module\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"centrifugal pump (hydraulic test rig)\",\"sensors\":\"LIS3DSH 3-axis digital accelerometer (1600 Hz, 16-bit)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

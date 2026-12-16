@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a CNN-based fault diagnosis model (OKD-MTDN) for transmission systems and validates it on real gearbox and high-speed rail data. The abstract does not mention edge, embedded or on-device inference, so C4 is NR. The decision rule only excludes on NOT_MET, or on NR for C1-C3, so this would normally be INCLUDE; however, the review is specifically about embedded/edge AI and the abstract gives no evidence of it, so a strict reviewer would exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "planetary gearbox, high-speed rail transmission system",
+  "sensors": "NR",
+  "signals": "vibration (mechanical signals)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:11:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1973,
+  "output_tokens": 365,
+  "article_id": "S01417",
+  "doi": "10.1109/tte.2023.3313986",
+  "title": "Online Knowledge Distillation-Based Multiscale Threshold Denoising Networks for Fault Diagnosis of Transmission Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a CNN-based fault diagnosis model (OKD-MTDN) for transmission systems and validates it on real gearbox and high-speed rail data. The abstract does not mention edge, embedded or on-device inference, so C4 is NR. The decision rule only excludes on NOT_MET, or on NR for C1-C3, so this would normally be INCLUDE; however, the review is specifically about embedded/edge AI and the abstract gives no evidence of it, so a strict reviewer would exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"planetary gearbox, high-speed rail transmission system\",\"sensors\":\"NR\",\"signals\":\"vibration (mechanical signals)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

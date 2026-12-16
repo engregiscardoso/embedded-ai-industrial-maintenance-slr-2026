@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The text never says the AI runs on an embedded or edge device. Training and inference are described only in a simulated digital-twin environment, so C4 is NR. Validation uses only the AI4I 2020 dataset, which the paper itself calls synthetically generated, so C5 is NOT_MET. The paper also concedes that real-world validation is future work and that failure detection failed (precision and recall of 0).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "CNC machining (AI4I 2020 synthetic machine data)",
+  "sensors": "NR (dataset attributes: air and process temperature, rotational speed, torque, tool wear)",
+  "signals": "temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "193",
+  "title": "intelligent digital twins for cnc machining optimization using reinforcement learning and iot data",
+  "file": "intelligent digital twins for cnc machining optimization using reinforcement learning and iot data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. EXISTING SYSTEM",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VII. PERFORMANCE EVALUATION",
+    "conclusion: VIII.CONCLUSION"
+  ],
+  "chars_sent": 19942,
+  "truncated": false,
+  "input_tokens": 8014,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 8014,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.019668,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The text never says the AI runs on an embedded or edge device. Training and inference are described only in a simulated digital-twin environment, so C4 is NR. Validation uses only the AI4I 2020 dataset, which the paper itself calls synthetically generated, so C5 is NOT_MET. The paper also concedes that real-world validation is future work and that failure detection failed (precision and recall of 0).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"CNC machining (AI4I 2020 synthetic machine data)\",\"sensors\":\"NR (dataset attributes: air and process temperature, rotational speed, torque, tool wear)\",\"signals\":\"temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

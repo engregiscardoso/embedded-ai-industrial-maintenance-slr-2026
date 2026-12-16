@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "LTFANet is a deep learning model for rolling-bearing fault diagnosis and severity estimation in rotating machinery and motors. It is deployed with TensorRT on a Jetson Nano, with latency and memory measured on-device. It is validated on the real public CWRU and Paderborn test-rig datasets, and the paper is a peer-reviewed MDPI Electronics article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (quad-core ARM Cortex-A57, 128-core Maxwell GPU, 4 GB), TensorRT FP16/FP32",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings of motors (CWRU and Paderborn test rigs)",
+  "sensors": "accelerometers (CWRU drive-end 12 kHz; Paderborn 64 kHz vibration); models NR",
+  "signals": "vibration (raw 1D segments plus FFT amplitude spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01535",
+  "title": "ltfanet: a lightweight time–frequency attention network for multi-fault diagnosis of motor bearings on an edge platform",
+  "file": "S01535 - ltfanet a lightweight time–frequency attention network for multi-fault diagnosis of motor bearings on an edge platform.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Problem Formulation and Signal Processing",
+    "method: 3. The Proposed LTFANet Model",
+    "results: 4. Experimental Validation and Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 73255,
+  "truncated": false,
+  "input_tokens": 30038,
+  "output_tokens": 446,
+  "usage": {
+    "input_tokens": 30038,
+    "output_tokens": 446,
+    "estimated_cost_usd": 0.064536,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"LTFANet is a deep learning model for rolling-bearing fault diagnosis and severity estimation in rotating machinery and motors. It is deployed with TensorRT on a Jetson Nano, with latency and memory measured on-device. It is validated on the real public CWRU and Paderborn test-rig datasets, and the paper is a peer-reviewed MDPI Electronics article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (quad-core ARM Cortex-A57, 128-core Maxwell GPU, 4 GB), TensorRT FP16/FP32\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings of motors (CWRU and Paderborn test rigs)\",\"sensors\":\"accelerometers (CWRU drive-end 12 kHz; Paderborn 64 kHz vibration); models NR\",\"signals\":\"vibration (raw 1D segments plus FFT amplitude spectrum)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

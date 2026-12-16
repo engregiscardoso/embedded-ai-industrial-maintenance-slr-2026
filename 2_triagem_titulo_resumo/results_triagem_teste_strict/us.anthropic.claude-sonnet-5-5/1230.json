@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper proposes federated SVM and LSTM for predictive maintenance (anomaly detection, RUL) in industrial assets, evaluated on C-MAPSS. It uses edge/fog-level training and processing, so the edge element is indicated but not detailed. C-MAPSS is a simulated but widely used public dataset, so C5 is not clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "aircraft turbofan engines (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate engine sensor readings",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:34:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2035,
+  "output_tokens": 314,
+  "article_id": "1230",
+  "doi": "10.3390/s22166252",
+  "title": "aggregation strategy on federated machine learning algorithm for collaborative predictive maintenance",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper proposes federated SVM and LSTM for predictive maintenance (anomaly detection, RUL) in industrial assets, evaluated on C-MAPSS. It uses edge/fog-level training and processing, so the edge element is indicated but not detailed. C-MAPSS is a simulated but widely used public dataset, so C5 is not clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"aircraft turbofan engines (C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate engine sensor readings\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

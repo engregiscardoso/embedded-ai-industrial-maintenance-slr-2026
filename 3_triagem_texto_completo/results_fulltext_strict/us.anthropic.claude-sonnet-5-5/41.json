@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A CNN-LSTM for fault diagnosis and predictive maintenance of electronic systems is deployed and measured on a Raspberry Pi 4 (18.5 ms latency, 2.5 W, 120 MB). Data combine SPICE simulations with real Arduino/STM32 test-bench measurements, so validation is not purely simulated. The industrial context is framed as Industry 4.0 and IIoT, and the real bench data satisfy C1 only weakly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 (inference); Arduino and STM32 used for data acquisition",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "electronic circuits (resistor, capacitor, short/open circuit faults)",
+  "sensors": "ADC-based voltage, current and temperature measurements on Arduino/STM32 test bench",
+  "signals": "voltage, current, temperature (10 kHz sampling, FFT)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "41",
+  "title": "a hybrid cnn-lstm framework for intelligent fault diagnosis and predictive maintenance of electronic systems",
+  "file": "A_Hybrid_CNN-LSTM_Framework_for_Intelligent_Fault_Diagnosis_and_Predictive_Maintenance_of_Electronic_Systems.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTAL RESULT",
+    "results: V. RESULT AND DISCUSSION"
+  ],
+  "chars_sent": 23456,
+  "truncated": false,
+  "input_tokens": 9942,
+  "output_tokens": 434,
+  "usage": {
+    "input_tokens": 9942,
+    "output_tokens": 434,
+    "estimated_cost_usd": 0.024224,
+    "latency_s": 4.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A CNN-LSTM for fault diagnosis and predictive maintenance of electronic systems is deployed and measured on a Raspberry Pi 4 (18.5 ms latency, 2.5 W, 120 MB). Data combine SPICE simulations with real Arduino/STM32 test-bench measurements, so validation is not purely simulated. The industrial context is framed as Industry 4.0 and IIoT, and the real bench data satisfy C1 only weakly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 (inference); Arduino and STM32 used for data acquisition\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electronic circuits (resistor, capacitor, short/open circuit faults)\",\"sensors\":\"ADC-based voltage, current and temperature measurements on Arduino/STM32 test bench\",\"signals\":\"voltage, current, temperature (10 kHz sampling, FFT)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

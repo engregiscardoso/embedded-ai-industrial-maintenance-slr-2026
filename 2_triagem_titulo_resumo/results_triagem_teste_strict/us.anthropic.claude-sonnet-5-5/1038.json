@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1",
+  "justification": "The study covers SHM of composite laminates with embedded piezoelectric sensors, with an ML model for impact damage prediction, using real experimental data. The industrial context is only generic (\"any industry\"), and the abstract never says where the ML model runs; \"embedded\" refers to the sensors in the laminate, not to edge inference. The decision rule requires C1 to be MET, and the context is borderline at best. The weak maintenance framing and the lack of any edge deployment also work against inclusion.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CFRP/GFRP composite laminate structures",
+  "sensors": "embedded piezoelectric sensors",
+  "signals": "voltage under low-velocity impact",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:26:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2126,
+  "output_tokens": 366,
+  "article_id": "1038",
+  "doi": "10.1117/12.3022258",
+  "title": "feasibility of in-situ health monitoring for composite structure with embedded piezoelectric sensor networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1\",\"justification\":\"The study covers SHM of composite laminates with embedded piezoelectric sensors, with an ML model for impact damage prediction, using real experimental data. The industrial context is only generic (\\\"any industry\\\"), and the abstract never says where the ML model runs; \\\"embedded\\\" refers to the sensors in the laminate, not to edge inference. The decision rule requires C1 to be MET, and the context is borderline at best. The weak maintenance framing and the lack of any edge deployment also work against inclusion.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CFRP/GFRP composite laminate structures\",\"sensors\":\"embedded piezoelectric sensors\",\"signals\":\"voltage under low-velocity impact\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

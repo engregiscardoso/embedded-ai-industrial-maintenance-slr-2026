@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "TEEMSC is an unsupervised, online-learning degradation-monitoring algorithm (SVD plus CCA) for bearing predictive maintenance, designed to be trained and run on an MCU sensor node. It is validated on the real PRONOSTIA and XJTU run-to-failure bench datasets. Deployment on hardware was only a memory plausibility check (a 256 KB RAM MCU is suggested), so C4 rests on the design intent.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (a generic MCU with 256 KB RAM is suggested, not implemented)",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (PRONOSTIA, XJTU-SY run-to-failure)",
+  "sensors": "NR (accelerometer implied by the vibration data)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1866",
+  "title": "TEEMSC-Trainable Energy Efficient Machine Diagnosis using Singular Values and Canonical Crosscorrelation",
+  "file": "teemsc-trainable energy efficient machine diagnosis using singular values and canonical crosscorrelation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. Introduction",
+    "method: II. Dataset",
+    "method: III. Method",
+    "results: IV. Results and Discussion",
+    "conclusion: V. Conclusion and Future Work"
+  ],
+  "chars_sent": 25876,
+  "truncated": false,
+  "input_tokens": 11385,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 11385,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.0267,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"TEEMSC is an unsupervised, online-learning degradation-monitoring algorithm (SVD plus CCA) for bearing predictive maintenance, designed to be trained and run on an MCU sensor node. It is validated on the real PRONOSTIA and XJTU run-to-failure bench datasets. Deployment on hardware was only a memory plausibility check (a 256 KB RAM MCU is suggested), so C4 rests on the design intent.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (a generic MCU with 256 KB RAM is suggested, not implemented)\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (PRONOSTIA, XJTU-SY run-to-failure)\",\"sensors\":\"NR (accelerometer implied by the vibration data)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

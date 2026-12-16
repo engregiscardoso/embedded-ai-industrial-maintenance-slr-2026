@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The framework targets predictive maintenance in Industry 4.0 and implements ML/DL models (CatBoost, LightGBM, TabNet, MLP). It compares lightweight edge models against cloud models, with edge inference about 10 times faster, and mentions prescriptive optimization. The dataset is not described and may be synthetic (torque/failure type suggests AI4I-like data), so C5 is NR. C4 is read as met because edge models are benchmarked, though the edge hardware is not named.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "torque and other tabular process features",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-11-26T14:57:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1850,
+  "output_tokens": 338,
+  "article_id": "296",
+  "doi": "10.1109/ICMI68585.2026.11539916",
+  "title": "edge-cloud predictive maintenance models for industry 4.0",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The framework targets predictive maintenance in Industry 4.0 and implements ML/DL models (CatBoost, LightGBM, TabNet, MLP). It compares lightweight edge models against cloud models, with edge inference about 10 times faster, and mentions prescriptive optimization. The dataset is not described and may be synthetic (torque/failure type suggests AI4I-like data), so C5 is NR. C4 is read as met because edge models are benchmarked, though the edge hardware is not named.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"torque and other tabular process features\",\"maintenance_type\":\"BOTH\"}"
+}

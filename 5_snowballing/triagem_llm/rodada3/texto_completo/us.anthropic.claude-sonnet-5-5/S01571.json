@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study diagnoses sucker rod pump working conditions with a CNN on real oilfield dynamometer cards, so C1, C2, C3 and C5 are met. However, data are sent to a data center and all experiments ran on a desktop workstation with an RTX 3090 GPU. No embedded or edge deployment is described; computational cost is discussed only as FLOPs and training time. C4 is therefore NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (desktop workstation Intel i7-10700K, RTX 3090 GPU used)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "sucker rod pumping system (oil well downhole pump)",
+  "sensors": "dynamometer load sensor, acceleration sensor (displacement via double integration)",
+  "signals": "load-displacement dynamometer cards",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01571",
+  "title": "working condition recognition of sucker rod pumping system based on 4-segment time-frequency signature matrix and deep learning",
+  "file": "S01571 - working condition recognition of sucker rod pumping system based on 4-segment time-frequency signature matrix and deep learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Experimental evaluation",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 42486,
+  "truncated": false,
+  "input_tokens": 18796,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 18796,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.041492,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study diagnoses sucker rod pump working conditions with a CNN on real oilfield dynamometer cards, so C1, C2, C3 and C5 are met. However, data are sent to a data center and all experiments ran on a desktop workstation with an RTX 3090 GPU. No embedded or edge deployment is described; computational cost is discussed only as FLOPs and training time. C4 is therefore NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (desktop workstation Intel i7-10700K, RTX 3090 GPU used)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"sucker rod pumping system (oil well downhole pump)\",\"sensors\":\"dynamometer load sensor, acceleration sensor (displacement via double integration)\",\"signals\":\"load-displacement dynamometer cards\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

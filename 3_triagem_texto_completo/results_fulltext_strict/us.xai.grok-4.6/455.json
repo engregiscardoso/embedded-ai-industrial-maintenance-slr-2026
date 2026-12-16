@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements and evaluates two AI models (U-Net tool-wear segmentation and 1D-CNN temperature compensation) with on-device inference on an industrial PC plus Intel NCS accelerators placed next to a CNC machine; tool-wear monitoring constitutes equipment health monitoring / diagnosis and is experimentally demonstrated with real camera images and thermocouple data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "industrial PC + Intel Neural Compute Sticks (NCS / MYRIAD)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine, cutting tool, ball screw, spindle, bearings",
+  "sensors": "high-resolution camera, thermocouple sensors",
+  "signals": "images, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:35:10-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "455",
+  "title": "design and implementation of a flexible edge computing architecture for a multi-application industrial inspection system",
+  "file": "Design_and_Implementation_of_a_Flexible_Edge_Computing_Architecture_for_a_Multi-Application_Industrial_Inspection_System.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHOD",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 18813,
+  "truncated": false,
+  "input_tokens": 4387,
+  "output_tokens": 2683,
+  "usage": {
+    "input_tokens": 4387,
+    "output_tokens": 2683,
+    "estimated_cost_usd": 0.027359,
+    "latency_s": 21.1
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements and evaluates two AI models (U-Net tool-wear segmentation and 1D-CNN temperature compensation) with on-device inference on an industrial PC plus Intel NCS accelerators placed next to a CNC machine; tool-wear monitoring constitutes equipment health monitoring / diagnosis and is experimentally demonstrated with real camera images and thermocouple data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"industrial PC + Intel Neural Compute Sticks (NCS / MYRIAD)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"CNC machine, cutting tool, ball screw, spindle, bearings\",\n  \"sensors\": \"high-resolution camera, thermocouple sensors\",\n  \"signals\": \"images, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "STARNet is a deep-learning RUL model evaluated on NASA C-MAPSS. Training and inference run on an NVIDIA L4 GPU, and the paper positions it for offline training and periodic retraining. Edge-optimized, real-time versions are listed only as future work, so no embedded or edge inference is implemented.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an NVIDIA L4 GPU for training and latency measurement)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan aircraft engines (NASA C-MAPSS)",
+  "sensors": "NR (C-MAPSS simulated sensor channels, 21 sensors plus 3 operating conditions)",
+  "signals": "multivariate sensor time series (temperature, pressure, speed, etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "29",
+  "title": "starnet: stacked transfer-aware for robust remaining useful life prediction for c-mapss multi-regime engines",
+  "file": "starnet stacked transfer-aware for robust remaining useful life prediction for c-mapss multi-regime engines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: I. ABLATION STUDY",
+    "results: IV. EXPERIMENTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 56378,
+  "truncated": false,
+  "input_tokens": 21870,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 21870,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.04761,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"STARNet is a deep-learning RUL model evaluated on NASA C-MAPSS. Training and inference run on an NVIDIA L4 GPU, and the paper positions it for offline training and periodic retraining. Edge-optimized, real-time versions are listed only as future work, so no embedded or edge inference is implemented.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an NVIDIA L4 GPU for training and latency measurement)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan aircraft engines (NASA C-MAPSS)\",\"sensors\":\"NR (C-MAPSS simulated sensor channels, 21 sensors plus 3 operating conditions)\",\"signals\":\"multivariate sensor time series (temperature, pressure, speed, etc.)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

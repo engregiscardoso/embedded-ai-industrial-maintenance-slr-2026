@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies an MSTCN-CBAM model to fault/anomaly diagnosis of DC motor transmission systems and compares it against CNN and LSTM baselines. The data come from a physical Arduino Nano 33 BLE IMU, and microsecond-level inference latency is reported. The abstract does not state explicitly that inference runs on an embedded device, so C4 is only weakly indicated. Nothing in the abstract contradicts C4, C5 or C6.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE (IMU used for data collection; inference hardware not explicit)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC motor transmission system",
+  "sensors": "Arduino Nano 33 BLE IMU",
+  "signals": "vibration (IMU)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:26:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2001,
+  "output_tokens": 384,
+  "article_id": "S00489",
+  "doi": "10.35377/saucis...1892264",
+  "title": "Multi-Scale Temporal Convolutional Networks for Robust Variable-Speed Fault Diagnosis in DC Motor Transmission Systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies an MSTCN-CBAM model to fault/anomaly diagnosis of DC motor transmission systems and compares it against CNN and LSTM baselines. The data come from a physical Arduino Nano 33 BLE IMU, and microsecond-level inference latency is reported. The abstract does not state explicitly that inference runs on an embedded device, so C4 is only weakly indicated. Nothing in the abstract contradicts C4, C5 or C6.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Nano 33 BLE (IMU used for data collection; inference hardware not explicit)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DC motor transmission system\",\"sensors\":\"Arduino Nano 33 BLE IMU\",\"signals\":\"vibration (IMU)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

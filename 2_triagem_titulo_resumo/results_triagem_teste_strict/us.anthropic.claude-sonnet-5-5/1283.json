@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in a manufacturing context and applies a convolutional auto-encoder with t-SNE to vibration spectrograms for condition monitoring, so C1-C3 are met. Nothing in the abstract indicates edge or embedded inference, and real-time deployment is described only as future work. C4 is therefore NR rather than NOT_MET, but the abstract gives no embedded/edge element that the review requires. I excluded it on that basis, which is a strict reading because the decision rule alone would allow inclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR (case study machine)",
+  "sensors": "NR (vibration sensors)",
+  "signals": "vibration spectrograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:36:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1780,
+  "output_tokens": 356,
+  "article_id": "1283",
+  "doi": "10.1145/3448823.3448863",
+  "title": "automated condition monitoring using artificial intelligence",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in a manufacturing context and applies a convolutional auto-encoder with t-SNE to vibration spectrograms for condition monitoring, so C1-C3 are met. Nothing in the abstract indicates edge or embedded inference, and real-time deployment is described only as future work. C4 is therefore NR rather than NOT_MET, but the abstract gives no embedded/edge element that the review requires. I excluded it on that basis, which is a strict reading because the decision rule alone would allow inclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"NR (case study machine)\",\"sensors\":\"NR (vibration sensors)\",\"signals\":\"vibration spectrograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The paper centers on in-process product quality prediction (dimensional accuracy, surface finish and 26 quality parameters) for CNC-machined hinges via an MDL/CPQS framework. Tool-wear imaging, fault detection and predictive maintenance appear only as secondary benefits or framework claims; the experiments, metrics and evaluation address quality, not maintenance tasks.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "OKADA VM500 CNC milling machine, cutting tools",
+  "sensors": "temperature, vibration and displacement sensors, cameras",
+  "signals": "vibration, temperature, displacement, tool-wear images, machine parameters (speed/feed/depth)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:27-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "216",
+  "title": "an ai-driven framework for ensuring and predicting product quality in manufacturing operations",
+  "file": "an ai-driven framework for ensuring and predicting product quality in manufacturing operations.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL PROCEDURE",
+    "results: VI. RESULTS"
+  ],
+  "chars_sent": 18964,
+  "truncated": false,
+  "input_tokens": 5045,
+  "output_tokens": 4273,
+  "usage": {
+    "input_tokens": 5045,
+    "output_tokens": 4273,
+    "estimated_cost_usd": 0.039301,
+    "latency_s": 38.8
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C2\",\n \"justification\": \"The paper centers on in-process product quality prediction (dimensional accuracy, surface finish and 26 quality parameters) for CNC-machined hinges via an MDL/CPQS framework. Tool-wear imaging, fault detection and predictive maintenance appear only as secondary benefits or framework claims; the experiments, metrics and evaluation address quality, not maintenance tasks.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"NOT_MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"OKADA VM500 CNC milling machine, cutting tools\",\n \"sensors\": \"temperature, vibration and displacement sensors, cameras\",\n \"signals\": \"vibration, temperature, displacement, tool-wear images, machine parameters (speed/feed/depth)\",\n \"maintenance_type\": \"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The abstract states the framework uses synthetic data replicating fault conditions for evaluating classifiers under noise profiles, with no mention of real equipment, industrial or bench data. This violates C5 requiring validation with real data. C1-C4 are MET due to focus on industrial motor predictive maintenance with implemented ML models optimized for edge deployment via pruning and quantization.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "three-phase induction motors",
+  "sensors": "NR",
+  "signals": "vibration, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T18:46:20-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1215,
+  "output_tokens": 227,
+  "article_id": "749",
+  "doi": "10.23919/PEMWN67312.2025.11304069",
+  "title": "noise-robust and edge deployable ml framework for predictive maintenance of industrial motors",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5 (NOT_MET)\",\n  \"justification\": \"The abstract states the framework uses synthetic data replicating fault conditions for evaluating classifiers under noise profiles, with no mention of real equipment, industrial or bench data. This violates C5 requiring validation with real data. C1-C4 are MET due to focus on industrial motor predictive maintenance with implemented ML models optimized for edge deployment via pruning and quantization.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"three-phase induction motors\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

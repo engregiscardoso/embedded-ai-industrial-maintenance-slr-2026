@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study applies ML models (ANN, SVM, KNN, logistic regression) to predict DIT failures in semiconductor wafer probe as a predictive maintenance framework, using historical production data. Edge or embedded deployment is not stated: the abstract describes batch deployment on Excel datasets and an optional user interface, so C4 is NR, which is not an exclusion reason under the decision rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wafer probe testers and probe cards (tester-probecard combinations)",
+  "sensors": "NR",
+  "signals": "wafer probe test results, statistical bin limits (SBL)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:27:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "60",
+  "doi": "10.1145/3785171.3785199",
+  "title": "selection and application of optimized machine learning models in predicting difference-in-tester (dit) failures in wafer probe for enhanced efficiency in lean semiconductor manufacturing"
+}

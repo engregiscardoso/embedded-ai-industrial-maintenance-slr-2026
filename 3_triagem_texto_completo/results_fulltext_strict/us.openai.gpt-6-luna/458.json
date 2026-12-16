@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study trains and evaluates YOLOv11 instance segmentation for fault detection in insulators and their bindings, making industrial equipment diagnosis central to the work. It reports real images collected during UAV inspections of live power-grid substations and explicitly claims edge deployment, although no specific edge device or deployment experiment is documented.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Power-grid insulators and their bindings",
+  "sensors": "RGB and thermal imaging",
+  "signals": "Images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:11-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "458",
+  "title": "deep learning for insulator and binding fault diagnosis in smart grids with yolov11 instance segmentation",
+  "file": "Deep_Learning_for_Insulator_and_Binding_Fault_Diagnosis_in_Smart_Grids_With_YOLOv11_Instance_Segmentation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: 2. Data Augmentation",
+    "method: 3. Dataset Organization and splitting",
+    "method: III. EXPERIMENTAL SETUP",
+    "conclusion: IV. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 17153,
+  "truncated": false,
+  "input_tokens": 4773,
+  "output_tokens": 930,
+  "usage": {
+    "input_tokens": 4773,
+    "output_tokens": 930,
+    "estimated_cost_usd": 0.000942,
+    "latency_s": 8.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study trains and evaluates YOLOv11 instance segmentation for fault detection in insulators and their bindings, making industrial equipment diagnosis central to the work. It reports real images collected during UAV inspections of live power-grid substations and explicitly claims edge deployment, although no specific edge device or deployment experiment is documented.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Power-grid insulators and their bindings\",\"sensors\":\"RGB and thermal imaging\",\"signals\":\"Images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study focuses on industrial predictive maintenance and PHM, and implements novelty/anomaly detection on streaming data from a physical test rig. The text places real-time analysis and inference at the edge; the specific edge hardware is not reported. The cited 2021 journal publication is identified, but peer-review status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Asynchronous electric motor and belt-and-gear test rig",
+  "sensors": "Three Dytran 3093D3 triaxial accelerometers; Optris CSmicro infrared pyrometer",
+  "signals": "Vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:49:59-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1997",
+  "title": "Predictive maintenance: a novel framework for a data-driven, semi-supervised, and partially online prognostic health management application in industries",
+  "file": "predictive maintenance a novel framework for a data-driven semi-supervised and partially online prognostic health manage.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. The Proposed PHM System",
+    "method: 4. Case Study",
+    "results: Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 55371,
+  "truncated": false,
+  "input_tokens": 11989,
+  "output_tokens": 878,
+  "usage": {
+    "input_tokens": 11989,
+    "output_tokens": 878,
+    "estimated_cost_usd": 0.001638,
+    "latency_s": 7.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study focuses on industrial predictive maintenance and PHM, and implements novelty/anomaly detection on streaming data from a physical test rig. The text places real-time analysis and inference at the edge; the specific edge hardware is not reported. The cited 2021 journal publication is identified, but peer-review status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Asynchronous electric motor and belt-and-gear test rig\",\"sensors\":\"Three Dytran 3093D3 triaxial accelerometers; Optris CSmicro infrared pyrometer\",\"signals\":\"Vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

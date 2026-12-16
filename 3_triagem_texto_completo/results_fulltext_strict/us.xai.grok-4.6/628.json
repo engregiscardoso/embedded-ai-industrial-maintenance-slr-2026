@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper addresses industrial operations and IIoT-style assets with predictive maintenance and anomaly/fault detection as evaluated core functions of the ImmersiSense-Twin Edge-AI pipeline. Lightweight DL models are implemented and compared (DEC, LSTM-AE, FedPM) with inference explicitly placed on edge devices; validation uses a mix of real-world industrial time-series datasets plus synthetic data in a simulation testbed, and the work is a 2025 IEEE conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "industrial-grade edge devices (multi-core CPU/GPU; NVIDIA Jetson cited as example)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial / simulated",
+  "monitored_equipment": "conveyor systems, robotic arms, motors, pipelines, machinery",
+  "sensors": "LiDAR, vibration, temperature, pressure, proximity, 3D depth cameras",
+  "signals": "vibration, temperature, pressure, operational status, 3D point clouds",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:01:54-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "628",
+  "title": "adaptive digital twin systems with ar interaction for resilient and sustainable industrial operations",
+  "file": "Adaptive_Digital_Twin_Systems_with_AR_Interaction_for_Resilient_and_Sustainable_Industrial_Operations.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RECENT WORKS",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: IV. IMPLEMENTATION DETAILS",
+    "method: V. EXPERIMENTAL SETUP"
+  ],
+  "chars_sent": 34685,
+  "truncated": false,
+  "input_tokens": 8515,
+  "output_tokens": 3144,
+  "usage": {
+    "input_tokens": 8515,
+    "output_tokens": 3144,
+    "estimated_cost_usd": 0.039483,
+    "latency_s": 20.7
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper addresses industrial operations and IIoT-style assets with predictive maintenance and anomaly/fault detection as evaluated core functions of the ImmersiSense-Twin Edge-AI pipeline. Lightweight DL models are implemented and compared (DEC, LSTM-AE, FedPM) with inference explicitly placed on edge devices; validation uses a mix of real-world industrial time-series datasets plus synthetic data in a simulation testbed, and the work is a 2025 IEEE conference paper.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"industrial-grade edge devices (multi-core CPU/GPU; NVIDIA Jetson cited as example)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial / simulated\",\n \"monitored_equipment\": \"conveyor systems, robotic arms, motors, pipelines, machinery\",\n \"sensors\": \"LiDAR, vibration, temperature, pressure, proximity, 3D depth cameras\",\n \"signals\": \"vibration, temperature, pressure, operational status, 3D point clouds\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

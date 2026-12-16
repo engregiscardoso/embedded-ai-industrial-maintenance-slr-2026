@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Anomaly detection and failure prediction for a railway propulsion control unit (a maintenance focus) uses PCA, decision tree and supervised classifiers. A MATLAB script on the Linux edge node runs the trained model. Data come from a real-time simulator lab with the real PCU hardware. The simulator-versus-real status of the data is ambiguous, so C5 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Train-certified Linux computer acting as edge node (Linux Client) connected to the MITRAC EOS computer",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Railway propulsion control unit (MITRAC PCU) with traction motors of a Rd locomotive",
+  "sensors": "Voltage, current, two temperature sensors, speed and power signals (no models given)",
+  "signals": "Current, voltage, temperature, speed, power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01326",
+  "title": "data-driven anomaly detection for railway propulsion control systems",
+  "file": "S01326 - data-driven anomaly detection for railway propulsion control systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. OUR APPROACH",
+    "conclusion: IV. CONCLUSIONS AND FUTURE WORK"
+  ],
+  "chars_sent": 24661,
+  "truncated": false,
+  "input_tokens": 9056,
+  "output_tokens": 412,
+  "usage": {
+    "input_tokens": 9056,
+    "output_tokens": 412,
+    "estimated_cost_usd": 0.022232,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Anomaly detection and failure prediction for a railway propulsion control unit (a maintenance focus) uses PCA, decision tree and supervised classifiers. A MATLAB script on the Linux edge node runs the trained model. Data come from a real-time simulator lab with the real PCU hardware. The simulator-versus-real status of the data is ambiguous, so C5 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Train-certified Linux computer acting as edge node (Linux Client) connected to the MITRAC EOS computer\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Railway propulsion control unit (MITRAC PCU) with traction motors of a Rd locomotive\",\"sensors\":\"Voltage, current, two temperature sensors, speed and power signals (no models given)\",\"signals\":\"Current, voltage, temperature, speed, power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

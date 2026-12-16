@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The AS-IOHMM is a probabilistic prognostic model applied to real mud-pump motor data from an oil rig, so C1, C2, C3 and C5 are met. There is no embedded or edge deployment: training runs on a 14-core CPU workstation and inference is offline Viterbi decoding, so edge inference is not shown. The paper never mentions edge, embedded or TinyML hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "mud-pump motors (duplex mud-pump, oil rig)",
+  "sensors": "motor power signal (CBM sensor, model NR)",
+  "signals": "motor power (CBM signal) plus discrete maintenance events/inspection outcomes",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00929",
+  "title": "modeling continuous sensor signals and discrete maintenance events using the action specific-input output hidden markov model",
+  "file": "S00929 - modeling continuous sensor signals and discrete maintenance events using the action specific-input output hidden markov model.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED MODEL",
+    "method: IV. NUMERICAL STUDY",
+    "method: V. INDUSTRY CASE STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 84748,
+  "truncated": false,
+  "input_tokens": 38124,
+  "output_tokens": 373,
+  "usage": {
+    "input_tokens": 38124,
+    "output_tokens": 373,
+    "estimated_cost_usd": 0.079978,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The AS-IOHMM is a probabilistic prognostic model applied to real mud-pump motor data from an oil rig, so C1, C2, C3 and C5 are met. There is no embedded or edge deployment: training runs on a 14-core CPU workstation and inference is offline Viterbi decoding, so edge inference is not shown. The paper never mentions edge, embedded or TinyML hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"mud-pump motors (duplex mud-pump, oil rig)\",\"sensors\":\"motor power signal (CBM sensor, model NR)\",\"signals\":\"motor power (CBM signal) plus discrete maintenance events/inspection outcomes\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

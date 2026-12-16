@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates ML-based fault/anomaly detection for an experimental tank system using physical sensor measurements under artificially created fault conditions, and presents it as supporting predictive maintenance. It reports model inference runtime on a Quad-core ARM Cortex-A72, indicating edge inference; peer-review status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Quad-core ARM Cortex-A72 with 8GB RAM; MCU model NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Tank/process system",
+  "sensors": "Ultrasonic, LM35 temperature, MQ135 gas; abstract also names DHT11",
+  "signals": "Tank level, temperature, gas concentration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:20-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "297",
+  "title": "edge-based multi-sensor machine learning framework for real-time industrial anomaly detection",
+  "file": "Edge-Based_Multi-Sensor_Machine_Learning_Framework_for_Real-Time_Industrial_Anomaly_Detection.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULT AND DISCUSSION"
+  ],
+  "chars_sent": 22146,
+  "truncated": false,
+  "input_tokens": 5235,
+  "output_tokens": 846,
+  "usage": {
+    "input_tokens": 5235,
+    "output_tokens": 846,
+    "estimated_cost_usd": 0.000946,
+    "latency_s": 7.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates ML-based fault/anomaly detection for an experimental tank system using physical sensor measurements under artificially created fault conditions, and presents it as supporting predictive maintenance. It reports model inference runtime on a Quad-core ARM Cortex-A72, indicating edge inference; peer-review status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Quad-core ARM Cortex-A72 with 8GB RAM; MCU model NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Tank/process system\",\"sensors\":\"Ultrasonic, LM35 temperature, MQ135 gas; abstract also names DHT11\",\"signals\":\"Tank level, temperature, gas concentration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

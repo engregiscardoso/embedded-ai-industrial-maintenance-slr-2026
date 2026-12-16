@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The work implements statistical feature extraction, percentage drift calculation and simple threshold/outlier rules (3-sigma, MAD) for earlier error flagging on a real production line, but does not train or deploy any AI/ML model for diagnosis, prognosis or prediction. A J48 tree appears only for incidental product-type classification; classifiers and probabilistic models are explicitly left as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "industrial Raspberry Pi 3 (NetPi by Hilscher)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "production machine (PLC-controlled, conveyor-fed line)",
+  "sensors": "temperature, vibration, electrical current and other OPC-UA PLC variables",
+  "signals": "temperature, vibration, current, program/state variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:45:10-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "2020",
+  "title": "Predicting Machine Errors based on Adaptive Sensor Data Drifts in a Real World Industrial Setup",
+  "file": "predicting machine errors based on adaptive sensor data drifts in a real world industrial setup.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM STATE AND GOAL",
+    "method: IV. METHOD FOR AN ERROR PREDICTION IN AN UNKNOWN INDUSTRIAL SYSTEM",
+    "method: VI. ANALYSING THE FEATURE DRIFT FOR ERROR PREDICTION",
+    "results: V. REAL WORLD PILOT STUDY FOR DATA COLLECTION AND ANALYSIS",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 38508,
+  "truncated": false,
+  "input_tokens": 8508,
+  "output_tokens": 7542,
+  "usage": {
+    "input_tokens": 8508,
+    "output_tokens": 7542,
+    "estimated_cost_usd": 0.068495,
+    "latency_s": 54.9
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C3\",\n  \"justification\": \"The work implements statistical feature extraction, percentage drift calculation and simple threshold/outlier rules (3-sigma, MAD) for earlier error flagging on a real production line, but does not train or deploy any AI/ML model for diagnosis, prognosis or prediction. A J48 tree appears only for incidental product-type classification; classifiers and probabilistic models are explicitly left as future work.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"NOT_MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"industrial Raspberry Pi 3 (NetPi by Hilscher)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"production machine (PLC-controlled, conveyor-fed line)\",\n  \"sensors\": \"temperature, vibration, electrical current and other OPC-UA PLC variables\",\n  \"signals\": \"temperature, vibration, current, program/state variables\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

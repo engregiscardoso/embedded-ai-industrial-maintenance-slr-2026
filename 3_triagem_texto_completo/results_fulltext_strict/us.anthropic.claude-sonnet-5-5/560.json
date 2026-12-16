@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper meets C1, C2 and C3: a dynamic GNN for fault diagnosis and RUL prediction, tested on the TE dataset and real chemical plant compressor data. The text never mentions edge, embedded or on-device deployment, and only briefly names real-time reasoning as a challenge. Because C4 is not reported, the article does not show the embedded/edge AI focus the review requires. Under the stated rule, NR on C4 alone would not exclude, so this exclusion rests on the review's embedded/edge scope, not on the decision rule as written.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "chemical plant compressor unit; Tennessee Eastman process (simulated)",
+  "sensors": "NR",
+  "signals": "temperature, vibration, pressure (22-dimensional features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "560",
+  "title": "research on fault diagnosis and predictive maintenance algorithm of complex industrial system based on graph neural network",
+  "file": "Research_on_Fault_Diagnosis_and_Predictive_Maintenance_Algorithm_of_Complex_Industrial_System_Based_on_Graph_Neural_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: A. Structural modeling of industrial system diagram",
+    "method: B. Fault diagnosis based on GNN",
+    "method: C. Predictive maintenance decision",
+    "method: A. Experimental setup",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 19743,
+  "truncated": false,
+  "input_tokens": 8226,
+  "output_tokens": 396,
+  "usage": {
+    "input_tokens": 8226,
+    "output_tokens": 396,
+    "estimated_cost_usd": 0.020412,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper meets C1, C2 and C3: a dynamic GNN for fault diagnosis and RUL prediction, tested on the TE dataset and real chemical plant compressor data. The text never mentions edge, embedded or on-device deployment, and only briefly names real-time reasoning as a challenge. Because C4 is not reported, the article does not show the embedded/edge AI focus the review requires. Under the stated rule, NR on C4 alone would not exclude, so this exclusion rests on the review's embedded/edge scope, not on the decision rule as written.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"chemical plant compressor unit; Tennessee Eastman process (simulated)\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, pressure (22-dimensional features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

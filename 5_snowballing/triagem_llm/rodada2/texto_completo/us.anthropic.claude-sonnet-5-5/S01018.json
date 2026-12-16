@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight bearing fault diagnosis model (knowledge distillation into IGhostNet) tested on the MCDS test bed and the CWRU dataset. All training and testing ran on an i9 CPU with an RTX 3090 GPU workstation. No inference was run on an embedded or edge device. \"Edge devices\" and \"limited computational resources\" are only motivation, and the model is judged by FLOPs and parameter count. The decision therefore rests on C4, which is treated as not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation (i9-11900K CPU + RTX 3090 GPU); not an edge device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings (MCDS machinery fault simulation test bed; CWRU; XJTU-Gearbox)",
+  "sensors": "accelerometers on the bearing bracket (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01018",
+  "title": "srpkd-ighostnet: a highly precise and lightweight fault diagnosis framework based on sample-related progressive knowledge distillation and multiscale fusion convolution",
+  "file": "S01018 - srpkd-ighostnet a highly precise and lightweight fault diagnosis framework based on sample-related progressive knowledge distillation and multiscale f.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LIGHTWEIGHT FAULT DIAGNOSIS FRAMEWORK",
+    "method: III. PROPOSED METHOD",
+    "results: IV. EXPERIMENTAL VALIDATION",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 48056,
+  "truncated": false,
+  "input_tokens": 18124,
+  "output_tokens": 418,
+  "usage": {
+    "input_tokens": 18124,
+    "output_tokens": 418,
+    "estimated_cost_usd": 0.040428,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight bearing fault diagnosis model (knowledge distillation into IGhostNet) tested on the MCDS test bed and the CWRU dataset. All training and testing ran on an i9 CPU with an RTX 3090 GPU workstation. No inference was run on an embedded or edge device. \\\"Edge devices\\\" and \\\"limited computational resources\\\" are only motivation, and the model is judged by FLOPs and parameter count. The decision therefore rests on C4, which is treated as not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation (i9-11900K CPU + RTX 3090 GPU); not an edge device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings (MCDS machinery fault simulation test bed; CWRU; XJTU-Gearbox)\",\"sensors\":\"accelerometers on the bearing bracket (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

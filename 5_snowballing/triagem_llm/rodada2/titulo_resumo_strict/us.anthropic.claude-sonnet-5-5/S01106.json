@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is on industrial machinery fault diagnosis with implemented deep learning models (test-time domain adaptation), validated on public real datasets. However, the abstract describes online/real-time adaptation but never mentions edge, embedded or on-device deployment. Under the strict reading used here, the edge/embedded focus is not visible. Per the decision rule, NR in C4 alone would not exclude, so this is a borderline call. The paper is a general algorithmic method with no constrained hardware, so it is excluded as out of scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery (bearings/gearboxes, unspecified)",
+  "sensors": "NR",
+  "signals": "vibration (time-series, time-frequency)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:37:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2425,
+  "output_tokens": 375,
+  "article_id": "S01106",
+  "doi": "10.1109/tase.2026.3688249",
+  "title": "Test-Time Domain Adaptation With Time-Frequency Consistency and Instance-Aware Batch Renormalization for Online Machinery Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is on industrial machinery fault diagnosis with implemented deep learning models (test-time domain adaptation), validated on public real datasets. However, the abstract describes online/real-time adaptation but never mentions edge, embedded or on-device deployment. Under the strict reading used here, the edge/embedded focus is not visible. Per the decision rule, NR in C4 alone would not exclude, so this is a borderline call. The paper is a general algorithmic method with no constrained hardware, so it is excluded as out of scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery (bearings/gearboxes, unspecified)\",\"sensors\":\"NR\",\"signals\":\"vibration (time-series, time-frequency)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

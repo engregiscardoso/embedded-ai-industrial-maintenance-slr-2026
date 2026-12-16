@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study addresses rotor fault diagnosis with a deep neural network on 1-bit compressed measurements in an IIoT setting. However, validation is explicitly done through simulations on a high-fidelity rotor dynamics model, so only simulated data was used (C5 NOT_MET). Embedded or edge inference is also not clearly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "rotor",
+  "sensors": "vibration sensor with 1-bit comparator-based compressed sensing (models NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "52",
+  "doi": "10.1109/ICC59461.2026.11587838",
+  "title": "sign of the times: ultra-low-power rotor fault diagnosis using 1-bit compressed sensing"
+}

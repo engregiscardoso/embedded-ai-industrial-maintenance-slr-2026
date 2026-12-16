@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR)",
+  "justification": "The study is an industrial fault diagnosis system with analysis running on an MCU node (LPCXpresso54114). However, the abstract only mentions Motor Current Signature Analysis, which is a signal-processing technique. It does not state that any AI or ML model is implemented, so C3 is not shown and the core of the review is not visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "MCU LPCXpresso54114 nodes with XBee/ZigBee; Raspberry Pi gateway",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor (interturn faults)",
+  "sensors": "NR (motor current sensing implied)",
+  "signals": "motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:24:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1751,
+  "output_tokens": 331,
+  "article_id": "S00795",
+  "doi": "10.14483/22484728.17058",
+  "title": "Distributed Fault Diagnosis System based on Wireless Sensor Networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NR)\",\"justification\":\"The study is an industrial fault diagnosis system with analysis running on an MCU node (LPCXpresso54114). However, the abstract only mentions Motor Current Signature Analysis, which is a signal-processing technique. It does not state that any AI or ML model is implemented, so C3 is not shown and the core of the review is not visible.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"MCU LPCXpresso54114 nodes with XBee/ZigBee; Raspberry Pi gateway\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor (interturn faults)\",\"sensors\":\"NR (motor current sensing implied)\",\"signals\":\"motor current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

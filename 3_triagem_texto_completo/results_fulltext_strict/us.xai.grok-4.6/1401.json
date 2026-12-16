@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements attention-based multi-source fusion and pruned/quantized DL models for fault diagnosis, RUL and early warning on a real SGZ-800/1050 mining scraper conveyor, with local inference on an intrinsically safe edge gateway in a hybrid edge-cloud architecture, plus generation of maintenance work orders and recommended actions. Validation uses two months of real industrial multi-sensor data and a 30-day on-site trial; the work is a 2026 IEEE conference paper in English.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "intrinsically safe edge computing gateway",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "mining scraper conveyor (SGZ-800/1050)",
+  "sensors": "IEPE vibration accelerometer, PT100 temperature sensor, current transformer, intrinsically safe HD camera",
+  "signals": "vibration, temperature, current, video",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:49:06-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1401",
+  "title": "Development of Intelligent Monitoring Algorithm and Safety Operation Management System for Mining Scraper Conveyors Integrating Multi-Source Sensor Data",
+  "file": "development of intelligent monitoring algorithm and safety operation management system for mining scraper conveyors inte.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V.CONCLUSION"
+  ],
+  "chars_sent": 27586,
+  "truncated": false,
+  "input_tokens": 6127,
+  "output_tokens": 1978,
+  "usage": {
+    "input_tokens": 6127,
+    "output_tokens": 1978,
+    "estimated_cost_usd": 0.026534,
+    "latency_s": 11.8
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements attention-based multi-source fusion and pruned/quantized DL models for fault diagnosis, RUL and early warning on a real SGZ-800/1050 mining scraper conveyor, with local inference on an intrinsically safe edge gateway in a hybrid edge-cloud architecture, plus generation of maintenance work orders and recommended actions. Validation uses two months of real industrial multi-sensor data and a 30-day on-site trial; the work is a 2026 IEEE conference paper in English.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"intrinsically safe edge computing gateway\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"mining scraper conveyor (SGZ-800/1050)\",\n  \"sensors\": \"IEPE vibration accelerometer, PT100 temperature sensor, current transformer, intrinsically safe HD camera\",\n  \"signals\": \"vibration, temperature, current, video\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

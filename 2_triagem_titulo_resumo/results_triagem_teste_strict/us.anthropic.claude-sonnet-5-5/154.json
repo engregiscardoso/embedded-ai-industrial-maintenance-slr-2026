@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) with C5 (NR)",
+  "justification": "The study is on logistics equipment (industrial context) and centers on predictive maintenance, using IForest, autoencoders, LSTM and RF (C1-C3 met). However, the abstract only describes a DT/IoT architecture with an ML layer and never states that inference runs on edge or embedded hardware. It also does not say whether the data are real or simulated. The abstract does not make clear that the results come from real equipment data. Since C4 is NR rather than NOT_MET, the decision hinges on how strict the review is; a strict reading excludes it because the edge/embedded aspect, a core theme of the review, is absent.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "forklifts, conveyor belts, AGVs, cranes, warehouse robots",
+  "sensors": "vibration, temperature, acoustic, current/voltage, GPS, load sensors",
+  "signals": "vibration, temperature, acoustic, current/voltage, GPS, load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:51:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2182,
+  "output_tokens": 449,
+  "article_id": "154",
+  "doi": "10.1038/s41598-026-43380-4",
+  "title": "logistics equipment condition monitoring and prediction based on digital twin and machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) with C5 (NR)\",\"justification\":\"The study is on logistics equipment (industrial context) and centers on predictive maintenance, using IForest, autoencoders, LSTM and RF (C1-C3 met). However, the abstract only describes a DT/IoT architecture with an ML layer and never states that inference runs on edge or embedded hardware. It also does not say whether the data are real or simulated. The abstract does not make clear that the results come from real equipment data. Since C4 is NR rather than NOT_MET, the decision hinges on how strict the review is; a strict reading excludes it because the edge/embedded aspect, a core theme of the review, is absent.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"forklifts, conveyor belts, AGVs, cranes, warehouse robots\",\"sensors\":\"vibration, temperature, acoustic, current/voltage, GPS, load sensors\",\"signals\":\"vibration, temperature, acoustic, current/voltage, GPS, load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

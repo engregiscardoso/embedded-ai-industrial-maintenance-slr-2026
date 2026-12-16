@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a Mel-spectrogram plus HCNN-GRU model with glowworm hyperparameter tuning for fault detection from audio in an IIoT setting. The abstract gives no sign of edge or embedded deployment, and it describes the results as simulation on a fault detection dataset. The decision rule does not exclude on C4 NR alone; I lean to exclude because the embedded/edge focus is absent and the dataset origin is unclear.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (industrial IIoT equipment, audio-based)",
+  "sensors": "NR (audio)",
+  "signals": "acoustic (Mel spectrogram)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:33:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2130,
+  "output_tokens": 349,
+  "article_id": "S01021",
+  "doi": "10.1038/s41598-025-26784-6",
+  "title": "Hybrid glowworm swarm optimization with recurrent deep learning for fault detection in industrial internet of things environment",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a Mel-spectrogram plus HCNN-GRU model with glowworm hyperparameter tuning for fault detection from audio in an IIoT setting. The abstract gives no sign of edge or embedded deployment, and it describes the results as simulation on a fault detection dataset. The decision rule does not exclude on C4 NR alone; I lean to exclude because the embedded/edge focus is absent and the dataset origin is unclear.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (industrial IIoT equipment, audio-based)\",\"sensors\":\"NR (audio)\",\"signals\":\"acoustic (Mel spectrogram)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

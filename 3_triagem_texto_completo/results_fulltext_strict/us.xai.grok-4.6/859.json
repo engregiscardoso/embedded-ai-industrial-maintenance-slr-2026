@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a trained DNN classifier for real-time fault detection (worn bearings, loose belts, combined faults, normal/failure) on vibration data from a physical induction-motor experimental bench and deploys the optimized TinyML model for on-device inference on an ESP32 microcontroller, satisfying industrial CBM/predictive-maintenance focus with real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "industrial vibration sensor (displacement mm and velocity mm/s, X/Y/Z axes)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:36:00-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "859",
+  "title": "low sampling rate of vibration analysis approach for induction motor condition-based predictive maintenance",
+  "file": "Low_Sampling_Rate_of_Vibration_Analysis_Approach_for_Induction_Motor_Condition-Based_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM DESIGN AND IMPLEMENTATION",
+    "results: KeywordsPredictive Maintenance, Signal Processing, Vibration Analysis, TinyML, Edge AI",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 19948,
+  "truncated": false,
+  "input_tokens": 4931,
+  "output_tokens": 1566,
+  "usage": {
+    "input_tokens": 4931,
+    "output_tokens": 1566,
+    "estimated_cost_usd": 0.021184,
+    "latency_s": 9.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements a trained DNN classifier for real-time fault detection (worn bearings, loose belts, combined faults, normal/failure) on vibration data from a physical induction-motor experimental bench and deploys the optimized TinyML model for on-device inference on an ESP32 microcontroller, satisfying industrial CBM/predictive-maintenance focus with real data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"ESP32\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"induction motor\",\n  \"sensors\": \"industrial vibration sensor (displacement mm and velocity mm/s, X/Y/Z axes)\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

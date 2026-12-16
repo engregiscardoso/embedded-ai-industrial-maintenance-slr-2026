@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers bearing fault diagnosis in industrial rotating machinery (C1, C2) using entropy features and a neural network (C3). However, it never mentions edge, embedded, or on-device deployment; it only reports reduced model complexity and computation time. Real data are not stated either. C4 is NR, which on its own is not an exclusion, but with the weak evidence for embedded inference this is a borderline case, so I lean toward exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearings in rotating machinery",
+  "sensors": "NR",
+  "signals": "sensor data (vibration likely, not stated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:18:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1995,
+  "output_tokens": 334,
+  "article_id": "S00299",
+  "doi": "10.1109/coins57856.2023.10189273",
+  "title": "NN-based Bearing Fault Diagnosis Using Exponential Power Entropy and a Decision Threshold",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers bearing fault diagnosis in industrial rotating machinery (C1, C2) using entropy features and a neural network (C3). However, it never mentions edge, embedded, or on-device deployment; it only reports reduced model complexity and computation time. Real data are not stated either. C4 is NR, which on its own is not an exclusion, but with the weak evidence for embedded inference this is a borderline case, so I lean toward exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearings in rotating machinery\",\"sensors\":\"NR\",\"signals\":\"sensor data (vibration likely, not stated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The PKEAE autoencoder is implemented for equipment state recognition and fault-related feature extraction, and it is deployed on edge-side and end-side hardware, with reported latencies of 44.8 ms for compression and 12.73 ms for reconstruction. The industrial context is implied by equipment state evaluation and 'industrial digital application'. Maintenance focus (fault-state identification) is somewhat secondary to compressed sensing, but it is present and evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (edge-side and end-side hardware, not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (generic equipment)",
+  "sensors": "NR",
+  "signals": "time-domain and frequency-domain signals (likely vibration, not stated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1924,
+  "output_tokens": 372,
+  "article_id": "S01220",
+  "doi": "10.1109/tim.2026.3747080",
+  "title": "Physical-Knowledge-Embedding Autoencoder for Equipment Interpretable End–Edge Collaborative Compressed Sensing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The PKEAE autoencoder is implemented for equipment state recognition and fault-related feature extraction, and it is deployed on edge-side and end-side hardware, with reported latencies of 44.8 ms for compression and 12.73 ms for reconstruction. The industrial context is implied by equipment state evaluation and 'industrial digital application'. Maintenance focus (fault-state identification) is somewhat secondary to compressed sensing, but it is present and evaluated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (edge-side and end-side hardware, not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (generic equipment)\",\"sensors\":\"NR\",\"signals\":\"time-domain and frequency-domain signals (likely vibration, not stated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

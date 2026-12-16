@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets fault identification of current sensors in PMSM drive systems using an implemented NE-2DCNN, which satisfies industrial equipment, maintenance-centered diagnosis, and actual AI use. TensorRT quantization and low-latency inference on Jetson platforms establish embedded/edge deployment; C5 and C6 are not contradicted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson (TensorRT)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "PMSM drive (current sensors)",
+  "sensors": "current sensors",
+  "signals": "electromechanical signals (current and related drive quantities)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:54:52-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1159,
+  "output_tokens": 1849,
+  "article_id": "S01165",
+  "doi": "10.1109/tim.2026.3723543",
+  "title": "Robust Online Identification of Multimode Current Sensor Faults in PMSM Drives Based on Lightweight Noise-Enhanced 2DCNN",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4\",\n  \"justification\": \"The paper targets fault identification of current sensors in PMSM drive systems using an implemented NE-2DCNN, which satisfies industrial equipment, maintenance-centered diagnosis, and actual AI use. TensorRT quantization and low-latency inference on Jetson platforms establish embedded/edge deployment; C5 and C6 are not contradicted.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NVIDIA Jetson (TensorRT)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"PMSM drive (current sensors)\",\n  \"sensors\": \"current sensors\",\n  \"signals\": \"electromechanical signals (current and related drive quantities)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

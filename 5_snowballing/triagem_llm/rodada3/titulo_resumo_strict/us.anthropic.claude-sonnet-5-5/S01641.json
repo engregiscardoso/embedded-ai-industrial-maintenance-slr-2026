@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements an unsupervised autoencoder for fault (anomaly) detection in railway freight car images, validated on a real-world TFDS dataset. \"Edge\" refers to image edge information, not edge computing, and no embedded or edge deployment is indicated. C1 and C2 are only partially satisfied, since this is inspection-based fault detection on rolling stock rather than industrial machine maintenance, so the paper does not clearly meet the core of the review.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "railway freight cars (TFDS images of undercarriage components)",
+  "sensors": "NR",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:21:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1955,
+  "output_tokens": 341,
+  "article_id": "S01641",
+  "doi": "10.1109/tim.2025.3547481",
+  "title": "EdgeAD: Unsupervised Learning Model Based on Prior Knowledge Enhanced Image Anomaly Detection of Heavy Railway Freight Cars",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements an unsupervised autoencoder for fault (anomaly) detection in railway freight car images, validated on a real-world TFDS dataset. \\\"Edge\\\" refers to image edge information, not edge computing, and no embedded or edge deployment is indicated. C1 and C2 are only partially satisfied, since this is inspection-based fault detection on rolling stock rather than industrial machine maintenance, so the paper does not clearly meet the core of the review.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"railway freight cars (TFDS images of undercarriage components)\",\"sensors\":\"NR\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in a smart manufacturing context, centers on fault prediction, and implements a Transformer and RL agents validated on the real SECOM dataset. However, it never mentions edge, embedded or on-device inference, and its digital twin framework gives no sign of constrained hardware. Under the strict rule, the embedded/edge focus of the review is not demonstrated, so this is borderline; because C4 is NR, which alone would not exclude, the exclusion rests on the lack of any visible embedded/edge component.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "semiconductor manufacturing process (SECOM)",
+  "sensors": "NR",
+  "signals": "time-series process sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:43:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1971,
+  "output_tokens": 355,
+  "article_id": "S01243",
+  "doi": "10.33093/ijoras.2026.8.3.16",
+  "title": "An Agentic Digital Twin Framework for Autonomous Fault Prediction and Production Optimization in Smart Manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in a smart manufacturing context, centers on fault prediction, and implements a Transformer and RL agents validated on the real SECOM dataset. However, it never mentions edge, embedded or on-device inference, and its digital twin framework gives no sign of constrained hardware. Under the strict rule, the embedded/edge focus of the review is not demonstrated, so this is borderline; because C4 is NR, which alone would not exclude, the exclusion rests on the lack of any visible embedded/edge component.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"semiconductor manufacturing process (SECOM)\",\"sensors\":\"NR\",\"signals\":\"time-series process sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

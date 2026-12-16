@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial reciprocating compressors in an oilfield are monitored for fault diagnosis and early warning with a 1D-CNN and a health index. The CNN runs on an Advantech MIC-7700 edge gateway (8.5 ms inference), with low-confidence samples escalated to the cloud. Validation used real on-site data over 30 days.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Advantech MIC-7700 industrial computer (edge gateway), Ubuntu, lightweight Python inference",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "reciprocating compressors (oilfield combined station); bearings, valve plate",
+  "sensors": "PCB 352C33 IEPE accelerometer, PT100 temperature via NI 9213, optical encoder, pressure sensors; NI cDAQ-9185 with NI 9234",
+  "signals": "vibration, temperature, pressure, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:30:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00534",
+  "title": "design of an intelligent monitoring platform for petroleum machinery based on virtual instrumentation technology",
+  "file": "S00534 - design of an intelligent monitoring platform for petroleum machinery based on virtual instrumentation technology.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DESIGN OF THE INTELLIGENT MONITORING PLATFORM FOR OILFIELD EQUIPMENT",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 21544,
+  "truncated": false,
+  "input_tokens": 8919,
+  "output_tokens": 423,
+  "usage": {
+    "input_tokens": 8919,
+    "output_tokens": 423,
+    "estimated_cost_usd": 0.022068,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial reciprocating compressors in an oilfield are monitored for fault diagnosis and early warning with a 1D-CNN and a health index. The CNN runs on an Advantech MIC-7700 edge gateway (8.5 ms inference), with low-confidence samples escalated to the cloud. Validation used real on-site data over 30 days.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Advantech MIC-7700 industrial computer (edge gateway), Ubuntu, lightweight Python inference\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"reciprocating compressors (oilfield combined station); bearings, valve plate\",\"sensors\":\"PCB 352C33 IEPE accelerometer, PT100 temperature via NI 9213, optical encoder, pressure sensors; NI cDAQ-9185 with NI 9234\",\"signals\":\"vibration, temperature, pressure, rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

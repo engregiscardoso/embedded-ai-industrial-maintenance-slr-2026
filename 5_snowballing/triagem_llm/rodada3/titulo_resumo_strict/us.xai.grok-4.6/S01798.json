@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C5",
+  "justification": "The application is on-orbit satellite EPS circuit fault diagnosis, which is aerospace rather than industry, manufacturing, IIoT, or industrial equipment. Validation is explicitly based only on a simulated satellite power-system model and a synthetic transient fault dataset, so C5 is not met.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "satellite electrical power system (EPS) / power distribution network",
+  "sensors": "NR",
+  "signals": "electrical time-series (seven key electrical variables)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T19:09:02-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1184,
+  "output_tokens": 2341,
+  "article_id": "S01798",
+  "doi": "10.3390/a19100831",
+  "title": "LSCFNet: A Lightweight Network for BCDR Fault Diagnosis",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C1,C5\",\n \"justification\": \"The application is on-orbit satellite EPS circuit fault diagnosis, which is aerospace rather than industry, manufacturing, IIoT, or industrial equipment. Validation is explicitly based only on a simulated satellite power-system model and a synthetic transient fault dataset, so C5 is not met.\",\n \"criteria_status\": {\"C1\": \"NOT_MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"satellite electrical power system (EPS) / power distribution network\",\n \"sensors\": \"NR\",\n \"signals\": \"electrical time-series (seven key electrical variables)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

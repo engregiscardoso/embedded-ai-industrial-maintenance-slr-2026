@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies XGBoost with BAT hyperparameter tuning to the SECOM semiconductor dataset for predictive maintenance and fault prediction, which meets C1, C2 and C3. The abstract does not mention embedded, edge or on-device inference, so C4 is not shown. Without any evidence of edge deployment, the embedded/edge focus of the review is not met, but NR in C4 alone would not normally exclude. Because C4 is NR rather than NOT_MET, the strict rule would give INCLUDE, but the abstract describes a purely server-side modeling workflow with no edge component, so I judge the embedded focus not satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "semiconductor manufacturing process (SECOM)",
+  "sensors": "NR",
+  "signals": "process sensor measurements (SECOM features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:54:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1862,
+  "output_tokens": 404,
+  "article_id": "1822",
+  "doi": "10.1109/ICBDML60909.2024.10577393",
+  "title": "Pioneering Excellence in Semiconductor Manufacturing via XGBoost with BAT Optimization for Cutting-Edge Predictive Maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies XGBoost with BAT hyperparameter tuning to the SECOM semiconductor dataset for predictive maintenance and fault prediction, which meets C1, C2 and C3. The abstract does not mention embedded, edge or on-device inference, so C4 is not shown. Without any evidence of edge deployment, the embedded/edge focus of the review is not met, but NR in C4 alone would not normally exclude. Because C4 is NR rather than NOT_MET, the strict rule would give INCLUDE, but the abstract describes a purely server-side modeling workflow with no edge component, so I judge the embedded focus not satisfied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"semiconductor manufacturing process (SECOM)\",\"sensors\":\"NR\",\"signals\":\"process sensor measurements (SECOM features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

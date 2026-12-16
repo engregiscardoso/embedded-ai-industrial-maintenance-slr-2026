@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The microcontroller only acquires and transmits data, and the paper states that the bulk of processing is moved to the server-side private cloud. The IT2FLS inference is therefore not shown running on embedded or edge hardware, so the edge-AI requirement fails.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "In-house 32-bit microcontroller board with GSM communication (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "water pumps (building services/water industry)",
+  "sensors": "AC current sensor (up to 30 A), pressure transducer (up to 25 bar)",
+  "signals": "current, pressure (hourly telemetry)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:53:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1245",
+  "title": "a big bang-big crunch type-2 fuzzy logic system for explainable predictive maintenance",
+  "file": "a big bang-big crunch type-2 fuzzy logic system for explainable predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. A BRIEF OVERVIEW ON FUZZY LOGIC SYSTEMS",
+    "method: III. A BRIEF OVERVIEW OF THE BIG BANG BIG CRUNCH ALGORITHM",
+    "method: V. THE PROPOSED BB-BC TYPE-2 FLS FOR EXPLAINABLE PREDICTIVE MAINTENANCE",
+    "results: VI. EXPERIMENTS AND RESULTS",
+    "conclusion: VII. CONCLUSIONS & FUTURE WORK"
+  ],
+  "chars_sent": 34069,
+  "truncated": false,
+  "input_tokens": 17574,
+  "output_tokens": 330,
+  "usage": {
+    "input_tokens": 17574,
+    "output_tokens": 330,
+    "estimated_cost_usd": 0.038448,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The microcontroller only acquires and transmits data, and the paper states that the bulk of processing is moved to the server-side private cloud. The IT2FLS inference is therefore not shown running on embedded or edge hardware, so the edge-AI requirement fails.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"In-house 32-bit microcontroller board with GSM communication (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"water pumps (building services/water industry)\",\"sensors\":\"AC current sensor (up to 30 A), pressure transducer (up to 25 bar)\",\"signals\":\"current, pressure (hourly telemetry)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

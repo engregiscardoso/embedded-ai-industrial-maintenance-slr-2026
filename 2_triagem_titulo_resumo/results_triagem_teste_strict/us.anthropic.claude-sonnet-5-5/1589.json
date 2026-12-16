@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1, C2, C3 met",
+  "justification": "The study implements a PCA-GRU-SVM model for fault detection and prediction in intelligent manufacturing, tested on C-MAPSS and PHM datasets. However, nothing in the abstract indicates edge or embedded deployment, and real-time optimization is listed only as future work. The C4 gap is not a reason to exclude under the decision rule; however, C1 is borderline because the data are simulation-based benchmarks (C-MAPSS is simulated), so C1 and C5 are questionable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines (C-MAPSS), PHM challenge equipment",
+  "sensors": "NR",
+  "signals": "high-dimensional time-series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:31:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1955,
+  "output_tokens": 377,
+  "article_id": "1589",
+  "doi": "10.1142/S0218126625502433",
+  "title": "PGRS-FaultNet: A Fusion Model for Fault Detection and Prediction in Intelligent Manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1, C2, C3 met\",\"justification\":\"The study implements a PCA-GRU-SVM model for fault detection and prediction in intelligent manufacturing, tested on C-MAPSS and PHM datasets. However, nothing in the abstract indicates edge or embedded deployment, and real-time optimization is listed only as future work. The C4 gap is not a reason to exclude under the decision rule; however, C1 is borderline because the data are simulation-based benchmarks (C-MAPSS is simulated), so C1 and C5 are questionable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engines (C-MAPSS), PHM challenge equipment\",\"sensors\":\"NR\",\"signals\":\"high-dimensional time-series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

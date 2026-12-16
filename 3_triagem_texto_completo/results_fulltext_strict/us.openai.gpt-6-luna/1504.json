@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study evaluates machine-learning classifiers for industrial machinery fault diagnosis using vibration data from two public datasets collected in physical laboratory/test-bench experiments. It reports experiments on an M1 quad-core system and describes edge suitability, but does not explicitly establish that inference was deployed on edge or embedded hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "M1 quad-core processor with 16 GB RAM used for numerical experiments; no embedded deployment reported",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public; real bench",
+  "monitored_equipment": "Motor bearings and rotating machinery",
+  "sensors": "Acceleration/vibration sensors; models NR",
+  "signals": "Vibration/acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:27:39-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1504",
+  "title": "Adaptive Segmentation of IIoT Time Series Data via Change Point Detection for Machinery Fault Classification",
+  "file": "adaptive segmentation of iiot time series data via change point detection for machinery fault classification.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. NUMERICAL EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 39112,
+  "truncated": false,
+  "input_tokens": 8765,
+  "output_tokens": 1419,
+  "usage": {
+    "input_tokens": 8765,
+    "output_tokens": 1419,
+    "estimated_cost_usd": 0.001586,
+    "latency_s": 12.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study evaluates machine-learning classifiers for industrial machinery fault diagnosis using vibration data from two public datasets collected in physical laboratory/test-bench experiments. It reports experiments on an M1 quad-core system and describes edge suitability, but does not explicitly establish that inference was deployed on edge or embedded hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"M1 quad-core processor with 16 GB RAM used for numerical experiments; no embedded deployment reported\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public; real bench\",\"monitored_equipment\":\"Motor bearings and rotating machinery\",\"sensors\":\"Acceleration/vibration sensors; models NR\",\"signals\":\"Vibration/acceleration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

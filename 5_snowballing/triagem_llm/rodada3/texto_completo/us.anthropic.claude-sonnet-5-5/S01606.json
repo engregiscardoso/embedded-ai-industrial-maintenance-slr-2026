@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is about partial domain adaptation for gearbox fault diagnosis on public vibration datasets from real test rigs, so C1, C2, C3 and C5 are met. It never mentions embedded, edge or on-device deployment; the model is trained and evaluated offline, with no hardware or inference location reported. Embedded/edge inference is the core topic of the review and is not shown, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "wind turbine planetary gearbox and bevel gearbox",
+  "sensors": "accelerometer (Sinocera CA-YD-1181 on the planetary gearbox rig)",
+  "signals": "vibration (converted to CWT time-frequency maps)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01606",
+  "title": "manifold embedded ensemble partial domain adaptation: a novel partial-set transfer mechanism for gearboxes fault diagnosis",
+  "file": "S01606 - manifold embedded ensemble partial domain adaptation a novel partial-set transfer mechanism for gearboxes fault diagnosis.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 55814,
+  "truncated": false,
+  "input_tokens": 24595,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 24595,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.05283,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is about partial domain adaptation for gearbox fault diagnosis on public vibration datasets from real test rigs, so C1, C2, C3 and C5 are met. It never mentions embedded, edge or on-device deployment; the model is trained and evaluated offline, with no hardware or inference location reported. Embedded/edge inference is the core topic of the review and is not shown, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"wind turbine planetary gearbox and bevel gearbox\",\"sensors\":\"accelerometer (Sinocera CA-YD-1181 on the planetary gearbox rig)\",\"signals\":\"vibration (converted to CWT time-frequency maps)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements XGBoost for predictive maintenance on vibration, temperature and pressure data in an industrial setting, so C1-C3 are met. However, it does not mention edge, embedded or on-device inference. 'Suitability for real-time deployment' is not evidence of constrained hardware. Under the strict rule the review's embedded/edge focus is not visible, so it is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "vibration, temperature, pressure sensors (models NR)",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:14:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1845,
+  "output_tokens": 320,
+  "article_id": "729",
+  "doi": "10.1109/ICOSEC67334.2025.11459764",
+  "title": "optimized sensor fusion model for industrial predictive maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements XGBoost for predictive maintenance on vibration, temperature and pressure data in an industrial setting, so C1-C3 are met. However, it does not mention edge, embedded or on-device inference. 'Suitability for real-time deployment' is not evidence of constrained hardware. Under the strict rule the review's embedded/edge focus is not visible, so it is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"vibration, temperature, pressure sensors (models NR)\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

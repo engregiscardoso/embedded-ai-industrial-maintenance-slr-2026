@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight WPT-CNN for bearing fault diagnosis, validated on the CWRU dataset. Lightweight design is motivated by IIoT, but all experiments ran on a workstation (i7-8700K CPU, GTX 1080Ti GPU, TensorFlow). No deployment or inference on any embedded or edge device is reported, and lightweight metrics (parameters, FLOPs) are only theoretical. C4 is therefore not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU test rig)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00042",
+  "title": "a lighted deep convolutional neural network based fault diagnosis of rotating machinery",
+  "file": "S00042 - a lighted deep convolutional neural network based fault diagnosis of rotating machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Theoretical Basis",
+    "method: 3. Lightweight CNN Structure Design",
+    "results: ~~4. Experiment and Analysis~~",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 49855,
+  "truncated": false,
+  "input_tokens": 22076,
+  "output_tokens": 344,
+  "usage": {
+    "input_tokens": 22076,
+    "output_tokens": 344,
+    "estimated_cost_usd": 0.047592,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight WPT-CNN for bearing fault diagnosis, validated on the CWRU dataset. Lightweight design is motivated by IIoT, but all experiments ran on a workstation (i7-8700K CPU, GTX 1080Ti GPU, TensorFlow). No deployment or inference on any embedded or edge device is reported, and lightweight metrics (parameters, FLOPs) are only theoretical. C4 is therefore not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU test rig)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

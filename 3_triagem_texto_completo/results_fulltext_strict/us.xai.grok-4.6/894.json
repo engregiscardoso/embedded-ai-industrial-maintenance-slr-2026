@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper describes a deployed UAV-based inspection system for industrial natural-gas pipelines that implements YOLOv8-CBAM-SE and LSTM models for defect/leak detection and risk prediction, with inference executed on a Jetson AGX Orin edge node and validated on a real 30 km Jiaxing pipeline network and a 100 k-image field dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jetson AGX Orin",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "natural gas pipelines",
+  "sensors": "Sony IMX586 visible-light camera, Hikvision H10 thermal imager, Lainike MA300 laser methane detector",
+  "signals": "visible/thermal images, temperature, methane concentration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:39:29-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "894",
+  "title": "uav inspection system for natural gas pipelines based on multimodal perception and edge intelligence: theory, practice and verification",
+  "file": "UAV_Inspection_System_for_Natural_Gas_Pipelines_Based_on_Multimodal_Perception_and_Edge_Intelligence_Theory_Practice_and_Verification.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM ARCHITECTURE",
+    "conclusion: VI. CONCLUSION AND OUTLOOK"
+  ],
+  "chars_sent": 27518,
+  "truncated": false,
+  "input_tokens": 6437,
+  "output_tokens": 2149,
+  "usage": {
+    "input_tokens": 6437,
+    "output_tokens": 2149,
+    "estimated_cost_usd": 0.028345,
+    "latency_s": 13.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper describes a deployed UAV-based inspection system for industrial natural-gas pipelines that implements YOLOv8-CBAM-SE and LSTM models for defect/leak detection and risk prediction, with inference executed on a Jetson AGX Orin edge node and validated on a real 30 km Jiaxing pipeline network and a 100 k-image field dataset.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Jetson AGX Orin\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"natural gas pipelines\",\n  \"sensors\": \"Sony IMX586 visible-light camera, Hikvision H10 thermal imager, Lainike MA300 laser methane detector\",\n  \"signals\": \"visible/thermal images, temperature, methane concentration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

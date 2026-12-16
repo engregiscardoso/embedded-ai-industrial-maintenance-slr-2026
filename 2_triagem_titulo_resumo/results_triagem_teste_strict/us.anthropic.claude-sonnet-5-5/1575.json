@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study applies an SVM to accelerometer vibration data from industrial rotating machines for early fault detection and predictive maintenance. It was trained and validated on an industrial vibration dataset. An IoT platform and a 3.4 ms inference time suggest real-time deployment, but the abstract does not state that inference runs on edge or embedded hardware, so C4 is NR, which does not exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial rotating machines (bearings, misalignment, imbalance)",
+  "sensors": "accelerometer",
+  "signals": "vibration (time and frequency domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:30:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1858,
+  "output_tokens": 334,
+  "article_id": "1575",
+  "doi": "10.1109/ICEAMST67459.2025.11335779",
+  "title": "SVM-based Vibration Analysis for Early Fault Detection in Industrial Rotating Machines",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study applies an SVM to accelerometer vibration data from industrial rotating machines for early fault detection and predictive maintenance. It was trained and validated on an industrial vibration dataset. An IoT platform and a 3.4 ms inference time suggest real-time deployment, but the abstract does not state that inference runs on edge or embedded hardware, so C4 is NR, which does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial rotating machines (bearings, misalignment, imbalance)\",\"sensors\":\"accelerometer\",\"signals\":\"vibration (time and frequency domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

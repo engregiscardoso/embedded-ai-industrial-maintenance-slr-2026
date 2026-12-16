@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Fault diagnosis (bearing, gear, fan) on a commercial power drill test bench using a fine decision tree. Inference runs fully on an STM32F407 microcontroller without the cloud. Data are real sound recordings from the physical machine with injected faults.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F407VG (ARM Cortex-M4) smart sensor node with ESP32 for connectivity",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "CROWN CT10128 power drill (bearing, gear, fan faults)",
+  "sensors": "MEMS microphone MP45DT02 (smartphone also used for initial recording)",
+  "signals": "acoustic/sound",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:31:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01388",
+  "title": "fault detection in rotating machinery based on sound signal using edge machine learning",
+  "file": "S01388 - fault detection in rotating machinery based on sound signal using edge machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENT AND RESULTS",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 21692,
+  "truncated": false,
+  "input_tokens": 8858,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 8858,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.021216,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Fault diagnosis (bearing, gear, fan) on a commercial power drill test bench using a fine decision tree. Inference runs fully on an STM32F407 microcontroller without the cloud. Data are real sound recordings from the physical machine with injected faults.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F407VG (ARM Cortex-M4) smart sensor node with ESP32 for connectivity\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CROWN CT10128 power drill (bearing, gear, fan faults)\",\"sensors\":\"MEMS microphone MP45DT02 (smartphone also used for initial recording)\",\"signals\":\"acoustic/sound\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

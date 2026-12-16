@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight CNN (10 K parameters, 0.792 MFLOPs) for fault diagnosis of satellite gyroscope rolling bearings, so C2 and C3 are met. The abstract describes the application as industrial rotating machinery, which is only weakly supported. It reports no embedded or edge deployment, only low computational cost. C4 is NR, and the application context in C1 is not clearly industrial, so the study fails to show the core of the review.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "satellite gyroscope rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:28:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1910,
+  "output_tokens": 336,
+  "article_id": "S00908",
+  "doi": "10.1109/access.2024.3469393",
+  "title": "Lightweight and Highly Robustness Network With Multi-Domain Adaptability",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight CNN (10 K parameters, 0.792 MFLOPs) for fault diagnosis of satellite gyroscope rolling bearings, so C2 and C3 are met. The abstract describes the application as industrial rotating machinery, which is only weakly supported. It reports no embedded or edge deployment, only low computational cost. C4 is NR, and the application context in C1 is not clearly industrial, so the study fails to show the core of the review.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"satellite gyroscope rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

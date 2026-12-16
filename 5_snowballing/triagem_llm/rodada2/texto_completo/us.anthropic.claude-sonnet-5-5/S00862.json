@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial bearing fault diagnosis with a Bi-GRU adversarial transfer model validated on the CWRU and XJTU-SY datasets. All training and testing ran on a laptop with an RTX 3060 GPU. Nothing indicates edge, embedded or on-device inference, so C4 is NOT_MET (it is not stated, and the only hardware reported is a workstation GPU). The decision rule excludes when C4 is NOT_MET. The authors would also likely accept NR here, in which case the paper would be included, but a laptop-GPU-only setup with no edge deployment reads as the standard case for NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings of portal crane drive motors (CWRU and XJTU-SY bearing test rigs)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00862",
+  "title": "bearing fault diagnosis method based on adversarial transfer learning for imbalanced samples of portal crane drive motor",
+  "file": "S00862 - bearing fault diagnosis method based on adversarial transfer learning for imbalanced samples of portal crane drive motor.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 4. Method Mentioned",
+    "results: 5. Experiments and Results",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 41491,
+  "truncated": false,
+  "input_tokens": 17388,
+  "output_tokens": 418,
+  "usage": {
+    "input_tokens": 17388,
+    "output_tokens": 418,
+    "estimated_cost_usd": 0.038956,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial bearing fault diagnosis with a Bi-GRU adversarial transfer model validated on the CWRU and XJTU-SY datasets. All training and testing ran on a laptop with an RTX 3060 GPU. Nothing indicates edge, embedded or on-device inference, so C4 is NOT_MET (it is not stated, and the only hardware reported is a workstation GPU). The decision rule excludes when C4 is NOT_MET. The authors would also likely accept NR here, in which case the paper would be included, but a laptop-GPU-only setup with no edge deployment reads as the standard case for NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings of portal crane drive motors (CWRU and XJTU-SY bearing test rigs)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

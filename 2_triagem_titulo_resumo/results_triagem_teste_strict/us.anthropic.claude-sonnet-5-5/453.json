@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study builds MEMS (IIS3DWB) and ESP32 nodes for predictive maintenance and tests them on a rotor-bearing rig, detecting imbalance with RF, SVM, kNN, XGBoost and decision tree models. The ESP32 microcontroller is used for acquisition, but the abstract does not say where inference runs, so C4 is not clearly met. Because C4 is NR rather than NOT_MET, the study is not excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller with IIS3DWB MEMS accelerometer",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotor-bearing test rig (imbalance fault)",
+  "sensors": "IIS3DWB triaxial MEMS accelerometer; reference piezoelectric accelerometer",
+  "signals": "vibration (3-axis, 4 kHz, 16-bit)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:03:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2050,
+  "output_tokens": 417,
+  "article_id": "453",
+  "doi": "10.1109/MetroXRAINE66377.2025.11340048",
+  "title": "design and validation of low-cost mems sensor networks for ai-based predictive maintenance in industry 4.0",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study builds MEMS (IIS3DWB) and ESP32 nodes for predictive maintenance and tests them on a rotor-bearing rig, detecting imbalance with RF, SVM, kNN, XGBoost and decision tree models. The ESP32 microcontroller is used for acquisition, but the abstract does not say where inference runs, so C4 is not clearly met. Because C4 is NR rather than NOT_MET, the study is not excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 microcontroller with IIS3DWB MEMS accelerometer\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotor-bearing test rig (imbalance fault)\",\"sensors\":\"IIS3DWB triaxial MEMS accelerometer; reference piezoelectric accelerometer\",\"signals\":\"vibration (3-axis, 4 kHz, 16-bit)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

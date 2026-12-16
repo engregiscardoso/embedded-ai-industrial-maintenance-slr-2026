@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C2",
+  "justification": "The study designs an online ferrograph sensor and a Mask-RCNN model to segment wear particle chains, validated on lab oil samples. The text never states that the model runs on an embedded or edge device, so C4 is not shown. Maintenance is only a motivation, and wear state analysis is explicitly left to future work, so C2 is weak. The ferrograph sensor is an acquisition device, and the model appears to run on a workstation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "lubricant oil wear particles (mechanical equipment wear, no specific machine)",
+  "sensors": "online ferrograph sensor with imaging system and LEDs; Hall sensor HT-20 for magnetic field",
+  "signals": "images (transmitted and reflected light particle images)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00156",
+  "title": "optimized mask-rcnn model for particle chain segmentation based on improved online ferrograph sensor",
+  "file": "S00156 - optimized mask-rcnn model for particle chain segmentation based on improved online ferrograph sensor.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Materials and methods",
+    "method: 4 Discussions",
+    "results: 3 Verification and analysis",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 50725,
+  "truncated": false,
+  "input_tokens": 19255,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 19255,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.04239,
+    "latency_s": 4.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C2\",\"justification\":\"The study designs an online ferrograph sensor and a Mask-RCNN model to segment wear particle chains, validated on lab oil samples. The text never states that the model runs on an embedded or edge device, so C4 is not shown. Maintenance is only a motivation, and wear state analysis is explicitly left to future work, so C2 is weak. The ferrograph sensor is an acquisition device, and the model appears to run on a workstation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"lubricant oil wear particles (mechanical equipment wear, no specific machine)\",\"sensors\":\"online ferrograph sensor with imaging system and LEDs; Hall sensor HT-20 for magnetic field\",\"signals\":\"images (transmitted and reflected light particle images)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

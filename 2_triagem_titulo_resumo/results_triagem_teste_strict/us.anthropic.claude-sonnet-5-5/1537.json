@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NOT_MET)",
+  "justification": "The abstract describes an ensemble predictive maintenance and energy framework for manufacturing, but it never mentions edge or embedded deployment. It also says the parameters were selected 'for the simulation', which suggests simulated data without real equipment validation. Because validation appears to rely on simulation, C5 is treated as NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "NR (general manufacturing machines)",
+  "sensors": "temperature, air quality, foot traffic, VOC (simulated parameters)",
+  "signals": "temperature, air quality, foot traffic, VOC, energy consumption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:29:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1794,
+  "output_tokens": 347,
+  "article_id": "1537",
+  "doi": "10.1109/ACCESS65134.2025.11135771",
+  "title": "Data-Driven Energy Prediction and Predictive Maintenance Framework with Integrated Failure Analysis for Green and Smart Manufacturing Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NOT_MET)\",\"justification\":\"The abstract describes an ensemble predictive maintenance and energy framework for manufacturing, but it never mentions edge or embedded deployment. It also says the parameters were selected 'for the simulation', which suggests simulated data without real equipment validation. Because validation appears to rely on simulation, C5 is treated as NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"NR (general manufacturing machines)\",\"sensors\":\"temperature, air quality, foot traffic, VOC (simulated parameters)\",\"signals\":\"temperature, air quality, foot traffic, VOC, energy consumption\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

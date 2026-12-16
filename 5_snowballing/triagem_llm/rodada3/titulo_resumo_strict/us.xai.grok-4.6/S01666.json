@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work implements an embedded ML fault-detection model on a microcontroller using real IMU and microphone data from a physical Festo conveyor test bench, with TensorFlow Lite inference and reported accuracy. Fault detection of conveyor disruptions is the central evaluated task, satisfying the core industrial-maintenance and embedded-AI requirements.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Seeed Studio XIAO nRF52840 Sense",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "conveyor belt (MPS-PA Bottling Learning System)",
+  "sensors": "6-axis IMU, PDM microphone",
+  "signals": "vibration, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T18:01:23-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1202,
+  "output_tokens": 1820,
+  "article_id": "S01666",
+  "doi": "10.15625/0866-7136/22277",
+  "title": "Embedded machine learning for fault detection in conveyor systems using multi-sensor data and discrete wavelet transform",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work implements an embedded ML fault-detection model on a microcontroller using real IMU and microphone data from a physical Festo conveyor test bench, with TensorFlow Lite inference and reported accuracy. Fault detection of conveyor disruptions is the central evaluated task, satisfying the core industrial-maintenance and embedded-AI requirements.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Seeed Studio XIAO nRF52840 Sense\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"conveyor belt (MPS-PA Bottling Learning System)\",\n  \"sensors\": \"6-axis IMU, PDM microphone\",\n  \"signals\": \"vibration, acoustic\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

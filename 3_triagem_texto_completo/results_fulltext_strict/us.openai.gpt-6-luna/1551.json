@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4; C5,C6 (NR)",
+  "justification": "The study presents fault detection as predictive maintenance for Industry 4.0 and evaluates an implemented ResNet18/self-attention model on Kaggle weld-defect images. It places local models on edge devices and states that those models classify the data; the text does not explicitly establish the dataset’s real-world provenance or the publication venue/date.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge devices, specific hardware NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (weld defects are classified)",
+  "sensors": "NR",
+  "signals": "weld images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:28:10-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1551",
+  "title": "Fault Detection in Predictive Maintenance of Industry 4.0 using a Lightweight Hybrid model in the FL System",
+  "file": "fault detection in predictive maintenance of industry 40 using a lightweight hybrid model in the fl system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. RESNET18",
+    "method: VII. IMPLICATIONS",
+    "conclusion: VIII.CONCLUSION"
+  ],
+  "chars_sent": 12332,
+  "truncated": false,
+  "input_tokens": 3413,
+  "output_tokens": 631,
+  "usage": {
+    "input_tokens": 3413,
+    "output_tokens": 631,
+    "estimated_cost_usd": 0.000657,
+    "latency_s": 5.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4; C5,C6 (NR)\",\"justification\":\"The study presents fault detection as predictive maintenance for Industry 4.0 and evaluates an implemented ResNet18/self-attention model on Kaggle weld-defect images. It places local models on edge devices and states that those models classify the data; the text does not explicitly establish the dataset’s real-world provenance or the publication venue/date.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge devices, specific hardware NR\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (weld defects are classified)\",\"sensors\":\"NR\",\"signals\":\"weld images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

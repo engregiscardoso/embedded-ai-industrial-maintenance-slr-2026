@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) and C2 (weak)",
+  "justification": "The study implements a CNN and an SVM for gear defect detection on images from an experimental setup, which is an industrial context with ML. However, maintenance is mostly a quality-inspection and future-application framing, since RUL and prognosis are listed only as future directions. The abstract does not say that inference runs on embedded or edge hardware; 'real time' alone is not enough. C2 is not clearly met, so the paper is excluded under the strict rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "spur gears",
+  "sensors": "camera (images)",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T14:59:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1792,
+  "output_tokens": 328,
+  "article_id": "356",
+  "doi": "10.1063/5.0334372",
+  "title": "cnn integrated system for real time gear defect assessment",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) and C2 (weak)\",\"justification\":\"The study implements a CNN and an SVM for gear defect detection on images from an experimental setup, which is an industrial context with ML. However, maintenance is mostly a quality-inspection and future-application framing, since RUL and prognosis are listed only as future directions. The abstract does not say that inference runs on embedded or edge hardware; 'real time' alone is not enough. C2 is not clearly met, so the paper is excluded under the strict rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"spur gears\",\"sensors\":\"camera (images)\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

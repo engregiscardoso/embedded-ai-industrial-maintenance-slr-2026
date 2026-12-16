@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial inspection and maintenance (turbine, pipeline, valves, electrical panels) with YOLO/SSD/EfficientDet models implemented. Inference latency was measured on Raspberry Pi 4, Jetson Nano and AR glasses, so edge inference is shown. The maintenance focus is on visual defect detection (rust, leaks, loose bolts), which is borderline but acceptable as fault detection/diagnosis. No criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4, Jetson Nano, Smart AR Glass",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "turbines, pipelines, pipes, valves, electrical panels, bolts",
+  "sensors": "industrial/smart cameras, IoT sensors (models NR)",
+  "signals": "images, video",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "226",
+  "title": "improve the real-time industrial inspection and maintenance: intelligent recognition with ai-powered object detection in augmented reality (ar) environments",
+  "file": "improve the real-time industrial inspection and maintenance intelligent recognition with ai-powered object detection in .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM IMPLEMENTATION",
+    "results: IV. RESULT AND DISCUSSION:",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 21402,
+  "truncated": false,
+  "input_tokens": 8690,
+  "output_tokens": 406,
+  "usage": {
+    "input_tokens": 8690,
+    "output_tokens": 406,
+    "estimated_cost_usd": 0.02144,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial inspection and maintenance (turbine, pipeline, valves, electrical panels) with YOLO/SSD/EfficientDet models implemented. Inference latency was measured on Raspberry Pi 4, Jetson Nano and AR glasses, so edge inference is shown. The maintenance focus is on visual defect detection (rust, leaks, loose bolts), which is borderline but acceptable as fault detection/diagnosis. No criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4, Jetson Nano, Smart AR Glass\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"turbines, pipelines, pipes, valves, electrical panels, bolts\",\"sensors\":\"industrial/smart cameras, IoT sensors (models NR)\",\"signals\":\"images, video\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

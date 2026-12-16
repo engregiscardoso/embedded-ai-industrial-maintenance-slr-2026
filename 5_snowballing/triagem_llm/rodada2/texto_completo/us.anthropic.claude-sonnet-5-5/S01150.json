@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A compact ANN (4-4-4-1) is embedded and runs inference on a Siemens S7-1200 PLC for fault detection on a real Quanser coupled-tank industrial-process bench, concurrently with PI control. Fault detection is the central focus, and the model was trained offline on real process data and validated experimentally with real faults. The text does not state the peer-review status of the paper, so C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "SIEMENS S7-1200 PLC (with SM1234 analog I/O module)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Quanser coupled-tank liquid-level system (tanks, pump, orifices/valves)",
+  "sensors": "Liquid level sensors in the upper and lower tanks (models NR)",
+  "signals": "Tank levels h1 and h2, control signal u, reference r (process data)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01150",
+  "title": "real time ann-based fault detection in plc controlled coupled-tank level systems",
+  "file": "S01150 - real time ann-based fault detection in plc controlled coupled-tank level systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM DESCRIPTION AND EXPERIMENTAL SETUP",
+    "method: III. ANN BASED FAULT DETECTION METHODOLOGY",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 26504,
+  "truncated": false,
+  "input_tokens": 11127,
+  "output_tokens": 408,
+  "usage": {
+    "input_tokens": 11127,
+    "output_tokens": 408,
+    "estimated_cost_usd": 0.026334,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A compact ANN (4-4-4-1) is embedded and runs inference on a Siemens S7-1200 PLC for fault detection on a real Quanser coupled-tank industrial-process bench, concurrently with PI control. Fault detection is the central focus, and the model was trained offline on real process data and validated experimentally with real faults. The text does not state the peer-review status of the paper, so C6 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"SIEMENS S7-1200 PLC (with SM1234 analog I/O module)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Quanser coupled-tank liquid-level system (tanks, pump, orifices/valves)\",\"sensors\":\"Liquid level sensors in the upper and lower tanks (models NR)\",\"signals\":\"Tank levels h1 and h2, control signal u, reference r (process data)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

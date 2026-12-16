@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The abstract assigns the Pyboard only data transfer and sampling; Isolation Forest, OneClassSVM and LOF are evaluated as a PC-side Python pipeline, so inference is not shown to run on embedded/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Pyboard (acquisition only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "power electronics circuit (Triac, load, resistor)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T21:21:48-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1145,
+  "output_tokens": 2911,
+  "article_id": "S00895",
+  "doi": "10.1016/j.heliyon.2024.e35243",
+  "title": "ResFaultyMan: An intelligent fault detection predictive model in power electronics systems using unsupervised learning isolation forest",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The abstract assigns the Pyboard only data transfer and sampling; Isolation Forest, OneClassSVM and LOF are evaluated as a PC-side Python pipeline, so inference is not shown to run on embedded/edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Pyboard (acquisition only)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"power electronics circuit (Triac, load, resistor)\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

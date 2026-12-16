@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract describes IIoT predictive monitoring of motors with vibration data acquired by STM32F446RE microcontroller but states data analytics uses training and selection of ML models in Azure Machine Learning with cloud-based Azure storage; microcontroller role is limited to acquisition while inference/analytics run in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F446RE (acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "motors",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T21:06:43-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1149,
+  "output_tokens": 218,
+  "article_id": "1274",
+  "doi": "10.1109/INDUSCON51756.2021.9529401",
+  "title": "iiot solution for predictive monitoring based on vibration data from motors using microsoft azure machine learning studio and power bi",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract describes IIoT predictive monitoring of motors with vibration data acquired by STM32F446RE microcontroller but states data analytics uses training and selection of ML models in Azure Machine Learning with cloud-based Azure storage; microcontroller role is limited to acquisition while inference/analytics run in the cloud.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"STM32F446RE (acquisition only)\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"motors\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

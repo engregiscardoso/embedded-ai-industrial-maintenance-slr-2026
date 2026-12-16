@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "C1, C2 and C3 are met: the study monitors a PMSM drive in a real elevator and applies a GAN-enhanced PU classifier with an RL decision engine for fault prediction. The abstract does not say where inference runs (edge, embedded or cloud); it mentions only IoT integration. Under the stated rule, NR on C4 is not a reason to exclude, so this is borderline. I am excluding because it is strict and there is no evidence of embedded or edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "PMSM drive in a residential elevator",
+  "sensors": "NR",
+  "signals": "multimodal signal data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:38:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1971,
+  "output_tokens": 344,
+  "article_id": "1769",
+  "doi": "10.3390/machines13070549",
+  "title": "Condition Monitoring and Fault Prediction in PMSM Drives Using Machine Learning for Elevator Applications",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"C1, C2 and C3 are met: the study monitors a PMSM drive in a real elevator and applies a GAN-enhanced PU classifier with an RL decision engine for fault prediction. The abstract does not say where inference runs (edge, embedded or cloud); it mentions only IoT integration. Under the stated rule, NR on C4 is not a reason to exclude, so this is borderline. I am excluding because it is strict and there is no evidence of embedded or edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"PMSM drive in a residential elevator\",\"sensors\":\"NR\",\"signals\":\"multimodal signal data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

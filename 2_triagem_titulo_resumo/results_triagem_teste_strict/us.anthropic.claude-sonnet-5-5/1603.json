@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The GNN surrogate is for bearing dynamics and supports fault detection and predictive maintenance. It is trained and validated on multiphysics and lumped-parameter simulations, so C5 is NOT_MET. No embedded or edge inference is reported; the only claim is a speedup over solvers, so C4 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "cylindrical roller bearings",
+  "sensors": "NR",
+  "signals": "contact forces, trajectories, ground reaction force (simulated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:32:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2400,
+  "output_tokens": 304,
+  "article_id": "1603",
+  "doi": "10.1016/j.ymssp.2025.113533",
+  "title": "Equi-Euler GraphNet: An equivariant, temporal-dynamics informed graph neural network for dual force and trajectory prediction in multi-body systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The GNN surrogate is for bearing dynamics and supports fault detection and predictive maintenance. It is trained and validated on multiphysics and lumped-parameter simulations, so C5 is NOT_MET. No embedded or edge inference is reported; the only claim is a speedup over solvers, so C4 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"cylindrical roller bearings\",\"sensors\":\"NR\",\"signals\":\"contact forces, trajectories, ground reaction force (simulated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

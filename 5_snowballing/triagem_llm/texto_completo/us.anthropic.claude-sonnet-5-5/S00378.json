@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The CNN-BiGRU analysis runs on a cloud/fog-cloud layer, and sensor data is sent to a central monitoring station; edge appears only as a possible future mitigation. Validation uses a generic UCI dataset of 80,222 instances, with synthetic data in the reliability tests and a simulation environment, so there is no clear real industrial or equipment data. Maintenance is also only loosely addressed (generic anomaly detection and 'vulnerabilities').",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "IoT sensors, Node MCUs (models not given)",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00378",
+  "title": "applied artificial intelligence-based equipment condition monitoring in manufacturing industry",
+  "file": "S00378 - applied artificial intelligence-based equipment condition monitoring in manufacturing industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed model",
+    "results: 4. Experimental validation",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 71112,
+  "truncated": false,
+  "input_tokens": 28799,
+  "output_tokens": 348,
+  "usage": {
+    "input_tokens": 28799,
+    "output_tokens": 348,
+    "estimated_cost_usd": 0.061078,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The CNN-BiGRU analysis runs on a cloud/fog-cloud layer, and sensor data is sent to a central monitoring station; edge appears only as a possible future mitigation. Validation uses a generic UCI dataset of 80,222 instances, with synthetic data in the reliability tests and a simulation environment, so there is no clear real industrial or equipment data. Maintenance is also only loosely addressed (generic anomaly detection and 'vulnerabilities').\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"IoT sensors, Node MCUs (models not given)\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

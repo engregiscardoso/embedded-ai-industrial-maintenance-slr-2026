@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study addresses fault prediction in a chemical plant with a deep learning model (CURNet), so C1-C3 are met. However, inference runs on a local desktop computer (Intel i7 CPU with dual GTX 1080Ti GPUs), not on embedded or resource-constrained hardware, and the data are plant sensor readings into which faults were manually injected (Poisson-modelled false data). This is not embedded/edge AI, and the fault data are synthetic.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (local workstation: Intel i7-8700 CPU, 2x GTX 1080Ti GPUs)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "chemical process plant units (temperature, level, flow sensors)",
+  "sensors": "40 fixed wireless sensors (temperature, flow rate, pressure, level); models NR",
+  "signals": "process measurements: temperature, flow, pressure, level, Boolean states",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1201",
+  "title": "deep learning-based fault prediction in wireless sensor network embedded cyber-physical systems for industrial processes",
+  "file": "Deep_Learning-Based_Fault_Prediction_in_Wireless_Sensor_Network_Embedded_Cyber-Physical_Systems_for_Industrial_Processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CASE STUDY",
+    "method: III. MODIFIED LSTM UNIT WITH MULTI-LOOKBACK INPUTS",
+    "method: IV. THE PROPOSED CURNET",
+    "results: V. PERFORMANCE EVALUATIONS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 54336,
+  "truncated": false,
+  "input_tokens": 22229,
+  "output_tokens": 433,
+  "usage": {
+    "input_tokens": 22229,
+    "output_tokens": 433,
+    "estimated_cost_usd": 0.048788,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study addresses fault prediction in a chemical plant with a deep learning model (CURNet), so C1-C3 are met. However, inference runs on a local desktop computer (Intel i7 CPU with dual GTX 1080Ti GPUs), not on embedded or resource-constrained hardware, and the data are plant sensor readings into which faults were manually injected (Poisson-modelled false data). This is not embedded/edge AI, and the fault data are synthetic.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (local workstation: Intel i7-8700 CPU, 2x GTX 1080Ti GPUs)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"chemical process plant units (temperature, level, flow sensors)\",\"sensors\":\"40 fixed wireless sensors (temperature, flow rate, pressure, level); models NR\",\"signals\":\"process measurements: temperature, flow, pressure, level, Boolean states\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

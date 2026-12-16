@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper meets C1, C2 and C3: it is a bearing fault diagnosis study in an industrial setting, using a CNN trained with knowledge distillation on the MFPT and Paderborn datasets. It only mentions a lightweight model (parameters and FLOPs) that can be \"deployed in industrial applications\". It reports no embedded, edge or constrained hardware and no on-device inference. The decision rule's C4 NR clause says NR is not a reason to exclude, but the lightweight claim alone is a weak signal, so I judged C4 as not shown and excluded the paper strictly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (MFPT and Paderborn test rigs)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00624",
+  "title": "hs-kdnet: a lightweight network based on hierarchical-split block and knowledge distillation for fault diagnosis with extremely imbalanced data",
+  "file": "S00624 - hs-kdnet a lightweight network based on hierarchical-split block and knowledge distillation for fault diagnosis with extremely imbalanced data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. RELATED WORKS AND ANALYSIS",
+    "method: III. THEORETICAL BACKGROUND",
+    "results: V. EXPERIMENTAL VALIDATION",
+    "conclusion: VI. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 34587,
+  "truncated": false,
+  "input_tokens": 13774,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 13774,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.031418,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper meets C1, C2 and C3: it is a bearing fault diagnosis study in an industrial setting, using a CNN trained with knowledge distillation on the MFPT and Paderborn datasets. It only mentions a lightweight model (parameters and FLOPs) that can be \\\"deployed in industrial applications\\\". It reports no embedded, edge or constrained hardware and no on-device inference. The decision rule's C4 NR clause says NR is not a reason to exclude, but the lightweight claim alone is a weak signal, so I judged C4 as not shown and excluded the paper strictly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (MFPT and Paderborn test rigs)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

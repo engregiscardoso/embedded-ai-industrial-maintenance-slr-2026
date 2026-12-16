@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a deep transfer learning model for bearing fault diagnosis on bearing datasets, so C1, C2 and C3 are met. The abstract calls the network 'lightweight' but never mentions embedded, edge or on-device deployment, so C4 cannot be confirmed. C4 NR alone does not exclude, but the paper is a lightweight algorithm study with no edge evidence. Under the strict rule, it is borderline; I decided to include it only if C4 were stated, so I exclude it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:23:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1891,
+  "output_tokens": 342,
+  "article_id": "S01685",
+  "doi": "10.3390/e27101011",
+  "title": "MAJATNet: A Lightweight Multi-Scale Attention Joint Adaptive Adversarial Transfer Network for Bearing Unsupervised Cross-Domain Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a deep transfer learning model for bearing fault diagnosis on bearing datasets, so C1, C2 and C3 are met. The abstract calls the network 'lightweight' but never mentions embedded, edge or on-device deployment, so C4 cannot be confirmed. C4 NR alone does not exclude, but the paper is a lightweight algorithm study with no edge evidence. Under the strict rule, it is borderline; I decided to include it only if C4 were stated, so I exclude it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

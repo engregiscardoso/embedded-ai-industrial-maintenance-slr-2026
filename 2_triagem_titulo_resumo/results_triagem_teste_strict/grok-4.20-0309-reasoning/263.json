@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "Abstract describes IIoT-based intelligent anomaly detection for industrial sensor data (temperature, vibration, pressure, flow) focused on fault detection using implemented ML models (Isolation Forest selected after comparison with LOF, One-Class SVM). Models were evaluated on dataset then integrated and tested on ESP32 microcontroller with real sensors (DHT11, SW-420) under normal/fault conditions for real-environment validation. Meets C1-C3 as industrial fault detection with AI on embedded hardware; no NOT_MET in C4-C6.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR",
+  "sensors": "DHT11 (temperature), SW-420 (vibration)",
+  "signals": "temperature, vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T19:29:33-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1356,
+  "output_tokens": 270,
+  "article_id": "263",
+  "doi": "10.1109/ICSETI67678.2026.11636495",
+  "title": "anomasense: intelligent anomaly detection through sensor data and ml comparison",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"Abstract describes IIoT-based intelligent anomaly detection for industrial sensor data (temperature, vibration, pressure, flow) focused on fault detection using implemented ML models (Isolation Forest selected after comparison with LOF, One-Class SVM). Models were evaluated on dataset then integrated and tested on ESP32 microcontroller with real sensors (DHT11, SW-420) under normal/fault conditions for real-environment validation. Meets C1-C3 as industrial fault detection with AI on embedded hardware; no NOT_MET in C4-C6.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"ESP32 microcontroller\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"DHT11 (temperature), SW-420 (vibration)\",\n  \"signals\": \"temperature, vibration\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

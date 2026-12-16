@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study implements autoencoder-based anomaly detection for industrial machinery and evaluates it using data collected from three real construction machines. Model training and inference run on ESP32-S3 microcontrollers, with federated aggregation handled by a server; the article is an English IEEE Internet of Things Journal paper published in 2026.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 microcontrollers",
+  "inference_location": "device",
+  "training_location": "device (local federated training); centralized pretraining location NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Manitou multifunction vehicle, Terex J-1175 jaw crusher, Doosan DL200 wheel loader",
+  "sensors": "CAN bus (J1939), analog and digital inputs; sensor models NR",
+  "signals": "engine speed (RPM), oil pressure, battery voltage, engine temperature, fuel consumption, engine load and utilization, friction, ambient pressure, exhaust gas temperature, exhaust gas pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:28-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "44",
+  "title": "a framework for tiny federated learning in resource-constrained iiot environments: a case study",
+  "file": "a framework for tiny federated learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED TINYFL FRAMEWORK",
+    "method: V. WEEKLY MODEL UPDATE STRATEGY FOR TINYFL",
+    "results: IV. EXPERIMENTAL SETUP AND EVALUATION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 54187,
+  "truncated": false,
+  "input_tokens": 11707,
+  "output_tokens": 547,
+  "usage": {
+    "input_tokens": 11707,
+    "output_tokens": 547,
+    "estimated_cost_usd": 0.001444,
+    "latency_s": 5.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study implements autoencoder-based anomaly detection for industrial machinery and evaluates it using data collected from three real construction machines. Model training and inference run on ESP32-S3 microcontrollers, with federated aggregation handled by a server; the article is an English IEEE Internet of Things Journal paper published in 2026.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 microcontrollers\",\"inference_location\":\"device\",\"training_location\":\"device (local federated training); centralized pretraining location NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Manitou multifunction vehicle, Terex J-1175 jaw crusher, Doosan DL200 wheel loader\",\"sensors\":\"CAN bus (J1939), analog and digital inputs; sensor models NR\",\"signals\":\"engine speed (RPM), oil pressure, battery voltage, engine temperature, fuel consumption, engine load and utilization, friction, ambient pressure, exhaust gas temperature, exhaust gas pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

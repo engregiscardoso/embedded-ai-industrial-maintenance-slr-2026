@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4,C5 NR",
+  "justification": "The study implements perceptron and deep LSTM models to estimate aircraft-engine health degradation and remaining useful life, with predictive maintenance as the stated application. The text does not report where inference runs or establish whether the NASA C-MAPSS validation data are real or simulated; neither is explicitly shown to violate the criteria.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Aircraft gas turbine engines",
+  "sensors": "T24, T30, T50, P30, Nf, Nc (sensor models not given)",
+  "signals": "Temperature, pressure, physical fan speed, physical core speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:52:04-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "2056",
+  "title": "Deep Learning for Improved System Remaining Life Prediction",
+  "file": "deep learning for improved system remaining life prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. LSTM-based Prognostic Method",
+    "method: 3. LSTM for Aircraft Engine RUL Prediction",
+    "results: 4. Data Analysis and Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 24617,
+  "truncated": false,
+  "input_tokens": 7142,
+  "output_tokens": 871,
+  "usage": {
+    "input_tokens": 7142,
+    "output_tokens": 871,
+    "estimated_cost_usd": 0.00115,
+    "latency_s": 7.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4,C5 NR\",\"justification\":\"The study implements perceptron and deep LSTM models to estimate aircraft-engine health degradation and remaining useful life, with predictive maintenance as the stated application. The text does not report where inference runs or establish whether the NASA C-MAPSS validation data are real or simulated; neither is explicitly shown to violate the criteria.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Aircraft gas turbine engines\",\"sensors\":\"T24, T30, T50, P30, Nf, Nc (sensor models not given)\",\"signals\":\"Temperature, pressure, physical fan speed, physical core speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

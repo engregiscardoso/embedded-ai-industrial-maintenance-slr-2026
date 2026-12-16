@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2,C4",
+  "justification": "The study is an agricultural plant-monitoring system (tomato growing) with irrigation and fertilization optimization. It has no industrial machine maintenance, fault diagnosis or equipment health focus. Data are sent to the cloud, where the ML runs, so the edge part is only data acquisition.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP8266, ESP32, Raspberry Pi, Arduino (used only for data acquisition and transmission)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "tomato plants (soil and environment), not industrial equipment",
+  "sensors": "soil moisture, temperature, light, nutrient composition sensors",
+  "signals": "soil moisture, temperature, illumination, nutrient content",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:21:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2357,
+  "output_tokens": 373,
+  "article_id": "S00360",
+  "doi": "10.32689/maup.it.2025.1.7",
+  "title": "PLANT MONITORING SYSTEM: ШІ-СИСТЕМА ДЛЯ РОЗУМНОГО МОНІТОРИНГУ РОСЛИН",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2,C4\",\"justification\":\"The study is an agricultural plant-monitoring system (tomato growing) with irrigation and fertilization optimization. It has no industrial machine maintenance, fault diagnosis or equipment health focus. Data are sent to the cloud, where the ML runs, so the edge part is only data acquisition.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP8266, ESP32, Raspberry Pi, Arduino (used only for data acquisition and transmission)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"tomato plants (soil and environment), not industrial equipment\",\"sensors\":\"soil moisture, temperature, light, nutrient composition sensors\",\"signals\":\"soil moisture, temperature, illumination, nutrient content\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

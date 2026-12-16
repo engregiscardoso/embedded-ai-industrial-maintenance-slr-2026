@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study addresses bearing fault diagnosis with implemented ML (MAML plus knowledge distillation) validated on real bench data (CWRU, PU, laboratory). However, the model is only trained and tested on an RTX 4070Ti GPU workstation. No embedded or edge deployment is reported; 'lightweight' is shown only through parameter counts, FLOPs and inference time on that GPU. The abstract's 'deployable' claim is not backed by any deployment, so C4 is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an NVIDIA RTX 4070Ti GPU workstation was used)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (CWRU, Paderborn and laboratory test rigs)",
+  "sensors": "accelerometers (models not given)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00930",
+  "title": "a lightweight and small sample bearing fault diagnosis algorithm based on probabilistic decoupling knowledge distillation and meta-learning",
+  "file": "S00930 - a lightweight and small sample bearing fault diagnosis algorithm based on probabilistic decoupling knowledge distillation and meta-learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. The Proposed Algorithm",
+    "results: 4. Experiments and Analysis of Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 55123,
+  "truncated": false,
+  "input_tokens": 23340,
+  "output_tokens": 401,
+  "usage": {
+    "input_tokens": 23340,
+    "output_tokens": 401,
+    "estimated_cost_usd": 0.05069,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study addresses bearing fault diagnosis with implemented ML (MAML plus knowledge distillation) validated on real bench data (CWRU, PU, laboratory). However, the model is only trained and tested on an RTX 4070Ti GPU workstation. No embedded or edge deployment is reported; 'lightweight' is shown only through parameter counts, FLOPs and inference time on that GPU. The abstract's 'deployable' claim is not backed by any deployment, so C4 is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an NVIDIA RTX 4070Ti GPU workstation was used)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (CWRU, Paderborn and laboratory test rigs)\",\"sensors\":\"accelerometers (models not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

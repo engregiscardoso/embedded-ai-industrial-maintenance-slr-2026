@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper covers bearing fault diagnosis from vibration signals, using PCA for feature reduction and fuzzy C-means for classification, and validates it on practical bearing experiment data. The abstract does not say that inference runs on embedded or edge hardware. It mentions only improved 'real time performance', which is not evidence of edge deployment. Whether FCM counts as AI/ML is also borderline (unsupervised clustering).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:06:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1715,
+  "output_tokens": 314,
+  "article_id": "S00009",
+  "doi": "10.1088/1742-6596/628/1/012079",
+  "title": "A Feature Extraction Method for Fault Classification of Rolling Bearing based on PCA",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper covers bearing fault diagnosis from vibration signals, using PCA for feature reduction and fuzzy C-means for classification, and validates it on practical bearing experiment data. The abstract does not say that inference runs on embedded or edge hardware. It mentions only improved 'real time performance', which is not evidence of edge deployment. Whether FCM counts as AI/ML is also borderline (unsupervised clustering).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

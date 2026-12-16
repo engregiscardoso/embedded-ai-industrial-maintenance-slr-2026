@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study trains MLP, 1D-CNN, LSTM and RF fault classifiers on the real MAFAULDA rotating-machinery bench dataset. It quantizes them to TFLite (FP32, FP16, INT8) and checks fit against ESP32-S3, STM32F4 and ESP32-WROOM memory limits. No on-device deployment was done (listed as future work), but the work is clearly TinyML-oriented, and the decision rule does not exclude on that basis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Target MCUs only (not deployed): ESP32-S3, STM32F4, ESP32-WROOM",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Rotating machinery test bench (MAFAULDA: misalignment, imbalance, bearing faults)",
+  "sensors": "Accelerometers (six channels, three axes at two bearings); microphone and tachometer excluded",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00503",
+  "title": "tinyml for fault detection in rotating machinery: a post-training quantization assessment on the mafaulda dataset",
+  "file": "S00503 - TinyML for Fault Detection in Rotating Machinery A Post-Training Quantization Assessment on the MAFAULDA Dataset.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 17746,
+  "truncated": false,
+  "input_tokens": 8474,
+  "output_tokens": 431,
+  "usage": {
+    "input_tokens": 8474,
+    "output_tokens": 431,
+    "estimated_cost_usd": 0.021258,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study trains MLP, 1D-CNN, LSTM and RF fault classifiers on the real MAFAULDA rotating-machinery bench dataset. It quantizes them to TFLite (FP32, FP16, INT8) and checks fit against ESP32-S3, STM32F4 and ESP32-WROOM memory limits. No on-device deployment was done (listed as future work), but the work is clearly TinyML-oriented, and the decision rule does not exclude on that basis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Target MCUs only (not deployed): ESP32-S3, STM32F4, ESP32-WROOM\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Rotating machinery test bench (MAFAULDA: misalignment, imbalance, bearing faults)\",\"sensors\":\"Accelerometers (six channels, three axes at two bearings); microphone and tachometer excluded\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

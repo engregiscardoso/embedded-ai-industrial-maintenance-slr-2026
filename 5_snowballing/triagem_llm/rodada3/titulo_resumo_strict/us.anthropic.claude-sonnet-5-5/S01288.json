@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract describes a CNN-based fault detector for freight train maintenance with real-time operation and a reduced model size under resource constraints. It never states that inference runs on embedded or edge hardware. Industrial railway maintenance context, fault detection and implemented CNN are met, but the deployment target is not shown. Per the rules, NR in C4 alone would not exclude, so this is borderline. However, whether freight train fault detection counts as an industrial context (C1) is also uncertain, since railway rolling stock is transport rather than industrial machinery. I judge C1 as not clearly met.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "freight train components (images of freight trains)",
+  "sensors": "NR",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:06:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1931,
+  "output_tokens": 371,
+  "article_id": "S01288",
+  "doi": "10.1109/tim.2019.2955799",
+  "title": "Real-Time Vision-Based System of Fault Detection for Freight Trains",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract describes a CNN-based fault detector for freight train maintenance with real-time operation and a reduced model size under resource constraints. It never states that inference runs on embedded or edge hardware. Industrial railway maintenance context, fault detection and implemented CNN are met, but the deployment target is not shown. Per the rules, NR in C4 alone would not exclude, so this is borderline. However, whether freight train fault detection counts as an industrial context (C1) is also uncertain, since railway rolling stock is transport rather than industrial machinery. I judge C1 as not clearly met.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"freight train components (images of freight trains)\",\"sensors\":\"NR\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

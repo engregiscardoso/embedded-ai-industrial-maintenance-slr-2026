@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about bearing fault diagnosis and uses real CWRU and test-bench data. All experiments ran on a desktop CPU and RTX 5080 GPU, and inference latency was measured there. Deployment on embedded or edge hardware is only listed as future work (pruning, quantization), so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (desktop Intel Core Ultra 7 265K CPU + NVIDIA RTX 5080 GPU)",
+  "inference_location": "workstation GPU (not edge); reported as NR",
+  "training_location": "workstation",
+  "data_origin": "real public + real bench",
+  "monitored_equipment": "rolling bearings (SKF6205 in CWRU; TMB-N209M cylindrical roller bearing on a test rig)",
+  "sensors": "AC586 accelerometers (self-built bench); CWRU accelerometer",
+  "signals": "vibration (time-frequency FSST images)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01792",
+  "title": "wt-stca-vit: window-transform synergistic spectro-temporal channel attention vision transformer for robust bearing fault diagnosis",
+  "file": "S01792 - wt-stca-vit window-transform synergistic spectro-temporal channel attention vision transformer for robust bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Experimental validation",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 89495,
+  "truncated": false,
+  "input_tokens": 36090,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 36090,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.07625,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about bearing fault diagnosis and uses real CWRU and test-bench data. All experiments ran on a desktop CPU and RTX 5080 GPU, and inference latency was measured there. Deployment on embedded or edge hardware is only listed as future work (pruning, quantization), so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (desktop Intel Core Ultra 7 265K CPU + NVIDIA RTX 5080 GPU)\",\"inference_location\":\"workstation GPU (not edge); reported as NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public + real bench\",\"monitored_equipment\":\"rolling bearings (SKF6205 in CWRU; TMB-N209M cylindrical roller bearing on a test rig)\",\"sensors\":\"AC586 accelerometers (self-built bench); CWRU accelerometer\",\"signals\":\"vibration (time-frequency FSST images)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

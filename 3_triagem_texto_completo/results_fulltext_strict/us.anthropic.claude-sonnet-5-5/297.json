@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The study is an industrial tank monitoring setup (gas, temperature, level) on a lab test bench with ML classifiers (RF, XGBoost) benchmarked on a Raspberry Pi-class ARM Cortex-A72. However, it performs threshold-labelled anomaly/safety event classification rather than equipment fault diagnosis or prognosis, and predictive maintenance is only mentioned generally. The labels are derived from fixed thresholds, so the models just reproduce rules, and the data come from artificially created test conditions. Maintenance is not the central, evaluated focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Quad-core ARM Cortex-A72 (ARM v8), 8GB RAM (Raspberry Pi-class); MCU for acquisition",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial tank/process system (liquid level, gas leak, temperature)",
+  "sensors": "ultrasonic level sensor, LM35 temperature sensor (DHT11 in abstract), MQ135 gas sensor",
+  "signals": "temperature, gas concentration (ppm), liquid level",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "297",
+  "title": "edge-based multi-sensor machine learning framework for real-time industrial anomaly detection",
+  "file": "Edge-Based_Multi-Sensor_Machine_Learning_Framework_for_Real-Time_Industrial_Anomaly_Detection.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULT AND DISCUSSION"
+  ],
+  "chars_sent": 22146,
+  "truncated": false,
+  "input_tokens": 8862,
+  "output_tokens": 489,
+  "usage": {
+    "input_tokens": 8862,
+    "output_tokens": 489,
+    "estimated_cost_usd": 0.022614,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The study is an industrial tank monitoring setup (gas, temperature, level) on a lab test bench with ML classifiers (RF, XGBoost) benchmarked on a Raspberry Pi-class ARM Cortex-A72. However, it performs threshold-labelled anomaly/safety event classification rather than equipment fault diagnosis or prognosis, and predictive maintenance is only mentioned generally. The labels are derived from fixed thresholds, so the models just reproduce rules, and the data come from artificially created test conditions. Maintenance is not the central, evaluated focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Quad-core ARM Cortex-A72 (ARM v8), 8GB RAM (Raspberry Pi-class); MCU for acquisition\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"industrial tank/process system (liquid level, gas leak, temperature)\",\"sensors\":\"ultrasonic level sensor, LM35 temperature sensor (DHT11 in abstract), MQ135 gas sensor\",\"signals\":\"temperature, gas concentration (ppm), liquid level\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

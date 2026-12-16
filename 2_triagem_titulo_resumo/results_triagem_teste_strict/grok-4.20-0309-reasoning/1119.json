@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract presents an IoT-based predictive maintenance system for electrical motors using vibration/current/temperature sensors, MQTT to gateway devices and cloud server, and five ML models (KNN, SVM, RF, LR, NB) trained and tested on an operational motors dataset for failure prediction and maintenance recommendations. No mention of embedded devices, microcontrollers, edge computers, on-device inference, TinyML or local ML deployment; data is sent to cloud for analysis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electrical motors",
+  "sensors": "vibration, current and temperature sensors",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-11-26T20:27:05-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1274,
+  "output_tokens": 253,
+  "article_id": "1119",
+  "doi": "10.18280/jesa.560414",
+  "title": "an iot and machine learning-based predictive maintenance system for electrical motors",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract presents an IoT-based predictive maintenance system for electrical motors using vibration/current/temperature sensors, MQTT to gateway devices and cloud server, and five ML models (KNN, SVM, RF, LR, NB) trained and tested on an operational motors dataset for failure prediction and maintenance recommendations. No mention of embedded devices, microcontrollers, edge computers, on-device inference, TinyML or local ML deployment; data is sent to cloud for analysis.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"electrical motors\",\n  \"sensors\": \"vibration, current and temperature sensors\",\n  \"signals\": \"vibration, current, temperature\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study addresses acoustic anomaly detection for industrial machine condition monitoring and predictive maintenance, using trained lightweight deep models (MobileNetV3-Small) on the MIMII DG benchmark. Edge deployment is motivated, but on-device inference is not explicitly shown, so C4 is NR. This is not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial machines (MIMII DG: fan, pump, valve, slider, gearbox, etc.)",
+  "sensors": "microphone",
+  "signals": "acoustic (log-Mel spectrogram)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2118,
+  "output_tokens": 332,
+  "article_id": "S01803",
+  "doi": "",
+  "title": "LDIAAD: A Lightweight Domain-Invariant Acoustic Anomaly Detector for Industrial Machine Condition Monitoring Under Operating Condition Shifts",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study addresses acoustic anomaly detection for industrial machine condition monitoring and predictive maintenance, using trained lightweight deep models (MobileNetV3-Small) on the MIMII DG benchmark. Edge deployment is motivated, but on-device inference is not explicitly shown, so C4 is NR. This is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial machines (MIMII DG: fan, pump, valve, slider, gearbox, etc.)\",\"sensors\":\"microphone\",\"signals\":\"acoustic (log-Mel spectrogram)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

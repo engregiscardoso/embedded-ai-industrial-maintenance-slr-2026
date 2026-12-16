@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial pump predictive maintenance framework that trains gradient-boosted trees and uses SHAP, so C1-C3 are met. The abstract never says where inference runs and does not mention edge, embedded or constrained hardware. The review needs embedded/edge AI, and this work appears to be a conventional offline ML analysis. The dataset is of unclear origin.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "centrifugal pump",
+  "sensors": "temperature, vibration, pressure, flow rate, rotational speed (models NR)",
+  "signals": "temperature, vibration, pressure, flow rate, rotational speed, operational hours",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:36:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1849,
+  "output_tokens": 346,
+  "article_id": "1720",
+  "doi": "10.1109/ISRIMT67769.2025.11413045",
+  "title": "Explainable Machine Learning for Pump Health Monitoring: Integrating Ensemble Methods with SHAP-based Critical Threshold Identification in Multi-Sensor Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial pump predictive maintenance framework that trains gradient-boosted trees and uses SHAP, so C1-C3 are met. The abstract never says where inference runs and does not mention edge, embedded or constrained hardware. The review needs embedded/edge AI, and this work appears to be a conventional offline ML analysis. The dataset is of unclear origin.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"centrifugal pump\",\"sensors\":\"temperature, vibration, pressure, flow rate, rotational speed (models NR)\",\"signals\":\"temperature, vibration, pressure, flow rate, rotational speed, operational hours\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

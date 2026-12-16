@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper targets industrial IIoT predictive maintenance of machines (motors, CNC, conveyors, etc.) as its core topic, names and applies ML/DL models (RF, SVM, CNN, LSTM) for anomaly detection, failure prediction and RUL, and reports experimental validation. Edge/fog gateways perform local real-time processing and inference (hybrid with cloud/fog), using public benchmarks plus real industrial testbeds.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial | real public",
+  "monitored_equipment": "industrial motor, CNC machine, conveyor, hydraulic press, compressor, assembly robot, lathe, gearbox, packaging unit, cooling pump, drill press, robotic arm",
+  "sensors": "vibration, temperature, pressure, acoustic, current",
+  "signals": "vibration, temperature, pressure, acoustic, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:53:01-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "585",
+  "title": "enhance predictive maintenance with ai models: utilizing real-time sensor data with industrial iot to prevent equipment failure",
+  "file": "Enhance_Predictive_Maintenance_with_AI_Models_Utilizing_Real-Time_Sensor_Data_with_Industrial_IoT_to_Prevent_Equipment_Failure.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. SYSTEM IMPLEMENTATION",
+    "results: 4. RESULT AND DISCUSSION:",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 23603,
+  "truncated": false,
+  "input_tokens": 5445,
+  "output_tokens": 3159,
+  "usage": {
+    "input_tokens": 5445,
+    "output_tokens": 3159,
+    "estimated_cost_usd": 0.032828,
+    "latency_s": 20.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper targets industrial IIoT predictive maintenance of machines (motors, CNC, conveyors, etc.) as its core topic, names and applies ML/DL models (RF, SVM, CNN, LSTM) for anomaly detection, failure prediction and RUL, and reports experimental validation. Edge/fog gateways perform local real-time processing and inference (hybrid with cloud/fog), using public benchmarks plus real industrial testbeds.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial | real public\",\n  \"monitored_equipment\": \"industrial motor, CNC machine, conveyor, hydraulic press, compressor, assembly robot, lathe, gearbox, packaging unit, cooling pump, drill press, robotic arm\",\n  \"sensors\": \"vibration, temperature, pressure, acoustic, current\",\n  \"signals\": \"vibration, temperature, pressure, acoustic, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

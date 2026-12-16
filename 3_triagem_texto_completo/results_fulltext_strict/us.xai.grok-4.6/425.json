@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "ESP32 edge nodes perform only synchronized accelerometer acquisition and MQTT publication to a broker/database; the hybrid CNN-RNN-attention models are trained and evaluated centrally on the collected dataset with no description of on-device, TinyML or local inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "robotic arms",
+  "sensors": "MEMS accelerometers (MPU6886)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:31:15-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "425",
+  "title": "a deep sequential neural network-based approach for abnormal vibration detection in robotic arms",
+  "file": "a deep sequential neural network-based approach for abnormal vibration detection in robotic arms.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. TRAINIG AND OPTIMIZATION",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20064,
+  "truncated": false,
+  "input_tokens": 5361,
+  "output_tokens": 3680,
+  "usage": {
+    "input_tokens": 5361,
+    "output_tokens": 3680,
+    "estimated_cost_usd": 0.036082,
+    "latency_s": 29.8
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"ESP32 edge nodes perform only synchronized accelerometer acquisition and MQTT publication to a broker/database; the hybrid CNN-RNN-attention models are trained and evaluated centrally on the collected dataset with no description of on-device, TinyML or local inference.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"robotic arms\",\n  \"sensors\": \"MEMS accelerometers (MPU6886)\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

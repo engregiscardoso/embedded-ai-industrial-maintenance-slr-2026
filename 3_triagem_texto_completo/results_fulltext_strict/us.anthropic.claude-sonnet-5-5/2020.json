@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (C1) and centred on predictive error detection (C2), using a feature-drift outlier method, a J48 decision tree and regression (C3). The NetPi edge device collects data, but the text never says the drift analysis runs on it, and the data are stored on a central server. The analysis appears to be done offline, so C4 is not demonstrated. Under the strict reading, edge inference is not evidenced, and the drift analysis is a statistical method rather than a clearly ML model deployed on the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Hilscher NetPi (industrial Raspberry Pi 3), used for data acquisition",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Production machine in a live production line (PLC-controlled)",
+  "sensors": "All OPC UA variables from the PLC (temperature, vibration, electrical current, etc.; models NR)",
+  "signals": "Process variables sampled at 10 Hz (temperature, vibration, current, alarms, program info)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "2020",
+  "title": "Predicting Machine Errors based on Adaptive Sensor Data Drifts in a Real World Industrial Setup",
+  "file": "predicting machine errors based on adaptive sensor data drifts in a real world industrial setup.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM STATE AND GOAL",
+    "method: IV. METHOD FOR AN ERROR PREDICTION IN AN UNKNOWN INDUSTRIAL SYSTEM",
+    "method: VI. ANALYSING THE FEATURE DRIFT FOR ERROR PREDICTION",
+    "results: V. REAL WORLD PILOT STUDY FOR DATA COLLECTION AND ANALYSIS",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 38508,
+  "truncated": false,
+  "input_tokens": 12708,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 12708,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.029846,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (C1) and centred on predictive error detection (C2), using a feature-drift outlier method, a J48 decision tree and regression (C3). The NetPi edge device collects data, but the text never says the drift analysis runs on it, and the data are stored on a central server. The analysis appears to be done offline, so C4 is not demonstrated. Under the strict reading, edge inference is not evidenced, and the drift analysis is a statistical method rather than a clearly ML model deployed on the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Hilscher NetPi (industrial Raspberry Pi 3), used for data acquisition\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Production machine in a live production line (PLC-controlled)\",\"sensors\":\"All OPC UA variables from the PLC (temperature, vibration, electrical current, etc.; models NR)\",\"signals\":\"Process variables sampled at 10 Hz (temperature, vibration, current, alarms, program info)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study uses industrial factory sensor data to forecast voltage conditions associated with equipment failure, implements machine-learning models, and reports model training and processing on Raspberry Pi edge devices. It reports results from real factory data; although a journal publication is identified, peer review is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 (8GB) SBC cluster; Raspberry Pi 3B+ storage controller; sensor relay nodes based on STM32 or ESP32",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Four factory gauging machines / sensitive gauging equipment",
+  "sensors": "Power monitor/power sensor; model NR",
+  "signals": "Voltage fluctuations",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:08:58-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "991",
+  "title": "industrial iot sensor data federation in an enterprise for an early failure prediction",
+  "file": "industrial iot sensor data federation in an enterprise for an early failure prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. I ntroduction",
+    "method: 3. T he methodology",
+    "results: 4. R esults and discussions",
+    "conclusion: 5. C onclusions and F uture W ork"
+  ],
+  "chars_sent": 42339,
+  "truncated": false,
+  "input_tokens": 10041,
+  "output_tokens": 1186,
+  "usage": {
+    "input_tokens": 10041,
+    "output_tokens": 1186,
+    "estimated_cost_usd": 0.001597,
+    "latency_s": 10.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study uses industrial factory sensor data to forecast voltage conditions associated with equipment failure, implements machine-learning models, and reports model training and processing on Raspberry Pi edge devices. It reports results from real factory data; although a journal publication is identified, peer review is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 (8GB) SBC cluster; Raspberry Pi 3B+ storage controller; sensor relay nodes based on STM32 or ESP32\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Four factory gauging machines / sensitive gauging equipment\",\"sensors\":\"Power monitor/power sensor; model NR\",\"signals\":\"Voltage fluctuations\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

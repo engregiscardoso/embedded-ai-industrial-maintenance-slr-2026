@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "SVM is trained and evaluated offline on a collected vibration dataset from a motor test bench for bearing fault classification, but the described architecture uses the PLC and Raspberry Pi 3 solely for acquisition and MQTT transfer to AWS Cloud, with no local/edge inference of the model (only claimed as suitable for future edge use).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3, Siemens S7-1200 PLC, IFM AL1300",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor bearings (6204 2RS)",
+  "sensors": "VVB001 vibration IO-Link sensor",
+  "signals": "vibration (V-RMS, a-RMS, a-Peak, Crest Factor), temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:00:34-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1564",
+  "title": "Intelligent Fault Diagnosis of Induction Motor Bearings Using SVM Algorithm for Predictive Maintenance Industrial Applications",
+  "file": "intelligent fault diagnosis of induction motor bearings using svm algorithm for predictive maintenance industrial applic.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MODEL TRAINING",
+    "conclusion: IV. CONCLUSIONS"
+  ],
+  "chars_sent": 23887,
+  "truncated": false,
+  "input_tokens": 6017,
+  "output_tokens": 3194,
+  "usage": {
+    "input_tokens": 6017,
+    "output_tokens": 3194,
+    "estimated_cost_usd": 0.034318,
+    "latency_s": 37.1
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"SVM is trained and evaluated offline on a collected vibration dataset from a motor test bench for bearing fault classification, but the described architecture uses the PLC and Raspberry Pi 3 solely for acquisition and MQTT transfer to AWS Cloud, with no local/edge inference of the model (only claimed as suitable for future edge use).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi 3, Siemens S7-1200 PLC, IFM AL1300\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"induction motor bearings (6204 2RS)\",\n  \"sensors\": \"VVB001 vibration IO-Link sensor\",\n  \"signals\": \"vibration (V-RMS, a-RMS, a-Peak, Crest Factor), temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

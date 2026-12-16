@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper describes a physical water-filtration test bench with motor, bearings and pump, implements an MLP neural network that classifies healthy versus inner/outer-ring bearing faults from real speed and acceleration measurements, and treats diagnosis/prognosis for predictive maintenance as the central evaluated contribution. No statement places inference exclusively in the cloud, so C4 remains NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing (6205-Z), motor, pump",
+  "sensors": "accelerometer (speed and acceleration measurements)",
+  "signals": "vibration (acceleration), speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:17:17-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1207",
+  "title": "development process to bearing fault diagnostic and prognostic for the predictive maintenance era",
+  "file": "Development-process-to-bearing-fault-diagnostic-and-prognostic-for-the-predictive-maintenance-era_2022_EDP-Sciences.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Predictive maintenance",
+    "method: 3 Case study",
+    "results: 4 Result and discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 13858,
+  "truncated": false,
+  "input_tokens": 3784,
+  "output_tokens": 2225,
+  "usage": {
+    "input_tokens": 3784,
+    "output_tokens": 2225,
+    "estimated_cost_usd": 0.02301,
+    "latency_s": 16.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper describes a physical water-filtration test bench with motor, bearings and pump, implements an MLP neural network that classifies healthy versus inner/outer-ring bearing faults from real speed and acceleration measurements, and treats diagnosis/prognosis for predictive maintenance as the central evaluated contribution. No statement places inference exclusively in the cloud, so C4 remains NR rather than NOT_MET.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"bearing (6205-Z), motor, pump\",\n  \"sensors\": \"accelerometer (speed and acceleration measurements)\",\n  \"signals\": \"vibration (acceleration), speed\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about vehicle ignition failure prediction (DTC P0300) with LR, GNB and CNN trained in federated learning. However, the experiments were run as a Flower simulation on a laptop (Intel i7, 16 GB RAM) and the authors state that edge-based clients were not deployed. No inference ran on embedded or edge hardware, and the embedded/edge suitability is only inferred. The text also describes the automotive context as only a representative case. C1 is weak but it is not the decisive point.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (simulation on a laptop with Intel Core i7-1355U, 16 GB RAM)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "vehicle engine ignition system (powertrain, misfire DTC P0300)",
+  "sensors": "OBD-II parameters (coolant temperature, MAF, RPM, fuel trims, throttle position, etc.)",
+  "signals": "OBD-II operational parameters (tabular)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1684",
+  "title": "Resource-Efficient Federated Learning for Failure Prediction: A Case Study from the Automotive Industry",
+  "file": "Resource-Efficient_Federated_Learning_for_Failure_Prediction_A_Case_Study_from_the_Automotive_Industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: 1657 ISBN 979-8-3315-5837-6",
+    "method: II. TECHNOLOGICAL CONTEXTUALIZATION",
+    "method: III. MATERIALS AND METHODS",
+    "method: V. CHALLENGES AND FUTURE WORK",
+    "conclusion: VI. CONCLUSIONS"
+  ],
+  "chars_sent": 37063,
+  "truncated": false,
+  "input_tokens": 13387,
+  "output_tokens": 438,
+  "usage": {
+    "input_tokens": 13387,
+    "output_tokens": 438,
+    "estimated_cost_usd": 0.031154,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about vehicle ignition failure prediction (DTC P0300) with LR, GNB and CNN trained in federated learning. However, the experiments were run as a Flower simulation on a laptop (Intel i7, 16 GB RAM) and the authors state that edge-based clients were not deployed. No inference ran on embedded or edge hardware, and the embedded/edge suitability is only inferred. The text also describes the automotive context as only a representative case. C1 is weak but it is not the decisive point.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (simulation on a laptop with Intel Core i7-1355U, 16 GB RAM)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"vehicle engine ignition system (powertrain, misfire DTC P0300)\",\"sensors\":\"OBD-II parameters (coolant temperature, MAF, RPM, fuel trims, throttle position, etc.)\",\"signals\":\"OBD-II operational parameters (tabular)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

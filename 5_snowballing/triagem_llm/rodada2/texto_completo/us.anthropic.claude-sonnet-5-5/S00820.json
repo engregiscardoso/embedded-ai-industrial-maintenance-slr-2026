@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper applies a DSCNN-GAP deep model to rolling bearing fault diagnosis. Edge nodes fine-tune and run inference locally, using CWRU public data plus real experimental bench data (CUT-2 platform). The edge nodes are ordinary desktop CPUs (Ryzen 5 3600), but the edge-computing framing is explicit and the model is lightweight, so C4 is accepted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge nodes: PCs with AMD Ryzen 5 3600, 16 GB RAM (Windows 10)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing (CWRU motor test rig; CUT-2 platform with 6900ZZ bearing)",
+  "sensors": "acceleration vibration sensors (X, Y, Z axes); models NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:47:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00820",
+  "title": "research on the rapid diagnostic method of rolling bearing fault based on cloud–edge collaboration",
+  "file": "S00820 - research on the rapid diagnostic method of rolling bearing fault based on cloud–edge collaboration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. The CloudEdge Collaboration Diagnostic Framework and Algorithm",
+    "method: 3. DS Evidence Theory",
+    "results: 4. Relevant Experiments and Results Analysis",
+    "conclusion: 5. Conclusions and Future Work"
+  ],
+  "chars_sent": 57015,
+  "truncated": false,
+  "input_tokens": 23119,
+  "output_tokens": 414,
+  "usage": {
+    "input_tokens": 23119,
+    "output_tokens": 414,
+    "estimated_cost_usd": 0.050378,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper applies a DSCNN-GAP deep model to rolling bearing fault diagnosis. Edge nodes fine-tune and run inference locally, using CWRU public data plus real experimental bench data (CUT-2 platform). The edge nodes are ordinary desktop CPUs (Ryzen 5 3600), but the edge-computing framing is explicit and the model is lightweight, so C4 is accepted.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge nodes: PCs with AMD Ryzen 5 3600, 16 GB RAM (Windows 10)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing (CWRU motor test rig; CUT-2 platform with 6900ZZ bearing)\",\"sensors\":\"acceleration vibration sensors (X, Y, Z axes); models NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

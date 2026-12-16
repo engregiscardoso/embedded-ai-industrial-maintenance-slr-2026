@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Fault detection on AC motors in an IIoT setting using a SCINet DNN split between edge devices and a cloud server. Part of the model runs on the edge, so inference is hybrid and partly local. Sensor data (vibration, current, temperature, ambient) appears to be real, though the abstract does not state this explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "AC motor",
+  "sensors": "vibration, current, temperature, ambient sensors",
+  "signals": "vibration, current, temperature, ambient",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "30",
+  "doi": "10.25673/124562",
+  "title": "split learning for predictive maintenance in industrial internet of things"
+}

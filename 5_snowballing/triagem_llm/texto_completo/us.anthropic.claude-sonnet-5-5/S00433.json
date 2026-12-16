@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The edge model runs INT8 inference on an ESP32-S3 for fault classification and TTF estimation, so C1-C4 are met. However, the training and test data are a constructed, balanced dataset augmented to \"simulate rare, physically plausible fault events\". The SCANIA dataset was used only to check overall trends, and the network outages were simulated. The text does not show validation on real equipment data, so C5 is treated as NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 (dual-core Xtensa LX7, 240 MHz, 512 KB SRAM), TensorFlow Lite Micro with ESP-IDF",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "rotating machinery (motors, pumps, bearings) in general; no specific physical machine identified",
+  "sensors": "NR",
+  "signals": "vibration (X/Y/Z), temperature, current, humidity, sound level",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00433",
+  "title": "design of a lightweight edge-ai system for predictive maintenance on esp32-s3",
+  "file": "S00433 - design of a lightweight edge-ai system for predictive maintenance on esp32-s3.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Data Collection, Pre-Processing, and Feature Engineering for Predictive Maintenance",
+    "method: 4. Model Architecture and Training",
+    "method: 6. Deployed Model Under Platform Constraints",
+    "results: 5. Performance and Reliability Assessment",
+    "conclusion: 7. Conclusions"
+  ],
+  "chars_sent": 38782,
+  "truncated": false,
+  "input_tokens": 15147,
+  "output_tokens": 422,
+  "usage": {
+    "input_tokens": 15147,
+    "output_tokens": 422,
+    "estimated_cost_usd": 0.034514,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The edge model runs INT8 inference on an ESP32-S3 for fault classification and TTF estimation, so C1-C4 are met. However, the training and test data are a constructed, balanced dataset augmented to \\\"simulate rare, physically plausible fault events\\\". The SCANIA dataset was used only to check overall trends, and the network outages were simulated. The text does not show validation on real equipment data, so C5 is treated as NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 (dual-core Xtensa LX7, 240 MHz, 512 KB SRAM), TensorFlow Lite Micro with ESP-IDF\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"rotating machinery (motors, pumps, bearings) in general; no specific physical machine identified\",\"sensors\":\"NR\",\"signals\":\"vibration (X/Y/Z), temperature, current, humidity, sound level\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

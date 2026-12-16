@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study covers fault diagnosis of milling machines in an industrial context, using a lightweight MLP and random forest on multi-sensor vibration data. The abstract describes 'edge-oriented deployment' and resource-constrained environments but does not state that inference actually runs on an edge device, so C4 is NR. No criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "high-precision milling machine (bearing housing, eccentricity faults)",
+  "sensors": "vibration sensors in three directions (models NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2144,
+  "output_tokens": 326,
+  "article_id": "S01807",
+  "doi": "10.3390/s26206449",
+  "title": "A Lightweight Multi-Sensor Feature-Level Fusion Framework for Noise-Robust Fault Diagnosis of High-Precision Milling Machines",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study covers fault diagnosis of milling machines in an industrial context, using a lightweight MLP and random forest on multi-sensor vibration data. The abstract describes 'edge-oriented deployment' and resource-constrained environments but does not state that inference actually runs on an edge device, so C4 is NR. No criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"high-precision milling machine (bearing housing, eccentricity faults)\",\"sensors\":\"vibration sensors in three directions (models NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

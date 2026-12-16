@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study covers vibration-based fault diagnosis (unbalance, load, rotor obstruction) of a rotating machine on an experimental bench, using logistic regression and a neural network. Sensor nodes with a microcontroller pre-analyze the FFT on the node, but where the classifiers run is not stated, so C4 is NR, which is not grounds for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Highly-integrated microcontroller with Wi-Fi/BLE (likely ESP32) and a MEMS accelerometer",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Electric bicycle motor rotating machine apparatus (shaft and support table)",
+  "sensors": "MEMS accelerometers (low-cost WSN nodes)",
+  "signals": "vibration (acceleration, FFT spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:07:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1969,
+  "output_tokens": 389,
+  "article_id": "S01322",
+  "doi": "10.1109/mim.2020.9234762",
+  "title": "Low-cost MEMS accelerometer network for rotating machine vibration diagnostics",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study covers vibration-based fault diagnosis (unbalance, load, rotor obstruction) of a rotating machine on an experimental bench, using logistic regression and a neural network. Sensor nodes with a microcontroller pre-analyze the FFT on the node, but where the classifiers run is not stated, so C4 is NR, which is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Highly-integrated microcontroller with Wi-Fi/BLE (likely ESP32) and a MEMS accelerometer\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Electric bicycle motor rotating machine apparatus (shaft and support table)\",\"sensors\":\"MEMS accelerometers (low-cost WSN nodes)\",\"signals\":\"vibration (acceleration, FFT spectrum)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

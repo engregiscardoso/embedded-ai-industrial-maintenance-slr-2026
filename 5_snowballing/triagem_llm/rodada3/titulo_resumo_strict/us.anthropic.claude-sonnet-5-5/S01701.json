@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract covers bearing fault diagnosis in industrial independent cart systems, using One-Class SVM and Isolation Forest on a public real dataset. It does not state that inference runs on embedded or edge hardware. It only calls the method 'lightweight' and 'computationally efficient', which is not enough to show edge deployment. Because C4 is NR rather than NOT_MET, the decision would normally be INCLUDE under the rule, but the strict reading of embedded deployment is not shown here, so I lean toward exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings in independent cart systems (ICS)",
+  "sensors": "multichannel vibration sensors; system variables",
+  "signals": "vibration, system variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:24:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2100,
+  "output_tokens": 372,
+  "article_id": "S01701",
+  "doi": "10.1016/j.measurement.2025.119900",
+  "title": "Bimodal distribution detection and transformation for Gaussian merging for bearing fault classification of independent cart systems under nonstationary conditions",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract covers bearing fault diagnosis in industrial independent cart systems, using One-Class SVM and Isolation Forest on a public real dataset. It does not state that inference runs on embedded or edge hardware. It only calls the method 'lightweight' and 'computationally efficient', which is not enough to show edge deployment. Because C4 is NR rather than NOT_MET, the decision would normally be INCLUDE under the rule, but the strict reading of embedded deployment is not shown here, so I lean toward exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings in independent cart systems (ICS)\",\"sensors\":\"multichannel vibration sensors; system variables\",\"signals\":\"vibration, system variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

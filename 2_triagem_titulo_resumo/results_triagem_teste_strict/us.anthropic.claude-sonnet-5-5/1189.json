@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2, C5 (NR)",
+  "justification": "The paper presents a decision tree implementation on SoC FPGAs for edge processing and cites predictive maintenance and vibration-based condition monitoring only as motivation. The abstract does not show maintenance being evaluated (for example fault detection on a real machine), nor does it state the data origin or equipment. C2 is therefore not demonstrated, and the core of the review is not visible in the abstract.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "SoC-based FPGA (processor + FPGA fabric, Vivado HLS, AXI interfaces)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "vibration sensors (generic)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:32:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1766,
+  "output_tokens": 347,
+  "article_id": "1189",
+  "doi": "10.1145/3535044.3535056",
+  "title": "a novel scalable decision tree implementation on soc based fpgas",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2, C5 (NR)\",\"justification\":\"The paper presents a decision tree implementation on SoC FPGAs for edge processing and cites predictive maintenance and vibration-based condition monitoring only as motivation. The abstract does not show maintenance being evaluated (for example fault detection on a real machine), nor does it state the data origin or equipment. C2 is therefore not demonstrated, and the core of the review is not visible in the abstract.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"SoC-based FPGA (processor + FPGA fabric, Vivado HLS, AXI interfaces)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"vibration sensors (generic)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

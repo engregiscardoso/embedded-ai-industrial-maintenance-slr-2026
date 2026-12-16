@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (CNC milling), focuses on tool wear prediction for condition monitoring, and uses a CNN with real public data. However, the model was only quantised to TensorFlow Lite and evaluated for size and inference time, apparently on a workstation. It was never deployed or run on an edge or embedded device, and the text says only that the model is 'suitable for' edge deployment. The conclusion lists validation through real-world experiments as future work. This is a lenient reading of C4 that I could not settle with certainty.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC milling machine cutting tool (end mill)",
+  "sensors": "dynamometer force sensors (X, Y, Z) and machine controller torque/force signals",
+  "signals": "cutting force, torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:28:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "11",
+  "title": "tool wear prediction using multi-domain features and quantised attention embedded cnn",
+  "file": "tool wear prediction using multi-domain features and quantised attention embedded cnn.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Proposed technique",
+    "method: 3. Feature engineering",
+    "results: 4. Experimental analysis",
+    "results: 5. Results and discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 64941,
+  "truncated": false,
+  "input_tokens": 24927,
+  "output_tokens": 383,
+  "usage": {
+    "input_tokens": 24927,
+    "output_tokens": 383,
+    "estimated_cost_usd": 0.053684,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (CNC milling), focuses on tool wear prediction for condition monitoring, and uses a CNN with real public data. However, the model was only quantised to TensorFlow Lite and evaluated for size and inference time, apparently on a workstation. It was never deployed or run on an edge or embedded device, and the text says only that the model is 'suitable for' edge deployment. The conclusion lists validation through real-world experiments as future work. This is a lenient reading of C4 that I could not settle with certainty.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC milling machine cutting tool (end mill)\",\"sensors\":\"dynamometer force sensors (X, Y, Z) and machine controller torque/force signals\",\"signals\":\"cutting force, torque\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

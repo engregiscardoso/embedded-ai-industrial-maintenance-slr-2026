@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study addresses in-situ tool condition monitoring of milling cutters (tool wear diagnosis) in metal-cutting manufacturing, using CNN architectures designed by a genetic algorithm with transfer learning. Inference runs on Jetson Nano edge devices with latency under 37 ms, and the data come from a real milling experiment with images of machined surface texture. Training is done on GPU servers.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (two units); Dell T430 servers for training",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "milling cutter (tool wear)",
+  "sensors": "industrial camera with ring light (machine vision); tool microscope for flank wear",
+  "signals": "images (texture of machined surface)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00799",
+  "title": "automatically designing network-based deep transfer learning architectures based on genetic algorithm for in-situ tool condition monitoring",
+  "file": "S00799 - automatically designing network-based deep transfer learning architectures based on genetic algorithm for in-situ tool condition monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. PROPOSED METHOD",
+    "results: III. EXPERIMENT AND ANALYSIS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 40206,
+  "truncated": false,
+  "input_tokens": 16455,
+  "output_tokens": 374,
+  "usage": {
+    "input_tokens": 16455,
+    "output_tokens": 374,
+    "estimated_cost_usd": 0.03665,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study addresses in-situ tool condition monitoring of milling cutters (tool wear diagnosis) in metal-cutting manufacturing, using CNN architectures designed by a genetic algorithm with transfer learning. Inference runs on Jetson Nano edge devices with latency under 37 ms, and the data come from a real milling experiment with images of machined surface texture. Training is done on GPU servers.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (two units); Dell T430 servers for training\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"milling cutter (tool wear)\",\"sensors\":\"industrial camera with ring light (machine vision); tool microscope for flank wear\",\"signals\":\"images (texture of machined surface)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

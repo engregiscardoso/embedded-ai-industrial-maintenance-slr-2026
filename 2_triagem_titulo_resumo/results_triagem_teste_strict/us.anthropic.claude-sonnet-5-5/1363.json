@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study addresses predictive maintenance and RUL of an industrial diaphragm pump, using OC-SVM and PCA-HI Wiener prognostics on real data, so C1, C2, C3 and C5 are met. However, it does not report deployment on embedded or edge hardware. It only says sub-second runtime 'indicates suitability' for edge deployment, which is not actual edge inference. NR on C4 alone would not exclude, but the edge evidence is only a suggestion of future suitability, so I judge it too weak and exclude under the strict reading.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial diaphragm pump",
+  "sensors": "flow measurements",
+  "signals": "flow (sparse, intermittent)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:22:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2133,
+  "output_tokens": 373,
+  "article_id": "1363",
+  "doi": "10.1109/ACCESS.2026.3699754",
+  "title": "Event-Based Digital Twin State Formulation for Probabilistic Prognostics Under Sparse Industrial Sensing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study addresses predictive maintenance and RUL of an industrial diaphragm pump, using OC-SVM and PCA-HI Wiener prognostics on real data, so C1, C2, C3 and C5 are met. However, it does not report deployment on embedded or edge hardware. It only says sub-second runtime 'indicates suitability' for edge deployment, which is not actual edge inference. NR on C4 alone would not exclude, but the edge evidence is only a suggestion of future suitability, so I judge it too weak and exclude under the strict reading.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial diaphragm pump\",\"sensors\":\"flow measurements\",\"signals\":\"flow (sparse, intermittent)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

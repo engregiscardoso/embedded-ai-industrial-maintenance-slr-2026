@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates an implemented AI predictive-maintenance system for induction-motor drives, including bearing-fault detection and RUL estimation, using physical test rigs and a pilot. Inference runs locally on an NVIDIA Jetson Orin Nano; the text does not report peer-review or publication-date details.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin Nano (4 GB) for inference; STM32H7 acquisition board",
+  "inference_location": "edge",
+  "training_location": "cloud and edge",
+  "data_origin": "real bench (plus synthetic digital-twin training data)",
+  "monitored_equipment": "7.5 kW induction-motor drives; bearing faults",
+  "sensors": "Six-axis MEMS accelerometer, Rogowski-coil current probe, fibre-optic Pt100 temperature sensors",
+  "signals": "Vibration, phase current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:04:47-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "855",
+  "title": "investigation of the capabilities of artificial intelligence in predictive maintenance of technical equipment",
+  "file": "Investigation_of_the_Capabilities_of_Artificial_Intelligence_in_Predictive_Maintenance_of_Technical_Equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. PROPOSED FRAMEWORK INTEGRATED DESCRIPTION",
+    "method: V. EXPERIMENTAL SETUP",
+    "results: VI. RESULTS & EVALUATION",
+    "results: VII. DISCUSSION",
+    "conclusion: VIII.CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 19319,
+  "truncated": false,
+  "input_tokens": 4872,
+  "output_tokens": 602,
+  "usage": {
+    "input_tokens": 4872,
+    "output_tokens": 602,
+    "estimated_cost_usd": 0.000788,
+    "latency_s": 5.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates an implemented AI predictive-maintenance system for induction-motor drives, including bearing-fault detection and RUL estimation, using physical test rigs and a pilot. Inference runs locally on an NVIDIA Jetson Orin Nano; the text does not report peer-review or publication-date details.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Orin Nano (4 GB) for inference; STM32H7 acquisition board\",\"inference_location\":\"edge\",\"training_location\":\"cloud and edge\",\"data_origin\":\"real bench (plus synthetic digital-twin training data)\",\"monitored_equipment\":\"7.5 kW induction-motor drives; bearing faults\",\"sensors\":\"Six-axis MEMS accelerometer, Rogowski-coil current probe, fibre-optic Pt100 temperature sensors\",\"signals\":\"Vibration, phase current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The deep learning models (LSTM, GRU) were trained and evaluated on synthetic data from a MATLAB Powertrain Blockset simulation, so validation used only simulated data (C5 NOT_MET). The embedded OBD2 system only acquires data, and the abstract does not say the AI runs on it (C4 NR). The context is automotive rather than clearly industrial machinery (C1 is uncertain).",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "vehicle diesel engine exhaust system (exhaust backpressure)",
+  "sensors": "OBD2 vehicle data (simulated engine sensor data)",
+  "signals": "engine/vehicle OBD2 parameters, exhaust backpressure, power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:21:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1912,
+  "output_tokens": 371,
+  "article_id": "906",
+  "doi": "10.3390/vehicles7040134",
+  "title": "using deep learning for predictive maintenance: a study on exhaust backpressure and power loss",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The deep learning models (LSTM, GRU) were trained and evaluated on synthetic data from a MATLAB Powertrain Blockset simulation, so validation used only simulated data (C5 NOT_MET). The embedded OBD2 system only acquires data, and the abstract does not say the AI runs on it (C4 NR). The context is automotive rather than clearly industrial machinery (C1 is uncertain).\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"vehicle diesel engine exhaust system (exhaust backpressure)\",\"sensors\":\"OBD2 vehicle data (simulated engine sensor data)\",\"signals\":\"engine/vehicle OBD2 parameters, exhaust backpressure, power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The system runs on an ESP32 at the edge for condition monitoring on an industrial compressor. It uses RMS, FFT and ISO 10816-3 threshold classification, and the abstract explicitly says it works without predictive or machine learning algorithms, so AI/ML is not implemented.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial reciprocating compressor",
+  "sensors": "2x ADXL345 accelerometers, 2 temperature sensors",
+  "signals": "vibration, temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1951,
+  "output_tokens": 310,
+  "article_id": "S01513",
+  "doi": "10.58291/ijec.v5i1.519",
+  "title": "IoT-Based Real-Time Vibration and Temperature Monitoring System for Industrial Machinery Using ESP32 and MQTT",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The system runs on an ESP32 at the edge for condition monitoring on an industrial compressor. It uses RMS, FFT and ISO 10816-3 threshold classification, and the abstract explicitly says it works without predictive or machine learning algorithms, so AI/ML is not implemented.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial reciprocating compressor\",\"sensors\":\"2x ADXL345 accelerometers, 2 temperature sensors\",\"signals\":\"vibration, temperature\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

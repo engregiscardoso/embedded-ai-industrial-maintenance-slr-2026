@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study uses real factory end-of-line BLDC motor data (three-phase currents) for fault/anomaly detection. An LSTM autoencoder is trained and deployed on an STM32H563 MCU via X-CUBE-AI, with measured on-device latency and memory. The maintenance focus is fault detection in production testing, tied to a predictive-maintenance board; this is somewhat borderline but acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H563 MCU (Cortex-M33, 250 MHz, 640 kB SRAM, 2 MB Flash) with X-CUBE-AI",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "BLDC motors (washing machine motors, 400 W) at end-of-line production testing",
+  "sensors": "three-phase current measurements (also torque, vibration and noise in the dataset, but only current used); sensor models NR",
+  "signals": "three-phase currents (U, V, W) sampled at 20 kHz, decimated to 625 Hz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01129",
+  "title": "embedded lstm-autoencoder for fft-guided bldc motor fault detection",
+  "file": "S01129 - embedded lstm-autoencoder for fft-guided bldc motor fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "results: 4 Results and discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 45327,
+  "truncated": false,
+  "input_tokens": 18228,
+  "output_tokens": 456,
+  "usage": {
+    "input_tokens": 18228,
+    "output_tokens": 456,
+    "estimated_cost_usd": 0.041016,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study uses real factory end-of-line BLDC motor data (three-phase currents) for fault/anomaly detection. An LSTM autoencoder is trained and deployed on an STM32H563 MCU via X-CUBE-AI, with measured on-device latency and memory. The maintenance focus is fault detection in production testing, tied to a predictive-maintenance board; this is somewhat borderline but acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H563 MCU (Cortex-M33, 250 MHz, 640 kB SRAM, 2 MB Flash) with X-CUBE-AI\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"BLDC motors (washing machine motors, 400 W) at end-of-line production testing\",\"sensors\":\"three-phase current measurements (also torque, vibration and noise in the dataset, but only current used); sensor models NR\",\"signals\":\"three-phase currents (U, V, W) sampled at 20 kHz, decimated to 625 Hz\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The paper targets worker productivity through activity recognition, not equipment maintenance; it explicitly says it departs from predictive maintenance research. Edge computers only capture data, while the analysis runs on cloud servers.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "edge computers (data capture only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "workers (meat processing plant), not machines",
+  "sensors": "wearable accelerometer and gyroscope",
+  "signals": "acceleration, gyroscopic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:49:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2014,
+  "output_tokens": 291,
+  "article_id": "2036",
+  "doi": "10.1109/ICDCS.2019.00139",
+  "title": "An industrial IoT solution for evaluating workers' performance via activity recognition",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The paper targets worker productivity through activity recognition, not equipment maintenance; it explicitly says it departs from predictive maintenance research. Edge computers only capture data, while the analysis runs on cloud servers.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"edge computers (data capture only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"workers (meat processing plant), not machines\",\"sensors\":\"wearable accelerometer and gyroscope\",\"signals\":\"acceleration, gyroscopic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

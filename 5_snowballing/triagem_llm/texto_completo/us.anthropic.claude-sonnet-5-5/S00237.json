@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The case study detects imbalance and bearing faults in a small industrial motor with an accelerometer, using a quantized and pruned 1D-CNN that runs on an STM32F407 (ARM Cortex-M4) microcontroller. Data come from a physical motor setup with induced faults. Fault detection is the central focus, so C1-C5 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F407 Discovery (ARM Cortex-M4); NVIDIA Jetson Nano mentioned",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "small industrial motor (imbalance and bearing defects)",
+  "sensors": "accelerometer (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00237",
+  "title": "edge ai for real-time fault detection in embedded systems",
+  "file": "S00237 - Edge AI for Real-Time Fault Detection in Embedded Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Objective and Scope",
+    "method: 4. Case Study: Real-Time Motor Fault Detection Using Edge AI",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 8327,
+  "truncated": false,
+  "input_tokens": 4338,
+  "output_tokens": 351,
+  "usage": {
+    "input_tokens": 4338,
+    "output_tokens": 351,
+    "estimated_cost_usd": 0.012186,
+    "latency_s": 4.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The case study detects imbalance and bearing faults in a small industrial motor with an accelerometer, using a quantized and pruned 1D-CNN that runs on an STM32F407 (ARM Cortex-M4) microcontroller. Data come from a physical motor setup with induced faults. Fault detection is the central focus, so C1-C5 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F407 Discovery (ARM Cortex-M4); NVIDIA Jetson Nano mentioned\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"small industrial motor (imbalance and bearing defects)\",\"sensors\":\"accelerometer (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

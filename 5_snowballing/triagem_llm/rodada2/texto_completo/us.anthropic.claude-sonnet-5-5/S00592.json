@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a tool wear prediction task on CNC milling with a CNN trained on real data. All training and testing ran on an Alibaba ECS cloud server with a Tesla P100 GPU, and no embedded or edge deployment is reported. This makes C4 NOT_MET, since inference runs on a server/cloud platform.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC milling machine ball nose tungsten carbide cutter (tool wear)",
+  "sensors": "Kistler 3-component dynamometer, three Kistler piezo accelerometers, Kistler AE sensor, NI DAQ PCI1200",
+  "signals": "cutting force (3-D), vibration (3-D), acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:41:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00592",
+  "title": "tool wear predicting based on multisensory raw signals fusion by reshaped time series convolutional neural network in manufacturing",
+  "file": "S00592 - tool wear predicting based on multisensory raw signals fusion by reshaped time series convolutional neural network in manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: IV. EXPERIMENTAL DATASETS",
+    "results: V. RESULTS AND DISCUSSIONS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 34968,
+  "truncated": false,
+  "input_tokens": 13088,
+  "output_tokens": 370,
+  "usage": {
+    "input_tokens": 13088,
+    "output_tokens": 370,
+    "estimated_cost_usd": 0.029876,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a tool wear prediction task on CNC milling with a CNN trained on real data. All training and testing ran on an Alibaba ECS cloud server with a Tesla P100 GPU, and no embedded or edge deployment is reported. This makes C4 NOT_MET, since inference runs on a server/cloud platform.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC milling machine ball nose tungsten carbide cutter (tool wear)\",\"sensors\":\"Kistler 3-component dynamometer, three Kistler piezo accelerometers, Kistler AE sensor, NI DAQ PCI1200\",\"signals\":\"cutting force (3-D), vibration (3-D), acoustic emission\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

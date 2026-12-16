@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The study compares SDP-CNN and spectrogram-CNN fault detection on public bearing vibration datasets, so maintenance (C2), CNN use (C3) and real data (C5) are met. However, there is no embedded or edge inference, and real-time implementation is only mentioned as future work. C1 is weak because it covers only mechanical systems and bearings, with no explicit industrial context. The core criteria are not clearly met, so the article is excluded under the strict rule.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1836,
+  "output_tokens": 322,
+  "article_id": "S01507",
+  "doi": "10.37965/jdmd.2025.888",
+  "title": "A Comparative Study between SDP-CNN and Time–Frequency-CNN based Approaches for Fault Detection",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4\",\"justification\":\"The study compares SDP-CNN and spectrogram-CNN fault detection on public bearing vibration datasets, so maintenance (C2), CNN use (C3) and real data (C5) are met. However, there is no embedded or edge inference, and real-time implementation is only mentioned as future work. C1 is weak because it covers only mechanical systems and bearings, with no explicit industrial context. The core criteria are not clearly met, so the article is excluded under the strict rule.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

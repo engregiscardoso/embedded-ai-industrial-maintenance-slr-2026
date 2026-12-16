@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The abstract describes a meta-federated RL framework for predictive maintenance in IIoT, which satisfies the industrial and maintenance criteria, and the 91% accuracy shows the model was implemented. However, the architecture sends IIoT sensor data to the cloud, and there is no mention of edge or embedded inference. The data origin is also not stated. Under the strict rule, C4 is closer to NOT_MET because the data goes to the cloud and no on-device inference is described. EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:49:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1743,
+  "output_tokens": 345,
+  "article_id": "103",
+  "doi": "10.1109/ICSSAS68835.2026.11559433",
+  "title": "adaptive meta-federated reinforcement learning framework for intelligent predictive maintenance in industry 4.0 iiot systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The abstract describes a meta-federated RL framework for predictive maintenance in IIoT, which satisfies the industrial and maintenance criteria, and the 91% accuracy shows the model was implemented. However, the architecture sends IIoT sensor data to the cloud, and there is no mention of edge or embedded inference. The data origin is also not stated. Under the strict rule, C4 is closer to NOT_MET because the data goes to the cloud and no on-device inference is described. EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

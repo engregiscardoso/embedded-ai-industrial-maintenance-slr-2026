@@ -1,0 +1,261 @@
+﻿study_id,bib_key,spq5_strategies,spq5_answer
+20,wei2026tfgmamba,Lightweight architecture design or search; Input and data reduction,"Lightweight architecture design: linear-complexity Mamba (O(n)) instead of quadratic attention; compact model — 121K parameters, 0.46 MB FP32 (Table 11), fitting in ARM L2 cache; ~3.2 MFLOPs vs 5.7 MFLOPs for the Transformer (Estimated: bottom-up theoretical FLOPs analysis; Table 13 lists 0.01 GFLOPs at L=100). Divergences: the introduction and conclusion report 0.081M/81K parameters vs 121K in Table 11; parameter reduction vs Transformer is given as 48.9% (abstract), 48.6% (Sec. 4.5) and 49.4% (conclusion) (121K vs 235K = 48.5%). Dimensionality reduction via 26 statistical features instead of raw signals; ablation-guided component prioritization (e.g., SEFA can be disabled). No quantization/pruning."
+32,rajasekar2026smart,Input and data reduction,"Lightweight classical ML (Random Forest) with compact handcrafted features (RMS, kurtosis, crest factor, spectral entropy, band energy) instead of deep models; no compression/quantization reported."
+41,janani2026hybrid,Quantization and fixed-point arithmetic; Pruning and sparsification,"Quantization and pruning (Claimed; no implementation details or before/after measurements reported) to reduce storage and energy while keeping accuracy. Divergence: abstract says optimization gives an energy decrease of ~12%, Table II says '12% less than CNN' (baseline = standalone CNN, not the unoptimized model), and Sec. IV-B text says the hybrid 'consumed 12 percent of the energy used by the pure CNN model'."
+44,sanchez2026framework,Lightweight architecture design or search; Hardware-level acceleration,"Compact AE (5,772 weights, ~22.5 KB); tanh lookup table; streaming data from SD card (256-byte buffer) to train beyond SRAM; incremental Z-score normalization; mean aggregation of features; model fragmentation for LoRaWAN payloads; topology study (Cases 1–8) balancing size vs accuracy; selective weekly updates to reduce communication/computation."
+57,qiao2026lightweight,Knowledge distillation; Lightweight architecture design or search; System-level strategies,"Depthwise separable convolutions (~1/9 computation, 0.58M parameters, ~92% fewer than CNN-LSTM) and knowledge distillation (teacher 7.2M params); confidence-based edge–cloud offloading."
+72,fahmy2026predictive,Quantization and fixed-point arithmetic,"INT8 post-training quantization (model 1.8 MB), architectural pruning mentioned; edge–algorithm co-design to meet <50 ms latency."
+155,huang2026lmsconvnet,Lightweight architecture design or search,"Lightweight architecture design (depthwise separable and dilated convolutions, 1×1 channel mapping, GAP) — 0.51M parameters, 268.36M FLOPs; knowledge distillation and pruning proposed as future work."
+157,zhezherya2026lightweight,Quantization and fixed-point arithmetic; Pruning and sparsification; Deployment toolchains and compilers,"INT8 post-training static and quantization-aware training (per-channel symmetric; dynamic quantization for LSTM), FP16, Taylor-importance structured channel pruning (10–70%, greedy search under latency constraint), operator fusion, constant folding, memory planning. 1D-CNN with quantization + pruning (Table III, Measured): 9.6 → 1.2 MB (8.0× from the values shown), 4.2× speedup, 1.2% accuracy drop. Divergences: Sec. VI.D and conclusion report 8.5× total compression (vs 8.0× from Table III); the abstract reports 4.2× reduction in model size and 3.8× inference speedup (metrics inconsistent with Table III/conclusion)."
+239,venkateswarlu2025hybrid,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,Conversion to ONNX/TensorRT with quantization (latency reduced from 150 ms to 78 ms); further model compression proposed.
+309,hakam2026edge,Lightweight architecture design or search; Input and data reduction; Deployment toolchains and compilers,Choice of lightweight classical models and small networks; TFLite conversion for CNN; feature engineering to reduce input size.
+337,tran2026design,Quantization and fixed-point arithmetic; Lightweight architecture design or search,"INT8 post-training quantization with representative calibration data; fixed-point arithmetic; compact network (+20 KB flash, +5.3 KB SRAM)."
+345,wang2026cryoformer,Lightweight architecture design or search; System-level strategies,"Compact architecture (0.22 M parameters, 0.89 MB, 4.55 M FLOPs); uploading diagnostic results/key segments instead of raw signals; bandwidth-aware compressed transmission (no quantization/pruning)."
+361,badour2026calibrated,Quantization and fixed-point arithmetic; Lightweight architecture design or search; Input and data reduction; Deployment toolchains and compilers,Very compact models (7.9k–22.1k parameters); 8-bit integer CMSIS-NN kernels on STM32; causal short windows; choice of TCN for O(W) complexity.
+363,shoba2026whispernet,Quantization and fixed-point arithmetic; Lightweight architecture design or search; Deployment toolchains and compilers; Hardware-level acceleration,"Post-training INT8 quantization: model size ~168 KB → ~53 KB (a 68.5% reduction, ~3.2×; the paper states 'by ~75%', which does not match these sizes), 1.7× faster inference, 0.8% F1 drop; depthwise separable convolutions (4.5× fewer parameters), CMSIS-NN SIMD kernels, static tensor arena (~35 KB); TinyML."
+411,kadechkar2025connected,Quantization and fixed-point arithmetic; Hardware-level acceleration,"Uses the sensor's hardware Machine Learning Core (decision trees limited to 128 nodes/64 leaves; up to 8 DTs combined as a Random Forest), time-domain features only (FFT avoided to stay compatible with on-sensor processing), and 8-bit integer LUT output. Ultra-low power: maximum 1.5 mA in high-performance mode is the sensor datasheet specification (Claimed/datasheet, not measured)."
+455,chen2025design,Hardware-level acceleration,"Hardware acceleration with multiple NCS for parallel multi-task inference (3 NCS: 8.4 FPS, 3.8× vs CPU); no compression reported."
+552,kim2025edge,Quantization and fixed-point arithmetic; Deployment toolchains and compilers; System-level strategies,"TensorFlow Lite quantization (~4× smaller, <2% accuracy loss; CNN 2.4 MB, LSTM 4.1 MB); edge filtering and lossless compression (60%) to reduce data."
+567,martins2025edge,Lightweight architecture design or search; Input and data reduction; Deployment toolchains and compilers,Lightweight autoencoder architectures and conversion to TFLite with C++ runtime on Raspberry Pi 3B; feature reduction by removing correlated variables; quantization/pruning proposed as future work.
+604,delafuente2025enhancing,Quantization and fixed-point arithmetic; Pruning and sparsification; Deployment toolchains and compilers,TFLite conversion; dynamic-range quantization (gateway) and full INT8 quantization (sensor); post-training pruning with polynomial decay (65% and 50% sparsity); gzip compression; sensor model ~170× smaller than cloud model; TinyML.
+641,li2025fl,Lightweight architecture design or search; System-level strategies,"Lightweight architecture (~25k parameters, ~1/5 complexity of standard Transformer); dynamic adaptive sampling (1–5 Hz) to reduce resource consumption; circular buffer."
+866,senthilkumar2025ai,Deployment toolchains and compilers,ONNX conversion reducing model storage to 8.4 MB; classical RF chosen for efficiency.
+692,barbadekar2025optimized,Quantization and fixed-point arithmetic; Pruning and sparsification; Lightweight architecture design or search,Pruning (34.84% fewer parameters) and 8-bit weight quantization (~70% memory reduction).
+694,velasco2025interpretable,None reported,Computationally efficient models (compact DAG and tree ensemble) suitable for edge; no explicit compression.
+696,Montes_S_nchez_2025,Input and data reduction; Deployment toolchains and compilers,Selection of simplest architectures and low sampling frequencies via accuracy–complexity method; STM32CubeIDE balanced RAM/inference-time optimization; no quantization used.
+709,prakash2025hybrid,Lightweight architecture design or search,Lightweight architecture designed for edge (no explicit compression).
+746,vashishth2025device,System-level strategies,Adaptive/dynamic inference (early-exit style cascade) running lightweight models first and complex CNN only when needed; discusses pruning/quantization as alternatives.
+747,martinezrau2025ondevice,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,Post-training 8-bit integer full quantization; low-computational tree models and small MLP; conversion to C code.
+68,tran2026secure,Quantization and fixed-point arithmetic,"8-bit integer quantization of the neural network, fixed-point inference eliminating floating point; model 20 kB Flash, 5.3 kB SRAM."
+855,safiullin2025investigation,Quantization and fixed-point arithmetic; Pruning and sparsification; Lightweight architecture design or search; System-level strategies,"INT8 quantization with per-channel calibration (18 MB model), depthwise-separable convolutions, 8-bit weight quantization and top-k sparsification of federated updates (6.5 MB/round)."
+894,chen2025uav,Lightweight architecture design or search; Deployment toolchains and compilers,Lightweight YOLOv8 variant (3.9 M parameters) with TensorRT optimization (128 FPS).
+898,keshavarz2025containerized,Lightweight architecture design or search,"Lightweight model design (1.4 M parameters, 5.7 MB, ~699 MFLOPs); ablation of Transformer blocks, d_model and MLP size for edge efficiency."
+899,mayaluri2025computational,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,TensorFlow Lite float16 quantization.
+958,artiushenko2024resource,None reported,No compression; optimized acquisition loop; 1D-CNN chosen for lower computational complexity; feasibility of uncompressed models evaluated.
+972,Zhao_2024_I2MTC,Input and data reduction; Hardware-level acceleration; System-level strategies,"TinyML: feature selection reducing model size by 60% (10 features), FFT-based efficient feature extraction, dual-core FreeRTOS acquisition, hibernation mode for power saving."
+973,lazzaro2024edgepd,Lightweight architecture design or search,"No compression needed (small models); model selection by accuracy–prediction speed–memory (MACC, RAM, Flash) trade-off."
+981,bonci2024echo,None reported,"Lightweight ESN with one-shot ridge regression training (no backpropagation through time), enabling on-device training."
+1015,dagostino2024optimizing,None reported,Selection of appropriate embedded hardware and tuning model weights; TinyML considered for future (no compression applied).
+1144,Mian_2023,Input and data reduction,Choice of computationally light SVM with statistical features over RNN for edge deployment.
+1162,Ringler_2023,Input and data reduction,Feature selection to reduce dimensionality and computation; parameter optimization for low resources planned.
+1176,Chen_2023_ISLPED,Input and data reduction; System-level strategies,"TinyML with converted lightweight models (RF <100 KB), ultra-small data length (5 points) and low sampling rate (60 Hz), intermittent operation, energy harvesting."
+1214,puertosantana2022asymmetric,Deployment toolchains and compilers,"Code optimization and profiling (instruction mix, cache misses, arithmetic intensity) to parametrize the algorithm for limited computing power; As-HMM minimizes parameters; data reduction by keeping only fundamental-frequency amplitudes."
+1216,Becker_2022,Input and data reduction,Lightweight model working on single-batch windows (window 100) to reduce memory; smaller LSTM layer (128 vs 512) for efficiency; downsampling; cold-start incremental training.
+1219,Bertocco_2022,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,"TensorFlow Lite conversion with 8-bit integer quantization (RAM 199.7→58.7 kB, Flash 85.3→46.6 kB, inference 102→22 ms) with negligible accuracy loss; max pooling to limit model size."
+1265,xu2021multi,Input and data reduction,Selection of lightweight feature extractor/classifier combinations and minimal sensor settings via statistical tests (no compression).
+1316,akhtari2019intelligent,Lightweight architecture design or search; Deployment toolchains and compilers,STM32Cube.AI weight-sharing compression (K-means clustering) of dense layers: Flash reduced from 184.46 to 54.84 KB (factor 3.364); both versions used 21.52 KB RAM and ~35 ms per inference at 180 MHz (12.5 cycles/MACC).
+1332,burresi2019machine,None reported,"Lightweight models (2-layer NN, single hidden layer autoencoder, LOF with small training set); low CPU/memory footprint."
+1342,panfilov2018building,None reported,Not reported (simple Gaussian model suited to edge).
+1357,sui2026eclad,Lightweight architecture design or search; System-level strategies,"Compact LSTM autoencoder at edge (recall-first screener); communication optimization by selective transmission of candidate windows to the cloud (only 8.37% forwarded, 91.6% data reduction, on a 12-h CATS subset)."
+1411,lee2026rt,Quantization and fixed-point arithmetic; Lightweight architecture design or search; Deployment toolchains and compilers,"Lightweight architecture (0.5M–1.3M params, low-rank attention), ONNX graph optimization (operator fusion, constant folding), INT8 post-training quantization (2.7–3.7× speedup, 73–76% size reduction, <0.5% accuracy loss)."
+1468,garay2026multimodal,Quantization and fixed-point arithmetic; Knowledge distillation; Deployment toolchains and compilers,"INT8 post-training quantization of the vibration autoencoder (TFLite Micro, CMSIS-NN): measured on Cortex-M4F, 13% faster (293→254 µs), 9% less Flash (6640→6056 B), 8% less stack, bit-identical decisions (no F1 loss); distilled 6-tree (depth 8) Isolation Forest for on-target execution (100-tree model used for F1); frequency-independent time-domain features avoiding FFT; int8-quantized acoustic CNN running in-sensor on the Syntiant NDP120 neural ASIC (1.375 KB parameter memory; estimated 5.55 µJ/inference at 0.9 V); thermographic CNN kept in FP32."
+1480,xu2026research,Pruning and sparsification; Input and data reduction,"L1-norm channel pruning of ResNet18 (30% optimal), PCA dimensionality reduction, mutual-information feature selection, L1 regularization and column sampling in XGBoost; future quantization and dedicated chip."
+1483,xu2026multimodal,Quantization and fixed-point arithmetic; Pruning and sparsification; Deployment toolchains and compilers,"Magnitude-based pruning (92% weights removed) + 8-bit quantization (12.3 MB → 0.9 MB), TensorRT layer fusion of convolution and LSTM cells (2.8x speed-up reported in text). Divergences: text reports only +0.05 RMSE (and 'without accuracy loss'), but Table II gives RMSE 28.4 h (full) vs 28.9 h (pruned edge model), i.e. +0.5 h, MAPE 8.2→8.4%, R² 0.90→0.89; Table II shows the same 0.12 s latency for the full and pruned models, so the 2.8x speed-up baseline is unclear."
+1493,elboughardini2026effective,Quantization and fixed-point arithmetic; Lightweight architecture design or search; Deployment toolchains and compilers; Hardware-level acceleration,"Quantization-aware training, INT8 weights/activations via TFLM (Measured on Teensy 4.1: 90 kB Flash, 42 kB RAM, 4.7 ms vs FP32 510 kB, 156 kB, 21.3 ms; F1 −0.5 pp), mixed precision (16-bit accumulators) in first layer, operator fusion (BN folding), CMSIS-NN SIMD kernels, global average pooling (<45k parameters). Divergences: memory reduction reported as 50% (Introduction), 4× (Sec. 5.1) and 5.7× flash (Sec. 4.2; RAM reduction 3.7× per Table 6); Sec. 4.2 calls the INT8 step 'post-training quantization' while Sec. 3.6.1 describes QAT."
+1554,markovic2025hybrid,Input and data reduction,"XAI-based input dimensionality reduction (only 100 or 200 of 5,000 FFT coefficients); Goertzel algorithm to compute only selected frequencies; small one-layer NN; HMM with Viterbi decoding for sequential decisions. The complete code (feature extraction + NN + Viterbi) on the ESP32 used 9% of RAM and 52% of Flash."
+1623,congzhong2025research,Knowledge distillation; Input and data reduction,"Knowledge distillation of the LLM (32B -> 7B, <3% accuracy loss) plus LoRA fine-tuning of LLaMA-7B; divergence: the conclusion links distillation to millisecond-level edge inference, but the 7B model runs in the cloud layer (the edge runs XGBoost, <10 ms). AdaBoost feature selection (37 -> 15 features); lightweight preprocessing/anomaly detection and XGBoost at the edge (Jetson Xavier NX)."
+1819,bengherbia2024design,Hardware-level acceleration,"Hardware acceleration of MFCC as FPGA IP-cores (Vivado HLS, AXI-Stream; measured up to 5.45x faster per block and x4.66 for matrix construction vs STM32 Cortex-M4F at 80 MHz); FPGA resource use <25% (slices 23.13%, DSP 19.09%; divergence: Table 5 labels the 23.13% as LUTs while Table 3 lists it as slices); Estimated (Vivado synthesis) on-chip power 1.603 W; optimized lightweight 2-layer CNN accelerated on the Intel NCS2 VPU via OpenVINO; MFCC compression of information into 20x13 matrices."
+1956,delasmorenas2022predictive,Input and data reduction,"Theoretically defined SVM hyperplane avoiding training; limited FFT samples constrained by RAM (128 on Uno, 512 on Mega)."
+2000,chen2021embedded,Pruning and sparsification; Hardware-level acceleration,"FPGA hardware implementation of random forest, DMA for batch data transfer reducing memory-access latency, pre-pruning of decision trees."
+S00002,camarenamartinez2014empirical,Quantization and fixed-point arithmetic; Hardware-level acceleration,18-bit fixed-point arithmetic and a dedicated parallel hardware structure
+S00005,hou2012novel,Input and data reduction,Compact feature vectors instead of raw data; small neural networks fit to the node
+S00008,uhlmann2015condition,None reported,NA
+S00026,park2018lired,None reported,Simple preprocessing and few inputs to keep the model light
+S00039,lu2019situ,Lightweight architecture design or search; Input and data reduction,Model truncation and smaller input images to cut model size and inference time
+S00041,liang2019fog,None reported,"Signal partitioning, de-noising and indexing before the CNN to lighten fog computation"
+S00043,ke2019single,None reported,NA (32-bit floating-point implementation)
+S00050,markiewicz2019predictive,Quantization and fixed-point arithmetic; Pruning and sparsification; Input and data reduction,Pruning and quantization (linear/min-max) plus lower sampling rates
+S00077,v2021fog,None reported,NA
+S00081,huang2021digital,Input and data reduction,"Data preprocessing at the edge (instance selection, normalization, feature extraction)"
+S00096,shi2021cloud,Knowledge distillation,Knowledge distillation to shrink the edge model
+S00099,mostafavi2021novel,Lightweight architecture design or search; Input and data reduction,Compact feature set and small network trained directly on the MCU
+S00105,gultekin2022real,None reported,NA
+S00126,antonini2023adaptable,Input and data reduction,Lightweight tree model with simple features
+S00127,delasmorenas2023edge,Input and data reduction,Small sample windows (≤512 samples) and few features to fit 8 KB RAM
+S00133,an2023edge,Lightweight architecture design or search,Lightweight CNN design and weight-sharing compression
+S00135,chung2023cnn,Quantization and fixed-point arithmetic; Input and data reduction,Quaternary quantization (89% less memory) and down-sampling of the input
+S00142,chen2023lopdm,Pruning and sparsification; Input and data reduction,"RF pruning, very short data windows and ultra-low sampling rate"
+S00147,wang2023structurally,Lightweight architecture design or search,Structural re-parameterization to shrink the inference model
+S00157,liao2023bearingpga,Quantization and fixed-point arithmetic; Knowledge distillation,Decoupled knowledge distillation and layer-by-layer fixed-point quantization
+S00162,aung2024embedded,Lightweight architecture design or search,Very simple CNN with automatic features and minimal preprocessing
+S00173,wang2024adaptive,Knowledge distillation; Lightweight architecture design or search,Knowledge distillation (with depthwise/residual lightweight blocks)
+S00176,chen2024novel,Quantization and fixed-point arithmetic,Weight quantization and lightweight ensemble
+S00188,martinezrau2024tinyml,Deployment toolchains and compilers,Models converted to C; no quantization
+S00218,li2025msdf,Lightweight architecture design or search,Lightweight autoencoder at the edge
+S00244,bolat2025decentralized,System-level strategies,Model partitioning across MCUs instead of compression (keeps 32-bit precision)
+S00259,gao2025edge,Quantization and fixed-point arithmetic,Quantization with TFLM and transfer learning from a public dataset
+S00264,jebari2025vision,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,TensorRT optimization and FP16 post-training quantization
+S00270,strantzalis2022operational,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,Post-training quantization and compression with X-CUBE-AI
+S00273,dagostino2024scalable,None reported,NA
+S00277,arciniegas2025iot,Quantization and fixed-point arithmetic; Pruning and sparsification; Lightweight architecture design or search; Deployment toolchains and compilers,"8-bit quantization, pruning, Huffman coding and fewer layers"
+S00295,ding2023edge,Lightweight architecture design or search,Lightweight network and parameter transplantation to the MCU
+S00299,mp2023nn,Lightweight architecture design or search,Feature-based compact network (98.3% fewer parameters than FaultNet)
+S00323,cong2024real,Quantization and fixed-point arithmetic,int8 quantization (model ~43 KB)
+S00326,liang2024one,Quantization and fixed-point arithmetic; Lightweight architecture design or search,Depthwise separable convolution and DoReFa-Net quantization (~22 KB model)
+S00333,li2025litediagnet,Lightweight architecture design or search,Depthwise convolutions and compact LiteBlock design
+S00361,martinezrau2025device,Quantization and fixed-point arithmetic,8-bit post-training quantization
+S00368,uselis2025signal,Knowledge distillation; Input and data reduction,Model distillation and size constraint (<200 KB); PCA to shrink inputs
+S00385,araujo2025evaluating,None reported,Lightweight parameter settings for resource limits
+S00402,linaresbarranco2025chiller,None reported,Spike encoding of sensor data and on-chip learning
+S00440,aasa2026physics,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,TensorRT FP16 optimization
+S00445,arivazhagi2026pidl,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,INT8 quantization-aware training and TensorRT
+S00450,oleslav2026edge,Quantization and fixed-point arithmetic; Pruning and sparsification,8-bit quantization (4.8 → 1.2 MB) and 60% pruning
+S00480,hnatushenko2026real,Quantization and fixed-point arithmetic; Pruning and sparsification,INT8 quantization and pruning
+S00496,alhusaini2025ai,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,Quantization-aware training and TFLite conversion
+S00497,carvalho2026edge,Quantization and fixed-point arithmetic; Lightweight architecture design or search; Deployment toolchains and compilers,Architecture redesign (global average pooling) and FP16/INT8 TensorRT
+S00498,reyesmartinez2026edge,Deployment toolchains and compilers,Models converted to C; lightweight LR for advanced stages
+S00535,lin2026real,Quantization and fixed-point arithmetic,"INT8 quantization (4.2 → 1.1 MB, 3.2× faster)"
+S00544,uselis2026reducing,Quantization and fixed-point arithmetic; Hardware-level acceleration,"Projection approximation, dual-core workload balancing, input reuse, mixed-precision integer arithmetic"
+S00553,cabalyepez2012fpga,Hardware-level acceleration,Dedicated hardware design
+S00563,garciaramirez2012smart,Hardware-level acceleration,Dedicated digital hardware design
+S00612,pham2020deep,Pruning and sparsification; Input and data reduction,Input size reduction (EEMD decomposition) and network pruning with retraining
+S00620,abbasi2021outliernets,Lightweight architecture design or search,"Machine-driven architecture search (as few as 686 parameters, 2.7 KB)"
+S00639,antonini2022tiny,Input and data reduction,Sub-sampling (500 Hz–2 kHz) and lightweight models
+S00642,ren2022lm,Pruning and sparsification; Knowledge distillation,Pruning of edge-irrelevant inputs/outputs and knowledge distillation
+S00644,antonini2022tinyml,Input and data reduction,Time-domain features on short windows
+S00668,chen2023self,Input and data reduction; Deployment toolchains and compilers,TensorFlow Lite compression; 8-point inputs; ultra-low sampling rate
+S00691,vondaniken2024tiny,Lightweight architecture design or search,"Compact model (8.6k parameters, 3 kB RAM for features)"
+S00695,ren2024lightweight,Pruning and sparsification; Knowledge distillation,Constrained gradual pruning + knowledge distillation
+S00730,ciobotaru2025explainable,Input and data reduction,Feature selection guided by SHAP to drop low-value sensors
+S00748,fu2022lightfd,Lightweight architecture design or search,Depthwise separable convolutions and fast feature extraction
+S00751,huang2023ffkd,Knowledge distillation; Lightweight architecture design or search,"Ghost modules, depthwise convolution and knowledge distillation (46 kB model)"
+S00757,kayan2025real,Quantization and fixed-point arithmetic; Pruning and sparsification; Deployment toolchains and compilers,"Quantization, constant folding and pruning of unused operations"
+S00763,neuzil2013distributed,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,Code generated for 8-bit nodes
+S00773,wei2018machine,None reported,NA
+S00778,khan2019system,None reported,NA
+S00780,zamudioramirez2020smart,Input and data reduction,LDA reduces 120 features to 3
+S00790,perminov2020fault,None reported,NA
+S00794,mukherjee2021light,Lightweight architecture design or search,Compact architecture design to cut size and FLOPs
+S00799,liu2021automatically,Lightweight architecture design or search,"Composite fitness favouring small, fast models for edge devices"
+S00802,zamudioramirez2021smart,None reported,NA
+S00808,bazan2022embedded,Lightweight architecture design or search,Topology selection to fit DSP memory
+S00815,shim2022unsupervised,None reported,NA
+S00816,shan2022fast,Input and data reduction,Compressed sensing to shrink data; no back-propagation fine-tuning
+S00821,hou2022machine,Lightweight architecture design or search,"Depthwise + pointwise convolutions (478 parameters, ~1.9 kB)"
+S00827,chen2022noise,Lightweight architecture design or search,"Small model (<40k parameters, <200 KB)"
+S00829,li2023distributed,Lightweight architecture design or search; Input and data reduction,Lightweight edge model; signal compression into 2D images with encryption
+S00831,failing2023tool,None reported,NA
+S00847,xie2023online,Quantization and fixed-point arithmetic; Lightweight architecture design or search; Deployment toolchains and compilers,"Depthwise separable convolution, global pooling and TensorRT FP16/INT8"
+S00861,kozovsky2023implementation,Lightweight architecture design or search,Compact networks; no quantization needed (FPU available)
+S00873,osorniorios2024fpga,Hardware-level acceleration,Hardware IP cores for FFT/STFT and image indicators
+S00883,hu2024fast,None reported,NA
+S00892,mehrabi2024real,Quantization and fixed-point arithmetic,Hardware-optimized SNN with 8-bit spike-rate output
+S00897,huang2024edge,Lightweight architecture design or search,Depthwise separable convolutions and parameter reduction
+S00901,lee2024frfconv,Lightweight architecture design or search; Input and data reduction,Small-channel depthwise separable convolutions and downsampling blocks
+S00902,han2024mkd,Knowledge distillation; Lightweight architecture design or search,"Channel shuffle, group convolution and multilevel distillation (16.5 kB parameters)"
+S00920,prasetio2024sound,None reported,NA
+S00921,mascolini2024varade,Lightweight architecture design or search,Light autoregressive architecture chosen for edge execution
+S00922,wang2024edge,Lightweight architecture design or search,Grouped pointwise and depthwise dilated separable convolutions
+S00931,Zhou_2024,Quantization and fixed-point arithmetic; Knowledge distillation,Knowledge distillation + post-training quantization
+S00939,ma2024predictive,Pruning and sparsification; Knowledge distillation,"Weight pruning and knowledge distillation (51.65 KB flash, 35.88 KB RAM)"
+S00948,li2025sdmc,Knowledge distillation,"Group/transposed convolutions and self-distillation (model ~16 kB, 80× smaller than LiConvFormer)"
+S00950,lu2025unknown,Lightweight architecture design or search,Compact encoder with far fewer parameters than alternatives
+S00953,chen2024application,Knowledge distillation; Lightweight architecture design or search,"Knowledge distillation (18.54k parameters, 41.54M FLOPs)"
+S00958,jiao2025lightweight,Knowledge distillation; Lightweight architecture design or search,Knowledge distillation (32.1k → 8.7k parameters)
+S00959,delasmorenas2025streamlined,Input and data reduction,Minimal features from envelope spectrum harmonics
+S00964,walani2025edge,Input and data reduction,Feature engineering reduces data from ~8 MB to ~10 KB
+S00968,lee2025hybrid,None reported,NA (no extra optimization; max 6.77 ms)
+S00970,zhu2025black,Lightweight architecture design or search,Lightweight target network trained on-device
+S00991,bao2025adaptive,Quantization and fixed-point arithmetic; Knowledge distillation,Low-bit quantization-aware training with progressive soft-label distillation
+S01002,zhu2025embedded,Quantization and fixed-point arithmetic; Lightweight architecture design or search,"Depthwise separable convolution, batch norm and dynamic-range 8-bit quantization"
+S01008,luo2025multimodal,Knowledge distillation,Knowledge distillation with visual-anchor feature alignment
+S01025,shukla2025intelligent,None reported,NA
+S01027,jumaa2025deep,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,8-bit fixed-point quantization with Vitis AI (2.1 MB model)
+S01029,li2025physics,Input and data reduction,Physics-informed feature selection to cut dimensionality
+S01035,ayadi2025leveraging,None reported,NA
+S01036,huang2025mobikanvit,Quantization and fixed-point arithmetic; Lightweight architecture design or search,Depth scaling (γ) and FP16/INT8 post-training quantization
+S01051,ji2026explainable,Input and data reduction,SHAP-guided feature selection (27 → 14 features)
+S01066,timmer2026low,Quantization and fixed-point arithmetic; Input and data reduction,"Minimal feature subset, quantization and integrated normalization"
+S01067,zhu2026efficient,Quantization and fixed-point arithmetic; Knowledge distillation; Hardware-level acceleration,"Progressive distillation, quantization, Winograd convolution, ping-pong buffers"
+S01083,li2026segmn,Quantization and fixed-point arithmetic; Lightweight architecture design or search,"Channel adaptation, simplified inverted residuals and uint8 post-training quantization"
+S01101,zhu2026selfpowered,Quantization and fixed-point arithmetic; Hardware-level acceleration,Post-training quantization; tiled matrix-multiply engine with on-chip memory
+S01102,dsa2025wireless,None reported,NA
+S01103,han2026fedakd,Knowledge distillation,Local adaptive distillation with dynamic loss weighting (29.56 KB parameters)
+S01114,tan2026array,Hardware-level acceleration,Operator-sharing PE arrays and memory-mapping controller
+S01117,zhan2026edge,Pruning and sparsification; Deployment toolchains and compilers,Adaptive structured pruning with group sparse regularization; TensorRT
+S01124,bao2026adaptive,Quantization and fixed-point arithmetic; Hardware-level acceleration,Low-bit (4-bit) non-uniform quantization; line and window buffers
+S01129,matoscarvalho2026embedded,Input and data reduction,FFT-guided down-sampling (20 kHz → 625 Hz) and weight compression
+S01132,lu2026novel,Knowledge distillation,Knowledge distillation (0.33% of teacher parameters); INT8 optional
+S01142,pryma2026deployment,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,TensorRT FP16 and INT8 quantization
+S01149,fei2026lightweight,Knowledge distillation,"Relation-preserving graph knowledge distillation (0.41M parameters, 1.62 MB)"
+S01150,wkoodtalang2026real,Lightweight architecture design or search,Very compact network to fit PLC memory and scan cycle
+S01151,savu2026low,Input and data reduction,Compact features; optional autoencoder compression
+S01152,zhu2026edge,Lightweight architecture design or search,Small ACNN models (real-time factor well below 1)
+S01164,xu2026cpunpu,Quantization and fixed-point arithmetic; Hardware-level acceleration,FP16 on NPU and INT8 post-training quantization
+S01165,zhou2026robust,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,TensorRT layer fusion and quantization
+S01169,rokohl2026design,Quantization and fixed-point arithmetic; Hardware-level acceleration,"INT8 post-training quantization (TPU/FPGA), FP16 (GPU)"
+S01173,mascolini2026varade,Lightweight architecture design or search,Light autoregressive backbone with small context window
+S01174,zhu2026energy,Quantization and fixed-point arithmetic; Hardware-level acceleration,4–12-bit weight quantization; event-driven computation
+S01176,knap2026edge,Quantization and fixed-point arithmetic,FP16 and INT8 precision modes
+S01177,sewioo2026assembly,Quantization and fixed-point arithmetic; Hardware-level acceleration,INT1/2/4/8 quantization with assembly SIMD kernels
+S01189,yang2026kd,Knowledge distillation; Lightweight architecture design or search,"Label-free multi-objective knowledge distillation (127.78k parameters, 0.54 MB)"
+S01211,fukuda2026proposal,Input and data reduction,"Down-sampling (e.g., 500 Hz) and lightweight tree model"
+S01216,shukla2026real,None reported,NA
+S01217,silvajuarez2026fpga,Quantization and fixed-point arithmetic; Hardware-level acceleration,INT8 quantization and memory-aware design
+S01218,zheng2026ewc,None reported,Updates only leaf parameters in sliding windows (no global retraining)
+S01220,wu2026physical,System-level strategies,Undercomplete autoencoder compression of the signal
+S01221,smaali2026secure,Quantization and fixed-point arithmetic,Q4.12 fixed-point quantization
+S01223,li2026directhf,Lightweight architecture design or search,Depthwise separable convolutions and residual refinement (1.62M parameters)
+S01225,brigadoi2026tinyml,Input and data reduction,Simple mean/RMS window features
+S01231,aziz2026iot,Input and data reduction; Deployment toolchains and compilers,TFLite conversion (32 KB tensor arena) and six statistical features
+S01242,andrianov2026resource,Quantization and fixed-point arithmetic,Post-training INT8 quantization; lightweight TCN forecasting head
+S01247,hou2011induction,None reported,NA
+S01290,bose2019adepos,Quantization and fixed-point arithmetic; Lightweight architecture design or search; Hardware-level acceleration; System-level strategies,Approximate computing: low precision and small network until anomalies appear; dynamic voltage and network scaling
+S01301,li2020edge,Lightweight architecture design or search,"Model size reduced (403,670 → 4,435 kB)"
+S01311,qiao2020tool,System-level strategies,Task offloading strategy to minimize latency
+S01316,wang2020mbnn,System-level strategies,Early-exit design: simple branches handle easy normal samples
+S01337,guerreirocarvalhocunha2021machine,Input and data reduction,Efficient feature sets for MCU limits
+S01341,tan2021fpga,None reported,NA
+S01356,wang2021fast,System-level strategies,Distributing branches by complexity
+S01387,loukatos2023device,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,INT8 quantization via Edge Impulse
+S01388,shubita2023fault,Input and data reduction,Features computed on the device to match training
+S01390,lu2023physics,Lightweight architecture design or search,"Compact model (17,388 parameters, ~70 KB)"
+S01392,ji2023iterative,Pruning and sparsification,Automatic kernel pruning with fine-tuning
+S01395,knap2023boosted,Input and data reduction,No time–frequency conversion; raw vector input
+S01398,he2023network,Knowledge distillation,Knowledge distillation (16.11 MB → 0.07 MB)
+S01407,fu2023edgecog,Quantization and fixed-point arithmetic; Knowledge distillation,Energy-entropy-based distillation and quantization
+S01418,lu2023compressed,System-level strategies,Feature compression and model splitting across nodes
+S01422,wu2023hardware,Knowledge distillation; Lightweight architecture design or search,Resource-aware NAS plus knowledge distillation
+S01430,liang2023multiplier,Quantization and fixed-point arithmetic,"Incremental network quantization (power-of-two weights, shifts instead of multiplies) and fixed-point; 63.49% memory saving"
+S01431,hoyer2023hardware,Quantization and fixed-point arithmetic; Pruning and sparsification,Pruning and 16-bit fixed-point quantization
+S01434,syu2023one,Quantization and fixed-point arithmetic; Hardware-level acceleration,"Binarization (no batch norm), XNOR-bitcount, 0% DSP use"
+S01443,rui2024signal,Pruning and sparsification,Model pruning
+S01461,pietrzak2024low,None reported,NA
+S01488,kong2025online,Input and data reduction,Dimensionality reduction to half-cycle current averages
+S01505,qian2025real,Quantization and fixed-point arithmetic; Lightweight architecture design or search; Hardware-level acceleration,"Lightweight backbone, quantization and thread pooling on the NPU"
+S01522,fang2023lightweight,Lightweight architecture design or search,"Optimized self-attention (0.136M FLOPs, 7.66k parameters) and adjusted FFT preprocessing"
+S01524,yao2024online,Deployment toolchains and compilers,TensorRT compression and optimization
+S01531,nguyen2025efficient,Quantization and fixed-point arithmetic; Knowledge distillation; Deployment toolchains and compilers,"Knowledge distillation, layer fusion and quantization-aware training"
+S01533,luo2026novel,Pruning and sparsification,Multiscale region pruning
+S01534,lu2026tinylsn,Lightweight architecture design or search,Depthwise convolutions and compact design (61.45k parameters)
+S01535,chen2026ltfanet,Quantization and fixed-point arithmetic; Pruning and sparsification; Knowledge distillation; Deployment toolchains and compilers,"Knowledge distillation, structured pruning and TensorRT FP16"
+S01536,cabalyepez2014realtime,Hardware-level acceleration,Dedicated hardware design
+S01542,amezquitasanchez2016fractal,Input and data reduction; Hardware-level acceleration,"Hardware-friendly design: Mitchell base-2 logarithm, fixed sample size (4096 = 2^12) and parallel custom cores"
+S01546,contrerashernandez2019motor,Quantization and fixed-point arithmetic; Input and data reduction,Very small sample window (200 samples) and fixed-point design
+S01550,pham2021efficient,Lightweight architecture design or search,Searching for fewer blocks and channels to cut latency
+S01555,zhu2022improved,Lightweight architecture design or search,Depthwise separable convolution and simplified structure
+S01589,wu2024iot,System-level strategies,Sparse filtering and transmission of only fault-related frequency components
+S01592,kim2024voltage,Lightweight architecture design or search,Very small model (~4.4–4.7 kB)
+S01610,zhu2024cloud,Lightweight architecture design or search,"Lightweight backbones (e.g., ResNet-8)"
+S01623,shim2024fault,Input and data reduction,Average-pooling downsampling of raw data
+S01636,xiao2025fault,Knowledge distillation; Lightweight architecture design or search,Knowledge distillation and depthwise separable convolutions
+S01637,kim2024unsupervised,Lightweight architecture design or search,"Tiny model (421 parameters each side, 6.91 kB total)"
+S01643,kozovsky2024pmsm,Lightweight architecture design or search,Network sized for the MCU
+S01645,garciarodriguez2025detection,Quantization and fixed-point arithmetic; Hardware-level acceleration,Fixed-point arithmetic and polynomial sigmoid approximation
+S01646,kodric2025development,Input and data reduction,"Simple, resource-efficient models; data compression in the software architecture"
+S01650,chen2025research,None reported,NA
+S01654,ma2025real,Deployment toolchains and compilers,TensorRT lightweight optimization
+S01657,hu2025interpretable,Input and data reduction,Rough-set feature selection to reduce inference time
+S01682,wang2025sample,Knowledge distillation,Multi-teacher knowledge distillation
+S01711,lv2026real,Deployment toolchains and compilers; Hardware-level acceleration,Model conversion and migration for the RK3588 NPU
+S01714,kuang2025design,Knowledge distillation; Lightweight architecture design or search,"Depthwise separable convolutions, progressive patch merging, knowledge distillation"
+S01723,kothandaramaiah2026edge,Input and data reduction,PCA dimensionality reduction
+S01737,zhou2026extended,Input and data reduction,Lossless time-series compression (FPAA) before image encoding
+S01746,wu2026ldemf,Quantization and fixed-point arithmetic; Pruning and sparsification; Knowledge distillation,"Structured channel pruning, knowledge distillation and post-training quantization (FP16/INT8)"
+S01747,lin2026anomaly,Knowledge distillation; Lightweight architecture design or search,"Structural re-parameterization (training-heavy, inference-light) and knowledge distillation"
+S01751,hu2026multilevel,Lightweight architecture design or search; Deployment toolchains and compilers,Searched compact architecture (0.24M parameters) and TensorRT acceleration
+S01754,knoll2026predicting,Input and data reduction,Feature selection and compact MLP (997 kB code)
+S01768,jorge2026multi,None reported,Compact classical models (2.2–102.2 kB)
+S01773,hadjirahim2026benchmark,None reported,Compact tree ensembles (29–56 kB)
+S01782,chillab2026efficient,Quantization and fixed-point arithmetic; Hardware-level acceleration,Fixed-point quantization and streaming architecture
+S01801,alhusaini2025hybrid,Quantization and fixed-point arithmetic; Deployment toolchains and compilers,INT8 quantization through TensorFlow Lite conversion

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements WPT features with a Decision Tree on CWRU and KAIST bearing data (C1, C2, C3 and C5 met). However, it never deploys or runs inference on embedded or edge hardware. It only claims suitability for resource-constrained use and lists embedded or IIoT deployment as future work, so the edge requirement is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (motor test rigs, CWRU and KAIST)",
+  "sensors": "accelerometers (drive end and fan end), tachometer; current signals in KAIST",
+  "signals": "vibration (48 kHz CWRU, 25.6 kHz KAIST)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1717",
+  "title": "Efficient and Explainable Bearing Condition Monitoring with Decision Tree-Based Feature Learning",
+  "file": "efficient and explainable bearing condition monitoring with decision tree-based feature learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Experimental Test",
+    "conclusion: 4. Conclusions and Future Work"
+  ],
+  "chars_sent": 49203,
+  "truncated": false,
+  "input_tokens": 18733,
+  "output_tokens": 355,
+  "usage": {
+    "input_tokens": 18733,
+    "output_tokens": 355,
+    "estimated_cost_usd": 0.041016,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements WPT features with a Decision Tree on CWRU and KAIST bearing data (C1, C2, C3 and C5 met). However, it never deploys or runs inference on embedded or edge hardware. It only claims suitability for resource-constrained use and lists embedded or IIoT deployment as future work, so the edge requirement is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (motor test rigs, CWRU and KAIST)\",\"sensors\":\"accelerometers (drive end and fan end), tachometer; current signals in KAIST\",\"signals\":\"vibration (48 kHz CWRU, 25.6 kHz KAIST)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

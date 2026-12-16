@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper applies BPNN/CNN to bearing fault diagnosis with an industrial dataset, but the models were trained on a GPU computing platform. Data are transmitted to remote servers or cloud platforms for processing, and no embedded or edge inference is reported. SDN is used only for network management, and the text never says where inference runs.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "motor bearings",
+  "sensors": "accelerometer/velocity sensors, temperature sensors (models NR)",
+  "signals": "vibration, temperature, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00362",
+  "title": "fault diagnosis and analysis of iot motor bearings based on software definition",
+  "file": "S00362 - Fault Diagnosis and Analysis of IoT Motor Bearings Based on Software Definition.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Related Theoretical Foundations",
+    "method: 3. Software-Defined Fault Diagnosis of IoT Motor Bearings",
+    "results: Fault Diagnosis and Analysis of IoT Motor Bearings Based on Software Definition",
+    "results: 4. Experimental Results and Analysis",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 40237,
+  "truncated": false,
+  "input_tokens": 13973,
+  "output_tokens": 308,
+  "usage": {
+    "input_tokens": 13973,
+    "output_tokens": 308,
+    "estimated_cost_usd": 0.031026,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper applies BPNN/CNN to bearing fault diagnosis with an industrial dataset, but the models were trained on a GPU computing platform. Data are transmitted to remote servers or cloud platforms for processing, and no embedded or edge inference is reported. SDN is used only for network management, and the text never says where inference runs.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"motor bearings\",\"sensors\":\"accelerometer/velocity sensors, temperature sensors (models NR)\",\"signals\":\"vibration, temperature, speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

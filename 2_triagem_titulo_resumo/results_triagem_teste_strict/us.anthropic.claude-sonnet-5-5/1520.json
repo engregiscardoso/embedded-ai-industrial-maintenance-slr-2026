@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2,C3,C4,C6",
+  "justification": "The system is an IoT energy meter (ESP32, SCT-013, ZMPT101B) that sends data to the Blynk cloud for monitoring. The abstract describes no implemented AI/ML model, and predictive maintenance is only mentioned as an enabled capability. Inference is not shown on the edge, the context is household appliances and batteries rather than industrial maintenance, and the source appears to be a book chapter rather than a peer-reviewed paper.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NOT_MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NOT_MET"
+  },
+  "embedded_hardware": "ESP32 (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "nanowire-enhanced lithium-ion batteries, household appliances",
+  "sensors": "SCT-013 current sensor, ZMPT101B voltage sensor",
+  "signals": "voltage, current, energy",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:28:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2228,
+  "output_tokens": 405,
+  "article_id": "1520",
+  "doi": "10.1201/9781003634645-10",
+  "title": "IoT-based energy meter for performance evaluation of nanowire-enhanced lithium-ion batteries",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2,C3,C4,C6\",\"justification\":\"The system is an IoT energy meter (ESP32, SCT-013, ZMPT101B) that sends data to the Blynk cloud for monitoring. The abstract describes no implemented AI/ML model, and predictive maintenance is only mentioned as an enabled capability. Inference is not shown on the edge, the context is household appliances and batteries rather than industrial maintenance, and the source appears to be a book chapter rather than a peer-reviewed paper.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NOT_MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NOT_MET\"},\"embedded_hardware\":\"ESP32 (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"nanowire-enhanced lithium-ion batteries, household appliances\",\"sensors\":\"SCT-013 current sensor, ZMPT101B voltage sensor\",\"signals\":\"voltage, current, energy\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

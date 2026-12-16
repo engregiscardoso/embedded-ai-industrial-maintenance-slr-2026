@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies an unsupervised anomaly detection model (Half-Space-Trees with One Class KNN) to real Metro do Porto APU data for predictive maintenance. C1, C2 and C3 are met. However, the abstract does not say whether inference runs on edge or embedded hardware, and the stream-based approach alone does not show it. Under the rules, NR in C4 does not by itself justify exclusion, but the lack of any edge/embedded evidence means the review's core focus is not visible, so I lean toward exclusion under strict assessment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Air production unit (APU) of a Metro do Porto train",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:43:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1815,
+  "output_tokens": 366,
+  "article_id": "1883",
+  "doi": "10.3233/IDA-226811",
+  "title": "Data-driven predictive maintenance framework for railway systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies an unsupervised anomaly detection model (Half-Space-Trees with One Class KNN) to real Metro do Porto APU data for predictive maintenance. C1, C2 and C3 are met. However, the abstract does not say whether inference runs on edge or embedded hardware, and the stream-based approach alone does not show it. Under the rules, NR in C4 does not by itself justify exclusion, but the lack of any edge/embedded evidence means the review's core focus is not visible, so I lean toward exclusion under strict assessment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Air production unit (APU) of a Metro do Porto train\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

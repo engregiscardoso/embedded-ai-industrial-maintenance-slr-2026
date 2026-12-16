@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper is centered on IIoT predictive maintenance and fault detection, and it reports training plus comparative evaluation of multiple implemented ML models (XGBoost, LSTM, RF, SVM, ANN, etc.) on labeled industrial sensor data. Embedded/edge execution is never described (edge computing appears only as future work) and publication venue/year are absent from the supplied text, so C4 and C6 remain NR and do not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "jet engine",
+  "sensors": "vibration sensors, temperature sensors, pressure sensors",
+  "signals": "vibration, temperature, pressure, time-series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:57:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "605",
+  "title": "enhancing predictive maintenance in industrial iot: comparative analysis of machine learning models for fault detection and performance optimization",
+  "file": "enhancing predictive maintenance in industrial iot comparative analysis of machine learning models for fault detection a.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. Introduction",
+    "method: III. Methodology",
+    "results: IV. Comparative Analysis of Machine Learning Models",
+    "conclusion: V. Conclusion"
+  ],
+  "chars_sent": 12497,
+  "truncated": false,
+  "input_tokens": 3303,
+  "output_tokens": 4288,
+  "usage": {
+    "input_tokens": 3303,
+    "output_tokens": 4288,
+    "estimated_cost_usd": 0.035567,
+    "latency_s": 31.5
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper is centered on IIoT predictive maintenance and fault detection, and it reports training plus comparative evaluation of multiple implemented ML models (XGBoost, LSTM, RF, SVM, ANN, etc.) on labeled industrial sensor data. Embedded/edge execution is never described (edge computing appears only as future work) and publication venue/year are absent from the supplied text, so C4 and C6 remain NR and do not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"jet engine\",\n  \"sensors\": \"vibration sensors, temperature sensors, pressure sensors\",\n  \"signals\": \"vibration, temperature, pressure, time-series\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

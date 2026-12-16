@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Anomaly detection on a 3D printer (additive manufacturing) using an MPU-6050 and an SVM, framed as predictive maintenance. Deployment was analysed on five microcontroller boards, with the Alif Ensemble giving inference in under 1 ms. Data come from a physical printer.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Alif Ensemble microcontroller (one of five boards evaluated)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Upgraded Creality Ender 3 3D printer",
+  "sensors": "MPU-6050 motion-tracking sensor on the printer bed",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:41:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1923,
+  "output_tokens": 331,
+  "article_id": "1837",
+  "doi": "10.1109/CISCT62494.2024.11134272",
+  "title": "Generalisable Predictive Maintenance in Additive Manufacturing Using Machine Learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Anomaly detection on a 3D printer (additive manufacturing) using an MPU-6050 and an SVM, framed as predictive maintenance. Deployment was analysed on five microcontroller boards, with the Alif Ensemble giving inference in under 1 ms. Data come from a physical printer.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Alif Ensemble microcontroller (one of five boards evaluated)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Upgraded Creality Ender 3 3D printer\",\"sensors\":\"MPU-6050 motion-tracking sensor on the printer bed\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

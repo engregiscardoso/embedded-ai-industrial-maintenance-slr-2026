@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies ML (Random Forest, Gradient Boosting, LSTM) to predictive maintenance of industrial rotating machines and hydraulic systems in IIoT. It states that inference is edge-level with cloud orchestration, and it reports validation on benchmark and real telemetry data. Edge hardware, training location and datasets are not detailed, and the results contain inconsistencies such as temperature and AQI/ILI health forecasting, but no criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machines, hydraulic systems, motor shaft, gearbox, pump, cooling fan, bearing housing",
+  "sensors": "vibration, temperature, pressure sensors (models NR)",
+  "signals": "vibration, temperature, pressure, acoustic, operating hours",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "564",
+  "title": "efficient decision-making with real-time equipment health forecasting: machine learning-based condition monitoring in iiot",
+  "file": "Efficient_Decision-Making_with_Real-Time_Equipment_Health_Forecasting_Machine_Learning-Based_Condition_Monitoring_in_IIoT.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. SYSTEM IMPLEMENTATION",
+    "results: 4. RESULT AND DISCUSSION:",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 23901,
+  "truncated": false,
+  "input_tokens": 9298,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 9298,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.022666,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies ML (Random Forest, Gradient Boosting, LSTM) to predictive maintenance of industrial rotating machines and hydraulic systems in IIoT. It states that inference is edge-level with cloud orchestration, and it reports validation on benchmark and real telemetry data. Edge hardware, training location and datasets are not detailed, and the results contain inconsistencies such as temperature and AQI/ILI health forecasting, but no criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machines, hydraulic systems, motor shaft, gearbox, pump, cooling fan, bearing housing\",\"sensors\":\"vibration, temperature, pressure sensors (models NR)\",\"signals\":\"vibration, temperature, pressure, acoustic, operating hours\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

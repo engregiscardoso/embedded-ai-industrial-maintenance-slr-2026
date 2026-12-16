@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study covers wind turbine bearing fault diagnosis for predictive maintenance using a CNN-LSTM model deployed and benchmarked on a Jetson Xavier NX (TensorRT, 7.8 ms, 4.8 MB). The healthy data are real operational data, while all fault data are simulated. Even so, validation is not exclusively simulated, so C5 is not NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine main bearing and gearbox bearings (Siemens Gamesa SG 8.0-167 DD)",
+  "sensors": "accelerometers, acoustic emission sensor, temperature, SCADA",
+  "signals": "vibration, acoustic emission, temperature, SCADA",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01514",
+  "title": "a hybrid deep learning framework for real-time condition monitoring of wind turbine bearings using edge-computing and multimodal data fusion",
+  "file": "S01514 - a hybrid deep learning framework for real-time condition monitoring of wind turbine bearings using edge-computing and multimodal data fusion.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. METHODOLOGY",
+    "results: 4. RESULTS AND DISCUSSION",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 26994,
+  "truncated": false,
+  "input_tokens": 10888,
+  "output_tokens": 396,
+  "usage": {
+    "input_tokens": 10888,
+    "output_tokens": 396,
+    "estimated_cost_usd": 0.025736,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study covers wind turbine bearing fault diagnosis for predictive maintenance using a CNN-LSTM model deployed and benchmarked on a Jetson Xavier NX (TensorRT, 7.8 ms, 4.8 MB). The healthy data are real operational data, while all fault data are simulated. Even so, validation is not exclusively simulated, so C5 is not NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbine main bearing and gearbox bearings (Siemens Gamesa SG 8.0-167 DD)\",\"sensors\":\"accelerometers, acoustic emission sensor, temperature, SCADA\",\"signals\":\"vibration, acoustic emission, temperature, SCADA\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

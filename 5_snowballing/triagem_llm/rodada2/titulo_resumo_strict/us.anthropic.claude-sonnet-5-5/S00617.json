@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies an improved YOLOv3 with an EfficientNet backbone to detect damage on mining conveyor belts, which is an industrial fault-detection task with a real dataset. The abstract mentions only 'limited computing resources' and a detection speed of 42 FPS. It does not state that inference runs on embedded or edge hardware. That leaves C4 unconfirmed, but it is NR rather than NOT_MET, so it is not by itself a reason to exclude. C2 is borderline because this is image-based damage detection, not clearly equipment health monitoring or maintenance. Since no embedded or edge deployment is stated, the strict reading is to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "mining conveyor belt",
+  "sensors": "NR",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:15:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1820,
+  "output_tokens": 396,
+  "article_id": "S00617",
+  "doi": "10.1016/j.measurement.2021.109130",
+  "title": "Deep learning-based damage detection of mining conveyor belt",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies an improved YOLOv3 with an EfficientNet backbone to detect damage on mining conveyor belts, which is an industrial fault-detection task with a real dataset. The abstract mentions only 'limited computing resources' and a detection speed of 42 FPS. It does not state that inference runs on embedded or edge hardware. That leaves C4 unconfirmed, but it is NR rather than NOT_MET, so it is not by itself a reason to exclude. C2 is borderline because this is image-based damage detection, not clearly equipment health monitoring or maintenance. Since no embedded or edge deployment is stated, the strict reading is to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"mining conveyor belt\",\"sensors\":\"NR\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

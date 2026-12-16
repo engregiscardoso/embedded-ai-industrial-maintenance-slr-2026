@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The models were trained and tested with scikit-learn on the CWRU dataset, apparently on a workstation. Edge or embedded deployment is only discussed as a possibility and future work, with no implementation or evaluation on constrained hardware. Under the rubric, a model not shown to run on an embedded or edge device is not actually deployed there, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (motor-driven test rig, CWRU)",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "113",
+  "title": "predictive maintenance for industry 4.0: bearing fault detection from real vibration data using lightweight supervised and automl-based models",
+  "file": "predictive maintenance for industry 40 bearing fault detection from real vibration data using lightweight supervised and.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 32851,
+  "truncated": false,
+  "input_tokens": 12785,
+  "output_tokens": 305,
+  "usage": {
+    "input_tokens": 12785,
+    "output_tokens": 305,
+    "estimated_cost_usd": 0.02862,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The models were trained and tested with scikit-learn on the CWRU dataset, apparently on a workstation. Edge or embedded deployment is only discussed as a possibility and future work, with no implementation or evaluation on constrained hardware. Under the rubric, a model not shown to run on an embedded or edge device is not actually deployed there, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing (motor-driven test rig, CWRU)\",\"sensors\":\"accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

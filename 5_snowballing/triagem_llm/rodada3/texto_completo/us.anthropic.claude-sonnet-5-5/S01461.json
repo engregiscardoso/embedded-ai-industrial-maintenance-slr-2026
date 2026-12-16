@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The system performs PMSM stator winding interturn short-circuit diagnosis on an experimental motor test bench (2.5 kW PMSM) with a KNN classifier running on an STM32H7A3 Cortex-M7 microcontroller. It was validated online with real measured currents, reaching 95.94% accuracy and a 6.25 ms response time, and it is a peer-reviewed MDPI Electronics paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NUCLEO-H7A3ZI-Q (STM32H7A3ZI, ARM Cortex-M7, 280 MHz) with custom current-measurement PCB",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "2.5 kW permanent-magnet synchronous motor (Lenze), stator winding interturn short-circuits",
+  "sensors": "LEM LESR 6-NP closed-loop Hall current transducers (oscilloscope with PINTEK PA655 current probes used for reference)",
+  "signals": "stator phase currents (space vector module, FFT 2fs component)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01461",
+  "title": "low-cost microcontroller-based system for condition monitoring of permanent-magnet synchronous motor stator windings",
+  "file": "S01461 - low-cost microcontroller-based system for condition monitoring of permanent-magnet synchronous motor stator windings.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Key Parameters of the Developed Stator Phase Current Measurement PCB",
+    "method: 3. Experimental Setup Components and Configuration of the Data Acquisition",
+    "results: 4. PMSM Stator Winding Fault Diagnosis Method and Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 63228,
+  "truncated": false,
+  "input_tokens": 24278,
+  "output_tokens": 473,
+  "usage": {
+    "input_tokens": 24278,
+    "output_tokens": 473,
+    "estimated_cost_usd": 0.053286,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The system performs PMSM stator winding interturn short-circuit diagnosis on an experimental motor test bench (2.5 kW PMSM) with a KNN classifier running on an STM32H7A3 Cortex-M7 microcontroller. It was validated online with real measured currents, reaching 95.94% accuracy and a 6.25 ms response time, and it is a peer-reviewed MDPI Electronics paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NUCLEO-H7A3ZI-Q (STM32H7A3ZI, ARM Cortex-M7, 280 MHz) with custom current-measurement PCB\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"2.5 kW permanent-magnet synchronous motor (Lenze), stator winding interturn short-circuits\",\"sensors\":\"LEM LESR 6-NP closed-loop Hall current transducers (oscilloscope with PINTEK PA655 current probes used for reference)\",\"signals\":\"stator phase currents (space vector module, FFT 2fs component)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

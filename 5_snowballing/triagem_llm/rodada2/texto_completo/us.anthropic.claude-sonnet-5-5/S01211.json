@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study targets vibration-based bearing fault diagnosis for predictive maintenance in industrial machinery. A LightGBM model is trained on a host computer and deployed on three microcontrollers (Metro M4, ESP32, M5StampC3), where inference time and model size are measured. Validation uses the real public CWRU bearing test-bench dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Metro M4 Grand Central (ATSAMD51), ESP32-WROOM-32, M5StampC3 (ESP32-C3)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU motor-driven test rig)",
+  "sensors": "accelerometers (CWRU dataset, downsampled to 500/1000 Hz)",
+  "signals": "vibration (FFT log-amplitude spectrum features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01211",
+  "title": "proposal and implementation of an industrial equipment anomaly detection method on edge devices using gradient boosting decision trees",
+  "file": "S01211 - proposal and implementation of an industrial equipment anomaly detection method on edge devices using gradient boosting decision trees.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Proposed System",
+    "results: 4 Evaluation",
+    "results: 5 Discussion",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 46184,
+  "truncated": false,
+  "input_tokens": 17768,
+  "output_tokens": 401,
+  "usage": {
+    "input_tokens": 17768,
+    "output_tokens": 401,
+    "estimated_cost_usd": 0.039546,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study targets vibration-based bearing fault diagnosis for predictive maintenance in industrial machinery. A LightGBM model is trained on a host computer and deployed on three microcontrollers (Metro M4, ESP32, M5StampC3), where inference time and model size are measured. Validation uses the real public CWRU bearing test-bench dataset.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Metro M4 Grand Central (ATSAMD51), ESP32-WROOM-32, M5StampC3 (ESP32-C3)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU motor-driven test rig)\",\"sensors\":\"accelerometers (CWRU dataset, downsampled to 500/1000 Hz)\",\"signals\":\"vibration (FFT log-amplitude spectrum features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

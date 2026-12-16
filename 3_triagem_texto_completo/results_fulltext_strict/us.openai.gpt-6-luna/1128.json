@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; no criterion is NOT_MET",
+  "justification": "The study implements LSTM and TCN neural networks and NAS/HPO/INT8 quantization for remaining-useful-life prediction on the NASA Turbofan Jet Engine dataset, an industrial predictive-maintenance task. Edge deployment is a stated objective, but the text does not report inference on edge hardware; this is NR rather than evidence of non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Turbofan jet engine",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:13:21-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1128",
+  "title": "quantization-aware neural architecture search with hyperparameter optimization for industrial predictive maintenance applications",
+  "file": "Quantization-Aware_Neural_Architecture_Search_with_Hyperparameter_Optimization_for_Industrial_Predictive_Maintenance_Applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. NAS WITH HYPERPARAMETER OPTIMIZATION",
+    "method: III. QUANTIZATION-AWARE NAS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 7883,
+  "truncated": false,
+  "input_tokens": 2492,
+  "output_tokens": 802,
+  "usage": {
+    "input_tokens": 2492,
+    "output_tokens": 802,
+    "estimated_cost_usd": 0.00065,
+    "latency_s": 7.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; no criterion is NOT_MET\",\"justification\":\"The study implements LSTM and TCN neural networks and NAS/HPO/INT8 quantization for remaining-useful-life prediction on the NASA Turbofan Jet Engine dataset, an industrial predictive-maintenance task. Edge deployment is a stated objective, but the text does not report inference on edge hardware; this is NR rather than evidence of non-compliance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Turbofan jet engine\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

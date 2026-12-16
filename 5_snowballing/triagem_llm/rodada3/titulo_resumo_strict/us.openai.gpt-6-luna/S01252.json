@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C3",
+  "justification": "The study extracts motion, inclination, and vibration parameters from industrial robot links, but does not identify maintenance, diagnosis, prognosis, fault detection, or equipment-health monitoring as its focus (C2: NOT_MET). It implements signal-processing methods in FPGA hardware, not an AI/ML model (C3: NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial manipulator robot links",
+  "sensors": "Encoder and triaxial accelerometer",
+  "signals": "Motion dynamics, inclination, and vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:41-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 983,
+  "output_tokens": 537,
+  "article_id": "S01252",
+  "doi": "10.3390/s100404114",
+  "title": "FPGA-Based Fused Smart Sensor for Dynamic and Vibration Parameter Extraction in Industrial Robot Links",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C3\",\"justification\":\"The study extracts motion, inclination, and vibration parameters from industrial robot links, but does not identify maintenance, diagnosis, prognosis, fault detection, or equipment-health monitoring as its focus (C2: NOT_MET). It implements signal-processing methods in FPGA hardware, not an AI/ML model (C3: NOT_MET).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial manipulator robot links\",\"sensors\":\"Encoder and triaxial accelerometer\",\"signals\":\"Motion dynamics, inclination, and vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

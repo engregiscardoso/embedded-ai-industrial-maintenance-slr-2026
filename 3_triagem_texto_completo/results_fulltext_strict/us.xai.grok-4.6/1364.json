@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The STM32H7 is used only to digitize microphone signals; WAV files are exported to a workstation/industrial PC for offline feature extraction, training and inference. The authors explicitly state that reported timings are from a PC environment and that embedded inference on STM32-class hardware requires separate validation, with edge deployment left as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "hobbing tool (hob cutter) on Cugir FD-400 CNC hobbing machine",
+  "sensors": "Boya MM-1 electret microphone",
+  "signals": "airborne acoustic (cutting sound)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:47:21-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1364",
+  "title": "Airborne Acoustic Signal Processing and Deep Ensemble Learning for Tool Condition Monitoring in Gear Hobbing",
+  "file": "airborne acoustic signal processing and deep ensemble learning for tool condition monitoring in gear hobbing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED AIRBORNE ACOUSTIC TOOL CONDITION MONITORING FRAMEWORK",
+    "method: III. EXPERIMENTAL SETUP",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 54936,
+  "truncated": false,
+  "input_tokens": 11804,
+  "output_tokens": 3509,
+  "usage": {
+    "input_tokens": 11804,
+    "output_tokens": 3509,
+    "estimated_cost_usd": 0.049128,
+    "latency_s": 28.0
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The STM32H7 is used only to digitize microphone signals; WAV files are exported to a workstation/industrial PC for offline feature extraction, training and inference. The authors explicitly state that reported timings are from a PC environment and that embedded inference on STM32-class hardware requires separate validation, with edge deployment left as future work.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"hobbing tool (hob cutter) on Cugir FD-400 CNC hobbing machine\",\n \"sensors\": \"Boya MM-1 electret microphone\",\n \"signals\": \"airborne acoustic (cutting sound)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

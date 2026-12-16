@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The Transformer was trained on Google Colab with a T4 GPU, and the Llama-3.2 11B model is deployed on Hugging Face and run in a local GPU environment. The authors acknowledge that this requires significant computational resources and mention cloud deployment as future work. Nothing indicates edge, embedded or constrained-hardware inference, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Google Colab NVIDIA T4 GPU / local GPU server)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "punch press / press brake (sheet metal processing)",
+  "sensors": "IoT sensors (temperature, pressure, vibration frequency, humidity); models not given",
+  "signals": "temperature, pressure, vibration, humidity, images, text",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1501",
+  "title": "Cache-augmented multimodal generative AI for energy-aware predictive maintenance: improving equipment efficiency and reducing carbon intensity",
+  "file": "cache-augmented multimodal generative ai for energy-aware predictive maintenance improving equipment efficiency and redu.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Results and discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 66698,
+  "truncated": false,
+  "input_tokens": 23751,
+  "output_tokens": 374,
+  "usage": {
+    "input_tokens": 23751,
+    "output_tokens": 374,
+    "estimated_cost_usd": 0.051242,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The Transformer was trained on Google Colab with a T4 GPU, and the Llama-3.2 11B model is deployed on Hugging Face and run in a local GPU environment. The authors acknowledge that this requires significant computational resources and mention cloud deployment as future work. Nothing indicates edge, embedded or constrained-hardware inference, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Google Colab NVIDIA T4 GPU / local GPU server)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"punch press / press brake (sheet metal processing)\",\"sensors\":\"IoT sensors (temperature, pressure, vibration frequency, humidity); models not given\",\"signals\":\"temperature, pressure, vibration, humidity, images, text\",\"maintenance_type\":\"BOTH\"}"
+}

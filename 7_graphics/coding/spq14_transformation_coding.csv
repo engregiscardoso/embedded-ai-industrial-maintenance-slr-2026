@@ -1,0 +1,261 @@
+﻿study_id,bib_key,source,spq14_input,spq14_conditioning,spq14_answer
+20,wei2026tfgmamba,database,Handcrafted features,Segmentation/windowing; Normalization/standardization,"Yes: RMS-based 3-sigma first-prediction-time detection, sliding-window segmentation, min–max normalization, linear RUL labels, FFT magnitude/phase, extraction of 13 time-domain + 13 frequency-domain statistical features."
+32,rajasekar2026smart,database,Handcrafted features,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Resampling/downsampling,"Yes: digital filtering (low-pass, high-pass, band-pass, moving average), normalization, windowing, time/frequency feature extraction via FFT and wavelet analysis."
+41,janani2026hybrid,database,Handcrafted features,Segmentation/windowing; Normalization/standardization; Filtering/denoising,"Yes: noise filtering, min–max normalization, FFT frequency-domain features, windowing, labeling."
+44,sanchez2026framework,database,Handcrafted features,Normalization/standardization; Cleaning/imputation/outliers; Feature selection/dimensionality reduction,"Yes: data cleaning, feature selection (12 features), frequency alignment and mean aggregation, hybrid anomaly labeling, Z-score standardization (streaming)."
+57,qiao2026lightweight,database,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,"Yes: windowing of raw vibration from horizontal and vertical accelerometers (32,768-sample windows, 1.28 s at 25.6 kHz) used directly as model input (automatic feature extraction by depthwise separable CNN); RUL label scaling not described (RMSE values <1 suggest normalized labels, not stated)."
+72,fahmy2026predictive,database,Handcrafted features,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Augmentation/oversampling,"Yes: low-pass denoising, 60-min rolling-window feature engineering (47 features: means, std, deltas, entropy, corrosion index), min–max scaling fit on training only, SMOTE-Tomek oversampling, chronological splits."
+155,huang2026lmsconvnet,database,Images or video,Segmentation/windowing; Normalization/standardization; Augmentation/oversampling,"Yes: CycleGAN synthetic images, resizing, random cropping/scaling, zero-padding to 224×224, multiscale size-interval partitioning."
+157,zhezherya2026lightweight,database,Not reported,None reported,Not detailed beyond windowed multivariate time-series formatting (no specific transformation reported).
+239,venkateswarlu2025hybrid,database,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,"Yes: min–max/z-score normalization and sliding-window segmentation (window 50, stride 10)."
+309,hakam2026edge,database,Multiple representations,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Cleaning/imputation/outliers,"Yes: DC offset removal/high-pass filtering, z-score normalization, 1 s sliding windows, FFT and statistical time/frequency features, STFT spectrograms."
+337,tran2026design,database,Handcrafted features,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Resampling/downsampling,"Yes: exponential moving average filtering, windowed statistical features (mean, std, min, max), derived features, z-score normalization."
+345,wang2026cryoformer,database,Raw or windowed time series,Segmentation/windowing; Filtering/denoising; Cleaning/imputation/outliers; Resampling/downsampling,"Yes: segmentation into 4096-point non-overlapping samples reshaped to 16×256 (no normalization); edge pipeline with Kalman filtering, DTW alignment, wavelet denoising, outlier removal, interpolation, moving average."
+361,badour2026calibrated,database,Handcrafted features,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Cleaning/imputation/outliers; Resampling/downsampling,"Yes: clock alignment and resampling to 5 Hz, zero-order hold, Hampel outlier filtering, sanity bounds, z-score normalization, EWMA features, causal sliding windows, horizon-based labeling."
+363,shoba2026whispernet,database,Raw or windowed time series,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Augmentation/oversampling; Resampling/downsampling,"Yes: band-pass filtering, min–max normalization to [-1,1], 1 s windowing and resampling to 2048 Hz, data augmentation."
+411,kadechkar2025connected,database,Handcrafted features,Segmentation/windowing,"Yes: feature extraction on sensor (peak-to-peak, energy, zero-crossing rate), windowing (52 samples at 104 Hz), conversion to CSV."
+455,chen2025design,database,Not reported,None reported,Not detailed (image preprocessing at edge).
+552,kim2025edge,database,Handcrafted features,Segmentation/windowing; Normalization/standardization; Cleaning/imputation/outliers,"Yes: IQR outlier detection, interpolation/hold-last for missing data, unit standardization, NTP synchronization, sliding-window statistical features, compression."
+567,martins2025edge,database,Raw or windowed time series,Segmentation/windowing; Normalization/standardization; Cleaning/imputation/outliers; Feature selection/dimensionality reduction,"Yes: exclusion of pre/post-failure buffers, z-score standardization, correlation-based feature removal, sequences of 32 time steps."
+604,delafuente2025enhancing,database,Raw or windowed time series,Segmentation/windowing,"Yes: 10 s windows at 50 Hz, INT8 quantization of inputs, Zlib compression for transmission."
+641,li2025fl,database,Raw or windowed time series,Segmentation/windowing; Normalization/standardization; Augmentation/oversampling,"Yes: z-score normalization, sliding windows (50/10), Gaussian noise augmentation."
+866,senthilkumar2025ai,database,Handcrafted features,Segmentation/windowing; Filtering/denoising; Cleaning/imputation/outliers,"Yes: DC offset removal, 50 Hz notch filtering, anti-aliasing, Hampel outlier filtering, 4096-point windowed FFT, RMS/kurtosis, BPFI/BPFO and THD features."
+692,barbadekar2025optimized,database,Not reported,None reported,Not detailed (local preprocessing; timestamp intervals as features).
+694,velasco2025interpretable,database,Handcrafted features,Segmentation/windowing; Filtering/denoising; Cleaning/imputation/outliers; Resampling/downsampling,"Yes: synchronization/resampling, imputation, low-pass filtering and smoothing, RMS/kurtosis/spectral entropy, rolling-window statistical features, degradation labeling."
+696,Montes_S_nchez_2025,database,Raw or windowed time series,Segmentation/windowing; Cleaning/imputation/outliers; Resampling/downsampling,"Yes: unlabeled data removal, frequency downsampling, 0.5 s overlapping windows (no normalization)."
+709,prakash2025hybrid,database,Time-frequency images or maps,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Resampling/downsampling,"Yes: adaptive median filtering, z-score normalization, 50% overlapping windows, downsampling, STFT and wavelet energy features."
+746,vashishth2025device,database,Time-frequency images or maps,None reported,"Yes: Mel-spectrograms; complexity features (ZCR, spectral density, spectral centroid)."
+747,martinezrau2025ondevice,database,Handcrafted features,Filtering/denoising; Augmentation/oversampling; Resampling/downsampling,"Yes: one-minute averaging, differential pressure, moving-average features, SMOTE/SMOTEN balancing, median filtering of labels."
+68,tran2026secure,database,Handcrafted features,Segmentation/windowing; Filtering/denoising; Resampling/downsampling,"Yes: exponential moving average filtering, statistical window features (mean, std, min, max), load slope, dew-point margin."
+855,safiullin2025investigation,database,Time-frequency images or maps,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Augmentation/oversampling,"Yes: Tukey windowing, wavelet denoising, STFT spectrograms, min-max normalization, time-series augmentations."
+894,chen2025uav,database,Images or video,Filtering/denoising,Yes: denoising and image enhancement at edge; spatiotemporal registration of multimodal data.
+898,keshavarz2025containerized,database,Time-frequency images or maps,Normalization/standardization; Filtering/denoising,"Yes: filtering and normalization, Continuous Wavelet Transform (complex Morlet) into RGB images, HI smoothing."
+899,mayaluri2025computational,database,Not reported,None reported,Not detailed (data preprocessing with Pandas/NumPy).
+958,artiushenko2024resource,database,Multiple representations,Segmentation/windowing; Normalization/standardization,"Yes: segmentation into windows, statistical features (mean, RMS, kurtosis, skewness, std, variance, max, min), normalization, one-hot encoding."
+972,Zhao_2024_I2MTC,database,Handcrafted features,Segmentation/windowing; Feature selection/dimensionality reduction,"Yes: windowing (1024 samples, 50% overlap), time- and frequency-domain feature extraction (Welch PSD via FFT), feature selection."
+973,lazzaro2024edgepd,database,Handcrafted features,None reported,Yes: Linear Predictive Analysis spectral features (4 coefficients per force component).
+981,bonci2024echo,database,Raw or windowed time series,Normalization/standardization; Cleaning/imputation/outliers,"Yes: data rectification, cleaning, min-max normalization, sequential splitting, labeling."
+1015,dagostino2024optimizing,database,Raw or windowed time series,Segmentation/windowing; Cleaning/imputation/outliers,"Yes: removal of NaN/zero values and outliers, sliding window of 20 values."
+1144,Mian_2023,database,Handcrafted features,Segmentation/windowing; Normalization/standardization,"Yes: sliding windows (75% overlap), nine statistical features (mean, RMS, min, max, std, kurtosis, skewness, peak-to-peak, energy), normalization to [−1,1]."
+1162,Ringler_2023,database,Handcrafted features,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Feature selection/dimensionality reduction,"Yes: low-pass filtering, sliding windows (512–2048 samples, overlap), time-domain features (statistics, energy, kurtosis, entropy), normalization, feature selection."
+1176,Chen_2023_ISLPED,database,Raw or windowed time series,Normalization/standardization; Cleaning/imputation/outliers,"Yes: normalization, missing value imputation."
+1214,puertosantana2022asymmetric,database,Handcrafted features,Filtering/denoising,"Yes: frequency-domain features (BPFO, BPFI, BSF, FTF fundamental frequencies), RMS smoothing every 50 samples."
+1216,Becker_2022,database,Raw or windowed time series,Segmentation/windowing; Resampling/downsampling,"Yes: resampling of the NASA IMS bearing data from 20,480 Hz to 4,096 Hz (industrial rotating machines were kept at their own acquisition rates, 4,000–4,096 Hz); windowing of batches."
+1219,Bertocco_2022,database,Time-frequency images or maps,Segmentation/windowing,"Yes: sliding windows (500 ms, 100 ms step), spectrograms via 1024-point FFT with −90 dB threshold."
+1265,xu2021multi,database,Handcrafted features,None reported,"Yes: Fourier harmonic features, HOS (skewness, kurtosis, variance, RMS), SCM features."
+1316,akhtari2019intelligent,database,Frequency spectra,Segmentation/windowing,"Yes: FFT (512-point, Hanning window) spectra."
+1332,burresi2019machine,database,Multiple representations,None reported,"Yes: log-power spectrogram (FFT 512 samples, 25% overlap) and RMS."
+1342,panfilov2018building,database,Not reported,Filtering/denoising; Cleaning/imputation/outliers,"Proposed (framework process, not detailed in the demonstrator): cleansing of erroneous/incomplete data and filtering at the edge. Demonstrator: no explicit transformation reported beyond estimating per-attribute mean and variance for the Gaussian anomaly model."
+1357,sui2026eclad,database,Raw or windowed time series,Segmentation/windowing,"Yes: sliding windows, reconstruction-error scoring, per-channel contribution scores."
+1411,lee2026rt,database,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,"Yes: RevIN instance normalization, patching."
+1468,garay2026multimodal,database,Multiple representations,Segmentation/windowing; Normalization/standardization; Filtering/denoising,"Yes: ten time-domain statistical features over 6 s windows, standardization, log-Mel filterbank energies, image resizing/normalization."
+1480,xu2026research,database,Multiple representations,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Cleaning/imputation/outliers; Feature selection/dimensionality reduction; Augmentation/oversampling,"Yes: DC removal, pre-emphasis, framing/Hamming windowing, spectral subtraction denoising, WPD energy, MFCC, image normalization, Gaussian deblurring, resizing, PCA, hybrid data augmentation."
+1483,xu2026multimodal,database,Multiple representations,Filtering/denoising; Cleaning/imputation/outliers; Resampling/downsampling,"Yes: LSTM imputation, Isolation-Forest outlier removal, resampling/anti-aliasing decimation, timestamp alignment, text embeddings."
+1493,elboughardini2026effective,database,Raw or windowed time series,Segmentation/windowing; Normalization/standardization; Filtering/denoising; Augmentation/oversampling,"Yes: order-RPM normalization, band-pass filtering, windowing (1024/512), normalization, time-warping/amplitude augmentation, mixup, 47 handcrafted features for baselines."
+1554,markovic2025hybrid,database,Frequency spectra,Segmentation/windowing; Feature selection/dimensionality reduction,Yes: segmentation and one-sided FFT; Goertzel-based selected frequencies.
+1623,congzhong2025research,database,Handcrafted features,Segmentation/windowing; Filtering/denoising; Feature selection/dimensionality reduction,"Yes: sliding windows, Symlet5 wavelet denoising, time/frequency/WPD features, AdaBoost feature selection."
+1819,bengherbia2024design,database,Time-frequency images or maps,Segmentation/windowing; Filtering/denoising,"Yes: segmentation, Hamming windowing, FFT, Mel filter bank, dB conversion, DCT (MFCC images)."
+1956,delasmorenas2022predictive,database,Handcrafted features,Segmentation/windowing,"Yes: windowing and FFT, sideband amplitude extraction."
+2000,chen2021embedded,database,Handcrafted features,Feature selection/dimensionality reduction,"Yes: FFT and Hilbert transform envelope spectrum, feature selection."
+S00002,camarenamartinez2014empirical,snowballing,Handcrafted features,None reported,Yes: EMD into IMFs and amplitude estimation of frequency components
+S00005,hou2012novel,snowballing,Handcrafted features,None reported,Yes: time/frequency-domain feature extraction on the node
+S00008,uhlmann2015condition,snowballing,Handcrafted features,None reported,Yes: statistical feature extraction
+S00026,park2018lired,snowballing,Not reported,None reported,Yes: simple preprocessing of the vibration signal
+S00039,lu2019situ,snowballing,Time-frequency images or maps,None reported,Yes: FFT-based log spectrum converted to grayscale images
+S00041,liang2019fog,snowballing,Raw or windowed time series,Segmentation/windowing; Filtering/denoising,"Yes: smoothing, partitioning and indexing of power signals"
+S00043,ke2019single,snowballing,Raw or windowed time series,Normalization/standardization,Yes: normalization with logistic sigmoid
+S00050,markiewicz2019predictive,snowballing,Raw or windowed time series,Resampling/downsampling,Yes: downsampling to 100–400 Hz
+S00077,v2021fog,snowballing,Handcrafted features,Segmentation/windowing,Yes: framing and LPC/MFCC features
+S00081,huang2021digital,snowballing,Handcrafted features,Normalization/standardization,Yes: normalization and feature extraction
+S00096,shi2021cloud,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: sliding windows (1024) and multi-sensor health representation
+S00099,mostafavi2021novel,snowballing,Handcrafted features,None reported,Yes: FFT and time/frequency statistical features
+S00105,gultekin2022real,snowballing,Time-frequency images or maps,None reported,Yes: STFT spectrograms
+S00126,antonini2023adaptable,snowballing,Handcrafted features,Segmentation/windowing,Yes: feature extraction from IMU windows
+S00127,delasmorenas2023edge,snowballing,Handcrafted features,None reported,Yes: FFT and sideband features
+S00133,an2023edge,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: windowing and multichannel input arrangement
+S00135,chung2023cnn,snowballing,Time-frequency images or maps,Resampling/downsampling,Yes: down-sampling and signal-to-image conversion
+S00142,chen2023lopdm,snowballing,Frequency spectra,Normalization/standardization,Yes: FFT and normalization
+S00147,wang2023structurally,snowballing,Time-frequency images or maps,None reported,Yes: MFCC feature matrix
+S00157,liao2023bearingpga,snowballing,Frequency spectra,None reported,Yes: FFT
+S00162,aung2024embedded,snowballing,Raw or windowed time series,Normalization/standardization,Yes: normalization
+S00173,wang2024adaptive,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: windowing
+S00176,chen2024novel,snowballing,Images or video,None reported,Yes: image preprocessing
+S00188,martinezrau2024tinyml,snowballing,Handcrafted features,Resampling/downsampling,Yes: 1-min averaging and feature extraction
+S00218,li2025msdf,snowballing,Time-frequency images or maps,None reported,Yes: continuous wavelet transform to time–frequency images
+S00244,bolat2025decentralized,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: windowing
+S00259,gao2025edge,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,Yes: windowing and normalization
+S00264,jebari2025vision,snowballing,Images or video,Augmentation/oversampling,Yes: image annotation and augmentation
+S00270,strantzalis2022operational,snowballing,Time-frequency images or maps,None reported,Yes: MFCC and log-Mel spectrograms
+S00273,dagostino2024scalable,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,Yes: normalization and windowing
+S00277,arciniegas2025iot,snowballing,Frequency spectra,None reported,Yes: FFT spectral analysis
+S00295,ding2023edge,snowballing,Time-frequency images or maps,None reported,Yes: 1D signal to 2D grayscale image
+S00299,mp2023nn,snowballing,Handcrafted features,Segmentation/windowing,Yes: FFT segmentation and entropy-based feature extraction
+S00323,cong2024real,snowballing,Handcrafted features,None reported,Yes: time/frequency feature extraction
+S00326,liang2024one,snowballing,Raw or windowed time series,Resampling/downsampling,Yes: down-sampling
+S00333,li2025litediagnet,snowballing,Raw or windowed time series,Augmentation/oversampling,Yes: noise injection for robustness tests
+S00361,martinezrau2025device,snowballing,Handcrafted features,Resampling/downsampling,Yes: 1-min averaging and 12 engineered features
+S00368,uselis2025signal,snowballing,Handcrafted features,Feature selection/dimensionality reduction,Yes: statistical features and PCA
+S00385,araujo2025evaluating,snowballing,Handcrafted features,None reported,Yes: FFT and discrete wavelet transform
+S00402,linaresbarranco2025chiller,snowballing,Spike encoding,None reported,Yes: conversion of sensor readings into spike trains
+S00440,aasa2026physics,snowballing,Raw or windowed time series,None reported,Yes: anomaly screening of torque signatures
+S00445,arivazhagi2026pidl,snowballing,Handcrafted features,None reported,Yes: Hilbert envelope and kinematic band energies
+S00450,oleslav2026edge,snowballing,Handcrafted features,None reported,Yes: FFT and feature extraction
+S00480,hnatushenko2026real,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,Yes: sliding windows and normalization
+S00496,alhusaini2025ai,snowballing,Raw or windowed time series,Normalization/standardization; Cleaning/imputation/outliers,"Yes: min-max normalization, imputation and label encoding"
+S00497,carvalho2026edge,snowballing,Handcrafted features,Normalization/standardization,Yes: FFT descriptors and z-score normalization
+S00498,reyesmartinez2026edge,snowballing,Handcrafted features,Filtering/denoising,"Yes: high-pass Butterworth filter, noise gate, kurtosis features"
+S00535,lin2026real,snowballing,Frequency spectra,Segmentation/windowing; Feature selection/dimensionality reduction,"Yes: sliding windows (2,048 points, 50% overlap), spectra and PCA"
+S00544,uselis2026reducing,snowballing,Raw or windowed time series,Normalization/standardization; Feature selection/dimensionality reduction,Yes: standardization and PCA
+S00553,cabalyepez2012fpga,snowballing,Handcrafted features,None reported,Yes: information entropy computation
+S00563,garciaramirez2012smart,snowballing,Handcrafted features,None reported,Yes: FFT and RMS
+S00612,pham2020deep,snowballing,Time-frequency images or maps,None reported,Yes: EEMD and constant-Q/spectrogram images
+S00620,abbasi2021outliernets,snowballing,Time-frequency images or maps,None reported,Yes: Mel-spectrograms
+S00639,antonini2022tiny,snowballing,Handcrafted features,Resampling/downsampling,Yes: sub-sampling and feature extraction
+S00642,ren2022lm,snowballing,Raw or windowed time series,Filtering/denoising; Augmentation/oversampling,Yes: wavelet denoising and label-coupled data augmentation
+S00644,antonini2022tinyml,snowballing,Handcrafted features,None reported,Yes: time-domain statistical features
+S00668,chen2023self,snowballing,Frequency spectra,Normalization/standardization,Yes: FFT and normalization
+S00691,vondaniken2024tiny,snowballing,Handcrafted features,None reported,Yes: aerodynamic feature extraction
+S00695,ren2024lightweight,snowballing,Raw or windowed time series,Segmentation/windowing,"Yes: segmentation into 1,200-point samples"
+S00730,ciobotaru2025explainable,snowballing,Handcrafted features,Normalization/standardization; Feature selection/dimensionality reduction,Yes: normalization and feature selection
+S00748,fu2022lightfd,snowballing,Time-frequency images or maps,Segmentation/windowing,"Yes: asymmetric Hamming-cosine window, MFCC and spectrograms"
+S00751,huang2023ffkd,snowballing,Time-frequency images or maps,None reported,Yes: wavelet packet decomposition into time–frequency maps
+S00757,kayan2025real,snowballing,Handcrafted features,Segmentation/windowing,Yes: sliding windows and quaternion features
+S00763,neuzil2013distributed,snowballing,Handcrafted features,None reported,Yes: feature extraction on the node
+S00773,wei2018machine,snowballing,Handcrafted features,None reported,Yes: Hilbert–Huang transform (EMD)
+S00778,khan2019system,snowballing,Handcrafted features,Segmentation/windowing; Normalization/standardization,"Yes: normalization, windowing, FFT and EMD"
+S00780,zamudioramirez2020smart,snowballing,Time-frequency images or maps,None reported,Yes: STFT time–frequency maps and statistical band features
+S00790,perminov2020fault,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: framing of raw signal
+S00794,mukherjee2021light,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: signal segmentation
+S00799,liu2021automatically,snowballing,Images or video,None reported,Yes: image preprocessing
+S00802,zamudioramirez2021smart,snowballing,Time-frequency images or maps,None reported,Yes: optimized STFT time–frequency maps
+S00808,bazan2022embedded,snowballing,Handcrafted features,None reported,Yes: mutual information feature extraction
+S00815,shim2022unsupervised,snowballing,Raw or windowed time series,Normalization/standardization; Filtering/denoising,Yes: low-pass filter and normalization
+S00816,shan2022fast,snowballing,Raw or windowed time series,None reported,Yes: compressed sensing sampling
+S00821,hou2022machine,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: signal segmentation
+S00827,chen2022noise,snowballing,Time-frequency images or maps,None reported,Yes: signal-to-grayscale image conversion
+S00829,li2023distributed,snowballing,Time-frequency images or maps,Segmentation/windowing; Cleaning/imputation/outliers,"Yes: elimination of standby periods, segmentation and image conversion"
+S00831,failing2023tool,snowballing,Raw or windowed time series,Normalization/standardization,Yes: min-max normalization
+S00847,xie2023online,snowballing,Not reported,None reported,Yes: preprocessing and simplified label design
+S00861,kozovsky2023implementation,snowballing,Handcrafted features,Filtering/denoising,Yes: filtering and harmonic extraction
+S00873,osorniorios2024fpga,snowballing,Handcrafted features,None reported,Yes: STFT and thermogram mean/standard deviation
+S00883,hu2024fast,snowballing,Time-frequency images or maps,None reported,Yes: wavelet transform
+S00892,mehrabi2024real,snowballing,Spike encoding,Segmentation/windowing,Yes: FFT on 10 ms windows and spike encoding
+S00897,huang2024edge,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: signal segmentation
+S00901,lee2024frfconv,snowballing,Raw or windowed time series,Normalization/standardization,Yes: normalization and time-domain statistics
+S00902,han2024mkd,snowballing,Time-frequency images or maps,None reported,Yes: time–frequency representation
+S00920,prasetio2024sound,snowballing,Handcrafted features,Filtering/denoising,Yes: Mel-filterbank energy features
+S00921,mascolini2024varade,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: windowing
+S00922,wang2024edge,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: signal segmentation
+S00931,Zhou_2024,snowballing,Raw or windowed time series,Normalization/standardization,Yes: min-max normalization
+S00939,ma2024predictive,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: segmentation
+S00948,li2025sdmc,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,Yes: segmentation and normalization
+S00950,lu2025unknown,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: segmentation (512-point samples)
+S00953,chen2024application,snowballing,Raw or windowed time series,Normalization/standardization,Yes: min-max normalization
+S00958,jiao2025lightweight,snowballing,Time-frequency images or maps,None reported,Yes: S-transform time–frequency matrices
+S00959,delasmorenas2025streamlined,snowballing,Frequency spectra,None reported,Yes: FFT and Hilbert envelope analysis
+S00964,walani2025edge,snowballing,Handcrafted features,None reported,Yes: power spectral density features
+S00968,lee2025hybrid,snowballing,Handcrafted features,Normalization/standardization,Yes: statistical features and normalization
+S00970,zhu2025black,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,Yes: segmentation and normalization
+S00991,bao2025adaptive,snowballing,Raw or windowed time series,Normalization/standardization,Yes: normalization
+S01002,zhu2025embedded,snowballing,Raw or windowed time series,Normalization/standardization,Yes: normalization
+S01008,luo2025multimodal,snowballing,Not reported,None reported,Yes: multimodal feature alignment
+S01025,shukla2025intelligent,snowballing,Handcrafted features,None reported,Yes: feature extraction from sensor readings
+S01027,jumaa2025deep,snowballing,Raw or windowed time series,Filtering/denoising,Yes: discrete wavelet transform denoising
+S01029,li2025physics,snowballing,Handcrafted features,Feature selection/dimensionality reduction,Yes: DFT and sideband-based feature selection
+S01035,ayadi2025leveraging,snowballing,Handcrafted features,Segmentation/windowing,Yes: 1 s windows and time/frequency features
+S01036,huang2025mobikanvit,snowballing,Time-frequency images or maps,Normalization/standardization,Yes: normalization to grayscale images
+S01051,ji2026explainable,snowballing,Handcrafted features,None reported,Yes: time/frequency features and FFT
+S01066,timmer2026low,snowballing,Handcrafted features,Normalization/standardization,Yes: time-domain feature extraction and normalization
+S01067,zhu2026efficient,snowballing,Raw or windowed time series,Normalization/standardization,Yes: normalization
+S01083,li2026segmn,snowballing,Time-frequency images or maps,None reported,Yes: STFT grayscale images
+S01101,zhu2026selfpowered,snowballing,Time-frequency images or maps,None reported,Yes: time–frequency analysis of triboelectric signals
+S01102,dsa2025wireless,snowballing,Handcrafted features,Cleaning/imputation/outliers,Yes: FFT/feature extraction by NanoEdge AI
+S01103,han2026fedakd,snowballing,Time-frequency images or maps,Augmentation/oversampling,Yes: Gaussian noise and wavelet packet decomposition images
+S01114,tan2026array,snowballing,Raw or windowed time series,Segmentation/windowing,"Yes: 1,024-point segmentation"
+S01117,zhan2026edge,snowballing,Frequency spectra,None reported,Yes: frequency-domain decomposition
+S01124,bao2026adaptive,snowballing,Time-frequency images or maps,None reported,Yes: signal-to-image conversion
+S01129,matoscarvalho2026embedded,snowballing,Frequency spectra,Segmentation/windowing; Resampling/downsampling,"Yes: FFT analysis, steady-state segmentation, down-sampling"
+S01132,lu2026novel,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: segmentation
+S01142,pryma2026deployment,snowballing,Handcrafted features,None reported,Yes: feature extraction for classical models
+S01149,fei2026lightweight,snowballing,Handcrafted features,Segmentation/windowing,Yes: windowed correlation graphs and feature extraction
+S01150,wkoodtalang2026real,snowballing,Raw or windowed time series,Normalization/standardization,Yes: input normalization
+S01151,savu2026low,snowballing,Handcrafted features,Normalization/standardization; Filtering/denoising,"Yes: noise reduction, normalization, MFCC and spectral features"
+S01152,zhu2026edge,snowballing,Time-frequency images or maps,None reported,Yes: beamforming (MVDR) and spectrograms
+S01164,xu2026cpunpu,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: sliding windows and micro-batching
+S01165,zhou2026robust,snowballing,Raw or windowed time series,Augmentation/oversampling,Yes: Gaussian noise injection and multichannel feature maps
+S01169,rokohl2026design,snowballing,Raw or windowed time series,Segmentation/windowing; Cleaning/imputation/outliers,Yes: segmentation and energy-based air-cut removal
+S01173,mascolini2026varade,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: sliding windows
+S01174,zhu2026energy,snowballing,Spike encoding,None reported,Yes: spike encoding
+S01176,knap2026edge,snowballing,Time-frequency images or maps,None reported,Yes: FFT and STFT log-spectrograms
+S01177,sewioo2026assembly,snowballing,Handcrafted features,Normalization/standardization,Yes: normalization and feature extraction
+S01189,yang2026kd,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,Yes: segmentation and normalization
+S01211,fukuda2026proposal,snowballing,Frequency spectra,Segmentation/windowing,"Yes: Hann window, FFT log-amplitude spectrum"
+S01216,shukla2026real,snowballing,Handcrafted features,None reported,Yes: feature extraction from sensor signals
+S01217,silvajuarez2026fpga,snowballing,Raw or windowed time series,Normalization/standardization,Yes: normalization
+S01218,zheng2026ewc,snowballing,Handcrafted features,Segmentation/windowing,Yes: sliding windows and feature engineering
+S01220,wu2026physical,snowballing,Handcrafted features,None reported,Yes: time- and frequency-domain feature fusion
+S01221,smaali2026secure,snowballing,Handcrafted features,None reported,Yes: time-domain and envelope features
+S01223,li2026directhf,snowballing,Time-frequency images or maps,None reported,Yes: multi-resolution STFT spectrograms
+S01225,brigadoi2026tinyml,snowballing,Handcrafted features,Normalization/standardization,"Yes: normalization, mean and RMS features"
+S01231,aziz2026iot,snowballing,Handcrafted features,Segmentation/windowing; Filtering/denoising,Yes: high-pass filtering and sliding-window statistics
+S01242,andrianov2026resource,snowballing,Handcrafted features,Filtering/denoising,Yes: wavelet denoising and 27 time/spectral/wavelet features
+S01247,hou2011induction,snowballing,Handcrafted features,None reported,Yes: on-node feature extraction
+S01290,bose2019adepos,snowballing,Handcrafted features,None reported,Yes: time/frequency statistical features
+S01301,li2020edge,snowballing,Images or video,Augmentation/oversampling,Yes: image augmentation
+S01311,qiao2020tool,snowballing,Raw or windowed time series,None reported,NA (end-to-end deep models)
+S01316,wang2020mbnn,snowballing,Raw or windowed time series,Segmentation/windowing,"Yes: sliding-window sampling (2,000 points)"
+S01337,guerreirocarvalhocunha2021machine,snowballing,Handcrafted features,None reported,Yes: discrete wavelet transform multiresolution features
+S01341,tan2021fpga,snowballing,Time-frequency images or maps,None reported,Yes: signal-to-image formatting
+S01356,wang2021fast,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: sliding-window sampling
+S01387,loukatos2023device,snowballing,Handcrafted features,Segmentation/windowing,Yes: windowing (2 s) and spectral features
+S01388,shubita2023fault,snowballing,Handcrafted features,None reported,Yes: time- and frequency-domain features
+S01390,lu2023physics,snowballing,Frequency spectra,None reported,Yes: envelope order spectrum
+S01392,ji2023iterative,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: segmentation
+S01395,knap2023boosted,snowballing,Raw or windowed time series,None reported,No (raw signal input)
+S01398,he2023network,snowballing,Time-frequency images or maps,None reported,Yes: STFT spectrograms
+S01407,fu2023edgecog,snowballing,Frequency spectra,None reported,Yes: envelope spectrum
+S01418,lu2023compressed,snowballing,Raw or windowed time series,Normalization/standardization,No (raw signals with batch normalization)
+S01422,wu2023hardware,snowballing,Frequency spectra,None reported,Yes: order spectrum
+S01430,liang2023multiplier,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: segmentation
+S01431,hoyer2023hardware,snowballing,Time-frequency images or maps,None reported,Yes: STFT spectrograms
+S01434,syu2023one,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: segmentation
+S01443,rui2024signal,snowballing,Raw or windowed time series,Filtering/denoising,Yes: FIR filtering layer (multiscale mode features)
+S01461,pietrzak2024low,snowballing,Frequency spectra,None reported,Yes: FFT
+S01488,kong2025online,snowballing,Handcrafted features,Segmentation/windowing; Resampling/downsampling,Yes: half-cycle average features
+S01505,qian2025real,snowballing,Images or video,Augmentation/oversampling,Yes: image annotation and augmentation
+S01522,fang2023lightweight,snowballing,Frequency spectra,Segmentation/windowing,Yes: FFT-based preprocessing (AVFFT) and rotation-cycle segmentation
+S01524,yao2024online,snowballing,Raw or windowed time series,None reported,Yes: feature maps from sensor signals
+S01531,nguyen2025efficient,snowballing,Time-frequency images or maps,None reported,Yes: STFT spectrograms
+S01533,luo2026novel,snowballing,Raw or windowed time series,Segmentation/windowing; Filtering/denoising,Yes: anti-aliasing Chebyshev filtering and buffering
+S01534,lu2026tinylsn,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,Yes: segmentation and normalization
+S01535,chen2026ltfanet,snowballing,Multiple representations,Segmentation/windowing; Normalization/standardization,"Yes: segmentation, normalization and spectral branch input"
+S01536,cabalyepez2014realtime,snowballing,Handcrafted features,None reported,Yes: statistical analysis of current signals
+S01542,amezquitasanchez2016fractal,snowballing,Handcrafted features,None reported,Yes: Katz fractal dimension computed for each vibration axis
+S01546,contrerashernandez2019motor,snowballing,Handcrafted features,None reported,Yes: quaternion rotation and statistical features
+S01550,pham2021efficient,snowballing,Time-frequency images or maps,None reported,Yes: Constant-Q transform spectrograms
+S01555,zhu2022improved,snowballing,Raw or windowed time series,None reported,Yes: wavelet convolution layer
+S01589,wu2024iot,snowballing,Frequency spectra,Filtering/denoising,"Yes: FFT, sparse denoising and data reduction"
+S01592,kim2024voltage,snowballing,Handcrafted features,None reported,Yes: peak current extraction
+S01610,zhu2024cloud,snowballing,Frequency spectra,Normalization/standardization,Yes: FFT amplitude and z-score normalization
+S01623,shim2024fault,snowballing,Raw or windowed time series,Resampling/downsampling,Yes: average-pooling downsampling and data fusion
+S01636,xiao2025fault,snowballing,Time-frequency images or maps,None reported,Yes: STFT time–frequency maps
+S01637,kim2024unsupervised,snowballing,Handcrafted features,None reported,Yes: heterodyning to extract torque harmonics
+S01643,kozovsky2024pmsm,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: random data segments
+S01645,garciarodriguez2025detection,snowballing,Handcrafted features,None reported,Yes: time-domain statistical features
+S01646,kodric2025development,snowballing,Handcrafted features,Segmentation/windowing; Filtering/denoising,"Yes: segmentation, feature extraction and smoothing"
+S01650,chen2025research,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization; Augmentation/oversampling,Yes: normalization and sliding-window augmentation
+S01654,ma2025real,snowballing,Raw or windowed time series,None reported,Yes: feature maps from multiple signals
+S01657,hu2025interpretable,snowballing,Handcrafted features,Feature selection/dimensionality reduction,Yes: gas ratio features and feature selection
+S01682,wang2025sample,snowballing,Raw or windowed time series,Segmentation/windowing; Augmentation/oversampling,"Yes: 2,048-point segmentation and adversarial augmentation"
+S01711,lv2026real,snowballing,Not reported,Segmentation/windowing,Yes: preprocessing and partitioning
+S01714,kuang2025design,snowballing,Time-frequency images or maps,None reported,Yes: unified time–frequency representation
+S01723,kothandaramaiah2026edge,snowballing,Handcrafted features,Normalization/standardization,Yes: standardization and feature extraction
+S01737,zhou2026extended,snowballing,Time-frequency images or maps,None reported,"Yes: Clarke transform, compression and EGAF image encoding"
+S01746,wu2026ldemf,snowballing,Multiple representations,None reported,"Yes: time, frequency and time–frequency representations"
+S01747,lin2026anomaly,snowballing,Multiple representations,None reported,Yes: time–frequency dual-stream processing
+S01751,hu2026multilevel,snowballing,Raw or windowed time series,Segmentation/windowing,Yes: cycle-level segmentation
+S01754,knoll2026predicting,snowballing,Handcrafted features,None reported,Yes: frequency-band feature extraction
+S01768,jorge2026multi,snowballing,Multiple representations,None reported,"Yes: time, frequency (FFT, PSD, Welch, order) and time–frequency (STFT, wavelet, spectrogram/HOG) features"
+S01773,hadjirahim2026benchmark,snowballing,Handcrafted features,Segmentation/windowing,Yes: sliding windows and 90 time/frequency features
+S01782,chillab2026efficient,snowballing,Raw or windowed time series,Segmentation/windowing; Normalization/standardization,"Yes: synchronization, scaling and windowing"
+S01801,alhusaini2025hybrid,snowballing,Raw or windowed time series,Normalization/standardization,Yes: preprocessing and normalization

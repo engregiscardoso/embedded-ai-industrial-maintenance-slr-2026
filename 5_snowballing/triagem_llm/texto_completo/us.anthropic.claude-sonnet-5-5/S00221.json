@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight CNN-MLP model for fault diagnosis of a planetary gearbox and bearings, using real bench data and ML. It never deploys or runs the model on embedded or edge hardware. Experiments ran on a laptop CPU and GPU, and 'embedded systems' appears only as a suitability claim based on FLOPs and parameter counts. Edge inference is therefore not demonstrated and is treated as NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only a laptop with an Intel Core i5-1035G1 CPU and NVIDIA MX350 GPU was used)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "planetary gearbox and rolling bearings (XJTU gearbox and University of Ottawa bearing test benches)",
+  "sensors": "accelerometers (PCB352C04 on the gearbox bench)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00221",
+  "title": "a lightweight transformer-based model for efficient industrial fault diagnosis",
+  "file": "S00221 - a lightweight transformer-based model for efficient industrial fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. PROPOSED APPROACH",
+    "method: III. EXPERIMENTS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 28229,
+  "truncated": false,
+  "input_tokens": 11900,
+  "output_tokens": 421,
+  "usage": {
+    "input_tokens": 11900,
+    "output_tokens": 421,
+    "estimated_cost_usd": 0.02801,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight CNN-MLP model for fault diagnosis of a planetary gearbox and bearings, using real bench data and ML. It never deploys or runs the model on embedded or edge hardware. Experiments ran on a laptop CPU and GPU, and 'embedded systems' appears only as a suitability claim based on FLOPs and parameter counts. Edge inference is therefore not demonstrated and is treated as NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only a laptop with an Intel Core i5-1035G1 CPU and NVIDIA MX350 GPU was used)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"planetary gearbox and rolling bearings (XJTU gearbox and University of Ottawa bearing test benches)\",\"sensors\":\"accelerometers (PCB352C04 on the gearbox bench)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

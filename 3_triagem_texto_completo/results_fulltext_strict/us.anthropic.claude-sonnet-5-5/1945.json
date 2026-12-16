@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study proposes a distributed edge-based fault detection concept for manufacturing plants, with KNN/MST feature selection and PCA fault detection. Validation uses only the Tennessee Eastman dataset, which the paper itself describes as a benchmark simulation (synthetic process data). No edge deployment was tested and no real equipment or industrial data were used, so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman chemical process (simulated plant-wide process)",
+  "sensors": "NR",
+  "signals": "process measurements (22 continuous, 11 manipulated variables)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1945",
+  "title": "Empowering IoT Predictive Maintenance Solutions with AI: A Distributed System for Manufacturing Plant-Wide Monitoring",
+  "file": "empowering iot predictive maintenance solutions with ai a distributed system for manufacturing plant-wide monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. RELATED WORKS",
+    "conclusion: V. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 43984,
+  "truncated": false,
+  "input_tokens": 16869,
+  "output_tokens": 339,
+  "usage": {
+    "input_tokens": 16869,
+    "output_tokens": 339,
+    "estimated_cost_usd": 0.037128,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study proposes a distributed edge-based fault detection concept for manufacturing plants, with KNN/MST feature selection and PCA fault detection. Validation uses only the Tennessee Eastman dataset, which the paper itself describes as a benchmark simulation (synthetic process data). No edge deployment was tested and no real equipment or industrial data were used, so C5 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman chemical process (simulated plant-wide process)\",\"sensors\":\"NR\",\"signals\":\"process measurements (22 continuous, 11 manipulated variables)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

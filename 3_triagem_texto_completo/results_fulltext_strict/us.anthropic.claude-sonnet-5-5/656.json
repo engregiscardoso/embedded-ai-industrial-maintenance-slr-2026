@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper applies a CNN-LSTM anomaly/fault detection model to industrial IoT sensor data (vibration, temperature, pressure) for proactive maintenance. It states the model runs on lightweight edge devices, and it was validated on the Kaggle Industrial IoT Fault Detection Dataset. The edge deployment is described only generically, with no hardware, and the Kaggle dataset's origin (real vs synthetic) is not stated, but neither is shown to violate a criterion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "generic industrial IoT machines/equipment",
+  "sensors": "NR (vibration, temperature, pressure sensors, no models given)",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "656",
+  "title": "proactive anomaly detection framework utilizing edge-driven ubiquitous iot for industrial automation systems",
+  "file": "Proactive_Anomaly_Detection_Framework_Utilizing_Edge-Driven_Ubiquitous_IoT_for_Industrial_Automation_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROBLEM STATEMENT",
+    "method: IV. PROPOSED METHODOLOGY",
+    "results: V. RESULT AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORKS"
+  ],
+  "chars_sent": 21819,
+  "truncated": false,
+  "input_tokens": 8698,
+  "output_tokens": 379,
+  "usage": {
+    "input_tokens": 8698,
+    "output_tokens": 379,
+    "estimated_cost_usd": 0.021186,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper applies a CNN-LSTM anomaly/fault detection model to industrial IoT sensor data (vibration, temperature, pressure) for proactive maintenance. It states the model runs on lightweight edge devices, and it was validated on the Kaggle Industrial IoT Fault Detection Dataset. The edge deployment is described only generically, with no hardware, and the Kaggle dataset's origin (real vs synthetic) is not stated, but neither is shown to violate a criterion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"generic industrial IoT machines/equipment\",\"sensors\":\"NR (vibration, temperature, pressure sensors, no models given)\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

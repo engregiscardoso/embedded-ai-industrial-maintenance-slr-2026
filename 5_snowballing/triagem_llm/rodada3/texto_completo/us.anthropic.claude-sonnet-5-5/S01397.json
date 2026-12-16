@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements a GNN-based fault diagnosis method for HSR bogie bearings on real bench data (CWRU and a bogie test rig). However, all training and testing ran on a laptop with an RTX3060 GPU, and no embedded or edge deployment is reported. 'IoT edge' appears only in the title and introduction, and the only efficiency evidence is training time per epoch. No inference on edge hardware is shown, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (laptop with RTX3060 GPU only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "HSR bogie bearings (bogie test rig); CWRU bearing rig",
+  "sensors": "three-axis accelerometers (driving end, girder, non-driving end), 7-node sensor network",
+  "signals": "vibration (raw and FFT)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:31:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01397",
+  "title": "mim-graph: a multi-sensor network approach for fault diagnosis of hsr bogie bearings at the iot edge via mutual information maximization",
+  "file": "S01397 - mim-graph a multi-sensor network approach for fault diagnosis of hsr bogie bearings at the iot edge via mutual information maximization.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed method",
+    "results: 4. Experimental validation",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 42756,
+  "truncated": false,
+  "input_tokens": 18546,
+  "output_tokens": 397,
+  "usage": {
+    "input_tokens": 18546,
+    "output_tokens": 397,
+    "estimated_cost_usd": 0.041062,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements a GNN-based fault diagnosis method for HSR bogie bearings on real bench data (CWRU and a bogie test rig). However, all training and testing ran on a laptop with an RTX3060 GPU, and no embedded or edge deployment is reported. 'IoT edge' appears only in the title and introduction, and the only efficiency evidence is training time per epoch. No inference on edge hardware is shown, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (laptop with RTX3060 GPU only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"HSR bogie bearings (bogie test rig); CWRU bearing rig\",\"sensors\":\"three-axis accelerometers (driving end, girder, non-driving end), 7-node sensor network\",\"signals\":\"vibration (raw and FFT)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

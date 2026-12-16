@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The title and abstract describe fault detection for nozzle clogging in material extrusion additive manufacturing using implemented PCA and k-means clustering on real data from a physical Creality Ender 3 printer, with explicit accuracies and focus on real-time anomaly detection plus predictive maintenance. C1-C3 are MET via manufacturing context, central fault detection/predictive maintenance with evaluation, and ML models applied to real bench data. C4 is NR as microcontroller use is only specified for 1000 Hz data acquisition (inference location not stated); C5 and C6 have no NOT_MET evidence.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "microcontroller",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "material extrusion additive manufacturing printer (nozzle)",
+  "sensors": "current sensor, encoder",
+  "signals": "stepper motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:35:25-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1220,
+  "output_tokens": 278,
+  "article_id": "484",
+  "doi": "10.1115/IMECE2025-165793",
+  "title": "a method for algorithmic fault detection in material extrusion additive manufacturing via stepper motor current",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C4 (NR)\",\n  \"justification\": \"The title and abstract describe fault detection for nozzle clogging in material extrusion additive manufacturing using implemented PCA and k-means clustering on real data from a physical Creality Ender 3 printer, with explicit accuracies and focus on real-time anomaly detection plus predictive maintenance. C1-C3 are MET via manufacturing context, central fault detection/predictive maintenance with evaluation, and ML models applied to real bench data. C4 is NR as microcontroller use is only specified for 1000 Hz data acquisition (inference location not stated); C5 and C6 have no NOT_MET evidence.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"microcontroller\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"material extrusion additive manufacturing printer (nozzle)\",\n  \"sensors\": \"current sensor, encoder\",\n  \"signals\": \"stepper motor current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

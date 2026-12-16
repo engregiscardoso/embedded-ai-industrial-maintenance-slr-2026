@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The system is IoT-based, but the abstract states that vibration data are sent to a server, where preprocessing, feature extraction and the ML classification take place. Inference therefore runs on a server rather than on an embedded or edge device, and the edge part is limited to data acquisition. C1, C2, C3 and C5 are met by the laboratory test bench with real vibration data and the Random Forest fault diagnosis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "internal combustion engine (outer-ring bearing defect on test bench)",
+  "sensors": "wireless vibration sensor (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:37:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1970,
+  "output_tokens": 337,
+  "article_id": "S01111",
+  "doi": "10.1177/14613484261451309",
+  "title": "An integrated IoT framework for intelligent vibration-based fault diagnosis of internal combustion engines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The system is IoT-based, but the abstract states that vibration data are sent to a server, where preprocessing, feature extraction and the ML classification take place. Inference therefore runs on a server rather than on an embedded or edge device, and the edge part is limited to data acquisition. C1, C2, C3 and C5 are met by the laboratory test bench with real vibration data and the Random Forest fault diagnosis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"internal combustion engine (outer-ring bearing defect on test bench)\",\"sensors\":\"wireless vibration sensor (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

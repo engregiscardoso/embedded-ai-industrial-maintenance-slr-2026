@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The framework diagnoses bearing faults (CWRU) and RV reducer faults on a self-built industrial robot testbed using deep learning models. Compressed models (pruning, distillation, PTQ) run inference on an NVIDIA Jetson Nano with millisecond latency. Training is done in the cloud and validation uses real vibration data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (128-core Maxwell GPU, quad-core Cortex-A57, 4 GB)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings (CWRU) and RV reducers of a six-axis industrial robot",
+  "sensors": "NR",
+  "signals": "vibration (time, FFT, STFT representations)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01746",
+  "title": "ldemf: a lightweight diffusion-enhanced multidomain fusion framework for edge-side fault diagnosis within distributed device clusters",
+  "file": "S01746 - ldemf a lightweight diffusion-enhanced multidomain fusion framework for edge-side fault diagnosis within distributed device clusters.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENT",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 43359,
+  "truncated": false,
+  "input_tokens": 17669,
+  "output_tokens": 372,
+  "usage": {
+    "input_tokens": 17669,
+    "output_tokens": 372,
+    "estimated_cost_usd": 0.039058,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The framework diagnoses bearing faults (CWRU) and RV reducer faults on a self-built industrial robot testbed using deep learning models. Compressed models (pruning, distillation, PTQ) run inference on an NVIDIA Jetson Nano with millisecond latency. Training is done in the cloud and validation uses real vibration data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (128-core Maxwell GPU, quad-core Cortex-A57, 4 GB)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings (CWRU) and RV reducers of a six-axis industrial robot\",\"sensors\":\"NR\",\"signals\":\"vibration (time, FFT, STFT representations)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

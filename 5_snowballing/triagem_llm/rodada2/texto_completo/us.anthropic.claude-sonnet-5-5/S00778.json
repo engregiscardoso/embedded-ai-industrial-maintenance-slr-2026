@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper designs an embedded system (Raspberry Pi 3 B/B+) that classifies early faults (normal, belt cracking, offset pulley, wear) from tri-axial vibration data using EMD, feature extraction and K-NN on a physical test rig, reaching 91.5% accuracy. Industrial rotating-machinery fault diagnosis is the focus, ML is implemented, and processing runs on the embedded board. Peer-review status is not explicitly stated, but it is an IEEE 2019 paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 B/B+ (1 GB RAM)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "test rig with two-phase induction motor, pulley-belt system, gears, bearings (belt cracking, offset pulley, wear faults)",
+  "sensors": "MicroStrain SG-Link tri-axial accelerometer (679 Hz)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00778",
+  "title": "system design for early fault diagnosis of machines using vibration features",
+  "file": "S00778 - system design for early fault diagnosis of machines using vibration features.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LITERATURE REVIEW",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. EXPERIMENT AND RESULTS",
+    "conclusion: V. CONCLUSIONS",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 21547,
+  "truncated": false,
+  "input_tokens": 9333,
+  "output_tokens": 436,
+  "usage": {
+    "input_tokens": 9333,
+    "output_tokens": 436,
+    "estimated_cost_usd": 0.023026,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper designs an embedded system (Raspberry Pi 3 B/B+) that classifies early faults (normal, belt cracking, offset pulley, wear) from tri-axial vibration data using EMD, feature extraction and K-NN on a physical test rig, reaching 91.5% accuracy. Industrial rotating-machinery fault diagnosis is the focus, ML is implemented, and processing runs on the embedded board. Peer-review status is not explicitly stated, but it is an IEEE 2019 paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 B/B+ (1 GB RAM)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"test rig with two-phase induction motor, pulley-belt system, gears, bearings (belt cracking, offset pulley, wear faults)\",\"sensors\":\"MicroStrain SG-Link tri-axial accelerometer (679 Hz)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

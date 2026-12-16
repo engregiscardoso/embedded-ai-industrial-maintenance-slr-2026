@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The text states that the terminal has no on-board AI inference and that the AI models run server-side. No AI model is evaluated, so C3 is not demonstrated. The tests cover only communication and alarm transmission, using manually injected faults. Edge deployment is left as future work, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F103RBT6 (Cortex-M3) with GM862-GPS module; used for data acquisition and communication only, not AI",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "mobile crane (truck-mounted/crawler)",
+  "sensors": "torque, height, pressure and position sensors; CAN bus data; GPS",
+  "signals": "CAN bus data (engine status, boom angle, load), GPS location, analog values",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "839",
+  "title": "ai-enabled design and implementation of a mobile crane monitoring communication terminal",
+  "file": "ai-enabled design and implementation of a mobile crane monitoring communication terminal.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Design of PL-LRC Vehicle Hardware Terminal",
+    "conclusion: 4 Conclusion"
+  ],
+  "chars_sent": 27754,
+  "truncated": false,
+  "input_tokens": 11142,
+  "output_tokens": 385,
+  "usage": {
+    "input_tokens": 11142,
+    "output_tokens": 385,
+    "estimated_cost_usd": 0.026134,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The text states that the terminal has no on-board AI inference and that the AI models run server-side. No AI model is evaluated, so C3 is not demonstrated. The tests cover only communication and alarm transmission, using manually injected faults. Edge deployment is left as future work, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F103RBT6 (Cortex-M3) with GM862-GPS module; used for data acquisition and communication only, not AI\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"mobile crane (truck-mounted/crawler)\",\"sensors\":\"torque, height, pressure and position sensors; CAN bus data; GPS\",\"signals\":\"CAN bus data (engine status, boom angle, load), GPS location, analog values\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

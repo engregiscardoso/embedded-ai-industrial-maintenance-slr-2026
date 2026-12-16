@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes lightweight CNNs (EGVNet at 2.7k parameters, MSEGVNet) for bearing fault diagnosis on rotating machinery, trained and evaluated on the real JNU bearing dataset. It is framed for edge deployment, but all experiments ran on an AMD Ryzen 7 PC with no deployment on edge hardware. C4 is therefore only weakly met, through the edge-oriented design and the model size and inference-time metrics, and it is not a NOT_MET case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (inference timed on an AMD Ryzen 7 7735H PC; no edge device used)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (JNU dataset)",
+  "sensors": "accelerometer, 50 kHz sampling",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01131",
+  "title": "msegvnet: a multi-scale lightweight framework for robust bearing fault diagnosis with severe industrial noise",
+  "file": "S01131 - msegvnet a multi-scale lightweight framework for robust bearing fault diagnosis with severe industrial noise.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. MODEL ESTABLISHMENT",
+    "method: II. THEORETICAL FOUNDATION",
+    "results: IV. EXPERIMENTAL EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 26830,
+  "truncated": false,
+  "input_tokens": 11537,
+  "output_tokens": 399,
+  "usage": {
+    "input_tokens": 11537,
+    "output_tokens": 399,
+    "estimated_cost_usd": 0.027064,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper proposes lightweight CNNs (EGVNet at 2.7k parameters, MSEGVNet) for bearing fault diagnosis on rotating machinery, trained and evaluated on the real JNU bearing dataset. It is framed for edge deployment, but all experiments ran on an AMD Ryzen 7 PC with no deployment on edge hardware. C4 is therefore only weakly met, through the edge-oriented design and the model size and inference-time metrics, and it is not a NOT_MET case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (inference timed on an AMD Ryzen 7 7735H PC; no edge device used)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (JNU dataset)\",\"sensors\":\"accelerometer, 50 kHz sampling\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

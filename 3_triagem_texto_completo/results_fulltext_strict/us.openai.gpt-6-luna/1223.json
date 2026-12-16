@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4,C5,C6 have no NOT_MET status",
+  "justification": "The study evaluates an implemented skip-connected autoencoder for anomaly detection and root-cause analysis on data collected from an industrial press machine, making industrial equipment health monitoring central to the work. The text does not report where inference runs or establish publication type/date, but these are NR rather than evidence of non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Industrial press machine and its cylinders",
+  "sensors": "NR (sensor types are not specified)",
+  "signals": "Command pressure, actual pressure, pressure-pair deviations",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:17:24-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1223",
+  "title": "unsupervised anomaly detection and root cause analysis for an industrial press machine based on skip-connected autoencoder",
+  "file": "Unsupervised_Anomaly_Detection_and_Root_Cause_Analysis_for_an_Industrial_Press_Machine_based_on_Skip-Connected_Autoencoder.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. TRAINING RESULTS",
+    "results: V. EVALUATION",
+    "conclusion: VI. SUMMARY AND OUTLOOK"
+  ],
+  "chars_sent": 22600,
+  "truncated": false,
+  "input_tokens": 6287,
+  "output_tokens": 439,
+  "usage": {
+    "input_tokens": 6287,
+    "output_tokens": 439,
+    "estimated_cost_usd": 0.000848,
+    "latency_s": 4.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4,C5,C6 have no NOT_MET status\",\"justification\":\"The study evaluates an implemented skip-connected autoencoder for anomaly detection and root-cause analysis on data collected from an industrial press machine, making industrial equipment health monitoring central to the work. The text does not report where inference runs or establish publication type/date, but these are NR rather than evidence of non-compliance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Industrial press machine and its cylinders\",\"sensors\":\"NR (sensor types are not specified)\",\"signals\":\"Command pressure, actual pressure, pressure-pair deviations\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

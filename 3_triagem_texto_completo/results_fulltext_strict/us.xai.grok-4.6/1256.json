@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The work implements a CNN for RUL-based predictive maintenance and runs inference on a ClearFog SBC plus Coral Edge TPU, satisfying C1–C4. Validation, however, uses exclusively the NASA C-MAPSS dataset, which the text itself describes as simulated data from a model-based simulation program, violating C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ClearFog Base SBC + Google Coral Edge TPU USB Accelerator",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "simulated turbofan engine",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:23:56-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1256",
+  "title": "tip4.0: industrial internet of things platform for predictive maintenance",
+  "file": "Tip40-Industrial-internet-of-things-platform-for-predictive-maintenance_2021_MDPI-AG.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Our Proposed TIP4.0",
+    "results: Performance Requirements",
+    "results: 4. Validation",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 48876,
+  "truncated": false,
+  "input_tokens": 12127,
+  "output_tokens": 2689,
+  "usage": {
+    "input_tokens": 12127,
+    "output_tokens": 2689,
+    "estimated_cost_usd": 0.044427,
+    "latency_s": 20.0
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The work implements a CNN for RUL-based predictive maintenance and runs inference on a ClearFog SBC plus Coral Edge TPU, satisfying C1–C4. Validation, however, uses exclusively the NASA C-MAPSS dataset, which the text itself describes as simulated data from a model-based simulation program, violating C5.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"ClearFog Base SBC + Google Coral Edge TPU USB Accelerator\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"simulated turbofan engine\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

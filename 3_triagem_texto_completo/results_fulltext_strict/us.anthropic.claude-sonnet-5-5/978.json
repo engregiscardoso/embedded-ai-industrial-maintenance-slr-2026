@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ML models (random forest, gradient boosting) for RUL prediction are trained and evaluated offline on ball screw test bench data. Edge computing is proposed only for local preprocessing, while model inference and training are cloud-based. The edge part is therefore not AI inference, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball screw drive",
+  "sensors": "3-axis accelerometer on screw nut",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "978",
+  "title": "machine learning-driven rul prediction and uncertainty quantification for ball screw drives in a cloud-ready maintenance framework",
+  "file": "machine learning-driven rul prediction and uncertainty quantification for ball screw drives in a cloud-ready maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. INTRODUCTION",
+    "method: 3. PROPOSED PREDICTION PIPELINE FOR ADAPTIVE CLOUD-BASED MODEL USAGE",
+    "method: 4. EXPERIMENTAL SETUP AND DATA ACQUISITION",
+    "method: 5. FEATURE-BASED WEAR-STATE PREDICTION",
+    "method: 6. FEATURE-BASED RUL-PREDICTION",
+    "method: 7. UNCERTAINTY INVESTIGATION FOR MODEL PREDICTION",
+    "conclusion: 8. SUMMARY AND CONCLUSION"
+  ],
+  "chars_sent": 27970,
+  "truncated": false,
+  "input_tokens": 12684,
+  "output_tokens": 288,
+  "usage": {
+    "input_tokens": 12684,
+    "output_tokens": 288,
+    "estimated_cost_usd": 0.028248,
+    "latency_s": 2.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ML models (random forest, gradient boosting) for RUL prediction are trained and evaluated offline on ball screw test bench data. Edge computing is proposed only for local preprocessing, while model inference and training are cloud-based. The edge part is therefore not AI inference, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball screw drive\",\"sensors\":\"3-axis accelerometer on screw nut\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

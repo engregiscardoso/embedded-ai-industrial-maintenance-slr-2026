@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses single and compound open-circuit faults in inverter IGBT power devices using a multi-module neural network. Inference runs on an STM32G431RBT6 microcontroller, and data come from a physical IPMSM and inverter test bench. Fault diagnosis counts as maintenance-focused, though it is performed before operation, and the setting is an industrial drive system.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32G431RBT6 microcontroller/DSP",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Three-phase voltage-source inverter IGBT power module (6 switches) driving an IPMSM",
+  "sensors": "DC-link shunt resistor current measurement",
+  "signals": "DC-link current peak values under injected voltage space vectors",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01592",
+  "title": "voltage injection-based fault diagnosis for power devices with multi-module neural networks",
+  "file": "S01592 - voltage injection-based fault diagnosis for power devices with multi-module neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED VOLTAGE INJECTION PATTERN",
+    "method: III. DEVELOPMENT OF THE MMNN-BASED FAULT DIAGNOSIS MODEL",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 17519,
+  "truncated": false,
+  "input_tokens": 8105,
+  "output_tokens": 372,
+  "usage": {
+    "input_tokens": 8105,
+    "output_tokens": 372,
+    "estimated_cost_usd": 0.01993,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses single and compound open-circuit faults in inverter IGBT power devices using a multi-module neural network. Inference runs on an STM32G431RBT6 microcontroller, and data come from a physical IPMSM and inverter test bench. Fault diagnosis counts as maintenance-focused, though it is performed before operation, and the setting is an industrial drive system.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32G431RBT6 microcontroller/DSP\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Three-phase voltage-source inverter IGBT power module (6 switches) driving an IPMSM\",\"sensors\":\"DC-link shunt resistor current measurement\",\"signals\":\"DC-link current peak values under injected voltage space vectors\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight LSTM-based model for fault diagnosis of rotating machinery from vibration signals (C1, C2, C3 met). It reports low memory and computational delay but never states deployment or inference on embedded or edge hardware, so C4 is NR. This is borderline, but the decision rule allows INCLUDE only if C1-C3 are MET and C4-C6 are not NOT_MET; since C4 is NR rather than NOT_MET, the rule would formally permit inclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rotating machinery (bearings/mechanical components)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1769,
+  "output_tokens": 685,
+  "article_id": "S00776",
+  "doi": "10.3390/s19143109",
+  "title": "A Low-Delay Lightweight Recurrent Neural Network (LLRNN) for Rotating Machinery Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight LSTM-based model for fault diagnosis of rotating machinery from vibration signals (C1, C2, C3 met). It reports low memory and computational delay but never states deployment or inference on embedded or edge hardware, so C4 is NR. This is borderline, but the decision rule allows INCLUDE only if C1-C3 are MET and C4-C6 are not NOT_MET; since C4 is NR rather than NOT_MET, the rule would formally permit inclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rotating machinery (bearings/mechanical components)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule strictly (C1-C3 MET, none of C4-C6 NOT_MET), the correct output is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper proposes and experimentally evaluates a lightweight LSTM-based model (LLRNN) for rotating machinery fault diagnosis from vibration signals, with a focus on low memory and low computational delay. Embedded/edge deployment is not explicitly stated (C4 NR), but NR in C4-C6 is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rotating machinery\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

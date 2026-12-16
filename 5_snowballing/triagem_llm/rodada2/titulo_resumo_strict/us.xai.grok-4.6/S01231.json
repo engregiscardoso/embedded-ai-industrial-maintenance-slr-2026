@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work implements a TinyML ANN for real-time fault classification (NORMAL/DEGRADATION/ABNORMAL) of motor-driven equipment on a physical conveyor prototype, which satisfies industrial context, maintenance as the central evaluated task, and actual ML use. Inference is explicitly on-device (ESP32) with real bench sensor data; C6 is not stated in the title/abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "miniature conveyor (motor-driven equipment)",
+  "sensors": "MPU6050, INA219, DS18B20",
+  "signals": "vibration, current, power, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T23:21:26-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1298,
+  "output_tokens": 1367,
+  "article_id": "S01231",
+  "doi": "10.1109/icsima71086.2026.11766688",
+  "title": "IoT-Driven Predictive Maintenance System for Industrial Equipment",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The work implements a TinyML ANN for real-time fault classification (NORMAL/DEGRADATION/ABNORMAL) of motor-driven equipment on a physical conveyor prototype, which satisfies industrial context, maintenance as the central evaluated task, and actual ML use. Inference is explicitly on-device (ESP32) with real bench sensor data; C6 is not stated in the title/abstract.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ESP32\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"miniature conveyor (motor-driven equipment)\",\n \"sensors\": \"MPU6050, INA219, DS18B20\",\n \"signals\": \"vibration, current, power, temperature\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

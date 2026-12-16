@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study evaluates an implemented ESN anomaly detector for maintenance-related fault detection on a real industrial metal-filter production machine. The model is trained and used for inference on a Raspberry Pi 4 at the edge, using data collected from the machine’s smart meter.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 model B, 1 GB RAM",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Automated metal-filter production machine, including its shaping press and motors",
+  "sensors": "Seneca S604 IIoT smart meter with three-phase network analyzers",
+  "signals": "Line and phase voltage, phase current, active/apparent/reactive power, power factors, voltage/current harmonic distortion, current harmonic components, and frequency",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:08:48-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "981",
+  "title": "an echo state network-based light framework for online anomaly detection: an approach to using ai at the edge",
+  "file": "An-Echo-State-NetworkBased-Light-Framework-for-Online-Anomaly-Detection-An-Approach-to-Using-AI-at-the-Edge_2024_Multidisciplinary-Digital-Publishing-Institute-MDPI.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Material and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 47823,
+  "truncated": false,
+  "input_tokens": 10960,
+  "output_tokens": 595,
+  "usage": {
+    "input_tokens": 10960,
+    "output_tokens": 595,
+    "estimated_cost_usd": 0.001393,
+    "latency_s": 5.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study evaluates an implemented ESN anomaly detector for maintenance-related fault detection on a real industrial metal-filter production machine. The model is trained and used for inference on a Raspberry Pi 4 at the edge, using data collected from the machine’s smart meter.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 model B, 1 GB RAM\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Automated metal-filter production machine, including its shaping press and motors\",\"sensors\":\"Seneca S604 IIoT smart meter with three-phase network analyzers\",\"signals\":\"Line and phase voltage, phase current, active/apparent/reactive power, power factors, voltage/current harmonic distortion, current harmonic components, and frequency\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

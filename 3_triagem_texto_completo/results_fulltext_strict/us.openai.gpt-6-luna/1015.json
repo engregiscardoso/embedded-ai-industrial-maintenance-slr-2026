@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study implements an LSTM temperature predictor for anticipating faults in an industrial capping machine and evaluates inference in a Docker container on a Raspberry Pi 4 local fog hub. It uses authentic AROL machine data and physical sensor experiments; publication venue, peer-review status, language, and publication date are not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "AROL Closure Systems J0700 capping machine",
+  "sensors": "Bosch Sensortec sensors integrated in Nicla Sense ME devices; specific sensor models NR",
+  "signals": "Temperature (humidity and pressure are also collected)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:09:37-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1015",
+  "title": "optimizing lstm-based temperature prediction algorithm for embedded system deployment",
+  "file": "optimizing lstm-based temperature prediction algorithm for embedded system deployment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. STATE OF ART",
+    "method: III. METHODOLOGY AND ARCHITECTURE",
+    "results: IV. EXPERIMENT AND DISCUSSION",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 24457,
+  "truncated": false,
+  "input_tokens": 5361,
+  "output_tokens": 539,
+  "usage": {
+    "input_tokens": 5361,
+    "output_tokens": 539,
+    "estimated_cost_usd": 0.000806,
+    "latency_s": 5.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study implements an LSTM temperature predictor for anticipating faults in an industrial capping machine and evaluates inference in a Docker container on a Raspberry Pi 4 local fog hub. It uses authentic AROL machine data and physical sensor experiments; publication venue, peer-review status, language, and publication date are not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AROL Closure Systems J0700 capping machine\",\"sensors\":\"Bosch Sensortec sensors integrated in Nicla Sense ME devices; specific sensor models NR\",\"signals\":\"Temperature (humidity and pressure are also collected)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a quadratic-neuron convolutional network for bearing fault diagnosis (industrial, maintenance-focused, AI implemented) and validates it on public and own bench datasets. However, the abstract never mentions embedded, edge or on-device inference. Under the decision rule, C4 NR alone would not exclude, so the exclusion is questionable. Stricter reading: no edge evidence, so the study does not belong in an Embedded/Edge AI review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (rotating machines)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:17:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1891,
+  "output_tokens": 333,
+  "article_id": "S00656",
+  "doi": "10.1109/tim.2023.3259031",
+  "title": "Attention-Embedded Quadratic Network (Qttention) for Effective and Interpretable Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a quadratic-neuron convolutional network for bearing fault diagnosis (industrial, maintenance-focused, AI implemented) and validates it on public and own bench datasets. However, the abstract never mentions embedded, edge or on-device inference. Under the decision rule, C4 NR alone would not exclude, so the exclusion is questionable. Stricter reading: no edge evidence, so the study does not belong in an Embedded/Edge AI review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing (rotating machines)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

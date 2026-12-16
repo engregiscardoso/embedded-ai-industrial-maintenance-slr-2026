@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses edge fault warning and diagnosis of bearings, using ML-based active sensor acquisition and a controller evaluated on CWRU and Paderborn real bearing data. Edge monitoring is stated and an ESP32 pilot was run, though it verified only telemetry and not end-to-end diagnosis, so the edge inference evidence is partial but not contradicted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (pilot, telemetry feasibility only)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU, Paderborn) and a five-stress benchmark",
+  "sensors": "NR (low-cost screening signals and high-rate confirmation channels)",
+  "signals": "vibration and other low-cost/high-information channels",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1976,
+  "output_tokens": 371,
+  "article_id": "S01779",
+  "doi": "10.3390/s26165065",
+  "title": "Resource-Aware Safety-First Active Sensor Acquisition with Few-Shot Commissioning for Edge Fault Warning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses edge fault warning and diagnosis of bearings, using ML-based active sensor acquisition and a controller evaluated on CWRU and Paderborn real bearing data. Edge monitoring is stated and an ESP32 pilot was run, though it verified only telemetry and not end-to-end diagnosis, so the edge inference evidence is partial but not contradicted.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 (pilot, telemetry feasibility only)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU, Paderborn) and a five-stress benchmark\",\"sensors\":\"NR (low-cost screening signals and high-rate confirmation channels)\",\"signals\":\"vibration and other low-cost/high-information channels\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

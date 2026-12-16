@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies a lightweight deep network (SAFNet) to acoustic-emission valve leakage detection on offshore pipelines, which is industrial fault diagnosis. It is deployed and benchmarked on an STM32N657 MCU, with 14.9 ms per-sample latency. Data are real laboratory AE leakage signals mixed with real platform noise, plus a public real dataset, so C5 is not violated despite the linear mixing limitation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32N657X0H3Q MCU (ARM Cortex-M55, ST Neural-ART accelerator)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "high-pressure needle valves in offshore oil and gas pipeline (internal leakage)",
+  "sensors": "Physical Acoustics R15 AE sensors (150 kHz), PCI-2 DAQ, 40 dB preamplifier; accelerometers in the public dataset",
+  "signals": "acoustic emission (1 MHz sampling); vibration in the public dataset",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01769",
+  "title": "acoustic emission-based offshore pipeline valve leakage detection toward enhanced process safety",
+  "file": "S01769 - acoustic emission-based offshore pipeline valve leakage detection toward enhanced process safety.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Experimental Setup and Dataset",
+    "results: 4. Results and Discussion",
+    "results: 5. Discussion and Limitations",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 86201,
+  "truncated": false,
+  "input_tokens": 32647,
+  "output_tokens": 465,
+  "usage": {
+    "input_tokens": 32647,
+    "output_tokens": 465,
+    "estimated_cost_usd": 0.069944,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies a lightweight deep network (SAFNet) to acoustic-emission valve leakage detection on offshore pipelines, which is industrial fault diagnosis. It is deployed and benchmarked on an STM32N657 MCU, with 14.9 ms per-sample latency. Data are real laboratory AE leakage signals mixed with real platform noise, plus a public real dataset, so C5 is not violated despite the linear mixing limitation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32N657X0H3Q MCU (ARM Cortex-M55, ST Neural-ART accelerator)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"high-pressure needle valves in offshore oil and gas pipeline (internal leakage)\",\"sensors\":\"Physical Acoustics R15 AE sensors (150 kHz), PCI-2 DAQ, 40 dB preamplifier; accelerometers in the public dataset\",\"signals\":\"acoustic emission (1 MHz sampling); vibration in the public dataset\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates predictive maintenance for induction motors using an implemented supervised k-NN classifier to classify vibration severity. The text describes a physical motor test setup and local smartbox implementations using an Arduino board with EtherCAT Shield and a National Instruments acquisition board; it identifies the article as a 2018 journal paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino board with EtherCAT Shield; National Instruments acquisition board (DAQ 6008 identified in the introduction)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "accelerometers; models NR",
+  "signals": "vibration, vibration velocity, FFT",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:23:03-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1338",
+  "title": "predictive maintenance of induction motors in the context of industry 4.0",
+  "file": "predictive maintenance of induction motors in the context of industry 40.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. IIoT and Cyber-Physical Systems",
+    "method: 3. OPC Servers",
+    "method: 4. Industrial Communications",
+    "results: 5. Case Study Predictive Maintenance in Induction Motors based on Vibrations Analysis",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 16219,
+  "truncated": false,
+  "input_tokens": 3995,
+  "output_tokens": 516,
+  "usage": {
+    "input_tokens": 3995,
+    "output_tokens": 516,
+    "estimated_cost_usd": 0.000658,
+    "latency_s": 4.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates predictive maintenance for induction motors using an implemented supervised k-NN classifier to classify vibration severity. The text describes a physical motor test setup and local smartbox implementations using an Arduino board with EtherCAT Shield and a National Instruments acquisition board; it identifies the article as a 2018 journal paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino board with EtherCAT Shield; National Instruments acquisition board (DAQ 6008 identified in the introduction)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"accelerometers; models NR\",\"signals\":\"vibration, vibration velocity, FFT\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

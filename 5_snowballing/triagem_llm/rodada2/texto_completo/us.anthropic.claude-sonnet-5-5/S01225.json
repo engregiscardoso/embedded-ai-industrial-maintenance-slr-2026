@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "An unsupervised K-Means TinyML model runs on-device on an Arduino Nano 33 BLE Sense (Cortex-M4F) to detect faults in an industrial cooling fan on a physical testbed, with LoRaWAN telemetry. Faults were induced physically on a real bench (tilt, blocked airflow, heating), so the data are real, not synthetic. Peer-review status is not stated, but it appears in IEEE SWC 2026 proceedings, and NR on C6 is not grounds for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE Sense (ARM Cortex-M4F, 64 MHz, 256 KB RAM) with Grove-Wio-E5 LoRaWAN module",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "upHere 12BK3 120 mm axial cooling fan",
+  "sensors": "Integrated 3-axis IMU accelerometer (LSM9DS1), PDM MEMS microphone, HTS221 temperature sensor",
+  "signals": "vibration, acoustic noise (RMS), temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:57:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01225",
+  "title": "tinyml-enabled real-time condition monitoring and multi-stage latency analysis over lorawan",
+  "file": "S01225 - tinyml-enabled real-time condition monitoring and multi-stage latency analysis over lorawan.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. DATA PIPELINE",
+    "results: V. RESULT",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 24005,
+  "truncated": false,
+  "input_tokens": 10525,
+  "output_tokens": 492,
+  "usage": {
+    "input_tokens": 10525,
+    "output_tokens": 492,
+    "estimated_cost_usd": 0.02597,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"An unsupervised K-Means TinyML model runs on-device on an Arduino Nano 33 BLE Sense (Cortex-M4F) to detect faults in an industrial cooling fan on a physical testbed, with LoRaWAN telemetry. Faults were induced physically on a real bench (tilt, blocked airflow, heating), so the data are real, not synthetic. Peer-review status is not stated, but it appears in IEEE SWC 2026 proceedings, and NR on C6 is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Nano 33 BLE Sense (ARM Cortex-M4F, 64 MHz, 256 KB RAM) with Grove-Wio-E5 LoRaWAN module\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"upHere 12BK3 120 mm axial cooling fan\",\"sensors\":\"Integrated 3-axis IMU accelerometer (LSM9DS1), PDM MEMS microphone, HTS221 temperature sensor\",\"signals\":\"vibration, acoustic noise (RMS), temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

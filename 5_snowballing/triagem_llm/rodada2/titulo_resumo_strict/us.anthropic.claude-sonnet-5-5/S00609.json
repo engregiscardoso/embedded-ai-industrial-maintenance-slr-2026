@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2,C5",
+  "justification": "The study targets sensor-fault detection for generic IoT/CPS and is not tied to industrial machine maintenance or equipment health. It runs fault detection (autoencoder + SVM) in the sensor and diagnosis at a central node. Validation uses data from a healthy temperature-to-voltage converter with injected synthetic faults (drift, bias, spike, etc.), so the faults are simulated and there is no clear industrial context.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "temperature-to-voltage converter (sensor)",
+  "sensors": "temperature sensor / temperature-to-voltage converter",
+  "signals": "voltage",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:15:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2065,
+  "output_tokens": 350,
+  "article_id": "S00609",
+  "doi": "10.1016/j.ins.2020.08.068",
+  "title": "A distributed sensor-fault detection and diagnosis framework using machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2,C5\",\"justification\":\"The study targets sensor-fault detection for generic IoT/CPS and is not tied to industrial machine maintenance or equipment health. It runs fault detection (autoencoder + SVM) in the sensor and diagnosis at a central node. Validation uses data from a healthy temperature-to-voltage converter with injected synthetic faults (drift, bias, spike, etc.), so the faults are simulated and there is no clear industrial context.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"temperature-to-voltage converter (sensor)\",\"sensors\":\"temperature sensor / temperature-to-voltage converter\",\"signals\":\"voltage\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

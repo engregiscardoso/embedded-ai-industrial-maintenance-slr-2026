@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study implements LSTM for predictive maintenance of engines, but it trains on Apache Spark, a distributed large-scale processing framework, with no embedded or edge inference. The NASA C-MAPSS data are an engine degradation simulation, so validation is on simulated data. Spark-based processing points to server/cluster inference, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:50:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2100,
+  "output_tokens": 307,
+  "article_id": "2063",
+  "doi": "10.1109/ICEEE2.2017.7935834",
+  "title": "Using LSTM networks to predict engine condition on large scale data processing framework",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study implements LSTM for predictive maintenance of engines, but it trains on Apache Spark, a distributed large-scale processing framework, with no embedded or edge inference. The NASA C-MAPSS data are an engine degradation simulation, so validation is on simulated data. Spark-based processing points to server/cluster inference, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engine\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

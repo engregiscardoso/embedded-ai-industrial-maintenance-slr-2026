@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The paper describes a TinyML gas leakage/smoke detection device that alerts residents, which is a consumer or safety application. It does not address industrial equipment maintenance, diagnosis or prognosis, so C1 and C2 are not met. TinyML inference on a device (C3, C4) is plausible but does not offset this.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (gas/smoke/ammonia leakage detection)",
+  "sensors": "gas sensors (smoke, ammonia), models NR",
+  "signals": "gas concentration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:10:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1761,
+  "output_tokens": 319,
+  "article_id": "S01393",
+  "doi": "10.3390/technologies11020045",
+  "title": "A Gas Leakage Detection Device Based on the Technology of TinyML †",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The paper describes a TinyML gas leakage/smoke detection device that alerts residents, which is a consumer or safety application. It does not address industrial equipment maintenance, diagnosis or prognosis, so C1 and C2 are not met. TinyML inference on a device (C3, C4) is plausible but does not offset this.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (gas/smoke/ammonia leakage detection)\",\"sensors\":\"gas sensors (smoke, ammonia), models NR\",\"signals\":\"gas concentration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

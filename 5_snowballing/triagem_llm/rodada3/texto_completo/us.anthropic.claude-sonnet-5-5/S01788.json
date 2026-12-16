@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial and maintenance-focused (bearing degradation and fault diagnosis in induction motors), implements a Mamba SSM, and uses a real public test-rig dataset. However, inference was measured only on a desktop Intel i7 CPU and an RTX 3060 GPU. Edge deployment is only claimed from 214 MB of memory use, and the conclusion lists deployment in a real condition-monitoring system as future work. No embedded or edge hardware was used, so the embedded/edge criterion is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (inference timed on Intel Core i7 CPU and NVIDIA RTX 3060 GPU only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "three-phase induction motor with rolling element bearings",
+  "sensors": "current transformers, ICP accelerometers, laser tachometer",
+  "signals": "three-phase stator current, vibration (4 channels), rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T18:53:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01788",
+  "title": "intelligent multimodal degradation monitoring of induction motors under variable speed using selective state space learning",
+  "file": "S01788 - intelligent multimodal degradation monitoring of induction motors under variable speed using selective state space learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Related works",
+    "results: 4. Result and discussion",
+    "conclusion: 5. Conclusion",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 114991,
+  "truncated": false,
+  "input_tokens": 38098,
+  "output_tokens": 429,
+  "usage": {
+    "input_tokens": 38098,
+    "output_tokens": 429,
+    "estimated_cost_usd": 0.080486,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial and maintenance-focused (bearing degradation and fault diagnosis in induction motors), implements a Mamba SSM, and uses a real public test-rig dataset. However, inference was measured only on a desktop Intel i7 CPU and an RTX 3060 GPU. Edge deployment is only claimed from 214 MB of memory use, and the conclusion lists deployment in a real condition-monitoring system as future work. No embedded or edge hardware was used, so the embedded/edge criterion is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (inference timed on Intel Core i7 CPU and NVIDIA RTX 3060 GPU only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"three-phase induction motor with rolling element bearings\",\"sensors\":\"current transformers, ICP accelerometers, laser tachometer\",\"signals\":\"three-phase stator current, vibration (4 channels), rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

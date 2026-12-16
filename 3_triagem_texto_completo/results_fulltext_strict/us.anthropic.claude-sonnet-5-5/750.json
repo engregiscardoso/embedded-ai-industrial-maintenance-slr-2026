@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1 (NOT_MET)",
+  "justification": "The study is a comparison of no-code Edge AI frameworks, based on a public dataset from biomedical equipment (peristaltic pumps in a hydraulic block) and a biomedical-field scenario. It is not an industrial maintenance application. Models were trained and evaluated through framework estimates for a generic Cortex-M4 target, with no actual on-device deployment or inference reported.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Generic ARM Cortex-M4 80 MHz target (estimates only); no physical device reported in the study",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "Hydraulic block with peristaltic pumps from biomedical equipment",
+  "sensors": "LIS2MSL magnetometer, LSM6DSOX accelerometer (6 sensors in dataset)",
+  "signals": "magnetic field, vibration/acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "750",
+  "title": "no-code edge artificial intelligence frameworks comparison using a multi-sensor predictive maintenance dataset",
+  "file": "no-code edge artificial intelligence frameworks comparison using a multi-sensor predictive maintenance dataset.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 47395,
+  "truncated": false,
+  "input_tokens": 19566,
+  "output_tokens": 405,
+  "usage": {
+    "input_tokens": 19566,
+    "output_tokens": 405,
+    "estimated_cost_usd": 0.043182,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1 (NOT_MET)\",\"justification\":\"The study is a comparison of no-code Edge AI frameworks, based on a public dataset from biomedical equipment (peristaltic pumps in a hydraulic block) and a biomedical-field scenario. It is not an industrial maintenance application. Models were trained and evaluated through framework estimates for a generic Cortex-M4 target, with no actual on-device deployment or inference reported.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Generic ARM Cortex-M4 80 MHz target (estimates only); no physical device reported in the study\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Hydraulic block with peristaltic pumps from biomedical equipment\",\"sensors\":\"LIS2MSL magnetometer, LSM6DSOX accelerometer (6 sensors in dataset)\",\"signals\":\"magnetic field, vibration/acceleration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

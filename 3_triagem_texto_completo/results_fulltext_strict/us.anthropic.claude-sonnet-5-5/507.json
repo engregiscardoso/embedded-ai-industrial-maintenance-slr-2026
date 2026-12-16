@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (marine HFO purifier) and implements DL models for RUL prediction on real vessel data. However, all training and inference ran on a personal PC (i7-13700H) with CPU timing. No embedded or edge deployment was done, and the conclusion defers the edge-constrained feasibility to future work. Edge is only claimed as motivation, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (personal PC Intel i7-13700H used)",
+  "inference_location": "workstation (PC); not edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Marine HFO purification system (purifier) on a bulk carrier",
+  "sensors": "NR (vessel operational sensors: lubricating oil inlet pressures, air spring pressure)",
+  "signals": "pressure time series (operational data, 1-min intervals)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "507",
+  "title": "a lightweight predictive maintenance strategy for marine hfo purification systems",
+  "file": "a lightweight predictive maintenance strategy for marine hfo purification systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "results: 4 Experimental Results",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 19643,
+  "truncated": false,
+  "input_tokens": 8341,
+  "output_tokens": 384,
+  "usage": {
+    "input_tokens": 8341,
+    "output_tokens": 384,
+    "estimated_cost_usd": 0.020522,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (marine HFO purifier) and implements DL models for RUL prediction on real vessel data. However, all training and inference ran on a personal PC (i7-13700H) with CPU timing. No embedded or edge deployment was done, and the conclusion defers the edge-constrained feasibility to future work. Edge is only claimed as motivation, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (personal PC Intel i7-13700H used)\",\"inference_location\":\"workstation (PC); not edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Marine HFO purification system (purifier) on a bulk carrier\",\"sensors\":\"NR (vessel operational sensors: lubricating oil inlet pressures, air spring pressure)\",\"signals\":\"pressure time series (operational data, 1-min intervals)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

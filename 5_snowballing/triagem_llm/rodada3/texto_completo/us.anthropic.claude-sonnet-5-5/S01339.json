@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "OC-SVM anomaly detection models are trained, ported to C and run on four MCUs (STM32L432KC, ESP32, SAMD21, nRF52840) for machine health/condition monitoring in an Industrial IoT setting. Validation used public real datasets (Sensorless Drive Diagnosis, Gas Sensor Array Drift). The maintenance focus is somewhat generic, but fault detection is evaluated on the drive diagnosis data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32 Nucleo (Cortex-M4 STM32L432KC), ESP32, Seeeduino XIAO (Cortex-M0 SAMD21G18), Arduino Nano 33 BLE Sense (nRF52840)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Electric drive (Sensorless Drive Diagnosis dataset); generic production plant machines",
+  "sensors": "NR (temperature, RPM and vibration sensors mentioned generically)",
+  "signals": "Drive features (48 features), gas sensor array features (128 features); generically temperature, RPM, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01339",
+  "title": "porting and execution of anomalies detection models on embedded systems in iot: demo abstract",
+  "file": "S01339 - porting and execution of anomalies detection models on embedded systems in iot demo abstract.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 MOTIVATION",
+    "method: 2 IMPLEMENTATION",
+    "conclusion: 3 CONCLUSION"
+  ],
+  "chars_sent": 9745,
+  "truncated": false,
+  "input_tokens": 4876,
+  "output_tokens": 486,
+  "usage": {
+    "input_tokens": 4876,
+    "output_tokens": 486,
+    "estimated_cost_usd": 0.014612,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"OC-SVM anomaly detection models are trained, ported to C and run on four MCUs (STM32L432KC, ESP32, SAMD21, nRF52840) for machine health/condition monitoring in an Industrial IoT setting. Validation used public real datasets (Sensorless Drive Diagnosis, Gas Sensor Array Drift). The maintenance focus is somewhat generic, but fault detection is evaluated on the drive diagnosis data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32 Nucleo (Cortex-M4 STM32L432KC), ESP32, Seeeduino XIAO (Cortex-M0 SAMD21G18), Arduino Nano 33 BLE Sense (nRF52840)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Electric drive (Sensorless Drive Diagnosis dataset); generic production plant machines\",\"sensors\":\"NR (temperature, RPM and vibration sensors mentioned generically)\",\"signals\":\"Drive features (48 features), gas sensor array features (128 features); generically temperature, RPM, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

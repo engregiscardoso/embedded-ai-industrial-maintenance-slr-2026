@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements an AI wear-prediction model for linear guides in a manufacturing setting and validates it on a real degradation dataset, so C1, C2 and C3 are met. The abstract mentions only a 'lightweight residual network' and never states embedded, edge or on-device inference. Under the strict reading, nothing shows the model runs on constrained hardware, which excludes the article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "linear guide",
+  "sensors": "NR (vibration sensors; wear profile measurements)",
+  "signals": "vibration, wear profile",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:27:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2043,
+  "output_tokens": 312,
+  "article_id": "S00506",
+  "doi": "10.4108/eetsis.14477",
+  "title": "AI-driven wear prediction for linear guides with physical constraints toward resilient manufacturing systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements an AI wear-prediction model for linear guides in a manufacturing setting and validates it on a real degradation dataset, so C1, C2 and C3 are met. The abstract mentions only a 'lightweight residual network' and never states embedded, edge or on-device inference. Under the strict reading, nothing shows the model runs on constrained hardware, which excludes the article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"linear guide\",\"sensors\":\"NR (vibration sensors; wear profile measurements)\",\"signals\":\"vibration, wear profile\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

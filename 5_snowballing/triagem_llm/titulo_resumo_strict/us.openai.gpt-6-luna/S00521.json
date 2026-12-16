@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper centers on predictive maintenance for industrial motors, pumps, fans, and compressors and describes a trained autoencoder running on an ESP32-S3. The abstract provides a validation protocol using a motor test rig and public bearing datasets, but does not explicitly report completed validation or publication details; C5 and C6 are therefore NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Motors, pumps, fans, and compressors; motor test rig and public bearing datasets are mentioned in a proposed validation protocol",
+  "sensors": "Three-axis ADXL345 accelerometer, clamp-on current sensor, casing temperature sensor",
+  "signals": "Vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T13:27:49-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1168,
+  "output_tokens": 618,
+  "article_id": "S00521",
+  "doi": "10.22214/ijraset.2026.85424",
+  "title": "TinyML-Based Predictive Maintenance System for Low-Cost Industrial Equipment",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper centers on predictive maintenance for industrial motors, pumps, fans, and compressors and describes a trained autoencoder running on an ESP32-S3. The abstract provides a validation protocol using a motor test rig and public bearing datasets, but does not explicitly report completed validation or publication details; C5 and C6 are therefore NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Motors, pumps, fans, and compressors; motor test rig and public bearing datasets are mentioned in a proposed validation protocol\",\"sensors\":\"Three-axis ADXL345 accelerometer, clamp-on current sensor, casing temperature sensor\",\"signals\":\"Vibration, current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

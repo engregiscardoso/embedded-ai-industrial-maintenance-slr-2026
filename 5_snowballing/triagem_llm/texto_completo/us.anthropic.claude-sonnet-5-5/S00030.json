@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The 1-D CNN bearing fault detection is implemented and validated on a real experimental test rig (C1, C2, C3, C5 met). However, inference and training both run on a standard i7 laptop/PC (MATLAB/C++), with no embedded or edge deployment. The paper only argues that compact CNNs avoid the need for special hardware, so the edge/embedded requirement is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Intel i7-4910MQ laptop/PC used)",
+  "inference_location": "workstation (PC), not edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball bearings (NSK 6208) on a Machinery Fault Simulator",
+  "sensors": "PCB Piezotronics 352C33 ICP accelerometer, NI-9234 acquisition module",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00030",
+  "title": "fault detection and severity identification of ball bearings by online condition monitoring",
+  "file": "S00030 - fault detection and severity identification of ball bearings by online condition monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. 1-D CNN OVERVIEW",
+    "method: III. PROPOSED SYSTEM",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 41196,
+  "truncated": false,
+  "input_tokens": 16472,
+  "output_tokens": 392,
+  "usage": {
+    "input_tokens": 16472,
+    "output_tokens": 392,
+    "estimated_cost_usd": 0.036864,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The 1-D CNN bearing fault detection is implemented and validated on a real experimental test rig (C1, C2, C3, C5 met). However, inference and training both run on a standard i7 laptop/PC (MATLAB/C++), with no embedded or edge deployment. The paper only argues that compact CNNs avoid the need for special hardware, so the edge/embedded requirement is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Intel i7-4910MQ laptop/PC used)\",\"inference_location\":\"workstation (PC), not edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball bearings (NSK 6208) on a Machinery Fault Simulator\",\"sensors\":\"PCB Piezotronics 352C33 ICP accelerometer, NI-9234 acquisition module\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

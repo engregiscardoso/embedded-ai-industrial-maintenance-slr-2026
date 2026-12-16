@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a 1D CNN for bearing fault detection on real vibration data, so C1, C2, C3 and C5 are met. It claims reduced computational complexity and real-time suitability, but never states deployment or inference on embedded or edge hardware. Under the stated rule, C4 NR would not by itself exclude, so the exclusion rests on a strict reading: the C1 industrial context is only implicit (motors and bearings), and edge deployment is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing (motor)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1819,
+  "output_tokens": 327,
+  "article_id": "S01265",
+  "doi": "10.1155/2017/8617315",
+  "title": "Bearing Fault Detection by One‐Dimensional Convolutional Neural Networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a 1D CNN for bearing fault detection on real vibration data, so C1, C2, C3 and C5 are met. It claims reduced computational complexity and real-time suitability, but never states deployment or inference on embedded or edge hardware. Under the stated rule, C4 NR would not by itself exclude, so the exclusion rests on a strict reading: the C1 industrial context is only implicit (motors and bearings), and edge deployment is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearing (motor)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

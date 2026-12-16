@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive maintenance application on a real water pump, with Bi-LSTM anomaly forecasting and RUL estimation. However, the framework runs on a cloud server (Python on a cloud platform, with cloud-based services cited as a benefit), and no inference on embedded or edge hardware is reported. The only edge mention is generic, in the literature review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "water pump system in an automotive manufacturing company",
+  "sensors": "about 50 sensors (pressure, vibration, temperature, shaft alignment, water level); models not given",
+  "signals": "vibration, pressure, temperature, shaft alignment, water level",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00297",
+  "title": "predictive analytics: how to improve availability of manufacturing equipment in automotive firms",
+  "file": "S00297 - predictive analytics how to improve availability of manufacturing equipment in automotive firms.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LITERATURE REVIEW",
+    "method: III. PROPOSED FRAMEWORK AND AUTOMOTIVE MACHINERY DESCRIPTION",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND LIMITATIONS",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 33023,
+  "truncated": false,
+  "input_tokens": 12176,
+  "output_tokens": 355,
+  "usage": {
+    "input_tokens": 12176,
+    "output_tokens": 355,
+    "estimated_cost_usd": 0.027902,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive maintenance application on a real water pump, with Bi-LSTM anomaly forecasting and RUL estimation. However, the framework runs on a cloud server (Python on a cloud platform, with cloud-based services cited as a benefit), and no inference on embedded or edge hardware is reported. The only edge mention is generic, in the literature review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"water pump system in an automotive manufacturing company\",\"sensors\":\"about 50 sensors (pressure, vibration, temperature, shaft alignment, water level); models not given\",\"signals\":\"vibration, pressure, temperature, shaft alignment, water level\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

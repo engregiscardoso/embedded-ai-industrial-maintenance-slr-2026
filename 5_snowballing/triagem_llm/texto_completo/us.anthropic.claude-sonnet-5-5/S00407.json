@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper builds an IMU-based vibration monitoring device for a mini-CNC machine. It trains a CNN-LSTM that classifies machine states such as blocked and overload for predictive maintenance. The text says analysis runs locally on an STM32H7 microcontroller, with results sent over MQTT, and the data came from a real CNC test bench. The 'faults' are operating states, and the reported 1.0 metrics are suspicious, but no criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32H7 microcontroller (Cortex-M7/M4) with ESP8266 for MQTT",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "mini CNC machine (motor/spindle)",
+  "sensors": "MEMS IMU sensors (two, six-axis accelerometer data), also microphone and current sensor mentioned",
+  "signals": "vibration, sound, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00407",
+  "title": "predictive maintenance for smart manufacturing: an ai and iot-based approach.",
+  "file": "S00407 - predictive maintenance for smart manufacturing an ai and iot-based approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: Introduction:",
+    "method: 1. Related Work:",
+    "method: 2. Methodology",
+    "results: 3. Results & observations",
+    "conclusion: 4. Conclusion:",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 55725,
+  "truncated": false,
+  "input_tokens": 19444,
+  "output_tokens": 422,
+  "usage": {
+    "input_tokens": 19444,
+    "output_tokens": 422,
+    "estimated_cost_usd": 0.043108,
+    "latency_s": 4.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper builds an IMU-based vibration monitoring device for a mini-CNC machine. It trains a CNN-LSTM that classifies machine states such as blocked and overload for predictive maintenance. The text says analysis runs locally on an STM32H7 microcontroller, with results sent over MQTT, and the data came from a real CNC test bench. The 'faults' are operating states, and the reported 1.0 metrics are suspicious, but no criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32H7 microcontroller (Cortex-M7/M4) with ESP8266 for MQTT\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"mini CNC machine (motor/spindle)\",\"sensors\":\"MEMS IMU sensors (two, six-axis accelerometer data), also microphone and current sensor mentioned\",\"signals\":\"vibration, sound, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about fault diagnosis of rolling bearings in smart manufacturing (C1, C2) and implements deep learning models (C3). It uses real bearing datasets (C5). It compresses the model through distillation and quantization, but the abstract never states deployment or inference on embedded or edge hardware, only that the model is 'more practical for actual industrial equipment'. Under the decision rule, C4 NR alone would not exclude, so the decision is borderline. Because the review is on embedded/edge AI and the abstract shows only model compression, I lean toward exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (wheelset bearings)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:41:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2030,
+  "output_tokens": 368,
+  "article_id": "1835",
+  "doi": "10.1016/j.eswa.2023.123083",
+  "title": "A lightweight residual network based on improved knowledge transfer and quantized distillation for cross-domain fault diagnosis of rolling bearings",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about fault diagnosis of rolling bearings in smart manufacturing (C1, C2) and implements deep learning models (C3). It uses real bearing datasets (C5). It compresses the model through distillation and quantization, but the abstract never states deployment or inference on embedded or edge hardware, only that the model is 'more practical for actual industrial equipment'. Under the decision rule, C4 NR alone would not exclude, so the decision is borderline. Because the review is on embedded/edge AI and the abstract shows only model compression, I lean toward exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (wheelset bearings)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

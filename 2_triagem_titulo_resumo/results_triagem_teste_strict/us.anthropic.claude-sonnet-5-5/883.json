@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The study estimates gear damage and RUL from telematics data using mechanical equations (bending and pitting damage), not implemented AI/ML. Machine learning and IoT real-time monitoring are listed only as future research, and there is no edge or embedded inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "agricultural machinery driveline gears",
+  "sensors": "NR (CAN bus telematics signals)",
+  "signals": "engine speed, torque, wheel speed, fuel rate (CAN)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:20:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2127,
+  "output_tokens": 303,
+  "article_id": "883",
+  "doi": "10.1109/RAMS48127.2025.10935133",
+  "title": "leveraging telematics data for estimation of gear damage and residual useful life",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The study estimates gear damage and RUL from telematics data using mechanical equations (bending and pitting damage), not implemented AI/ML. Machine learning and IoT real-time monitoring are listed only as future research, and there is no edge or embedded inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"agricultural machinery driveline gears\",\"sensors\":\"NR (CAN bus telematics signals)\",\"signals\":\"engine speed, torque, wheel speed, fuel rate (CAN)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

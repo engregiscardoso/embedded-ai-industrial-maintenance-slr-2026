@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper implements lightweight ML (XGBoost feature selection, 1D-CNN teacher, Diamond-MLP student) for bearing fault diagnosis on edge devices, using the real CWRU and Southeast University bench datasets. The edge target is stated and latency/memory are reported, but the specific hardware is not named. C1-C3 are met and no criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU and Southeast University datasets)",
+  "sensors": "NR",
+  "signals": "vibration (raw waveform; time, frequency and wavelet-packet features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1997,
+  "output_tokens": 342,
+  "article_id": "S01824",
+  "doi": "10.1109/iscme72045.2026.11782460",
+  "title": "Task-Adaptive Feature Selection and Knowledge Distillation for Lightweight Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper implements lightweight ML (XGBoost feature selection, 1D-CNN teacher, Diamond-MLP student) for bearing fault diagnosis on edge devices, using the real CWRU and Southeast University bench datasets. The edge target is stated and latency/memory are reported, but the specific hardware is not named. C1-C3 are met and no criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU and Southeast University datasets)\",\"sensors\":\"NR\",\"signals\":\"vibration (raw waveform; time, frequency and wavelet-packet features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

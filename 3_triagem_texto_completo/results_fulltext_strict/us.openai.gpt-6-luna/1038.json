@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C5 MET; C4,C6 NR",
+  "justification": "The study evaluates machine-learning models for damage detection and structural health monitoring of composite structures in an aerospace/industrial maintenance context, using experimental impact-test data. AI inference hardware or location is not reported, and peer-review status is not explicitly stated; neither is shown to be non-compliant.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (NI-DAQ USB-6363 was used for data acquisition, not reported for AI inference)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CFRP and GFRP composite laminate test samples",
+  "sensors": "Embedded 5A1 piezoelectric ceramic sensors; FUTEK LCM375 and PACEline CFW 50kN load cells",
+  "signals": "Piezoelectric voltage and impact force/load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:10:45-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1038",
+  "title": "feasibility of in-situ health monitoring for composite structure with embedded piezoelectric sensor networks",
+  "file": "feasibility of in-situ health monitoring for composite structure with embedded piezoelectric sensor networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. EMBEDDED PIEZOELECTRIC SENSORS IN COMPOSITE STRUCTURE",
+    "method: 3. IMPACT TEST ON SENSOR-EMBEDDED COMPOSITE STRUCTURE",
+    "results: 4. MACHINE LEARNING ALGORITHM DEVELOPMENT AND VALIDATION",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 35580,
+  "truncated": false,
+  "input_tokens": 8469,
+  "output_tokens": 735,
+  "usage": {
+    "input_tokens": 8469,
+    "output_tokens": 735,
+    "estimated_cost_usd": 0.001214,
+    "latency_s": 6.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C5 MET; C4,C6 NR\",\"justification\":\"The study evaluates machine-learning models for damage detection and structural health monitoring of composite structures in an aerospace/industrial maintenance context, using experimental impact-test data. AI inference hardware or location is not reported, and peer-review status is not explicitly stated; neither is shown to be non-compliant.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (NI-DAQ USB-6363 was used for data acquisition, not reported for AI inference)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CFRP and GFRP composite laminate test samples\",\"sensors\":\"Embedded 5A1 piezoelectric ceramic sensors; FUTEK LCM375 and PACEline CFW 50kN load cells\",\"signals\":\"Piezoelectric voltage and impact force/load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

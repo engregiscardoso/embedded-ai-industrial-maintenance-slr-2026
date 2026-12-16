@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements and evaluates ML classifiers (NNC, Bayes, SVM, RFC) for ball-screw damage classification on Raspberry Pi sensor nodes using real vibration data from a physical machine-tool axis test rig, with local inference and cloud only for data management/services. This satisfies industrial condition-monitoring focus with on-device AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 2 Model B",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball screw",
+  "sensors": "MEMS accelerometer LIS3DH (also temperature)",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:47:47-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "2061",
+  "title": "Smart wireless sensor network and configuration of algorithms for condition monitoring applications",
+  "file": "smart wireless sensor network and configuration of algorithms for condition monitoring applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. INTRODUCTION",
+    "method: 2. CONDITION MONITORING IN THE CLOUD",
+    "method: 3. COMMUNICATION ARCHITECTURE",
+    "method: 4. ALGORITHMS CONFIGURATION",
+    "results: 5. EVALUATION",
+    "conclusion: 6. CONCLUSION"
+  ],
+  "chars_sent": 20226,
+  "truncated": false,
+  "input_tokens": 4898,
+  "output_tokens": 2520,
+  "usage": {
+    "input_tokens": 4898,
+    "output_tokens": 2520,
+    "estimated_cost_usd": 0.027408,
+    "latency_s": 16.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper implements and evaluates ML classifiers (NNC, Bayes, SVM, RFC) for ball-screw damage classification on Raspberry Pi sensor nodes using real vibration data from a physical machine-tool axis test rig, with local inference and cloud only for data management/services. This satisfies industrial condition-monitoring focus with on-device AI.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 2 Model B\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"ball screw\",\n  \"sensors\": \"MEMS accelerometer LIS3DH (also temperature)\",\n  \"signals\": \"vibration (acceleration)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A neural network for fault detection and diagnosis on the Tennessee Eastman industrial chemical process is deployed and run on a Raspberry Pi 4 as an edge device. The TEP data is a benchmark simulation dataset, but the text does not state it is exclusively synthetic in a way that violates C5, so C5 is treated as met on a public benchmark, which is a weak judgment. Fault diagnosis is the central focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 (quad-core ARM Cortex-A72)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman chemical process (reactor, stripper, condenser, compressor, separator)",
+  "sensors": "NR",
+  "signals": "41 process measurements (22 continuous process variables, 19 composition measurements) plus 12 manipulated variables",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1847",
+  "title": "Real-Time Fault Detection and Diagnosis Method for Industrial Chemical Tennessee Eastman Process",
+  "file": "real-time fault detection and diagnosis method for industrial chemical tennessee eastman process.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. CHEMICAL TENNESSEE EASTMAN PROCESS DESCRIPTION",
+    "results: VI. EXPERIMENTAL RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSIONS"
+  ],
+  "chars_sent": 17376,
+  "truncated": false,
+  "input_tokens": 7475,
+  "output_tokens": 411,
+  "usage": {
+    "input_tokens": 7475,
+    "output_tokens": 411,
+    "estimated_cost_usd": 0.01906,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A neural network for fault detection and diagnosis on the Tennessee Eastman industrial chemical process is deployed and run on a Raspberry Pi 4 as an edge device. The TEP data is a benchmark simulation dataset, but the text does not state it is exclusively synthetic in a way that violates C5, so C5 is treated as met on a public benchmark, which is a weak judgment. Fault diagnosis is the central focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 (quad-core ARM Cortex-A72)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman chemical process (reactor, stripper, condenser, compressor, separator)\",\"sensors\":\"NR\",\"signals\":\"41 process measurements (22 continuous process variables, 19 composition measurements) plus 12 manipulated variables\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

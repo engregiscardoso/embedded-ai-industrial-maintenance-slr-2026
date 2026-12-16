@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies LSTM and Gradient Boosting to coal mill plugging prediction in a power plant, using real sensor data. This satisfies C1, C2, C3 and C5. The abstract does not say where inference runs and mentions no edge or embedded deployment, so C4 is NR. Under the strict reading, the absence of any edge/embedded indication means the study does not show the review's core theme.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "coal mill (coal-fired power plant)",
+  "sensors": "motor current, coal flow, inlet/outlet temperature, air-to-fuel ratio (models NR)",
+  "signals": "motor current, coal flow, temperature, air-fuel ratio",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:30:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1938,
+  "output_tokens": 363,
+  "article_id": "S00954",
+  "doi": "10.1109/bts-i2c63534.2024.10941785",
+  "title": "Study on the Performance of Machine Learning Forecasting Models for Coal Mill Equipment Failure Prediction in Steam Power Plant",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies LSTM and Gradient Boosting to coal mill plugging prediction in a power plant, using real sensor data. This satisfies C1, C2, C3 and C5. The abstract does not say where inference runs and mentions no edge or embedded deployment, so C4 is NR. Under the strict reading, the absence of any edge/embedded indication means the study does not show the review's core theme.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"coal mill (coal-fired power plant)\",\"sensors\":\"motor current, coal flow, inlet/outlet temperature, air-to-fuel ratio (models NR)\",\"signals\":\"motor current, coal flow, temperature, air-fuel ratio\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

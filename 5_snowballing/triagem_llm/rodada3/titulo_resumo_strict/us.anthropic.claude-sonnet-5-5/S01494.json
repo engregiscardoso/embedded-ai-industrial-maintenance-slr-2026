@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial and its focus is motor fault diagnosis and predictive maintenance. It implements RF, KNN, GBM, SVM and XGBoost+FIS, but the abstract never mentions edge, embedded or on-device inference. Real-time diagnosis is mentioned only generically. Under the decision rule, NR on C4 alone does not force exclusion, but the data origin is also unclear, so the strict reading is that embedded inference is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "three-phase induction motor",
+  "sensors": "NR",
+  "signals": "voltage, current, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:15:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2240,
+  "output_tokens": 670,
+  "article_id": "S01494",
+  "doi": "10.1016/j.prime.2025.101007",
+  "title": "Analysis of multiple faults in induction motor using machine learning techniques",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial and its focus is motor fault diagnosis and predictive maintenance. It implements RF, KNN, GBM, SVM and XGBoost+FIS, but the abstract never mentions edge, embedded or on-device inference. Real-time diagnosis is mentioned only generically. Under the decision rule, NR on C4 alone does not force exclusion, but the data origin is also unclear, so the strict reading is that embedded inference is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"three-phase induction motor\",\"sensors\":\"NR\",\"signals\":\"voltage, current, speed\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the stated decision rule, INCLUDE applies when C1, C2 and C3 are MET and none of C4–C6 is NOT_MET. The final answer is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study covers induction motor fault diagnosis and predictive maintenance in industrial settings, using ML models (RF, KNN, GBM, SVM, XGBoost+FIS) that were actually implemented. Edge deployment, data origin and publication details are not stated (NR), and none is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"three-phase induction motor\",\"sensors\":\"NR\",\"signals\":\"voltage, current, speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

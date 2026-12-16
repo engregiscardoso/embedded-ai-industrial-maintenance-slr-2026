@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract does not mention embedded, edge or on-device inference, so C4 is NR. Track condition diagnosis in urban rail with a transfer learning network and real collected vehicle signals meets C1, C2, C3 and C5 (the target domain uses collected data). Under the strict rule, the missing edge/embedded evidence means the study cannot be confirmed as Embedded/Edge AI, so this is an exclusion on scope, even though NR in C4 alone does not formally require exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "urban rail track condition via vehicle axle-box bearings",
+  "sensors": "NR (axle-box vibration sensors)",
+  "signals": "vibration (wavelet time-frequency maps)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:19:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2051,
+  "output_tokens": 376,
+  "article_id": "S01597",
+  "doi": "10.1177/14759217241268792",
+  "title": "A dynamics simulation-assisted transfer learning method for track condition diagnosis in urban rail transits",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract does not mention embedded, edge or on-device inference, so C4 is NR. Track condition diagnosis in urban rail with a transfer learning network and real collected vehicle signals meets C1, C2, C3 and C5 (the target domain uses collected data). Under the strict rule, the missing edge/embedded evidence means the study cannot be confirmed as Embedded/Edge AI, so this is an exclusion on scope, even though NR in C4 alone does not formally require exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"urban rail track condition via vehicle axle-box bearings\",\"sensors\":\"NR (axle-box vibration sensors)\",\"signals\":\"vibration (wavelet time-frequency maps)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

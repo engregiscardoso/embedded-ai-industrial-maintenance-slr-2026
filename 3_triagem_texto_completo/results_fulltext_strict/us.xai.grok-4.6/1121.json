@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper addresses industrial motors with SVM-based fault detection and predictive maintenance as the core contribution, reports trained/evaluated SVM metrics and a results table, and indicates Raspberry Pi 4 plus ESP modules for real-time analysis on constrained hardware. Validation data are presented as motor measurements (not stated as simulated) in a 2023 IEEE conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4, ESP8266/ESP32",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial/induction motors",
+  "sensors": "DS18B20, ADXL345, ACS712, ZMPT101B",
+  "signals": "temperature, vibration, current, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:03:50-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1121",
+  "title": "smart condition monitoring of industrial motors with svm algorithm and iot connectivity",
+  "file": "smart condition monitoring of industrial motors with svm algorithm and iot connectivity.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. PROPOSED SYSTEM",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20375,
+  "truncated": false,
+  "input_tokens": 4754,
+  "output_tokens": 5119,
+  "usage": {
+    "input_tokens": 4754,
+    "output_tokens": 5119,
+    "estimated_cost_usd": 0.044244,
+    "latency_s": 39.0
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper addresses industrial motors with SVM-based fault detection and predictive maintenance as the core contribution, reports trained/evaluated SVM metrics and a results table, and indicates Raspberry Pi 4 plus ESP modules for real-time analysis on constrained hardware. Validation data are presented as motor measurements (not stated as simulated) in a 2023 IEEE conference paper.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi 4, ESP8266/ESP32\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"industrial/induction motors\",\n  \"sensors\": \"DS18B20, ADXL345, ACS712, ZMPT101B\",\n  \"signals\": \"temperature, vibration, current, voltage\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

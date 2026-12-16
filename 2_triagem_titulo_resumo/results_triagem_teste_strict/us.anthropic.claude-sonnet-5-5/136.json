@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study classifies industrial noise with wavelet features and ensemble ML to support equipment health monitoring and predictive maintenance, so C1-C3 are plausibly MET. However, the abstract only mentions real-time processing and 'practical deployment in resource-constrained environments' without naming any embedded or edge hardware or on-device inference. The framing of maintenance is also borderline (noise classification, with bearing defect categories mentioned). Because C2 is only weakly supported, I exclude strictly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (industrial equipment; bearing outer race/ball defects mentioned)",
+  "sensors": "NR (audio recordings)",
+  "signals": "acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T14:50:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2012,
+  "output_tokens": 368,
+  "article_id": "136",
+  "doi": "10.1109/ACCESS.2026.3654955",
+  "title": "multi-dimensional feature extraction and classification method for industrial noise integrating wavelet transform and machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study classifies industrial noise with wavelet features and ensemble ML to support equipment health monitoring and predictive maintenance, so C1-C3 are plausibly MET. However, the abstract only mentions real-time processing and 'practical deployment in resource-constrained environments' without naming any embedded or edge hardware or on-device inference. The framing of maintenance is also borderline (noise classification, with bearing defect categories mentioned). Because C2 is only weakly supported, I exclude strictly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (industrial equipment; bearing outer race/ball defects mentioned)\",\"sensors\":\"NR (audio recordings)\",\"signals\":\"acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

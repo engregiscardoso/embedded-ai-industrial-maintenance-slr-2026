@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The work diagnoses rotor and bearing faults of a PMSM using acoustic signals, with a CNN actually run at the motor edge (hybrid with cloud-stage identification) and experimental verification. C1–C3 are explicit and C4 is met by local edge inference; C5/C6 are not contradicted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "PMSM rotor and bearing",
+  "sensors": "NR",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T17:32:14-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1123,
+  "output_tokens": 1773,
+  "article_id": "S01607",
+  "doi": "10.1109/tpel.2024.3468271",
+  "title": "A Digital Twin System for Two-Stage PMSM Rotor and Bearing Faults Identification Based on Deep Learning and Improved-RGB Acoustic Image",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4\",\n \"justification\": \"The work diagnoses rotor and bearing faults of a PMSM using acoustic signals, with a CNN actually run at the motor edge (hybrid with cloud-stage identification) and experimental verification. C1–C3 are explicit and C4 is met by local edge inference; C5/C6 are not contradicted.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"PMSM rotor and bearing\",\n \"sensors\": \"NR\",\n \"signals\": \"acoustic\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

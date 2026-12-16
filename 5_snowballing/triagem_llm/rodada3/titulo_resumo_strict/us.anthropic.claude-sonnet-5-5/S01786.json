@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study implements an AI fault-diagnosis model (CNN, GCN and BiGRU) for IGBT open-circuit faults in inverters. It does not report embedded or edge inference. Validation uses MATLAB/Simulink models and a real-time simulator, so the data are simulated and not from physical equipment (C5 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "T-NPC three-level inverter IGBTs",
+  "sensors": "NR",
+  "signals": "three-phase currents and voltages",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1837,
+  "output_tokens": 309,
+  "article_id": "S01786",
+  "doi": "10.3390/en19174227",
+  "title": "A Dual-Stream Network with Dynamic Graph Convolution and Attention-Based BiGRU for IGBT Open-Circuit Fault Diagnosis in T-NPC Three-Level Inverters",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study implements an AI fault-diagnosis model (CNN, GCN and BiGRU) for IGBT open-circuit faults in inverters. It does not report embedded or edge inference. Validation uses MATLAB/Simulink models and a real-time simulator, so the data are simulated and not from physical equipment (C5 NOT_MET).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"T-NPC three-level inverter IGBTs\",\"sensors\":\"NR\",\"signals\":\"three-phase currents and voltages\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper meets C1, C2 and C3: it predicts tool wear on a CNC milling test bench with SSAE and MLP models. However, it never reports edge or embedded deployment. Experiments ran on a laptop, and 'real-time' and 'low time complexity' are claimed only analytically. Since C4 is NR, the stated decision rule does not make it an exclusion reason; however, the text shows no embedded or edge element, which is the core theme of the review, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "HSM600U CNC milling machine cutting tool (micro-milling cutter)",
+  "sensors": "Kistler 9265B quartz dynamometer, Kistler 5080A amplifier, stereomicroscope for wear measurement",
+  "signals": "milling force (3 directions), tool wear images/measurements",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00659",
+  "title": "a physics-assisted online learning method for tool wear prediction",
+  "file": "S00659 - a physics-assisted online learning method for tool wear prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DESIGN OF PHYSICS-ASSISTED ONLINE LEARNING METHOD FOR TOOL WEAR PREDICTION",
+    "method: III. EXPERIMENT VERIFICATION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 45036,
+  "truncated": false,
+  "input_tokens": 16761,
+  "output_tokens": 412,
+  "usage": {
+    "input_tokens": 16761,
+    "output_tokens": 412,
+    "estimated_cost_usd": 0.037642,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper meets C1, C2 and C3: it predicts tool wear on a CNC milling test bench with SSAE and MLP models. However, it never reports edge or embedded deployment. Experiments ran on a laptop, and 'real-time' and 'low time complexity' are claimed only analytically. Since C4 is NR, the stated decision rule does not make it an exclusion reason; however, the text shows no embedded or edge element, which is the core theme of the review, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"HSM600U CNC milling machine cutting tool (micro-milling cutter)\",\"sensors\":\"Kistler 9265B quartz dynamometer, Kistler 5080A amplifier, stereomicroscope for wear measurement\",\"signals\":\"milling force (3 directions), tool wear images/measurements\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

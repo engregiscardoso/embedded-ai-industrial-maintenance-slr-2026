@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial pipeline weld crack leakage monitoring application with AE data from a real test bench and a lightweight DDSFCN. However, training and experiments ran on a server with an RTX 3080 GPU, and no deployment or inference on embedded or edge hardware is reported. \"Lightweight\" is only a design goal, and real-field deployment is left as future work, so C4 is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "pressure pipeline weld with crack leakage (galvanized steel pipe test bench)",
+  "sensors": "Fuji ceramic resonant AE sensor (140 kHz), SAEU3H AE acquisition system",
+  "signals": "acoustic emission (compressed via compressed sensing, converted to wavelet time-frequency images)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01411",
+  "title": "lightweight neural network architecture for pipeline weld crack leakage monitoring using acoustic emission",
+  "file": "S01411 - lightweight neural network architecture for pipeline weld crack leakage monitoring using acoustic emission.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EXPERIMENTAL SETUP",
+    "method: III. PROPOSED METHODS",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 42023,
+  "truncated": false,
+  "input_tokens": 15724,
+  "output_tokens": 398,
+  "usage": {
+    "input_tokens": 15724,
+    "output_tokens": 398,
+    "estimated_cost_usd": 0.035428,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial pipeline weld crack leakage monitoring application with AE data from a real test bench and a lightweight DDSFCN. However, training and experiments ran on a server with an RTX 3080 GPU, and no deployment or inference on embedded or edge hardware is reported. \\\"Lightweight\\\" is only a design goal, and real-field deployment is left as future work, so C4 is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"pressure pipeline weld with crack leakage (galvanized steel pipe test bench)\",\"sensors\":\"Fuji ceramic resonant AE sensor (140 kHz), SAEU3H AE acquisition system\",\"signals\":\"acoustic emission (compressed via compressed sensing, converted to wavelet time-frequency images)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

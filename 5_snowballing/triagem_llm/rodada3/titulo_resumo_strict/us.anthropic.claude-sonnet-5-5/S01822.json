@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The paper is about an IIoT industrial computer with LoRaWAN and environmental monitoring (eCO2/TVOC forecasting and anomaly detection). It does not address maintenance, diagnosis, prognosis or equipment health monitoring, so C2 is not met. Edge AI (LSTM, GRU, TCN) is implemented on-device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "2S Tools Industrial Computer (2SIC)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR (environmental air quality, not machinery)",
+  "sensors": "temperature, relative humidity, AQI, eCO2, TVOC sensors",
+  "signals": "temperature, humidity, AQI, eCO2, TVOC",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2038,
+  "output_tokens": 362,
+  "article_id": "S01822",
+  "doi": "10.1109/ojies.2026.3754641",
+  "title": "Integrating Edge and Cloud AI in an Industrial Computer-Based IoT Solution for Extended LoRaWAN",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The paper is about an IIoT industrial computer with LoRaWAN and environmental monitoring (eCO2/TVOC forecasting and anomaly detection). It does not address maintenance, diagnosis, prognosis or equipment health monitoring, so C2 is not met. Edge AI (LSTM, GRU, TCN) is implemented on-device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"2S Tools Industrial Computer (2SIC)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR (environmental air quality, not machinery)\",\"sensors\":\"temperature, relative humidity, AQI, eCO2, TVOC sensors\",\"signals\":\"temperature, humidity, AQI, eCO2, TVOC\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

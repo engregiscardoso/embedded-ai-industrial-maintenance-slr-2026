@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The wireless nodes (PIC18F4553 + XBee) only acquire and transmit signals. Feature extraction and the fuzzy/GMM-Bayes diagnosis run on a central computer (Visual C# application), so the AI is not embedded or at the edge. C1, C2, C3 and C5 are met (real experimental bench with induction motors).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "PIC18F4553 microcontroller with XBee node (acquisition and transmission only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motors (0.37 kW), bearing imbalance and stator faults",
+  "sensors": "ABB EL25P1 current sensors, two-axis accelerometer",
+  "signals": "three-phase current, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00762",
+  "title": "combined intelligent methods based on wireless sensor networks for condition monitoring and fault diagnosis",
+  "file": "S00762 - combined intelligent methods based on wireless sensor networks for condition monitoring and fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: Introduction",
+    "method: The system architecture and implementation of the proposed methods",
+    "results: Experimental results",
+    "conclusion: Conclusions"
+  ],
+  "chars_sent": 36881,
+  "truncated": false,
+  "input_tokens": 14897,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 14897,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.033474,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The wireless nodes (PIC18F4553 + XBee) only acquire and transmit signals. Feature extraction and the fuzzy/GMM-Bayes diagnosis run on a central computer (Visual C# application), so the AI is not embedded or at the edge. C1, C2, C3 and C5 are met (real experimental bench with induction motors).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"PIC18F4553 microcontroller with XBee node (acquisition and transmission only)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motors (0.37 kW), bearing imbalance and stator faults\",\"sensors\":\"ABB EL25P1 current sensors, two-axis accelerometer\",\"signals\":\"three-phase current, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

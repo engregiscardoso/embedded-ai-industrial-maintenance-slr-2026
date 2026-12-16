@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The prototype is an IoT condition-monitoring system (MPU6050, ACS712, ESP32, Firebase) that only reads and compares raw sensor values between normal and abnormal bearing states. No AI or ML model is implemented, and the abstract says fault classification still needs validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "1/4 HP single-phase induction motor (bearing)",
+  "sensors": "MPU6050 accelerometer, ACS712 current sensor",
+  "signals": "vibration, current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1852,
+  "output_tokens": 312,
+  "article_id": "S01196",
+  "doi": "10.31328/jasee.v7i1.02",
+  "title": "Rancang Bangun Sistem Monitoring Kondisi Bearing Motor Satu Fasa Berbasis IoT",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The prototype is an IoT condition-monitoring system (MPU6050, ACS712, ESP32, Firebase) that only reads and compares raw sensor values between normal and abnormal bearing states. No AI or ML model is implemented, and the abstract says fault classification still needs validation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1/4 HP single-phase induction motor (bearing)\",\"sensors\":\"MPU6050 accelerometer, ACS712 current sensor\",\"signals\":\"vibration, current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

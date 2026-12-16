@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets predictive maintenance of legacy tea rollers in Sri Lankan MSMEs. It deploys TinyML models (random forest and lightweight NNs) on an ESP32 microcontroller, with hardware-in-the-loop benchmarking of latency and RAM. Validation uses the real CWRU bearing dataset, a public bench dataset, with noise augmentation added.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU dataset); target application orthodox tea rollers",
+  "sensors": "NR",
+  "signals": "vibration (spectral SNR features, frequency-domain)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:49:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2133,
+  "output_tokens": 347,
+  "article_id": "257",
+  "doi": "10.1109/ICARC68737.2026.11453652",
+  "title": "frugal edge ai: robust tinyml for predictive maintenance in sri lankan msmes",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets predictive maintenance of legacy tea rollers in Sri Lankan MSMEs. It deploys TinyML models (random forest and lightweight NNs) on an ESP32 microcontroller, with hardware-in-the-loop benchmarking of latency and RAM. Validation uses the real CWRU bearing dataset, a public bench dataset, with noise augmentation added.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU dataset); target application orthodox tea rollers\",\"sensors\":\"NR\",\"signals\":\"vibration (spectral SNR features, frequency-domain)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

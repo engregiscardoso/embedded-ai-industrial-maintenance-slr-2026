@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies WEE and SVR to diagnose sensor faults in a gas turbine control system, using experimental data from a 7000 kW gas turbine. This meets C1, C2 and C3. It does not mention embedded, edge or on-device inference, so C4 is NR. Under the decision rule NR in C4 is not an exclusion reason, so the INCLUDE rule would apply, but the weak maintenance fit (sensor fault diagnosis) makes me cautious. I rate C2 as met, since fault diagnosis is a listed maintenance activity.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "gas turbine control system sensors (7000 kW gas turbine)",
+  "sensors": "NR",
+  "signals": "sensor output signals",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:15:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1807,
+  "output_tokens": 748,
+  "article_id": "S00601",
+  "doi": "10.1016/j.energy.2020.117999",
+  "title": "A coupling diagnosis method of sensors faults in gas turbine control system",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies WEE and SVR to diagnose sensor faults in a gas turbine control system, using experimental data from a 7000 kW gas turbine. This meets C1, C2 and C3. It does not mention embedded, edge or on-device inference, so C4 is NR. Under the decision rule NR in C4 is not an exclusion reason, so the INCLUDE rule would apply, but the weak maintenance fit (sensor fault diagnosis) makes me cautious. I rate C2 as met, since fault diagnosis is a listed maintenance activity.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"gas turbine control system sensors (7000 kW gas turbine)\",\"sensors\":\"NR\",\"signals\":\"sensor output signals\",\"maintenance_type\":\"NOT IDENTIFIED\"}\n\nCorrection: my own rule says INCLUDE when C1, C2 and C3 are MET and none of C4–C6 is NOT_MET. The JSON above states EXCLUDE, which contradicts that rule. The corrected output is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Sensor fault diagnosis for a gas turbine control system uses WEE feature extraction with SVR classification, validated on experimental data from a 7000 kW gas turbine. C4 (edge/embedded) and C6 are not reported, which is NR and not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"gas turbine control system sensors (7000 kW gas turbine)\",\"sensors\":\"NR\",\"signals\":\"sensor output signals\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

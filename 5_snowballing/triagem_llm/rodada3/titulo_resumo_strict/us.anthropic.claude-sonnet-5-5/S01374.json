@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The system targets BLDC motor condition monitoring and fault diagnosis with machine learning (C1, C2, C3 met). However, data is sent to the cloud, where it is processed to determine fault chances. This shows inference runs in the cloud rather than on an edge or embedded device, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "BLDC motor",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:10:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1698,
+  "output_tokens": 277,
+  "article_id": "S01374",
+  "doi": "10.1109/diagnostika55131.2022.9905102",
+  "title": "Cost-efficient real-time condition monitoring and fault diagnostics system for BLDC motor using IoT and Machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The system targets BLDC motor condition monitoring and fault diagnosis with machine learning (C1, C2, C3 met). However, data is sent to the cloud, where it is processed to determine fault chances. This shows inference runs in the cloud rather than on an edge or embedded device, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"BLDC motor\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

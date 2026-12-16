@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers online ferrography for wear monitoring of mechanical equipment, with a Mask-RCNN segmentation model tested on real particle images from degraded oils (C1, C2, C3 met). However, the abstract never says where inference runs (edge, embedded or server), so C4 is NR. Under the decision rule, NR in C4 alone does not exclude. The decision is EXCLUDE only if C2 is judged weak, since the focus is sensor design and image segmentation, which is arguably condition monitoring rather than a maintenance decision. Strictly, C2 is MET through wear state monitoring and fault analysis, so the rule points to INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "lubricated mechanical equipment (wear debris in lubricant oil)",
+  "sensors": "online ferrograph sensor with imaging system and LEDs",
+  "signals": "images (wear particle images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:12:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2042,
+  "output_tokens": 793,
+  "article_id": "S00156",
+  "doi": "10.1007/s40544-023-0800-4",
+  "title": "Optimized Mask-RCNN model for particle chain segmentation based on improved online ferrograph sensor",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers online ferrography for wear monitoring of mechanical equipment, with a Mask-RCNN segmentation model tested on real particle images from degraded oils (C1, C2, C3 met). However, the abstract never says where inference runs (edge, embedded or server), so C4 is NR. Under the decision rule, NR in C4 alone does not exclude. The decision is EXCLUDE only if C2 is judged weak, since the focus is sensor design and image segmentation, which is arguably condition monitoring rather than a maintenance decision. Strictly, C2 is MET through wear state monitoring and fault analysis, so the rule points to INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"lubricated mechanical equipment (wear debris in lubricant oil)\",\"sensors\":\"online ferrograph sensor with imaging system and LEDs\",\"signals\":\"images (wear particle images)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule strictly, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so the correct output is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Online ferrograph sensor for real-time wear state monitoring of mechanical equipment, with a Mask-RCNN segmentation model implemented and tested on real particle images from degraded oils. Edge/embedded inference is not reported (NR), which is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"lubricated mechanical equipment (wear debris in lubricant oil)\",\"sensors\":\"online ferrograph sensor with imaging system and LEDs\",\"signals\":\"images (wear particle images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

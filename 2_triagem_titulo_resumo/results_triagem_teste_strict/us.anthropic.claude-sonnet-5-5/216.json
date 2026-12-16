@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in a CNC machining context (C1 met), and it implements ML/DL (ResNet, XGBoost, dual-stream CNN) for tool wear assessment and fault detection (C2, C3 met). However, it describes IoT and real-time big data analytics without stating that inference runs on edge or embedded hardware, and it notes that DL models need heavy resources. The abstract places the focus on product quality control, and maintenance is only partly addressed. Because C4 is NR rather than NOT_MET, the exclusion rests on the weak and ambiguous C2 focus, since quality prediction is the main theme.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC machine (tool wear)",
+  "sensors": "NR (IoT sensors and cameras)",
+  "signals": "sensor data, images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T14:53:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1874,
+  "output_tokens": 397,
+  "article_id": "216",
+  "doi": "10.1109/ACDSA67686.2026.11467764",
+  "title": "an ai-driven framework for ensuring and predicting product quality in manufacturing operations",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in a CNC machining context (C1 met), and it implements ML/DL (ResNet, XGBoost, dual-stream CNN) for tool wear assessment and fault detection (C2, C3 met). However, it describes IoT and real-time big data analytics without stating that inference runs on edge or embedded hardware, and it notes that DL models need heavy resources. The abstract places the focus on product quality control, and maintenance is only partly addressed. Because C4 is NR rather than NOT_MET, the exclusion rests on the weak and ambiguous C2 focus, since quality prediction is the main theme.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"CNC machine (tool wear)\",\"sensors\":\"NR (IoT sensors and cameras)\",\"signals\":\"sensor data, images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

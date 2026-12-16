@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study diagnoses IGBT open-circuit faults in an NPC inverter on a physical experimental platform. It trains a 1D-DSCNN-GMP model and runs it on a Jetson Nano edge board after TensorRT optimization, with about 1 ms online inference. Data are real current measurements from the bench, and the paper is a peer-reviewed IEEE JESTPE article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (edge computing board)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "NPC three-level inverter (IGBT modules)",
+  "sensors": "three-phase output current sensors, HKUSB6203-SD data acquisition card (20 kHz)",
+  "signals": "three-phase output current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:47:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00847",
+  "title": "online diagnosis method for open-circuit fault of npc inverter based on 1d-dscnn-gmp lightweight edge deployment",
+  "file": "S00847 - online diagnosis method for open-circuit fault of npc inverter based on 1d-dscnn-gmp lightweight edge deployment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM TOPOLOGY AND FAULT MODE",
+    "method: III. PROPOSED METHOD",
+    "results: IV. EXPERIMENTAL VERIFICATION AND RESULT ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 50408,
+  "truncated": false,
+  "input_tokens": 19070,
+  "output_tokens": 373,
+  "usage": {
+    "input_tokens": 19070,
+    "output_tokens": 373,
+    "estimated_cost_usd": 0.04187,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study diagnoses IGBT open-circuit faults in an NPC inverter on a physical experimental platform. It trains a 1D-DSCNN-GMP model and runs it on a Jetson Nano edge board after TensorRT optimization, with about 1 ms online inference. Data are real current measurements from the bench, and the paper is a peer-reviewed IEEE JESTPE article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (edge computing board)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"NPC three-level inverter (IGBT modules)\",\"sensors\":\"three-phase output current sensors, HKUSB6203-SD data acquisition card (20 kHz)\",\"signals\":\"three-phase output current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

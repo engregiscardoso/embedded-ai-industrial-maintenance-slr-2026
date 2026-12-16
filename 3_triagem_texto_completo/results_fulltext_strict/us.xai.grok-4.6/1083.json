@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "ML models (One-Class SVM, Isolation Forest, k-NN, etc.) execute on a local IoT server/platform after data upload via FTP/API; ESP32/PIC32 perform only sensing, acquisition and transmission. Raspberry Pi 4B is mentioned solely for data collection, so inference is not on embedded/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32, PIC32, Raspberry Pi 4B",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial water pump (Grundfos)",
+  "sensors": "piezoelectric vibration sensor, K-type thermocouple (MAX31855), HSTS016L Hall-effect current sensor",
+  "signals": "vibration, temperature, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:00:40-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1083",
+  "title": "a cost-effective solution for predictive maintenance in industrial pumping systems",
+  "file": "A Cost-Effective Solution for Predictive Maintenance in Industrial Pumping Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DEVELOPMENT OF THE IOT-BASED PDM SYSTEM",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20539,
+  "truncated": false,
+  "input_tokens": 4596,
+  "output_tokens": 5087,
+  "usage": {
+    "input_tokens": 4596,
+    "output_tokens": 5087,
+    "estimated_cost_usd": 0.043685,
+    "latency_s": 33.6
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"ML models (One-Class SVM, Isolation Forest, k-NN, etc.) execute on a local IoT server/platform after data upload via FTP/API; ESP32/PIC32 perform only sensing, acquisition and transmission. Raspberry Pi 4B is mentioned solely for data collection, so inference is not on embedded/edge hardware.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"ESP32, PIC32, Raspberry Pi 4B\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"industrial water pump (Grundfos)\",\n  \"sensors\": \"piezoelectric vibration sensor, K-type thermocouple (MAX31855), HSTS016L Hall-effect current sensor\",\n  \"signals\": \"vibration, temperature, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

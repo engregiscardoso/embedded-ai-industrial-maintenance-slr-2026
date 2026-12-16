@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The GMM-based fault-signature analysis is performed in Python on the Raspberry Pi 3 identified as the centralized server. The ESP32 nodes acquire and transmit acoustic signals; the text does not identify the server-side inference as embedded or edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM 32E acquisition nodes; Raspberry Pi 3 centralized server for signal storage and analysis",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Electromechanical rotating machines",
+  "sensors": "INMP441 MEMS microphones",
+  "signals": "Acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:44:23-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1807",
+  "title": "GMM Based Fault Signature Estimation of Electromechanical Machines for Small and Medium-Sized Enterprises in IoT Environment",
+  "file": "gmm based fault signature estimation of electromechanical machines for small and medium-sized enterprises in iot environ.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. PROPOSED SYSTEM FOR FAULT DEPENDENT SIGNATURE ESTIMATION",
+    "method: 3. METHODOLOGY",
+    "results: 4. RESULTS",
+    "conclusion: 5. DISCUSSION AND CONCLUSION"
+  ],
+  "chars_sent": 38508,
+  "truncated": false,
+  "input_tokens": 10216,
+  "output_tokens": 1543,
+  "usage": {
+    "input_tokens": 10216,
+    "output_tokens": 1543,
+    "estimated_cost_usd": 0.001793,
+    "latency_s": 12.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The GMM-based fault-signature analysis is performed in Python on the Raspberry Pi 3 identified as the centralized server. The ESP32 nodes acquire and transmit acoustic signals; the text does not identify the server-side inference as embedded or edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 WROOM 32E acquisition nodes; Raspberry Pi 3 centralized server for signal storage and analysis\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Electromechanical rotating machines\",\"sensors\":\"INMP441 MEMS microphones\",\"signals\":\"Acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

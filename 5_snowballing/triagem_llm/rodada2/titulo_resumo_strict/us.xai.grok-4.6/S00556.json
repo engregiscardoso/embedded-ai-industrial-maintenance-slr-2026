@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets real-time bearing fault diagnosis on machinery using multiclass SVMs and deploys the algorithm on a Xilinx Virtex-7 FPGA multicore architecture. C1–C3 are therefore met; C4 is met via on-FPGA inference, while C5 and C6 are not contradicted by the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx Virtex-7 FPGA (64 PEs at 50 MHz); compared with TI TMS320C6713 and TMS320C6748 DSPs",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "acoustic emission (AE)",
+  "signals": "acoustic emission (1 MHz sampling)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:14:24-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1157,
+  "output_tokens": 1473,
+  "article_id": "S00556",
+  "doi": "10.1109/tie.2014.2361317",
+  "title": "An FPGA-Based Multicore System for Real-Time Bearing Fault Diagnosis Using Ultrasampling Rate AE Signals",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper targets real-time bearing fault diagnosis on machinery using multiclass SVMs and deploys the algorithm on a Xilinx Virtex-7 FPGA multicore architecture. C1–C3 are therefore met; C4 is met via on-FPGA inference, while C5 and C6 are not contradicted by the abstract.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"Xilinx Virtex-7 FPGA (64 PEs at 50 MHz); compared with TI TMS320C6713 and TMS320C6748 DSPs\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"bearing\",\n \"sensors\": \"acoustic emission (AE)\",\n \"signals\": \"acoustic emission (1 MHz sampling)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

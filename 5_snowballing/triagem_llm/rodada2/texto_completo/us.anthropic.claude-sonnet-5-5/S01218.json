@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper applies incremental LightGBM with EWC to bearing and wind-turbine gearbox fault diagnosis for predictive maintenance. Training and inference ran on a 4-core ARM, 2 GB RAM edge device, with 35 ms latency. Validation used the real public CWRU and Fraunhofer LBF vibration datasets.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "4-core ARM CPU edge platform, 2 GB RAM, no GPU (specific model not given)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU) and wind turbine gearbox (Fraunhofer LBF)",
+  "sensors": "NR",
+  "signals": "vibration, with rotational speed and temperature features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01218",
+  "title": "ewc-enhanced incremental lightgbm real-time fault early warning framework for industrial edge streaming data",
+  "file": "S01218 - ewc-enhanced incremental lightgbm real-time fault early warning framework for industrial edge streaming data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED EWC-ENHANCED INCREMENTAL LIGHTGBM WARNING FRAMEWORK",
+    "results: IV. EXPERIMENTS AND ANALYSIS",
+    "results: 2)Evaluation Metrics",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 18774,
+  "truncated": false,
+  "input_tokens": 8430,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 8430,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.0205,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper applies incremental LightGBM with EWC to bearing and wind-turbine gearbox fault diagnosis for predictive maintenance. Training and inference ran on a 4-core ARM, 2 GB RAM edge device, with 35 ms latency. Validation used the real public CWRU and Fraunhofer LBF vibration datasets.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"4-core ARM CPU edge platform, 2 GB RAM, no GPU (specific model not given)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU) and wind turbine gearbox (Fraunhofer LBF)\",\"sensors\":\"NR\",\"signals\":\"vibration, with rotational speed and temperature features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

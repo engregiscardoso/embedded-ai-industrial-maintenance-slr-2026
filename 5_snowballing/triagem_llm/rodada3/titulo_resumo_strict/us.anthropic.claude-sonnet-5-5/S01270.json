@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in a manufacturing setting (milling tool wear) and uses an SVM with LBP texture features on real images, so C1, C2 and C3 are met. The abstract describes an 'online, low cost' system but never says inference runs on embedded or edge hardware. C4 is therefore NR, which is not a reason to exclude by itself. However, this is a strict review and the edge/embedded aspect is the review's focus, so I lean toward exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "cutting tool inserts in edge profile milling",
+  "sensors": "camera",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1869,
+  "output_tokens": 330,
+  "article_id": "S01270",
+  "doi": "10.1016/j.ymssp.2018.04.035",
+  "title": "Tool wear monitoring using an online, automatic and low cost system based on local texture",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in a manufacturing setting (milling tool wear) and uses an SVM with LBP texture features on real images, so C1, C2 and C3 are met. The abstract describes an 'online, low cost' system but never says inference runs on embedded or edge hardware. C4 is therefore NR, which is not a reason to exclude by itself. However, this is a strict review and the edge/embedded aspect is the review's focus, so I lean toward exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"cutting tool inserts in edge profile milling\",\"sensors\":\"camera\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

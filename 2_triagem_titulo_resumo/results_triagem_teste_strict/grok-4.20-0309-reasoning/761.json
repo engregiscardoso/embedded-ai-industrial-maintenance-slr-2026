@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET), C3 (NR), C4 (NOT_MET)",
+  "justification": "The abstract presents an IoT-based industrial safety monitoring system focused on workplace safety (gas leaks, environmental conditions, worker vitals) with automated responses via solenoid valves. Predictive maintenance and anomaly detection via ML are mentioned as enabled features but are not the central focus, no AI/ML models or implementation/evaluation are described, and processing occurs on a centralized platform (implying cloud/server, not embedded/edge inference).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "gas, temperature, pressure, vibration sensors; wearables for vital signs",
+  "signals": "gas levels, temperature, pressure, vibrations, vital signs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T18:49:44-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1179,
+  "output_tokens": 272,
+  "article_id": "761",
+  "doi": "10.1109/ICICV64824.2025.11085468",
+  "title": "industrial safety monitoring system by solenoid valve using iot",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2 (NOT_MET), C3 (NR), C4 (NOT_MET)\",\n  \"justification\": \"The abstract presents an IoT-based industrial safety monitoring system focused on workplace safety (gas leaks, environmental conditions, worker vitals) with automated responses via solenoid valves. Predictive maintenance and anomaly detection via ML are mentioned as enabled features but are not the central focus, no AI/ML models or implementation/evaluation are described, and processing occurs on a centralized platform (implying cloud/server, not embedded/edge inference).\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"NOT_MET\",\n    \"C3\": \"NR\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"gas, temperature, pressure, vibration sensors; wearables for vital signs\",\n  \"signals\": \"gas levels, temperature, pressure, vibrations, vital signs\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

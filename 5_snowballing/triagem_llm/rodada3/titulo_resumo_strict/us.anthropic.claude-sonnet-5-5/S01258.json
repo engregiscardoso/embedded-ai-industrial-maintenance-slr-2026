@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study recognizes transformer core-loosening condition from measured noise using MFCC+PCA features and VQ models, which is condition assessment on real measured data. However, nothing in the abstract indicates embedded or edge deployment. C4 is NR and would not by itself exclude, but VQ classification is a basic ML technique and the maintenance focus is mainly condition assessment and design, so the core review criteria are weakly met. Strictly, C4 is not demonstrated and the work is not an embedded/edge AI study.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "10kV power transformer (core looseness)",
+  "sensors": "NR",
+  "signals": "acoustic noise",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1705,
+  "output_tokens": 355,
+  "article_id": "S01258",
+  "doi": "10.1109/tdc.2016.7519923",
+  "title": "Noise recognition of power transformers based on improved MFCC and VQ",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study recognizes transformer core-loosening condition from measured noise using MFCC+PCA features and VQ models, which is condition assessment on real measured data. However, nothing in the abstract indicates embedded or edge deployment. C4 is NR and would not by itself exclude, but VQ classification is a basic ML technique and the maintenance focus is mainly condition assessment and design, so the core review criteria are weakly met. Strictly, C4 is not demonstrated and the work is not an embedded/edge AI study.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"10kV power transformer (core looseness)\",\"sensors\":\"NR\",\"signals\":\"acoustic noise\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

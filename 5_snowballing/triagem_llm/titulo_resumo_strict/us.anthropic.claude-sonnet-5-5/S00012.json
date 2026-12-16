@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies TEDA, an online unsupervised algorithm, to fault detection on real industrial plant data streams, which meets C1, C2, C3 and C5. The abstract only mentions low computational effort and real-time use, with no edge, embedded or constrained-hardware deployment. C4 is therefore NR, but the evidence for embedded/edge inference is weak. Under the stated rule, NR in C4 does not by itself exclude, so the decision is borderline. Being strict, the abstract gives no indication that inference runs on constrained hardware, so I exclude it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial plant processes (unspecified)",
+  "sensors": "NR",
+  "signals": "process data streams",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:06:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1902,
+  "output_tokens": 373,
+  "article_id": "S00012",
+  "doi": "10.1016/j.eswa.2016.06.035",
+  "title": "An evolving approach to unsupervised and Real-Time fault detection in industrial processes",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies TEDA, an online unsupervised algorithm, to fault detection on real industrial plant data streams, which meets C1, C2, C3 and C5. The abstract only mentions low computational effort and real-time use, with no edge, embedded or constrained-hardware deployment. C4 is therefore NR, but the evidence for embedded/edge inference is weak. Under the stated rule, NR in C4 does not by itself exclude, so the decision is borderline. Being strict, the abstract gives no indication that inference runs on constrained hardware, so I exclude it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial plant processes (unspecified)\",\"sensors\":\"NR\",\"signals\":\"process data streams\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study runs fault detection (bearing, broken rotor bar, unbalance, misalignment) for an induction motor on an RP2040 microcontroller. It uses XGBoost models distilled by tree-flattening, with PCA and statistical features, and the model sizes fit the device's 264 KB RAM and 2 MB Flash. Data come from a real laboratory motor test bench (vibration and current); the paper is a peer-reviewed Electronics 2025 article. Inference on the device is stated, but the text does not report on-device accuracy measurements, and training was done offline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "RP2040 microcontroller (264 KB SRAM, 2 MB Flash)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "3-phase induction motor 2.2 kW (rotating machinery)",
+  "sensors": "SCT013-005 current sensor, MPU-6050 triaxial accelerometer",
+  "signals": "vibration, motor stator current (MCSA)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00368",
+  "title": "signal processing optimization in resource-limited iot for fault prediction in rotating machinery",
+  "file": "S00368 - signal processing optimization in resource-limited iot for fault prediction in rotating machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Methods",
+    "method: 6. Conclusions",
+    "results: 4. Results",
+    "results: 5. Discussion and Limitations",
+    "conclusion: 7. Future Work"
+  ],
+  "chars_sent": 88989,
+  "truncated": false,
+  "input_tokens": 32073,
+  "output_tokens": 453,
+  "usage": {
+    "input_tokens": 32073,
+    "output_tokens": 453,
+    "estimated_cost_usd": 0.068676,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study runs fault detection (bearing, broken rotor bar, unbalance, misalignment) for an induction motor on an RP2040 microcontroller. It uses XGBoost models distilled by tree-flattening, with PCA and statistical features, and the model sizes fit the device's 264 KB RAM and 2 MB Flash. Data come from a real laboratory motor test bench (vibration and current); the paper is a peer-reviewed Electronics 2025 article. Inference on the device is stated, but the text does not report on-device accuracy measurements, and training was done offline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"RP2040 microcontroller (264 KB SRAM, 2 MB Flash)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3-phase induction motor 2.2 kW (rotating machinery)\",\"sensors\":\"SCT013-005 current sensor, MPU-6050 triaxial accelerometer\",\"signals\":\"vibration, motor stator current (MCSA)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

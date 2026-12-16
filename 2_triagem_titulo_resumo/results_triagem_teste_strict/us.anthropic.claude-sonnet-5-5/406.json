@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in a manufacturing context (C1) and centers on predictive maintenance (C2). It implements ML models (gradient boosting, logistic regression, kNN) (C3). The abstract never says where inference runs (embedded, edge or cloud), so C4 is NR. Under the strict reading used here, the core embedded/edge requirement is not shown, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "vibration, temperature and pressure sensors (models NR)",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:01:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1707,
+  "output_tokens": 319,
+  "article_id": "406",
+  "doi": "10.1109/ICRITO66076.2025.11241715",
+  "title": "cost reduction and productivity improvement through predictive maintenance in manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in a manufacturing context (C1) and centers on predictive maintenance (C2). It implements ML models (gradient boosting, logistic regression, kNN) (C3). The abstract never says where inference runs (embedded, edge or cloud), so C4 is NR. Under the strict reading used here, the core embedded/edge requirement is not shown, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"vibration, temperature and pressure sensors (models NR)\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

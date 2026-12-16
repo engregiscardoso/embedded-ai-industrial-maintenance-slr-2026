@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "Abstract focuses on predictive maintenance for industrial motors (C1,C2) using and evaluating five ML models (RF, SVM, KNN, NB, LR) on real data from operational motors with attached sensors for anomaly detection and failure time prediction (C3). Real-time sensor data (vibration, current, temperature) from IIoT setup is used; no details given on inference hardware or location (C4=NR), but no criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "motor",
+  "sensors": "vibration, current, temperature",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:59:21-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1354,
+  "output_tokens": 255,
+  "article_id": "35",
+  "doi": "10.1007/978-3-032-08859-8_31",
+  "title": "smart predictive maintenance for industrial equipment: motor",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"Abstract focuses on predictive maintenance for industrial motors (C1,C2) using and evaluating five ML models (RF, SVM, KNN, NB, LR) on real data from operational motors with attached sensors for anomaly detection and failure time prediction (C3). Real-time sensor data (vibration, current, temperature) from IIoT setup is used; no details given on inference hardware or location (C4=NR), but no criterion is NOT_MET.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"motor\",\n  \"sensors\": \"vibration, current, temperature\",\n  \"signals\": \"vibration, current, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

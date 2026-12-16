@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies a 1D CNN-LSTM hybrid to fault diagnosis of wind turbine bearings and is designed for edge deployment in the nacelle, with 8 ms latency and a 4.8 MB footprint. Validation uses a hybrid dataset of real-world operational data plus physics-based simulations, so real data is present. No criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (edge-computing platform in turbine nacelle, unspecified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine rolling-element bearings (drivetrain)",
+  "sensors": "vibration, acoustic emission, temperature, SCADA (models NR)",
+  "signals": "vibration, acoustic emission, temperature, SCADA data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2020,
+  "output_tokens": 377,
+  "article_id": "S01514",
+  "doi": "10.18280/jesa.590101",
+  "title": "A Hybrid Deep Learning Framework for Real-Time Condition Monitoring of Wind Turbine Bearings Using Edge-Computing and Multimodal Data Fusion",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies a 1D CNN-LSTM hybrid to fault diagnosis of wind turbine bearings and is designed for edge deployment in the nacelle, with 8 ms latency and a 4.8 MB footprint. Validation uses a hybrid dataset of real-world operational data plus physics-based simulations, so real data is present. No criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (edge-computing platform in turbine nacelle, unspecified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbine rolling-element bearings (drivetrain)\",\"sensors\":\"vibration, acoustic emission, temperature, SCADA (models NR)\",\"signals\":\"vibration, acoustic emission, temperature, SCADA data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The system is an IoT monitoring platform built on an ESP32 with MQTT, a cloud broker and a dashboard. Fault detection appears to be threshold-based (overheating, excessive vibration). Machine learning is only mentioned as a future extension, so no AI/ML model is actually implemented.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller (data acquisition only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial machines (generic)",
+  "sensors": "DS18B20 temperature, ADXL345 accelerometer, ACS712 current sensor, RFID",
+  "signals": "temperature, vibration, current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:15:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1948,
+  "output_tokens": 333,
+  "article_id": "40",
+  "doi": "10.1109/ICEARS67481.2026.11416535",
+  "title": "smart industrial preventive maintenance & asset tracking system",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The system is an IoT monitoring platform built on an ESP32 with MQTT, a cloud broker and a dashboard. Fault detection appears to be threshold-based (overheating, excessive vibration). Machine learning is only mentioned as a future extension, so no AI/ML model is actually implemented.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 microcontroller (data acquisition only)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"industrial machines (generic)\",\"sensors\":\"DS18B20 temperature, ADXL345 accelerometer, ACS712 current sensor, RFID\",\"signals\":\"temperature, vibration, current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is a federated transfer learning method for bearing fault diagnosis on two real test benches (C1, C2, C3, C5 met). The 'edge' is only a conceptual FL client. All experiments ran on a desktop PC (i5 CPU, RTX 3060), and the final target adaptation and diagnosis occur on the cloud server. No inference on embedded or resource-constrained hardware is shown, so edge inference is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (experiments on desktop PC: Intel i5-11400, RTX 3060)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings (SCU test rig bearings, train wheelset bearings)",
+  "sensors": "accelerometers (models NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01587",
+  "title": "cloud-edge collaborative transfer fault diagnosis of rotating machinery via federated fine-tuning and target self-adaptation",
+  "file": "S01587 - cloud-edge collaborative transfer fault diagnosis of rotating machinery via federated fine-tuning and target self-adaptation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed method",
+    "method: 4. Case study",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 50542,
+  "truncated": false,
+  "input_tokens": 20578,
+  "output_tokens": 375,
+  "usage": {
+    "input_tokens": 20578,
+    "output_tokens": 375,
+    "estimated_cost_usd": 0.044906,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is a federated transfer learning method for bearing fault diagnosis on two real test benches (C1, C2, C3, C5 met). The 'edge' is only a conceptual FL client. All experiments ran on a desktop PC (i5 CPU, RTX 3060), and the final target adaptation and diagnosis occur on the cloud server. No inference on embedded or resource-constrained hardware is shown, so edge inference is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (experiments on desktop PC: Intel i5-11400, RTX 3060)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings (SCU test rig bearings, train wheelset bearings)\",\"sensors\":\"accelerometers (models NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Raspberry Pi devices perform only acoustic data acquisition (WAV recording) and a floor PC does simple preprocessing to dB values; SVM and LSTM models are applied via analytics tools after data are copied to a remote server, so inference does not run on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi (SPH0645LM4H microphone)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "reflow oven (blower fans)",
+  "sensors": "SPH0645LM4H microphone, built-in temperature/power sensors, event logs",
+  "signals": "acoustic, temperature, power, event logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:47:02-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "2037",
+  "title": "Data analytics towards predictive maintenance for industrial ovens: A case study based on data analysis of various sensors data",
+  "file": "data analytics towards predictive maintenance for industrial ovens a case study based on data analysis of various sensor.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "results: 3 Acoustic Data Analysis Techniques",
+    "results: 4 Existing Oven Sensor and Log Data Analysis Techniques",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 23998,
+  "truncated": false,
+  "input_tokens": 5747,
+  "output_tokens": 2972,
+  "usage": {
+    "input_tokens": 5747,
+    "output_tokens": 2972,
+    "estimated_cost_usd": 0.032259,
+    "latency_s": 19.3
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Raspberry Pi devices perform only acoustic data acquisition (WAV recording) and a floor PC does simple preprocessing to dB values; SVM and LSTM models are applied via analytics tools after data are copied to a remote server, so inference does not run on embedded or edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi (SPH0645LM4H microphone)\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"reflow oven (blower fans)\",\n  \"sensors\": \"SPH0645LM4H microphone, built-in temperature/power sensors, event logs\",\n  \"signals\": \"acoustic, temperature, power, event logs\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

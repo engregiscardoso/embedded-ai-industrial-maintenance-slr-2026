@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements an SSAE-BPNN model for tool wear prediction in CNC turning with real experimental data. However, the model was trained and tested in Python/TensorFlow on a PC, and no embedded or edge deployment is described, so the edge-inference criterion is not satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC lathe cutting tool (PCBN insert) in hardened steel turning",
+  "sensors": "Thin-film thermocouple embedded in tool tip, NI-9213 acquisition module, CCD camera for offline wear measurement",
+  "signals": "temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00084",
+  "title": "research on tool wear prediction based on temperature signals and deep learning",
+  "file": "S00084 - research on tool wear prediction based on temperature signals and deep learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Architecture of the proposed method",
+    "method: 4. Experimental setup and data description",
+    "results: 5. Experimental results and discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 33610,
+  "truncated": false,
+  "input_tokens": 12490,
+  "output_tokens": 330,
+  "usage": {
+    "input_tokens": 12490,
+    "output_tokens": 330,
+    "estimated_cost_usd": 0.02828,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements an SSAE-BPNN model for tool wear prediction in CNC turning with real experimental data. However, the model was trained and tested in Python/TensorFlow on a PC, and no embedded or edge deployment is described, so the edge-inference criterion is not satisfied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC lathe cutting tool (PCBN insert) in hardened steel turning\",\"sensors\":\"Thin-film thermocouple embedded in tool tip, NI-9213 acquisition module, CCD camera for offline wear measurement\",\"signals\":\"temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

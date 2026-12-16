@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The paper implements envelope analysis (Hilbert transform, spectral correlation, short-time RMS) on a resource-limited wireless sensor node for bearing fault diagnosis. These are signal-processing methods, and the abstract reports no AI/ML model, so C3 is not met. The bearing faults in the experiments are simulated, which adds doubt about C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Wireless sensor node (model NR)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings (and gears)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:22:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2090,
+  "output_tokens": 308,
+  "article_id": "S00769",
+  "doi": "10.1016/j.measurement.2017.07.009",
+  "title": "Efficient implementation of envelope analysis on resources limited wireless sensor nodes for accurate bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The paper implements envelope analysis (Hilbert transform, spectral correlation, short-time RMS) on a resource-limited wireless sensor node for bearing fault diagnosis. These are signal-processing methods, and the abstract reports no AI/ML model, so C3 is not met. The bearing faults in the experiments are simulated, which adds doubt about C5.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Wireless sensor node (model NR)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings (and gears)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies TEDA, a recursive online learning algorithm, to fault detection on an industrial pilot plant (C1, C2 and C3 met, though TEDA is a statistical/data-analytics method, so C3 is only borderline). The abstract mentions low computational effort and real-time suitability but does not state embedded or edge deployment. C4 is therefore NR. Since NR in C4 is not a reason to exclude, the decisive issue is C3: TEDA is arguably an autonomous online learning algorithm and could count as ML, so this is a borderline call and is resolved as INCLUDE below.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial pilot plant process",
+  "sensors": "NR",
+  "signals": "process data streams",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:05:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1766,
+  "output_tokens": 704,
+  "article_id": "S00001",
+  "doi": "10.1109/ijcnn.2015.7280712",
+  "title": "Online fault detection based on Typicality and Eccentricity Data Analytics",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies TEDA, a recursive online learning algorithm, to fault detection on an industrial pilot plant (C1, C2 and C3 met, though TEDA is a statistical/data-analytics method, so C3 is only borderline). The abstract mentions low computational effort and real-time suitability but does not state embedded or edge deployment. C4 is therefore NR. Since NR in C4 is not a reason to exclude, the decisive issue is C3: TEDA is arguably an autonomous online learning algorithm and could count as ML, so this is a borderline call and is resolved as INCLUDE below.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"industrial pilot plant process\",\"sensors\":\"NR\",\"signals\":\"process data streams\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the decision rule, C1, C2 and C3 are MET and none of C4, C5 or C6 is NOT_MET, so the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Online fault detection with TEDA, an autonomous recursive learning algorithm, is applied to an industrial pilot plant. The abstract notes low computational effort and real-time suitability but does not report embedded or edge deployment, so C4 is NR and does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"industrial pilot plant process\",\"sensors\":\"NR\",\"signals\":\"process data streams\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

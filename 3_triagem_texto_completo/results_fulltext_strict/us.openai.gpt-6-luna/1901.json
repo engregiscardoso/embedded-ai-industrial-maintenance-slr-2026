@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR), C6 (NR)",
+  "justification": "The study applies an implemented LSTM-autoencoder anomaly detector to support predictive maintenance of an electric motor reducer in a real manufacturing plant, using data collected from operating equipment. The Raspberry Pi is described as the data-collection device, and on-device inference is listed as future work; the current inference location and publication date/peer-review status are not reported, so C4 and C6 are NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3b+ used for sensing and data collection; model inference on it is proposed as future work",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Electric motor reducer of a packaging machine",
+  "sensors": "CXL04GP3 accelerometer; DS18B20 machine-temperature sensor; DHT22 ambient temperature/humidity sensor; microphone (model NR)",
+  "signals": "Vibration, machine temperature, ambient temperature, humidity, audio",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:47:16-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1901",
+  "title": "Realizing Predictive Maintenance in Production Machinery Through Low-Cost IIoT Framework and Anomaly Detection: A Case Study in a Real-World Manufacturing Environment",
+  "file": "realizing predictive maintenance in production machinery through low-cost iiot framework and anomaly detection a case st.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTAL RESULTS AND EVALUATION",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 26743,
+  "truncated": false,
+  "input_tokens": 6250,
+  "output_tokens": 732,
+  "usage": {
+    "input_tokens": 6250,
+    "output_tokens": 732,
+    "estimated_cost_usd": 0.000991,
+    "latency_s": 6.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR), C6 (NR)\",\"justification\":\"The study applies an implemented LSTM-autoencoder anomaly detector to support predictive maintenance of an electric motor reducer in a real manufacturing plant, using data collected from operating equipment. The Raspberry Pi is described as the data-collection device, and on-device inference is listed as future work; the current inference location and publication date/peer-review status are not reported, so C4 and C6 are NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 3b+ used for sensing and data collection; model inference on it is proposed as future work\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Electric motor reducer of a packaging machine\",\"sensors\":\"CXL04GP3 accelerometer; DS18B20 machine-temperature sensor; DHT22 ambient temperature/humidity sensor; microphone (model NR)\",\"signals\":\"Vibration, machine temperature, ambient temperature, humidity, audio\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

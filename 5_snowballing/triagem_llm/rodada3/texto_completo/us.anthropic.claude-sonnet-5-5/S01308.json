@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Only feature extraction runs on the STM32F407 sensor node. The BPNN classifier runs at the sink node, and the conclusion defers an embedded FPGA implementation of the classifier to future work. The AI inference is therefore not on constrained hardware, so the edge part is only data acquisition and feature extraction.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F407 wireless sensor node (feature extraction only); ADXL345 accelerometer, SX1278 RF",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing on drivetrain diagnostics simulator (DDS)",
+  "sensors": "ADXL345 MEMS accelerometer; PCB352C03 (wired reference)",
+  "signals": "vibration (time-domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01308",
+  "title": "a high-accuracy least-time-domain mixture features machine-fault diagnosis based on wireless sensor network",
+  "file": "S01308 - a high-accuracy least-time-domain mixture features machine-fault diagnosis based on wireless sensor network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DESIGN OF WMESN WITH FAULT-DIAGNOSIS ABILITY",
+    "method: III. SYSTEM DESIGN AND IMPLEMENTATION",
+    "method: IV. EXPERIMENTAL VERIFICATION",
+    "conclusion: V. CONCLUSION AND DISCUSSION"
+  ],
+  "chars_sent": 30692,
+  "truncated": false,
+  "input_tokens": 13581,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 13581,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.030842,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"Only feature extraction runs on the STM32F407 sensor node. The BPNN classifier runs at the sink node, and the conclusion defers an embedded FPGA implementation of the classifier to future work. The AI inference is therefore not on constrained hardware, so the edge part is only data acquisition and feature extraction.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F407 wireless sensor node (feature extraction only); ADXL345 accelerometer, SX1278 RF\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing on drivetrain diagnostics simulator (DDS)\",\"sensors\":\"ADXL345 MEMS accelerometer; PCB352C03 (wired reference)\",\"signals\":\"vibration (time-domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

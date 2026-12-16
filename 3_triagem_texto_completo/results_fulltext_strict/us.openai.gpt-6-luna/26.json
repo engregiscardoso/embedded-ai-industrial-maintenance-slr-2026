@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study experimentally classifies wear in biomedical bone-milling tools using an implemented TEA-Net deep-learning model, making industrial maintenance the central focus. It reports computation on a personal computer but does not explicitly identify an embedded or edge deployment; C4 is therefore NR, not a basis for exclusion under the stated rules.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Personal computer: AMD Ryzen 5 5500U, 8 GB RAM, integrated graphics not used",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "SS316L and ZrO2 bone-milling tools",
+  "sensors": "Compound microscope; thermal imaging equipment (model not reported)",
+  "signals": "Visible tool images, thermal images/maps, and extracted geometric/statistical wear features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:44-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "26",
+  "title": "tea-net: a multimodal deep learning framework for tool wear classification in biomedical machining",
+  "file": "tea-net a multimodal deep learning framework for tool wear classification in biomedical machining.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Material and methods",
+    "method: 5. Patents",
+    "results: 3. Results and discussion",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 70762,
+  "truncated": false,
+  "input_tokens": 17675,
+  "output_tokens": 1349,
+  "usage": {
+    "input_tokens": 17675,
+    "output_tokens": 1349,
+    "estimated_cost_usd": 0.002442,
+    "latency_s": 11.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study experimentally classifies wear in biomedical bone-milling tools using an implemented TEA-Net deep-learning model, making industrial maintenance the central focus. It reports computation on a personal computer but does not explicitly identify an embedded or edge deployment; C4 is therefore NR, not a basis for exclusion under the stated rules.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Personal computer: AMD Ryzen 5 5500U, 8 GB RAM, integrated graphics not used\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"SS316L and ZrO2 bone-milling tools\",\"sensors\":\"Compound microscope; thermal imaging equipment (model not reported)\",\"signals\":\"Visible tool images, thermal images/maps, and extracted geometric/statistical wear features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about sucker rod pump (SRP) fault diagnosis in oil wells. It uses a WGAN-GP and deep transfer learning, so C1, C2 and C3 are met. The abstract never mentions edge or embedded deployment, so C4 is NR, and the real-data origin is not stated. Because C4 and C5 are NR, they are not grounds for exclusion under the rule, and the case is borderline. The strict reading, however, is that there is no evidence of embedded inference. The decision rule says to INCLUDE when C1-C3 are MET and none of C4-C6 is NOT_MET, which would give INCLUDE. I apply that rule and correct my decision below.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "sucker rod pumping well (SRP) pump",
+  "sensors": "motor power (power curves); dynamometer card sensors are mentioned only as the costly alternative",
+  "signals": "motor power curve, reconstructed polished rod torque, torque-displacement",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:20:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1765,
+  "output_tokens": 792,
+  "article_id": "S01614",
+  "doi": "10.1088/1361-6501/ad9107",
+  "title": "Augmented deep transfer learning for SRP condition monitoring via physically-informed WGAN-GP approach",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about sucker rod pump (SRP) fault diagnosis in oil wells. It uses a WGAN-GP and deep transfer learning, so C1, C2 and C3 are met. The abstract never mentions edge or embedded deployment, so C4 is NR, and the real-data origin is not stated. Because C4 and C5 are NR, they are not grounds for exclusion under the rule, and the case is borderline. The strict reading, however, is that there is no evidence of embedded inference. The decision rule says to INCLUDE when C1-C3 are MET and none of C4-C6 is NOT_MET, which would give INCLUDE. I apply that rule and correct my decision below.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"sucker rod pumping well (SRP) pump\",\"sensors\":\"motor power (power curves); dynamometer card sensors are mentioned only as the costly alternative\",\"signals\":\"motor power curve, reconstructed polished rod torque, torque-displacement\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the stated decision rule the final decision is INCLUDE.\n\n```json\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"SRP well fault diagnosis in oil production is an industrial context with diagnosis as the central focus, and the study implements a WGAN-GP and deep transfer learning. C4, C5 and C6 are NR and none is NOT_MET, so the rule gives INCLUDE, though embedded deployment is unconfirmed.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"sucker rod pump (SRP) well\",\"sensors\":\"motor power measurement\",\"signals\":\"motor power curve, reconstructed polished rod torque\",\"maintenance_type\":\"PREDICTIVE\"}\n```"
+}

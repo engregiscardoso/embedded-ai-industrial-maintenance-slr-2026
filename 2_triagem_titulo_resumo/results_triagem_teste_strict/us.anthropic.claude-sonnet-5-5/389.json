@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The system targets manufacturing cost, energy and profit optimization, not maintenance, diagnosis, fault detection or equipment health monitoring, so C2 is not met. The Raspberry Pi only collects sensor data while the AI analysis (LLMs) and processing run in the cloud, so C4 is also not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (manufacturing production and energy consumption)",
+  "sensors": "NR (energy consumption and production level sensors)",
+  "signals": "energy consumption, production levels",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:00:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1761,
+  "output_tokens": 330,
+  "article_id": "389",
+  "doi": "10.1109/ICESC65114.2025.11212463",
+  "title": "cloud-enabled iot systems for real-time manufacturing service optimization",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The system targets manufacturing cost, energy and profit optimization, not maintenance, diagnosis, fault detection or equipment health monitoring, so C2 is not met. The Raspberry Pi only collects sensor data while the AI analysis (LLMs) and processing run in the cloud, so C4 is also not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (manufacturing production and energy consumption)\",\"sensors\":\"NR (energy consumption and production level sensors)\",\"signals\":\"energy consumption, production levels\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

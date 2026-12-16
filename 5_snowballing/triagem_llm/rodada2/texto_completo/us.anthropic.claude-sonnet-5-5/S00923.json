@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial gearbox fault diagnosis using an inverse-distance-weighting ML model in the ODYSSEE A-Eye desktop software, applied to vibration signal images from an existing experimental database. The text never mentions edge, embedded or on-device inference, or any constrained hardware, so the core embedded/edge element is not shown. The decision rule as written would not exclude on C4 NR alone, but nothing in the text supports embedded deployment, so the paper is out of scope for this review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "two-stage gearbox (gear faults: missing tooth, crack, spalling, chipping tip)",
+  "sensors": "accelerometer, tachometer",
+  "signals": "vibration (as signal images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00923",
+  "title": "gearbox fault diagnosis using industrial machine learning techniques",
+  "file": "S00923 - gearbox fault diagnosis using industrial machine learning techniques.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "results: 3. Results and Discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 16515,
+  "truncated": false,
+  "input_tokens": 6656,
+  "output_tokens": 380,
+  "usage": {
+    "input_tokens": 6656,
+    "output_tokens": 380,
+    "estimated_cost_usd": 0.017112,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial gearbox fault diagnosis using an inverse-distance-weighting ML model in the ODYSSEE A-Eye desktop software, applied to vibration signal images from an existing experimental database. The text never mentions edge, embedded or on-device inference, or any constrained hardware, so the core embedded/edge element is not shown. The decision rule as written would not exclude on C4 NR alone, but nothing in the text supports embedded deployment, so the paper is out of scope for this review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"two-stage gearbox (gear faults: missing tooth, crack, spalling, chipping tip)\",\"sensors\":\"accelerometer, tachometer\",\"signals\":\"vibration (as signal images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

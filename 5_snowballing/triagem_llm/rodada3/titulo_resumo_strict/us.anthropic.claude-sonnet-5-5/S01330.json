@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper applies an interpretable wavelet-based CNN to vibration-based mechanical fault diagnosis, using laboratory experimental data. This meets C1, C2, C3 and C5. The abstract never mentions embedded or edge deployment, so C4 is NR. Under the stated rule an NR on C4 does not by itself exclude, but the study is purely a network-architecture contribution with no sign of constrained-hardware inference, so I am excluding it strictly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "mechanical equipment (bearings/gearbox, not specified in abstract)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:08:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1899,
+  "output_tokens": 347,
+  "article_id": "S01330",
+  "doi": "10.1109/tsmc.2020.3048950",
+  "title": "WaveletKernelNet: An Interpretable Deep Neural Network for Industrial Intelligent Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper applies an interpretable wavelet-based CNN to vibration-based mechanical fault diagnosis, using laboratory experimental data. This meets C1, C2, C3 and C5. The abstract never mentions embedded or edge deployment, so C4 is NR. Under the stated rule an NR on C4 does not by itself exclude, but the study is purely a network-architecture contribution with no sign of constrained-hardware inference, so I am excluding it strictly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"mechanical equipment (bearings/gearbox, not specified in abstract)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

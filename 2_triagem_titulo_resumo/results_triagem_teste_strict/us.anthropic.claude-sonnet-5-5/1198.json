@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The industrial context, predictive maintenance (RUL estimation) and ML are present. However, the edge device only performs data collection, filtering and smart data generation. Predictive analytics and ML run on a cloud platform, so inference is not local, which is the 'edge only for acquisition' case in C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "assets in an aluminium producing company (mining/harsh environment)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:33:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1868,
+  "output_tokens": 286,
+  "article_id": "1198",
+  "doi": "10.1016/j.procir.2022.02.192",
+  "title": "an iiot approach for edge intelligence in production environments using machine learning and knowledge graphs",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The industrial context, predictive maintenance (RUL estimation) and ML are present. However, the edge device only performs data collection, filtering and smart data generation. Predictive analytics and ML run on a cloud platform, so inference is not local, which is the 'edge only for acquisition' case in C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"assets in an aluminium producing company (mining/harsh environment)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper applies a lightweight DNN in a decentralized federated learning setup to classify fault states of three-phase AC motors in IIoT, using a real-world sensor dataset (vibration, temperature, current). Training is done collaboratively on distributed edge nodes, so C4 is only partly indicated (edge nodes, lightweight model), and inference location and hardware are not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase AC motors",
+  "sensors": "NR (vibration, temperature, current sensors)",
+  "signals": "vibration, temperature, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:27:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1985,
+  "output_tokens": 321,
+  "article_id": "S00522",
+  "doi": "10.33971/ijmrai.2.2.3",
+  "title": "Decentralized Federated Learning for Multi-Class Predictive Maintenance in Industrial IoT Systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper applies a lightweight DNN in a decentralized federated learning setup to classify fault states of three-phase AC motors in IIoT, using a real-world sensor dataset (vibration, temperature, current). Training is done collaboratively on distributed edge nodes, so C4 is only partly indicated (edge nodes, lightweight model), and inference location and hardware are not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase AC motors\",\"sensors\":\"NR (vibration, temperature, current sensors)\",\"signals\":\"vibration, temperature, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a NARX recurrent neural network to diagnose shaft imbalance on an experimental test bench, so C1, C2 and C3 are met. The abstract never mentions embedded, edge or on-device inference. Only 'online' diagnosis is mentioned, which does not show where inference runs. Under the decision rule C4 NR is not an exclusion reason, but the criteria alone would support INCLUDE. I am excluding because the 'be strict' instruction and the absence of any edge evidence make this a borderline case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating transmission shaft",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:15:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1872,
+  "output_tokens": 668,
+  "article_id": "S01492",
+  "doi": "10.1007/s42417-025-01823-8",
+  "title": "Deep Learning-Based Identification of Shaft Imbalance Faults in Rotating Machinery Using the NARX Model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a NARX recurrent neural network to diagnose shaft imbalance on an experimental test bench, so C1, C2 and C3 are met. The abstract never mentions embedded, edge or on-device inference. Only 'online' diagnosis is mentioned, which does not show where inference runs. Under the decision rule C4 NR is not an exclusion reason, but the criteria alone would support INCLUDE. I am excluding because the 'be strict' instruction and the absence of any edge evidence make this a borderline case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating transmission shaft\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: by the stated decision rule, C1, C2 and C3 are MET and none of C4, C5 or C6 is NOT_MET, so the decision should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study applies a NARX recurrent neural network to detect and quantify shaft imbalance in rotating machinery, validated on experimental bench data. C1, C2 and C3 are met. C4 is not reported, but NR does not exclude under the rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating transmission shaft\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

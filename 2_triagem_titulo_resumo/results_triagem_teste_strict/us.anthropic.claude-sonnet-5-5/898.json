@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets predictive maintenance of rotating components in smart factories (IIoT). It implements the LITA deep learning model, trained in the cloud, with real-time inference at the edge on KubeEdge. It is validated on the public IMS bearing dataset, which holds real run-to-failure data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "KubeEdge edge nodes (specific device NR)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating components / bearings (IMS dataset)",
+  "sensors": "NR (vibration sensors, IMS dataset)",
+  "signals": "vibration converted to CWT RGB images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:21:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2052,
+  "output_tokens": 325,
+  "article_id": "898",
+  "doi": "10.1007/s11227-025-07904-5",
+  "title": "a containerized edge ai predictive maintenance infrastructure for rotating components using continuous wavelet transform images and transformer unet autoencoder for industry 4.0",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets predictive maintenance of rotating components in smart factories (IIoT). It implements the LITA deep learning model, trained in the cloud, with real-time inference at the edge on KubeEdge. It is validated on the public IMS bearing dataset, which holds real run-to-failure data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"KubeEdge edge nodes (specific device NR)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating components / bearings (IMS dataset)\",\"sensors\":\"NR (vibration sensors, IMS dataset)\",\"signals\":\"vibration converted to CWT RGB images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

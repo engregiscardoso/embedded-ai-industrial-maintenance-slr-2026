@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper proposes and implements a federated learning architecture with local ML training and inference for Industry 4.0 predictive maintenance, evaluated on real conveyor sensor data from airport baggage systems and laboratory benches using models such as Random Forest and XGBoost. Local orchestrators run on constrained hardware (Raspberry Pi) with on-device model usage, satisfying the core industrial-maintenance and embedded-AI requirements.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (plus Docker containers)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial | real bench",
+  "monitored_equipment": "baggage conveyor",
+  "sensors": "electric motor current, electric motor temperature, oil-gearbox temperature, linear speed, belt centering",
+  "signals": "current, temperature, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:22:14-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1236",
+  "title": "a federated learning framework for iot: application to industry 4.0",
+  "file": "A_Federated_Learning_Framework_for_IoT_Application_to_Industry_4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED ARCHITECTURE",
+    "method: V. PROOF OF CONCEPT",
+    "method: VI. EXPERIMENTS",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 36656,
+  "truncated": false,
+  "input_tokens": 9347,
+  "output_tokens": 4350,
+  "usage": {
+    "input_tokens": 9347,
+    "output_tokens": 4350,
+    "estimated_cost_usd": 0.049273,
+    "latency_s": 29.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper proposes and implements a federated learning architecture with local ML training and inference for Industry 4.0 predictive maintenance, evaluated on real conveyor sensor data from airport baggage systems and laboratory benches using models such as Random Forest and XGBoost. Local orchestrators run on constrained hardware (Raspberry Pi) with on-device model usage, satisfying the core industrial-maintenance and embedded-AI requirements.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi (plus Docker containers)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge\",\n  \"data_origin\": \"real industrial | real bench\",\n  \"monitored_equipment\": \"baggage conveyor\",\n  \"sensors\": \"electric motor current, electric motor temperature, oil-gearbox temperature, linear speed, belt centering\",\n  \"signals\": \"current, temperature, speed\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

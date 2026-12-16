@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a Transformer (STAR) for turbofan RUL prediction and evaluates it on the CMAPSS dataset, so maintenance and AI are central. The abstract gives no sign of edge or embedded deployment, so C4 is NR. CMAPSS is simulated data, so C5 is likely NOT_MET. This is a decisive exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan aircraft engine",
+  "sensors": "NR",
+  "signals": "multivariate onboard sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:12:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1890,
+  "output_tokens": 308,
+  "article_id": "S01437",
+  "doi": "10.3390/s24030824",
+  "title": "A Two-Stage Attention-Based Hierarchical Transformer for Turbofan Engine Remaining Useful Life Prediction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a Transformer (STAR) for turbofan RUL prediction and evaluates it on the CMAPSS dataset, so maintenance and AI are central. The abstract gives no sign of edge or embedded deployment, so C4 is NR. CMAPSS is simulated data, so C5 is likely NOT_MET. This is a decisive exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan aircraft engine\",\"sensors\":\"NR\",\"signals\":\"multivariate onboard sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

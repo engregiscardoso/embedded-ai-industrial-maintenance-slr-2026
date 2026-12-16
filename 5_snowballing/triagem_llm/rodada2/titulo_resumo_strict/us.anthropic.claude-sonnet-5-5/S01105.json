@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study covers transformer fault diagnosis with deep learning, so industrial context (power transformers), maintenance focus and implemented AI are satisfied. However, the abstract never mentions embedded or edge deployment (C4 NR). The multimodal fusion model is validated on generic image-text datasets (MSAW, MMSD) that are unrelated to equipment, so the validation is not real equipment data (C5 NOT_MET), which makes it an EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "power transformer",
+  "sensors": "NR",
+  "signals": "dissolved gas analysis in oil, images, text",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:37:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2131,
+  "output_tokens": 343,
+  "article_id": "S01105",
+  "doi": "10.17559/tv-20251211003197",
+  "title": "Research on Intelligent Transformer Fault Diagnosis Model Based on Multimodal Data Fusion and Deep Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study covers transformer fault diagnosis with deep learning, so industrial context (power transformers), maintenance focus and implemented AI are satisfied. However, the abstract never mentions embedded or edge deployment (C4 NR). The multimodal fusion model is validated on generic image-text datasets (MSAW, MMSD) that are unrelated to equipment, so the validation is not real equipment data (C5 NOT_MET), which makes it an EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"power transformer\",\"sensors\":\"NR\",\"signals\":\"dissolved gas analysis in oil, images, text\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies a CNN-LSTM to fault diagnosis and predictive maintenance of electronic systems in an Industry 4.0/IIoT context. The model is deployed on a Raspberry Pi 4 with 18.5 ms latency, so it meets the edge inference criterion. Data are mainly simulated (SPICE, Simulink) but were validated with real measurements from embedded platforms, so C5 is not NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 (also Arduino and STM32 used for measurements)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "electronic systems/circuits (resistor, capacitor faults, short and open circuits)",
+  "sensors": "NR",
+  "signals": "electrical signals sampled at 10 kHz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "41",
+  "doi": "10.1109/IDCIoT67589.2026.11455680",
+  "title": "a hybrid cnn-lstm framework for intelligent fault diagnosis and predictive maintenance of electronic systems"
+}

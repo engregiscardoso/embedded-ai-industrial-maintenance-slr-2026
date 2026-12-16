@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies federated autoencoder anomaly detection to real construction machinery (CAN/J1939 data) for early failure detection and maintenance. Training and inference of the autoencoder were implemented as a proof of concept on an ESP32-S3 microcontroller, which supports C4 even though the main FL evaluation was simulated with Flower on a workstation. The data are real, and the paper is a peer-reviewed journal article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller (Genann library, PlatformIO) as proof of concept; data collection prototypes on ESP32",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Construction machinery: Manitou multifunction vehicle, Terex J-1175 jaw crusher, Doosan DL200 wheel loader",
+  "sensors": "Engine ECU sensors via CAN/J1939 plus analog and digital inputs (no sensor models given)",
+  "signals": "RPM, engine load, oil pressure, water/gas temperature, battery potential, fuel consumption, ambient pressure, friction percentage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00233",
+  "title": "enhancing the performance of industrial iot lorawan-enabled federated learning frameworks: a case study",
+  "file": "S00233 - enhancing the performance of industrial iot lorawan-enabled federated learning frameworks a case study.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Machine learning for LoRaWAN-enabled industrial IoT scenarios",
+    "method: 3. Proposed FL anomaly detection framework",
+    "method: 5. Framework feasibility in IIoT constrained environments",
+    "results: 4. Experimental setup and evaluation",
+    "conclusion: 6. Conclusion and future work"
+  ],
+  "chars_sent": 58257,
+  "truncated": false,
+  "input_tokens": 22120,
+  "output_tokens": 482,
+  "usage": {
+    "input_tokens": 22120,
+    "output_tokens": 482,
+    "estimated_cost_usd": 0.04906,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies federated autoencoder anomaly detection to real construction machinery (CAN/J1939 data) for early failure detection and maintenance. Training and inference of the autoencoder were implemented as a proof of concept on an ESP32-S3 microcontroller, which supports C4 even though the main FL evaluation was simulated with Flower on a workstation. The data are real, and the paper is a peer-reviewed journal article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 microcontroller (Genann library, PlatformIO) as proof of concept; data collection prototypes on ESP32\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Construction machinery: Manitou multifunction vehicle, Terex J-1175 jaw crusher, Doosan DL200 wheel loader\",\"sensors\":\"Engine ECU sensors via CAN/J1939 plus analog and digital inputs (no sensor models given)\",\"signals\":\"RPM, engine load, oil pressure, water/gas temperature, battery potential, fuel consumption, ambient pressure, friction percentage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

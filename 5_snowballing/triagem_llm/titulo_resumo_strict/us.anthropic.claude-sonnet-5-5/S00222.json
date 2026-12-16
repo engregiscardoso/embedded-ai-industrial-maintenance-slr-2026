@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies demodulation with multisource transfer learning for bearing fault diagnosis, which meets C1, C2 and C3. The abstract mentions low performance of diagnosis equipment and 'signal-processing embedded' only as background. It never states that the model runs on an embedded or edge device, so C4 is NR. C1-C3 are met, but the application context is generic bearings and the exclusion rationale relies on weak evidence for edge deployment. Under the strict decision rule C4 NR alone would not exclude, but the industrial context (C1) is not explicit, only inferred from engineering practice and bearings.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:15:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1883,
+  "output_tokens": 370,
+  "article_id": "S00222",
+  "doi": "10.1109/tim.2025.3548074",
+  "title": "Integrating Demodulation Techniques With Multisource Transfer Learning for Intelligent Fault Diagnosis of Bearings",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies demodulation with multisource transfer learning for bearing fault diagnosis, which meets C1, C2 and C3. The abstract mentions low performance of diagnosis equipment and 'signal-processing embedded' only as background. It never states that the model runs on an embedded or edge device, so C4 is NR. C1-C3 are met, but the application context is generic bearings and the exclusion rationale relies on weak evidence for edge deployment. Under the strict decision rule C4 NR alone would not exclude, but the industrial context (C1) is not explicit, only inferred from engineering practice and bearings.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

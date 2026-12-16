@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers industrial fault diagnosis of slurry pumps with ML (autoencoders, isolation forest, GMM, SHAP) on real data, so C1, C2, C3 and C5 are met. However, the abstract never says the models run on embedded or edge hardware; the only 'edge' mention is 'edge-case operations'. Because C4 is NR rather than NOT_MET, the rule does not exclude on it alone, yet nothing in the abstract suggests an embedded/edge focus, which this review requires. I judge the paper off-topic for embedded/edge AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "slurry pump (mining)",
+  "sensors": "vibration sensor and process data sensors (models NR)",
+  "signals": "vibration, process data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:56:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2053,
+  "output_tokens": 386,
+  "article_id": "278",
+  "doi": "10.1145/3795496.3795710",
+  "title": "explainable multi-stage self-supervised learning framework for intelligent fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers industrial fault diagnosis of slurry pumps with ML (autoencoders, isolation forest, GMM, SHAP) on real data, so C1, C2, C3 and C5 are met. However, the abstract never says the models run on embedded or edge hardware; the only 'edge' mention is 'edge-case operations'. Because C4 is NR rather than NOT_MET, the rule does not exclude on it alone, yet nothing in the abstract suggests an embedded/edge focus, which this review requires. I judge the paper off-topic for embedded/edge AI.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"slurry pump (mining)\",\"sensors\":\"vibration sensor and process data sensors (models NR)\",\"signals\":\"vibration, process data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements ASR-DSRN, a trained spiking residual network, for cross-domain fault diagnosis of mining machinery on physical bearing and planetary-gearbox vibration benches, so C1–C3 are MET. Inference is reported only on an RTX 4060 GPU workstation and edge deployment is explicitly left as future work, so C4 is NR rather than NOT_MET; C5 and C6 are MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "NU205EM cylindrical roller bearing, planetary gearbox",
+  "sensors": "C190914078 piezoelectric accelerometer (3-axis)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:17:37-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "313",
+  "title": "asymmetric stochastic-resonance spiking resnet for noise-robust cross-domain fault diagnosis of mining machinery",
+  "file": "asymmetric stochastic-resonance spiking resnet for noise-robust cross-domain fault diagnosis of mining machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Theoretical basis",
+    "method: 3. Timefrequency domain adaptive spiking network",
+    "method: 4. Experimental verification",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 74763,
+  "truncated": false,
+  "input_tokens": 21753,
+  "output_tokens": 4158,
+  "usage": {
+    "input_tokens": 21753,
+    "output_tokens": 4158,
+    "estimated_cost_usd": 0.075299,
+    "latency_s": 39.4
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper implements ASR-DSRN, a trained spiking residual network, for cross-domain fault diagnosis of mining machinery on physical bearing and planetary-gearbox vibration benches, so C1–C3 are MET. Inference is reported only on an RTX 4060 GPU workstation and edge deployment is explicitly left as future work, so C4 is NR rather than NOT_MET; C5 and C6 are MET.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"NU205EM cylindrical roller bearing, planetary gearbox\",\n \"sensors\": \"C190914078 piezoelectric accelerometer (3-axis)\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers fault diagnosis of NPC inverters using RQA features and a decision tree, validated on a laboratory prototype. It does not state that inference runs on embedded or edge hardware. It only calls the method 'hardware-friendly' and suited to 'real-time' diagnosis, and mentions 'potential for integration'. C1 is also uncertain, since the power-electronics prototype is not clearly an industrial setting. Overall, the core embedded/edge requirement is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Neutral-Point-Clamped inverter (power switches), with RL load and induction motor",
+  "sensors": "NR",
+  "signals": "PWM voltage and current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:23:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2094,
+  "output_tokens": 362,
+  "article_id": "S01670",
+  "doi": "10.1109/access.2025.3593168",
+  "title": "Recurrence-Based Techniques for Data-Driven Fault Diagnosis and Monitoring in Neutral-Point-Clamped Inverters",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers fault diagnosis of NPC inverters using RQA features and a decision tree, validated on a laboratory prototype. It does not state that inference runs on embedded or edge hardware. It only calls the method 'hardware-friendly' and suited to 'real-time' diagnosis, and mentions 'potential for integration'. C1 is also uncertain, since the power-electronics prototype is not clearly an industrial setting. Overall, the core embedded/edge requirement is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Neutral-Point-Clamped inverter (power switches), with RL load and induction motor\",\"sensors\":\"NR\",\"signals\":\"PWM voltage and current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

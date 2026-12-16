@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The study evaluates the model using a synthetic multimodal dataset developed to emulate the pump, so validation with real equipment, industrial, bench, or public real-world data is not shown. The abstract reports deployment on Jetson Nano and ESP32 edge devices and evaluates classifiers for predictive maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Jetson Nano and ESP32",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "Crompton Greaves CG-IPM-15 three-phase centrifugal pump",
+  "sensors": "26 sensing channels; sensor types and models NR",
+  "signals": "Multimodal; specific signal types NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:50:10-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1263,
+  "output_tokens": 438,
+  "article_id": "111",
+  "doi": "10.1109/ACCESS.2026.3660287",
+  "title": "predictive maintenance of industrial pumps in manufacturing systems using hybrid wiener–hammerstein ensemble model",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5 (NOT_MET)\",\n  \"justification\": \"The study evaluates the model using a synthetic multimodal dataset developed to emulate the pump, so validation with real equipment, industrial, bench, or public real-world data is not shown. The abstract reports deployment on Jetson Nano and ESP32 edge devices and evaluates classifiers for predictive maintenance.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Jetson Nano and ESP32\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"Crompton Greaves CG-IPM-15 three-phase centrifugal pump\",\n  \"sensors\": \"26 sensing channels; sensor types and models NR\",\n  \"signals\": \"Multimodal; specific signal types NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

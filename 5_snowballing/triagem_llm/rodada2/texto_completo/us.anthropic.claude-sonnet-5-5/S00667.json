@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ESP32 IoT device only acquires data and sends it via MQTT to a cloud messaging service. The anomaly detection models (OC-SVM, IF, LOF) are evaluated on an i5 CPU, so inference is not shown to run on an embedded or edge device. The edge part is data acquisition only, which fails C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 (acquisition only); models evaluated on a single core of an i5 CPU",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "1 hp three-phase induction motor (unbalanced load, damaged bearing, stator short circuit)",
+  "sensors": "ISM330DLCTR 6-axis IMU, 2x SPH0645LM4HB microphones, MCP9700T temperature sensor",
+  "signals": "vibration, acoustic noise, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:43:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00667",
+  "title": "predictive maintenance model based on anomaly detection in induction motors: a machine learning approach using real-time iot data",
+  "file": "S00667 - predictive maintenance model based on anomaly detection in induction motors a machine learning approach using real-time iot data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed Methodology",
+    "results: 4. Experimental Results",
+    "conclusion: 5. Conclusion and Future Works"
+  ],
+  "chars_sent": 18033,
+  "truncated": false,
+  "input_tokens": 7570,
+  "output_tokens": 395,
+  "usage": {
+    "input_tokens": 7570,
+    "output_tokens": 395,
+    "estimated_cost_usd": 0.01909,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ESP32 IoT device only acquires data and sends it via MQTT to a cloud messaging service. The anomaly detection models (OC-SVM, IF, LOF) are evaluated on an i5 CPU, so inference is not shown to run on an embedded or edge device. The edge part is data acquisition only, which fails C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 (acquisition only); models evaluated on a single core of an i5 CPU\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1 hp three-phase induction motor (unbalanced load, damaged bearing, stator short circuit)\",\"sensors\":\"ISM330DLCTR 6-axis IMU, 2x SPH0645LM4HB microphones, MCP9700T temperature sensor\",\"signals\":\"vibration, acoustic noise, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

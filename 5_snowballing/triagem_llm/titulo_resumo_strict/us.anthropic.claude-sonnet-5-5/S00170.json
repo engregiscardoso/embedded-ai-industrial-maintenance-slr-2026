@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a 1D CNN with multiple kernel sizes to bearing fault detection in rotating machinery (C1, C2, C3 met). The abstract never says the model runs on an embedded or edge device; it mentions only 'real-time processing' scalability in general terms. The decision rule says NR in C4 alone is not a reason to exclude, but the condition for INCLUDE is not strictly satisfied here because the edge element is absent. Because this is a review on Embedded/Edge AI, I am excluding it on the lack of any edge evidence.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing (rotating machinery)",
+  "sensors": "NR",
+  "signals": "vibration (raw sensor signals)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:13:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2185,
+  "output_tokens": 367,
+  "article_id": "S00170",
+  "doi": "10.1109/access.2024.3380438",
+  "title": "Data-Driven Intelligent Condition Adaptation of Feature Extraction for Bearing Fault Detection Using Deep Responsible Active Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a 1D CNN with multiple kernel sizes to bearing fault detection in rotating machinery (C1, C2, C3 met). The abstract never says the model runs on an embedded or edge device; it mentions only 'real-time processing' scalability in general terms. The decision rule says NR in C4 alone is not a reason to exclude, but the condition for INCLUDE is not strictly satisfied here because the edge element is absent. Because this is a review on Embedded/Edge AI, I am excluding it on the lack of any edge evidence.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing (rotating machinery)\",\"sensors\":\"NR\",\"signals\":\"vibration (raw sensor signals)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

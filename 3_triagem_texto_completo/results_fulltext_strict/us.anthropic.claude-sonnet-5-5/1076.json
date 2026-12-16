@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The method is designed for TinyML/MCU use, but all experiments ran on a workstation (AMD Threadripper, TensorFlow/scikit-learn). The conclusion states that an MCU prototype is future work, so no embedded or edge inference was implemented or evaluated. The data are toy-car sounds on a test bench (ToyADMOS 2), which is a weak fit for an industrial context.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (MCU prototype only planned as future work)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "toy cars on a test bench (ToyADMOS 2)",
+  "sensors": "microphone",
+  "signals": "acoustic (RFFT frequency features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1076",
+  "title": "semi-supervised anomaly detection in the tinyml domain through multi-target few-shot domain adaptation",
+  "file": "Semi-Supervised Anomaly Detection in the TinyML Domain Through Multi-Target Few-Shot Domain Adaptation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODS",
+    "results: IV. EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 31630,
+  "truncated": false,
+  "input_tokens": 13404,
+  "output_tokens": 344,
+  "usage": {
+    "input_tokens": 13404,
+    "output_tokens": 344,
+    "estimated_cost_usd": 0.030248,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The method is designed for TinyML/MCU use, but all experiments ran on a workstation (AMD Threadripper, TensorFlow/scikit-learn). The conclusion states that an MCU prototype is future work, so no embedded or edge inference was implemented or evaluated. The data are toy-car sounds on a test bench (ToyADMOS 2), which is a weak fit for an industrial context.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (MCU prototype only planned as future work)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"toy cars on a test bench (ToyADMOS 2)\",\"sensors\":\"microphone\",\"signals\":\"acoustic (RFFT frequency features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

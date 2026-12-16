@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1",
+  "justification": "The evaluated application and dataset concern predictive maintenance of peristaltic pumps in a hydraulic block from biomedical equipment, and the authors explicitly frame the scenario as biomedical; this does not constitute an industrial, manufacturing, IIoT or industrial-machine context.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "generic ARM Cortex-M4 (80 MHz)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "peristaltic pumps (biomedical hydraulic block)",
+  "sensors": "magnetometer (LIS2MSL), accelerometer (LSM6DSOX)",
+  "signals": "magnetic field, acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:21:54-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "750",
+  "title": "no-code edge artificial intelligence frameworks comparison using a multi-sensor predictive maintenance dataset",
+  "file": "no-code edge artificial intelligence frameworks comparison using a multi-sensor predictive maintenance dataset.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 47395,
+  "truncated": false,
+  "input_tokens": 13088,
+  "output_tokens": 4705,
+  "usage": {
+    "input_tokens": 13088,
+    "output_tokens": 4705,
+    "estimated_cost_usd": 0.059847,
+    "latency_s": 33.4
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1\",\n  \"justification\": \"The evaluated application and dataset concern predictive maintenance of peristaltic pumps in a hydraulic block from biomedical equipment, and the authors explicitly frame the scenario as biomedical; this does not constitute an industrial, manufacturing, IIoT or industrial-machine context.\",\n  \"criteria_status\": {\n    \"C1\": \"NOT_MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"generic ARM Cortex-M4 (80 MHz)\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"peristaltic pumps (biomedical hydraulic block)\",\n  \"sensors\": \"magnetometer (LIS2MSL), accelerometer (LSM6DSOX)\",\n  \"signals\": \"magnetic field, acceleration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

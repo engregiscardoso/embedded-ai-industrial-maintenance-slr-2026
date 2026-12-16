@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Bearing fault diagnosis for machinery using wavelet features and a k-NN classifier. It runs on an FPGA-based multi-core system and is compared with embedded DSPs. Experimental acoustic emission signals suggest real bench data, though this is not stated explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx Virtex-7 FPGA multi-core SIMD (64 PEs); compared with TI TMS320C6748 and TMS320C6671 DSPs",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "acoustic emission sensor",
+  "signals": "acoustic emission (1 MHz sampling, 1 s)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:17:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1922,
+  "output_tokens": 344,
+  "article_id": "S01537",
+  "doi": "10.1109/icphm.2015.7245019",
+  "title": "Real-time and energy-efficient bearing fault diagnosis using discriminative wavelet-based fault features on a multi-core system",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Bearing fault diagnosis for machinery using wavelet features and a k-NN classifier. It runs on an FPGA-based multi-core system and is compared with embedded DSPs. Experimental acoustic emission signals suggest real bench data, though this is not stated explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx Virtex-7 FPGA multi-core SIMD (64 PEs); compared with TI TMS320C6748 and TMS320C6671 DSPs\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"acoustic emission sensor\",\"signals\":\"acoustic emission (1 MHz sampling, 1 s)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

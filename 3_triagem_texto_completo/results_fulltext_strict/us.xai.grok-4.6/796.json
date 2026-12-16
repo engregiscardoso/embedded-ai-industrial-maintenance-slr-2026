@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "LSTM/GRU/BiLSTM models with GA/PSO are implemented for ESR-based predictive maintenance of real AECs, but all training and reported inference ran on a desktop AMD Ryzen 7 workstation; edge/embedded execution is only claimed as suitability or future work, not performed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "aluminum electrolytic capacitors (AECs) in SMPS",
+  "sensors": "HIOKI LCR 3536 meter",
+  "signals": "ESR, impedance, capacitance",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:27:23-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "796",
+  "title": "modl-cm: metaheuristic-optimized deep learning frameworks for iot-based condition monitoring",
+  "file": "modl-cm metaheuristic-optimized deep learning frameworks for iot-based condition monitoring.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: (text before the first heading)",
+    "method: II. PROPOSED METHODOLOGY",
+    "method: III. THE DATA ACQUISITION PROCESS",
+    "results: IV. RESULTS AND DISCUSSION"
+  ],
+  "chars_sent": 24569,
+  "truncated": false,
+  "input_tokens": 6369,
+  "output_tokens": 3566,
+  "usage": {
+    "input_tokens": 6369,
+    "output_tokens": 3566,
+    "estimated_cost_usd": 0.037547,
+    "latency_s": 23.8
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"LSTM/GRU/BiLSTM models with GA/PSO are implemented for ESR-based predictive maintenance of real AECs, but all training and reported inference ran on a desktop AMD Ryzen 7 workstation; edge/embedded execution is only claimed as suitability or future work, not performed.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"aluminum electrolytic capacitors (AECs) in SMPS\",\n  \"sensors\": \"HIOKI LCR 3536 meter\",\n  \"signals\": \"ESR, impedance, capacitance\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

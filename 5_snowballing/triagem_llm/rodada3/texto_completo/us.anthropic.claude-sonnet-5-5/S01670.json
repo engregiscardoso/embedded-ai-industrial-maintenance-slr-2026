@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a lab-validated NPC inverter fault diagnosis using RQA features and a decision tree (C1, C2, C3 met, C5 met). However, the data were captured with an oscilloscope and processed on a PC with a GPU (PyRQA). Embedded or edge inference is only claimed as potential suitability for resource-constrained, real-time use. The DSP is used only for inverter control, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (DSP TMS320F28377S used only for inverter control; analysis on PC with GPU)",
+  "inference_location": "workstation/PC (not edge)",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase three-level NPC inverter (RL load, induction motor, open-circuit switch fault)",
+  "sensors": "Lecroy WaveRunner HRO oscilloscope (voltage and current measurements)",
+  "signals": "PWM line voltage, phase voltage, phase current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01670",
+  "title": "recurrence-based techniques for data-driven fault diagnosis and monitoring in neutral-point-clamped inverters",
+  "file": "S01670 - recurrence-based techniques for data-driven fault diagnosis and monitoring in neutral-point-clamped inverters.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: II. RECURRENCE PLOT ANALYSIS THEORY",
+    "results: III. RECURRENCE QUANTIFICATION ANALYSIS - RQA",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "results: V. COMPARATIVE ANALYSIS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 47322,
+  "truncated": false,
+  "input_tokens": 18160,
+  "output_tokens": 429,
+  "usage": {
+    "input_tokens": 18160,
+    "output_tokens": 429,
+    "estimated_cost_usd": 0.04061,
+    "latency_s": 4.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a lab-validated NPC inverter fault diagnosis using RQA features and a decision tree (C1, C2, C3 met, C5 met). However, the data were captured with an oscilloscope and processed on a PC with a GPU (PyRQA). Embedded or edge inference is only claimed as potential suitability for resource-constrained, real-time use. The DSP is used only for inverter control, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (DSP TMS320F28377S used only for inverter control; analysis on PC with GPU)\",\"inference_location\":\"workstation/PC (not edge)\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase three-level NPC inverter (RL load, induction motor, open-circuit switch fault)\",\"sensors\":\"Lecroy WaveRunner HRO oscilloscope (voltage and current measurements)\",\"signals\":\"PWM line voltage, phase voltage, phase current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

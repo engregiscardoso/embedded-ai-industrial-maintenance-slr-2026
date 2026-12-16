@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is industrial, maintenance-focused (RUL/SOH of solenoid valves), and uses a learned Hidden Gauss-Markov Model validated on real accelerated lifetime test data. However, nothing in the text shows deployment on embedded or edge hardware. The only link is a claim of computational efficiency compared with CNNs, and the work is evaluated offline with 5-fold cross-validation. The edge/embedded inference requirement (C4) is therefore not shown; since the stated rule excludes only on NOT_MET, this is arguably NR, but the absence of any embedded implementation makes the paper unsuitable for the review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC solenoid valves (3/2 way, direct acting)",
+  "sensors": "current measurement from power electronics, valve surface temperature, outlet flow (hot wire anemometer), air supply temperature and pressure",
+  "signals": "AC current (features: notch position, impedance and inductance magnitude), flow, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1860",
+  "title": "Data-Driven Virtual Sensing for Probabilistic Condition Monitoring of Solenoid Valves",
+  "file": "Data-Driven_Virtual_Sensing_for_Probabilistic_Condition_Monitoring_of_Solenoid_Valves.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. SOLENOID VALVE DATASET",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 66748,
+  "truncated": false,
+  "input_tokens": 25974,
+  "output_tokens": 469,
+  "usage": {
+    "input_tokens": 25974,
+    "output_tokens": 469,
+    "estimated_cost_usd": 0.056638,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is industrial, maintenance-focused (RUL/SOH of solenoid valves), and uses a learned Hidden Gauss-Markov Model validated on real accelerated lifetime test data. However, nothing in the text shows deployment on embedded or edge hardware. The only link is a claim of computational efficiency compared with CNNs, and the work is evaluated offline with 5-fold cross-validation. The edge/embedded inference requirement (C4) is therefore not shown; since the stated rule excludes only on NOT_MET, this is arguably NR, but the absence of any embedded implementation makes the paper unsuitable for the review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC solenoid valves (3/2 way, direct acting)\",\"sensors\":\"current measurement from power electronics, valve surface temperature, outlet flow (hot wire anemometer), air supply temperature and pressure\",\"signals\":\"AC current (features: notch position, impedance and inductance magnitude), flow, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

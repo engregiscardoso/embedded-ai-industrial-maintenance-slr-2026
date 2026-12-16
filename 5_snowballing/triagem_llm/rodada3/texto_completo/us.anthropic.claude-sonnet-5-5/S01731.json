@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study is about RUL prediction (C2) with CNN-GRU/CNN-TCN models (C3) and CPU latency measured on an x86 workstation and an AWS cloud ARM instance (C4 MET). However, validation uses only NASA C-MAPSS, which the text itself calls a 'Turbofan Engine Degradation Simulation Dataset'. That makes the data simulated, so C5 is NOT_MET. The industrial context (C1) is also weak, since only a simulated turbofan benchmark is used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Intel i9 x86 workstation and AWS cloud ARM aarch64 instance (2 cores, 1.8 GB RAM); no physical embedded device",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine (NASA C-MAPSS simulation)",
+  "sensors": "NR (21 simulated sensor channels plus 3 operational settings)",
+  "signals": "multivariate sensor time series (21 sensors, 3 operating settings)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01731",
+  "title": "cpu deployment-oriented evaluation of compact neural networks for remaining useful life prediction",
+  "file": "S01731 - cpu deployment-oriented evaluation of compact neural networks for remaining useful life prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Dataset and Experimental Setup",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 58988,
+  "truncated": false,
+  "input_tokens": 23463,
+  "output_tokens": 456,
+  "usage": {
+    "input_tokens": 23463,
+    "output_tokens": 456,
+    "estimated_cost_usd": 0.051486,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study is about RUL prediction (C2) with CNN-GRU/CNN-TCN models (C3) and CPU latency measured on an x86 workstation and an AWS cloud ARM instance (C4 MET). However, validation uses only NASA C-MAPSS, which the text itself calls a 'Turbofan Engine Degradation Simulation Dataset'. That makes the data simulated, so C5 is NOT_MET. The industrial context (C1) is also weak, since only a simulated turbofan benchmark is used.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Intel i9 x86 workstation and AWS cloud ARM aarch64 instance (2 cores, 1.8 GB RAM); no physical embedded device\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engine (NASA C-MAPSS simulation)\",\"sensors\":\"NR (21 simulated sensor channels plus 3 operational settings)\",\"signals\":\"multivariate sensor time series (21 sensors, 3 operating settings)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

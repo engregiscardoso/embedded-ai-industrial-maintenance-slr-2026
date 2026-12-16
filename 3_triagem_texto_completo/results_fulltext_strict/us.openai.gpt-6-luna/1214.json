@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study implements As-HMM-based ball-bearing health monitoring and RUL estimation, evaluated on real FEMTO bearing data and a physical bearing test bench. The implemented pipeline is executed on an embedded CMAI device with a ZU3 Zynq Ultrascale+ SoC, and the article is a 2022 IEEE Internet of Things Journal paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "CMAI embedded compute node with ZU3 Zynq Ultrascale+ SoC and Cortex-A53 cores",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real public; real bench",
+  "monitored_equipment": "Ball bearings, including Eco 60042RS test-bearing",
+  "sensors": "IMI 607A61 accelerometer; thermocouple; load sensor",
+  "signals": "Vibration and bearing fundamental-frequency amplitudes (BPFO, BPFI, BSF, FTF); temperature; applied force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:16:53-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1214",
+  "title": "asymmetric hmms for online ball-bearing health assessments",
+  "file": "Asymmetric_HMMs_for_Online_Ball-Bearing_Health_Assessments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 66815,
+  "truncated": false,
+  "input_tokens": 17483,
+  "output_tokens": 686,
+  "usage": {
+    "input_tokens": 17483,
+    "output_tokens": 686,
+    "estimated_cost_usd": 0.002091,
+    "latency_s": 6.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The study implements As-HMM-based ball-bearing health monitoring and RUL estimation, evaluated on real FEMTO bearing data and a physical bearing test bench. The implemented pipeline is executed on an embedded CMAI device with a ZU3 Zynq Ultrascale+ SoC, and the article is a 2022 IEEE Internet of Things Journal paper.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"CMAI embedded compute node with ZU3 Zynq Ultrascale+ SoC and Cortex-A53 cores\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"device\",\n  \"data_origin\": \"real public; real bench\",\n  \"monitored_equipment\": \"Ball bearings, including Eco 60042RS test-bearing\",\n  \"sensors\": \"IMI 607A61 accelerometer; thermocouple; load sensor\",\n  \"signals\": \"Vibration and bearing fundamental-frequency amplitudes (BPFO, BPFI, BSF, FTF); temperature; applied force\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

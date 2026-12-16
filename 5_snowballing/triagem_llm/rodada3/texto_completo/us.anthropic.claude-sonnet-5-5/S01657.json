@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper diagnoses faults in oil-immersed power transformers from DGA data using NRBO-XGBoost with rough-set feature selection. The model is deployed on a Jetson Nano for edge inference and checked against real substation monitoring data, IEC/literature fault samples and a real case with teardown confirmation. Edge validation used 60 samples drawn from the dataset to simulate edge-end gas data, but real substation data were also used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (ARM Cortex-A57 1.43 GHz, 4 GB RAM, Maxwell GPU)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "oil-immersed power transformer",
+  "sensors": "online oil chromatography (DGA) monitoring system, connected via RS485-to-USB",
+  "signals": "dissolved gas concentrations (H2, CH4, C2H6, C2H4, C2H2) and their ratios",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T18:53:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01657",
+  "title": "an interpretable machine learning method for fault diagnosis of oil-immersed transformers based on edge inference",
+  "file": "S01657 - an interpretable machine learning method for fault diagnosis of oil-immersed transformers based on edge inference.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Initial fault characteristic gas set",
+    "method: 3. The principle and composition of model",
+    "results: 4. Model diagnosis experiment and performance evaluation",
+    "results: 5. Fault diagnosis and interpretability analysis of model at edgeend",
+    "results: 6. Instance validation",
+    "conclusion: 7. Conclusion"
+  ],
+  "chars_sent": 43937,
+  "truncated": false,
+  "input_tokens": 18512,
+  "output_tokens": 444,
+  "usage": {
+    "input_tokens": 18512,
+    "output_tokens": 444,
+    "estimated_cost_usd": 0.041464,
+    "latency_s": 4.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper diagnoses faults in oil-immersed power transformers from DGA data using NRBO-XGBoost with rough-set feature selection. The model is deployed on a Jetson Nano for edge inference and checked against real substation monitoring data, IEC/literature fault samples and a real case with teardown confirmation. Edge validation used 60 samples drawn from the dataset to simulate edge-end gas data, but real substation data were also used.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (ARM Cortex-A57 1.43 GHz, 4 GB RAM, Maxwell GPU)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"oil-immersed power transformer\",\"sensors\":\"online oil chromatography (DGA) monitoring system, connected via RS485-to-USB\",\"signals\":\"dissolved gas concentrations (H2, CH4, C2H6, C2H4, C2H2) and their ratios\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

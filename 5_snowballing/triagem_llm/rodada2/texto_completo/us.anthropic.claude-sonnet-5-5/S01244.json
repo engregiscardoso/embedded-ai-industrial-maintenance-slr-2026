@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "An ESP32 microcontroller runs DSP and a compact INT8 DNN on-device to detect motor anomalies (rotor imbalance plus load variation) using real vibration and current data from a laboratory test bench. This meets the industrial motor, maintenance, AI and embedded-inference criteria. The data are real bench data, though limited to a single motor.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM-32 (240 MHz, 520 KB SRAM, 4 MB flash)",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "775 brushed DC motor (rotor imbalance and load variation)",
+  "sensors": "GY-91 IMU (Y and Z acceleration), ACS712-20A current sensor, DS18B20 temperature (auxiliary only, not a model input)",
+  "signals": "vibration, motor current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:57:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01244",
+  "title": "end-to-end tinyml predictive maintenance system for industrial motors: hardware, signal processing, and edge-deployed deep learning",
+  "file": "S01244 - end-to-end tinyml predictive maintenance system for industrial motors hardware, signal processing, and edge-deployed deep learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. TINYML METHODOLOGY",
+    "method: VI. LIMITATIONS AND FUTURE WORK",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 20732,
+  "truncated": false,
+  "input_tokens": 9824,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 9824,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.023718,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"An ESP32 microcontroller runs DSP and a compact INT8 DNN on-device to detect motor anomalies (rotor imbalance plus load variation) using real vibration and current data from a laboratory test bench. This meets the industrial motor, maintenance, AI and embedded-inference criteria. The data are real bench data, though limited to a single motor.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 WROOM-32 (240 MHz, 520 KB SRAM, 4 MB flash)\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"775 brushed DC motor (rotor imbalance and load variation)\",\"sensors\":\"GY-91 IMU (Y and Z acceleration), ACS712-20A current sensor, DS18B20 temperature (auxiliary only, not a model input)\",\"signals\":\"vibration, motor current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

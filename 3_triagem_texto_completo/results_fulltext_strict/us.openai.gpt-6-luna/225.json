@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR),C5,C6",
+  "justification": "The study develops and evaluates Gaussian Process forecasting for fouling-related pressure drop to support predictive maintenance of industrial refinery equipment, using operational plant data. It does not report where inference or training is performed, so C4 is NR rather than evidence of non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Vacuum packed distillation column T-401 and feed fired heater PH-401B",
+  "sensors": "Pressure transmitters (PI-4075, PI-4076, PI-4301, PI-4304) and used-oil flow-rate instrument (FIC-4058)",
+  "signals": "Pressure, used-oil flow rate, and mass-specific pressure drop",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:24-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "225",
+  "title": "improving fouling forecasting in industrial distillation via physics-informed hybrid warped gaussian processes",
+  "file": "improving fouling forecasting in industrial distillation via physics-informed hybrid warped gaussian processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed methods",
+    "method: 4. Case study: TDA process",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 64085,
+  "truncated": false,
+  "input_tokens": 19906,
+  "output_tokens": 534,
+  "usage": {
+    "input_tokens": 19906,
+    "output_tokens": 534,
+    "estimated_cost_usd": 0.002258,
+    "latency_s": 5.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4 (NR),C5,C6\",\n  \"justification\": \"The study develops and evaluates Gaussian Process forecasting for fouling-related pressure drop to support predictive maintenance of industrial refinery equipment, using operational plant data. It does not report where inference or training is performed, so C4 is NR rather than evidence of non-compliance.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"Vacuum packed distillation column T-401 and feed fired heater PH-401B\",\n  \"sensors\": \"Pressure transmitters (PI-4075, PI-4076, PI-4301, PI-4304) and used-oil flow-rate instrument (FIC-4058)\",\n  \"signals\": \"Pressure, used-oil flow rate, and mass-specific pressure drop\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

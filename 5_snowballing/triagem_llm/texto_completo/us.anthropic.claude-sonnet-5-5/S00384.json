@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Models were trained offline on simulated data, and the reported results (93% accuracy, RUL early warning) come from simulated fault scenarios. The text says validation on a real CNC machine is future work, so C5 is NOT_MET. C1-C4 are met (CNC machines, predictive maintenance, Isolation Forest and LSTM, inference on a Raspberry Pi 3).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "CNC machine",
+  "sensors": "MPU-6050 accelerometer/gyroscope, DS18B20 temperature, SCT-013 current transformer (ADS1115 ADC)",
+  "signals": "vibration, temperature, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00384",
+  "title": "edge-ai enabled predictive maintenance for cnc machines using real-time iot sensor analytics",
+  "file": "S00384 - Edge-AI Enabled Predictive Maintenance for CNC Machines Using Real-Time IoT Sensor Analytics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: INTRODUCTION",
+    "method: IV. SYSTEM DESIGN AND ARCHITECTURE",
+    "method: VII. FUTURE SCOPE",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 13018,
+  "truncated": false,
+  "input_tokens": 7026,
+  "output_tokens": 361,
+  "usage": {
+    "input_tokens": 7026,
+    "output_tokens": 361,
+    "estimated_cost_usd": 0.017662,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"Models were trained offline on simulated data, and the reported results (93% accuracy, RUL early warning) come from simulated fault scenarios. The text says validation on a real CNC machine is future work, so C5 is NOT_MET. C1-C4 are met (CNC machines, predictive maintenance, Isolation Forest and LSTM, inference on a Raspberry Pi 3).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 3\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"CNC machine\",\"sensors\":\"MPU-6050 accelerometer/gyroscope, DS18B20 temperature, SCT-013 current transformer (ADS1115 ADC)\",\"signals\":\"vibration, temperature, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

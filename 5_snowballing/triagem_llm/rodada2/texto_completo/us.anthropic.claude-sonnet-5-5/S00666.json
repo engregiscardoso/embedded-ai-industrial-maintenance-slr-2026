@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "FDNet is a YOLOX-based CNN that detects faults in train component images (industrial railway inspection), trained and evaluated on a real train fault image dataset. The deployment architecture targets edge servers, and inference is tested on a single 1080Ti GPU to simulate a resource-limited edge server, which is simulated rather than actual edge hardware. Fault detection is the central task, but no maintenance planning is performed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Single NVIDIA GTX 1080Ti GPU on a server, used to simulate an edge server",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Train components (truncated plug door handle, upper lever, locking plate)",
+  "sensors": "Cameras (train image capture, models NR)",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:43:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00666",
+  "title": "fdnet: lightweight train image fault detection network in edge computing environments",
+  "file": "S00666 - fdnet lightweight train image fault detection network in edge computing environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. FDNET",
+    "results: V. EXPERIMENTS AND ANALYSIS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 38130,
+  "truncated": false,
+  "input_tokens": 15055,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 15055,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.03389,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"FDNet is a YOLOX-based CNN that detects faults in train component images (industrial railway inspection), trained and evaluated on a real train fault image dataset. The deployment architecture targets edge servers, and inference is tested on a single 1080Ti GPU to simulate a resource-limited edge server, which is simulated rather than actual edge hardware. Fault detection is the central task, but no maintenance planning is performed.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Single NVIDIA GTX 1080Ti GPU on a server, used to simulate an edge server\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Train components (truncated plug door handle, upper lever, locking plate)\",\"sensors\":\"Cameras (train image capture, models NR)\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

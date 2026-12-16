@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NOT_MET)",
+  "justification": "Validation used only an industrial equipment simulation with virtual sensors that mimic real sensor readings, so no real data were used (C5 NOT_MET). The text also never states that inference runs on an embedded or edge device (C4 NR). The AWT+SVM+PSO fault diagnosis for IIoT is otherwise implemented and maintenance-focused.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic simulated industrial equipment",
+  "sensors": "virtual sensors (temperature, pressure, vibration)",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01665",
+  "title": "adaptive wavelet transform and svm-based fault diagnosis with pso optimization in industrial iot",
+  "file": "S01665 - adaptive wavelet transform and svm-based fault diagnosis with pso optimization in industrial iot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 2 Fault diagnosis algorithm based on improved SVM and adaptive wavelet transform",
+    "method: 3 Experiment and simulation",
+    "conclusion: 4 Conclusion"
+  ],
+  "chars_sent": 19403,
+  "truncated": false,
+  "input_tokens": 9003,
+  "output_tokens": 337,
+  "usage": {
+    "input_tokens": 9003,
+    "output_tokens": 337,
+    "estimated_cost_usd": 0.021376,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NOT_MET)\",\"justification\":\"Validation used only an industrial equipment simulation with virtual sensors that mimic real sensor readings, so no real data were used (C5 NOT_MET). The text also never states that inference runs on an embedded or edge device (C4 NR). The AWT+SVM+PSO fault diagnosis for IIoT is otherwise implemented and maintenance-focused.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic simulated industrial equipment\",\"sensors\":\"virtual sensors (temperature, pressure, vibration)\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The framework (dual-stage attention LSTM with wavelet denoising) is evaluated on the NASA turbofan degradation dataset for predictive maintenance in IIoT. The abstract states edge computing integration enables real-time predictions, so C4 is treated as met, though hardware details are not given. The data are a real public dataset (the NASA C-MAPSS turbofan data is in fact simulated, but the abstract does not say so).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "NR (multisensor data)",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:16:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1989,
+  "output_tokens": 331,
+  "article_id": "778",
+  "doi": "10.1109/AEECA65693.2025.00124",
+  "title": "multivariate time series prediction of engineering systems based on long short-term memory networks",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The framework (dual-stage attention LSTM with wavelet denoising) is evaluated on the NASA turbofan degradation dataset for predictive maintenance in IIoT. The abstract states edge computing integration enables real-time predictions, so C4 is treated as met, though hardware details are not given. The data are a real public dataset (the NASA C-MAPSS turbofan data is in fact simulated, but the abstract does not say so).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engine\",\"sensors\":\"NR (multisensor data)\",\"signals\":\"multivariate sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The study is industrial (metal additive manufacturing) and runs a CNN-LSTM with edge inference at 11.3 ms per frame. However, its central focus is process defect detection and quality control, not equipment maintenance or health monitoring. Predictive maintenance appears only as a lead-time metric in a simulated scenario, which is secondary.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (unspecified edge hardware)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "LPBF metal additive manufacturing process (IN625, Ti-6Al-4V specimens)",
+  "sensors": "thermal imaging, acoustic emission, optical monitoring",
+  "signals": "thermal images, acoustic emission, optical",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T14:57:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2249,
+  "output_tokens": 355,
+  "article_id": "315",
+  "doi": "10.1038/s41598-026-58348-7",
+  "title": "digital twin–driven multiscale modelling for real-time defect prediction in metal additive manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The study is industrial (metal additive manufacturing) and runs a CNN-LSTM with edge inference at 11.3 ms per frame. However, its central focus is process defect detection and quality control, not equipment maintenance or health monitoring. Predictive maintenance appears only as a lead-time metric in a simulated scenario, which is secondary.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (unspecified edge hardware)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"LPBF metal additive manufacturing process (IN625, Ti-6Al-4V specimens)\",\"sensors\":\"thermal imaging, acoustic emission, optical monitoring\",\"signals\":\"thermal images, acoustic emission, optical\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

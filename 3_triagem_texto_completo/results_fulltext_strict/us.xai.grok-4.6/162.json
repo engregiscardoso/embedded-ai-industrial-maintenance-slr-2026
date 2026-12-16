@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The CNN-Autoencoder performs anomaly detection and RUL estimation exclusively in the cloud (Google Cloud IoT); Raspberry Pi/ESP32 edge devices only acquire data and extract RMS/FFT features before sending them for remote inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi, ESP32",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "motors, pumps, compressors, CNC machines, conveyors, gearboxes",
+  "sensors": "MEMS accelerometers, RTDs, thermocouples, power sensors",
+  "signals": "vibration, temperature, power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:53:19-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "162",
+  "title": "iot-powered predictive maintenance for manufacturing machinery using artificial intelligence",
+  "file": "iot-powered predictive maintenance for manufacturing machinery using artificial intelligence.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: 3. Extract features:",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 20342,
+  "truncated": false,
+  "input_tokens": 5887,
+  "output_tokens": 3715,
+  "usage": {
+    "input_tokens": 5887,
+    "output_tokens": 3715,
+    "estimated_cost_usd": 0.03747,
+    "latency_s": 24.1
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The CNN-Autoencoder performs anomaly detection and RUL estimation exclusively in the cloud (Google Cloud IoT); Raspberry Pi/ESP32 edge devices only acquire data and extract RMS/FFT features before sending them for remote inference.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"Raspberry Pi, ESP32\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"motors, pumps, compressors, CNC machines, conveyors, gearboxes\",\n \"sensors\": \"MEMS accelerometers, RTDs, thermocouples, power sensors\",\n \"signals\": \"vibration, temperature, power\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

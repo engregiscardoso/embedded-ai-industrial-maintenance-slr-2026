@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; C4 and C6 are NR, neither is grounds for exclusion",
+  "justification": "The study evaluates a trained recurrent SNN for pump condition classification and operating-parameter estimation using vibration data recorded from a physical industrial pump, making predictive maintenance central to the work. Energy is estimated for Loihi, x86 and ARM, but the text says physical neuromorphic hardware validation is future work, so actual inference hardware is NR; publication status is also not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (Loihi, x86 and ARM appear in energy estimates; physical deployment is not reported)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Progressing cavity pump (NETZSCH NM021BY02S)",
+  "sensors": "SIEMENS SITRANS MS200 vibration sensor; IFM PG2453 pressure sensor; Endress & Hauser Promag W 5W3B25-5TT1/0 flow sensor; Omron E2B-M12KN05-M1B1 pump-speed sensor",
+  "signals": "3-axis vibration; pressure; flow; pump speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:26-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "443",
+  "title": "spiking neural networks for low-power vibration-based predictive maintenance",
+  "file": "Spiking_Neural_Networks_for_Low-Power_Vibration-Based_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. USE CASE",
+    "method: III. METHODS",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION AND OUTLOOK"
+  ],
+  "chars_sent": 32606,
+  "truncated": false,
+  "input_tokens": 8413,
+  "output_tokens": 960,
+  "usage": {
+    "input_tokens": 8413,
+    "output_tokens": 960,
+    "estimated_cost_usd": 0.001321,
+    "latency_s": 8.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; C4 and C6 are NR, neither is grounds for exclusion\",\"justification\":\"The study evaluates a trained recurrent SNN for pump condition classification and operating-parameter estimation using vibration data recorded from a physical industrial pump, making predictive maintenance central to the work. Energy is estimated for Loihi, x86 and ARM, but the text says physical neuromorphic hardware validation is future work, so actual inference hardware is NR; publication status is also not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (Loihi, x86 and ARM appear in energy estimates; physical deployment is not reported)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Progressing cavity pump (NETZSCH NM021BY02S)\",\"sensors\":\"SIEMENS SITRANS MS200 vibration sensor; IFM PG2453 pressure sensor; Endress & Hauser Promag W 5W3B25-5TT1/0 flow sensor; Omron E2B-M12KN05-M1B1 pump-speed sensor\",\"signals\":\"3-axis vibration; pressure; flow; pump speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

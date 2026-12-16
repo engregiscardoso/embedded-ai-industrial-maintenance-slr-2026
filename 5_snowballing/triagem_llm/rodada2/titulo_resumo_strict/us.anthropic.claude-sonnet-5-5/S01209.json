@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The embedded platform (Arduino Due) does condition monitoring on a motor test, but it only runs FFT-based spectral analysis and data logging. No AI or machine learning model is implemented, so C3 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Due, MPU6050 accelerometer, OLED display, microSD",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "motor",
+  "sensors": "MPU6050 tri-axial MEMS accelerometer",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2064,
+  "output_tokens": 292,
+  "article_id": "S01209",
+  "doi": "10.69709/cnc.2026.199555",
+  "title": "A Dual-State Embedded Vibration Monitoring System for Real-Time Spectral Analysis and Buffered Tri-Axial Data Logging",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The embedded platform (Arduino Due) does condition monitoring on a motor test, but it only runs FFT-based spectral analysis and data logging. No AI or machine learning model is implemented, so C3 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Due, MPU6050 accelerometer, OLED display, microSD\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motor\",\"sensors\":\"MPU6050 tri-axial MEMS accelerometer\",\"signals\":\"vibration (acceleration)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

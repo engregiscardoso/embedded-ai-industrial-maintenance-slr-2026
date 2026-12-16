@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper proposes a physics-informed CNN for bearing fault diagnosis in industrial rotating machinery. It is validated on real bench data, an agricultural machine and the CWRU dataset. The PICNN and CNN models, with signal processing, run on the ATSAMG55 microcontroller of a commercial wireless IIoT sensing node (embedded C implementation), and their results match the Keras model.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Commercial wireless sensing node with ATSAMG55 microcontroller (512 KB program memory, 176 KB data memory)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling element bearings (machinery fault simulator, agricultural machine hydraulic motor, CWRU test stand)",
+  "sensors": "608-A11 accelerometer (lab); lower-cost accelerometer on the wireless node; accelerometer at 25.6 kHz on the agricultural machine",
+  "signals": "vibration (envelope order spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:31:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01390",
+  "title": "a physics-informed feature weighting method for bearing fault diagnostics",
+  "file": "S01390 - a physics-informed feature weighting method for bearing fault diagnostics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Case studies",
+    "method: 4. IIoT implementation for online diagnostics",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 78222,
+  "truncated": false,
+  "input_tokens": 27515,
+  "output_tokens": 451,
+  "usage": {
+    "input_tokens": 27515,
+    "output_tokens": 451,
+    "estimated_cost_usd": 0.05954,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper proposes a physics-informed CNN for bearing fault diagnosis in industrial rotating machinery. It is validated on real bench data, an agricultural machine and the CWRU dataset. The PICNN and CNN models, with signal processing, run on the ATSAMG55 microcontroller of a commercial wireless IIoT sensing node (embedded C implementation), and their results match the Keras model.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Commercial wireless sensing node with ATSAMG55 microcontroller (512 KB program memory, 176 KB data memory)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling element bearings (machinery fault simulator, agricultural machine hydraulic motor, CWRU test stand)\",\"sensors\":\"608-A11 accelerometer (lab); lower-cost accelerometer on the wireless node; accelerometer at 25.6 kHz on the agricultural machine\",\"signals\":\"vibration (envelope order spectrum)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

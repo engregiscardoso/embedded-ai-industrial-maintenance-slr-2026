@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Fault diagnosis of gearboxes in a rotary machine group, using deep mutual learning networks. The small network is deployed to edge nodes and retrained on local data, which indicates edge inference. Validation was on the Drivetrain Prognostics Simulator (DPS), a physical test bench, so C5 is probably met, although the abstract says 'simulation'.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox of rotary machine group (drivetrain)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:22:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1713,
+  "output_tokens": 309,
+  "article_id": "S00750",
+  "doi": "10.1109/tcsii.2023.3260834",
+  "title": "Fault Diagnosis Scheme for the Rotary Machine Group: A Deep Mutual Learning-Based Approach With Cloud-Edge-End Collaboration",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Fault diagnosis of gearboxes in a rotary machine group, using deep mutual learning networks. The small network is deployed to edge nodes and retrained on local data, which indicates edge inference. Validation was on the Drivetrain Prognostics Simulator (DPS), a physical test bench, so C5 is probably met, although the abstract says 'simulation'.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox of rotary machine group (drivetrain)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

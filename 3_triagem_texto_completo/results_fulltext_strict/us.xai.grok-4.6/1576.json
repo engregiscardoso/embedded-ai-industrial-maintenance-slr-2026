@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates an LSTM-based proxy-task anomaly detector for predictive maintenance on a physical industrial testbed (vibrator, weighing unit, robotic arm) with real sensor data and AAS integration. C1–C3 are therefore met; inference hardware is not described as constrained/edge nor as exclusively cloud, so C4 is NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "vibrator, rotary-table weighing unit, robotic arm",
+  "sensors": "vibration amplitude, current, power, temperature, PLC binary state signals",
+  "signals": "vibration, current, temperature, power, binary states",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:01:13-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1576",
+  "title": "Proxy Task Anomaly Detection with Asset Administration Shell Integration for Predictive Maintenance",
+  "file": "proxy task anomaly detection with asset administration shell integration for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 35796,
+  "truncated": false,
+  "input_tokens": 7775,
+  "output_tokens": 3085,
+  "usage": {
+    "input_tokens": 7775,
+    "output_tokens": 3085,
+    "estimated_cost_usd": 0.037466,
+    "latency_s": 21.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates an LSTM-based proxy-task anomaly detector for predictive maintenance on a physical industrial testbed (vibrator, weighing unit, robotic arm) with real sensor data and AAS integration. C1–C3 are therefore met; inference hardware is not described as constrained/edge nor as exclusively cloud, so C4 is NR and does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"vibrator, rotary-table weighing unit, robotic arm\",\n  \"sensors\": \"vibration amplitude, current, power, temperature, PLC binary state signals\",\n  \"signals\": \"vibration, current, temperature, power, binary states\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ATMEGA16 microcontroller only handles sensor control and data acquisition, and sends the data to a PC. The B-NN is trained and run on the PC (MATLAB-like GUI), so inference is not embedded or at the edge. The text makes this clear, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ATMEGA16 microcontroller (acquisition and interface only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (mechanical looseness from loosened bolts)",
+  "sensors": "two piezoelectric accelerometers (models not given)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1307",
+  "title": "faults identification of induction motor based on vibration using backpropagation neural network",
+  "file": "Faults_Identification_of_Induction_Motor_Based_On_Vibration_Using_Backpropagation_Neural_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. THEORY",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULT AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 17720,
+  "truncated": false,
+  "input_tokens": 7456,
+  "output_tokens": 327,
+  "usage": {
+    "input_tokens": 7456,
+    "output_tokens": 327,
+    "estimated_cost_usd": 0.018182,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ATMEGA16 microcontroller only handles sensor control and data acquisition, and sends the data to a PC. The B-NN is trained and run on the PC (MATLAB-like GUI), so inference is not embedded or at the edge. The text makes this clear, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ATMEGA16 microcontroller (acquisition and interface only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (mechanical looseness from loosened bolts)\",\"sensors\":\"two piezoelectric accelerometers (models not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

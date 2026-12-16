@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial milling tool RUL prediction with ML regression models (CatBoost, etc.) trained on real vibration data from a VMC. The Arduino only acquires data and streams it to Excel/PC, where the ML models run offline. Embedding the model on the microcontroller is listed only as future work, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno Rev3 + MPU6050 (data acquisition only)",
+  "inference_location": "workstation/PC (offline); not on the device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "End mill cutting tool on a vertical machining center (profile milling of mild steel)",
+  "sensors": "MPU6050 3-axis accelerometer",
+  "signals": "vibration (Ax, Ay, Az); flank wear measured by video system",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "716",
+  "title": "prediction of remaining useful life of milling tool using a low-cost data acquisition system",
+  "file": "prediction of remaining useful life of milling tool using a low-cost data acquisition system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Materials and methods",
+    "results: 3. Results and discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 79290,
+  "truncated": false,
+  "input_tokens": 30774,
+  "output_tokens": 379,
+  "usage": {
+    "input_tokens": 30774,
+    "output_tokens": 379,
+    "estimated_cost_usd": 0.065338,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial milling tool RUL prediction with ML regression models (CatBoost, etc.) trained on real vibration data from a VMC. The Arduino only acquires data and streams it to Excel/PC, where the ML models run offline. Embedding the model on the microcontroller is listed only as future work, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Uno Rev3 + MPU6050 (data acquisition only)\",\"inference_location\":\"workstation/PC (offline); not on the device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"End mill cutting tool on a vertical machining center (profile milling of mild steel)\",\"sensors\":\"MPU6050 3-axis accelerometer\",\"signals\":\"vibration (Ax, Ay, Az); flank wear measured by video system\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "MEPI is a cloud-ready, Docker/microservices SaaS platform in which models are trained and served centrally (versioned repository, REST API). Nothing indicates inference on an embedded or edge device, so C4 is not met. The only evaluation is a table of MSE/RMSE for regression models, and the text does not state where its data came from.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "generic industrial assets (manufacturing, agriculture, water treatment filtration)",
+  "sensors": "NR (generic IoT sensors, GPS, images)",
+  "signals": "sensor time series, text reports, images, GPS",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1699",
+  "title": "MEPI. Deep Learning-based System for Maintenance Event Prediction in Industry 4.0",
+  "file": "mepi deep learning-based system for maintenance event prediction in industry 40.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. System architecture",
+    "method: 4. Further work"
+  ],
+  "chars_sent": 19057,
+  "truncated": false,
+  "input_tokens": 7403,
+  "output_tokens": 334,
+  "usage": {
+    "input_tokens": 7403,
+    "output_tokens": 334,
+    "estimated_cost_usd": 0.018146,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"MEPI is a cloud-ready, Docker/microservices SaaS platform in which models are trained and served centrally (versioned repository, REST API). Nothing indicates inference on an embedded or edge device, so C4 is not met. The only evaluation is a table of MSE/RMSE for regression models, and the text does not state where its data came from.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic industrial assets (manufacturing, agriculture, water treatment filtration)\",\"sensors\":\"NR (generic IoT sensors, GPS, images)\",\"signals\":\"sensor time series, text reports, images, GPS\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

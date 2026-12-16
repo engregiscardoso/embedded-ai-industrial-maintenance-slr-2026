@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study implements a few-shot MS-1D-CNN with an ArcFace head for bearing fault diagnosis in machine health monitoring. It is validated on CWRU and on real industrial field data. It is described as lightweight (~76k parameters, ~296 KB) for constrained computational resources, but no embedded hardware or on-device inference is reported, so C4 is only weakly supported (NR leaning MET, per the lenient rule).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (CWRU) and unspecified field machinery",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "814",
+  "title": "meta-learning framework with ms-1d-cnn and arcface for few-shot machinery fault diagnosis",
+  "file": "Meta-Learning_Framework_with_MS-1D-CNN_and_ArcFace_for_Few-Shot_Machinery_Fault_Diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 13860,
+  "truncated": false,
+  "input_tokens": 6818,
+  "output_tokens": 335,
+  "usage": {
+    "input_tokens": 6818,
+    "output_tokens": 335,
+    "estimated_cost_usd": 0.016986,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study implements a few-shot MS-1D-CNN with an ArcFace head for bearing fault diagnosis in machine health monitoring. It is validated on CWRU and on real industrial field data. It is described as lightweight (~76k parameters, ~296 KB) for constrained computational resources, but no embedded hardware or on-device inference is reported, so C4 is only weakly supported (NR leaning MET, per the lenient rule).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (CWRU) and unspecified field machinery\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

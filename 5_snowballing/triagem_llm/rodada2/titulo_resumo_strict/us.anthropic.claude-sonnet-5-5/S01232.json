@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "ESP32-based motor condition monitoring in workshop/manufacturing settings, with a TinyML INT8 autoencoder anomaly detector trained on real lathe motor data and reported to run on the microcontroller (~49 µs per window). Validation relied partly on synthetic anomalies, but real motor data were captured, so C5 is not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electric motors (workshop motors, lathe motor, portable drill)",
+  "sensors": "MPU6050 accelerometer, DS18B20 temperature sensor",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2146,
+  "output_tokens": 343,
+  "article_id": "S01232",
+  "doi": "10.47772/ijriss.2026.102500007",
+  "title": "Design and Preliminary Experimental Characterization of a LowCost ESP32-Based System for Electric Motor Condition Monitoring",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"ESP32-based motor condition monitoring in workshop/manufacturing settings, with a TinyML INT8 autoencoder anomaly detector trained on real lathe motor data and reported to run on the microcontroller (~49 µs per window). Validation relied partly on synthetic anomalies, but real motor data were captured, so C5 is not violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"electric motors (workshop motors, lathe motor, portable drill)\",\"sensors\":\"MPU6050 accelerometer, DS18B20 temperature sensor\",\"signals\":\"vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

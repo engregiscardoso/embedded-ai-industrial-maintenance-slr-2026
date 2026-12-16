@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The Arduino MEGA 2560 is described as being used for data acquisition, while the ANN is developed in MATLAB to detect faults; the abstract does not indicate local or embedded inference. The physical test rig and bearing-fault diagnosis otherwise meet the stated industrial-context, maintenance-focus, AI-use, and real-data criteria.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino MEGA 2560 (data acquisition only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Bearings in induction motors",
+  "sensors": "Three SCT013 current sensors",
+  "signals": "Motor current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:14:49-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1088,
+  "output_tokens": 1084,
+  "article_id": "S00057",
+  "doi": "10.18517/ijaseit.10.1.10629",
+  "title": "Bearing Fault Diagnosis Using Motor Current Signature Analysis and the Artificial Neural Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The Arduino MEGA 2560 is described as being used for data acquisition, while the ANN is developed in MATLAB to detect faults; the abstract does not indicate local or embedded inference. The physical test rig and bearing-fault diagnosis otherwise meet the stated industrial-context, maintenance-focus, AI-use, and real-data criteria.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino MEGA 2560 (data acquisition only)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Bearings in induction motors\",\"sensors\":\"Three SCT013 current sensors\",\"signals\":\"Motor current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

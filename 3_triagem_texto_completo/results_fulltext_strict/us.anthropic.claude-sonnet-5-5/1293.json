@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (3D-printing nozzle condition monitoring), maintenance-focused, and implements the SERMON online RNN model on real data, so C1-C3 are met. However, the text never reports deployment or inference on embedded or edge hardware; it only mentions single-pass learning and low parameter counts. Under the strict reading, the edge or embedded requirement is not shown, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "3D printer nozzle (concrete extrudate), tool condition",
+  "sensors": "NR (nozzle shape features measured from extrudate cross-sections)",
+  "signals": "extrudate geometry features (13 shape features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1293",
+  "title": "a self-evolving mutually-operative recurrent network-based model for online tool condition monitoring in delay scenario",
+  "file": "a self-evolving mutually-operative recurrent network-based model for online tool condition monitoring in delay scenario.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 SERMON: PROPOSED SELF-EVOLVING MUTUALLY-OPERATIVE RECURRENT NETWORK-BASED LEARNING MODEL",
+    "results: 3 EXPERIMENTAL EVALUATION",
+    "conclusion: 4 CONCLUSIONS"
+  ],
+  "chars_sent": 53216,
+  "truncated": false,
+  "input_tokens": 23620,
+  "output_tokens": 357,
+  "usage": {
+    "input_tokens": 23620,
+    "output_tokens": 357,
+    "estimated_cost_usd": 0.05081,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (3D-printing nozzle condition monitoring), maintenance-focused, and implements the SERMON online RNN model on real data, so C1-C3 are met. However, the text never reports deployment or inference on embedded or edge hardware; it only mentions single-pass learning and low parameter counts. Under the strict reading, the edge or embedded requirement is not shown, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"3D printer nozzle (concrete extrudate), tool condition\",\"sensors\":\"NR (nozzle shape features measured from extrudate cross-sections)\",\"signals\":\"extrudate geometry features (13 shape features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

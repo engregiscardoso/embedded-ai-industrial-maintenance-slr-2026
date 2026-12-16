@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets industrial inspection/maintenance of equipment such as pipes, valves, turbines and pipelines. Deep-learning object detectors (YOLOv5/YOLOv7, SSD-MobileNet, EfficientDet) are trained and evaluated for defect detection (rust, leaks, loose bolts) with AR overlays that supply repair instructions; inference latency is measured on Raspberry Pi 4, Jetson Nano and Smart AR Glass using industrial imagery and real-world data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4, Jetson Nano, Smart AR Glass",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "pipes, valves, electrical panels, turbines, pipelines",
+  "sensors": "smart cameras, industrial cameras, IoT sensors",
+  "signals": "images, video",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:56-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "226",
+  "title": "improve the real-time industrial inspection and maintenance: intelligent recognition with ai-powered object detection in augmented reality (ar) environments",
+  "file": "improve the real-time industrial inspection and maintenance intelligent recognition with ai-powered object detection in .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM IMPLEMENTATION",
+    "results: IV. RESULT AND DISCUSSION:",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 21402,
+  "truncated": false,
+  "input_tokens": 5246,
+  "output_tokens": 3078,
+  "usage": {
+    "input_tokens": 5246,
+    "output_tokens": 3078,
+    "estimated_cost_usd": 0.031856,
+    "latency_s": 36.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper targets industrial inspection/maintenance of equipment such as pipes, valves, turbines and pipelines. Deep-learning object detectors (YOLOv5/YOLOv7, SSD-MobileNet, EfficientDet) are trained and evaluated for defect detection (rust, leaks, loose bolts) with AR overlays that supply repair instructions; inference latency is measured on Raspberry Pi 4, Jetson Nano and Smart AR Glass using industrial imagery and real-world data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 4, Jetson Nano, Smart AR Glass\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"pipes, valves, electrical panels, turbines, pipelines\",\n  \"sensors\": \"smart cameras, industrial cameras, IoT sensors\",\n  \"signals\": \"images, video\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

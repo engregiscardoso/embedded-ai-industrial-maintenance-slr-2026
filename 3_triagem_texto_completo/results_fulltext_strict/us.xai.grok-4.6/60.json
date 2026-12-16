@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates multiple ML classifiers (including an optimized ANN) on historical production data from a semiconductor facility to predict DIT failures of tester-probecard setups as a predictive-maintenance application. C4 is unreported (Excel/Python batch pipeline with no mention of embedded, edge, microcontroller or cloud-only inference) and therefore does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wafer-probe testers and probe cards",
+  "sensors": "NR",
+  "signals": "test-bin metrics, yield, SBL",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:44-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "60",
+  "title": "selection and application of optimized machine learning models in predicting difference-in-tester (dit) failures in wafer probe for enhanced efficiency in lean semiconductor manufacturing",
+  "file": "selection and application of optimized machine learning models in predicting difference-in-tester dit failures in wafer .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 METHODOLOGY",
+    "results: 4 RESULTS AND DISCUSSION",
+    "conclusion: 5 CONCLUSION AND RECOMMENDATION"
+  ],
+  "chars_sent": 28522,
+  "truncated": false,
+  "input_tokens": 6690,
+  "output_tokens": 3751,
+  "usage": {
+    "input_tokens": 6690,
+    "output_tokens": 3751,
+    "estimated_cost_usd": 0.039475,
+    "latency_s": 44.1
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates multiple ML classifiers (including an optimized ANN) on historical production data from a semiconductor facility to predict DIT failures of tester-probecard setups as a predictive-maintenance application. C4 is unreported (Excel/Python batch pipeline with no mention of embedded, edge, microcontroller or cloud-only inference) and therefore does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"wafer-probe testers and probe cards\",\n  \"sensors\": \"NR\",\n  \"signals\": \"test-bin metrics, yield, SBL\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

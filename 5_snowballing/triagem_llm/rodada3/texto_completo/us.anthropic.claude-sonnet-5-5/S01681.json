@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is a fault diagnosis method for rotating machinery (bearing and planetary gearbox) validated on real experimental benches. However, no model was run on any embedded or edge device. The efficiency section reports only parameters, FLOPs and latency, and merely claims the model 'enables edge deployment'. No hardware is named and no inference was done on constrained hardware, so the edge/embedded requirement is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (XJTU-SY) and planetary gearbox",
+  "sensors": "accelerometers (models not given)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01681",
+  "title": "an interpretable self-guided learning model with knowledge distillation for intelligent fault diagnosis of rotating machinery",
+  "file": "S01681 - an interpretable self-guided learning model with knowledge distillation for intelligent fault diagnosis of rotating machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PRELIMINARY",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 57369,
+  "truncated": false,
+  "input_tokens": 22114,
+  "output_tokens": 338,
+  "usage": {
+    "input_tokens": 22114,
+    "output_tokens": 338,
+    "estimated_cost_usd": 0.047608,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is a fault diagnosis method for rotating machinery (bearing and planetary gearbox) validated on real experimental benches. However, no model was run on any embedded or edge device. The efficiency section reports only parameters, FLOPs and latency, and merely claims the model 'enables edge deployment'. No hardware is named and no inference was done on constrained hardware, so the edge/embedded requirement is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (XJTU-SY) and planetary gearbox\",\"sensors\":\"accelerometers (models not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

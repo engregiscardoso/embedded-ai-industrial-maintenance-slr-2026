@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "Industrial machining (drilling) tool wear prediction with an LSTM, using spindle motor current collected by an industrial edge device and dynamometer data from real tests, framed as predictive maintenance. Edge deployment is only suggested as easy to implement, so C4 is uncertain (NR), but that does not exclude it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "industrial edge device (model NR)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "drilling tool (flank wear) on a machine tool",
+  "sensors": "spindle motor current via industrial edge device; rotary dynamometer (cutting forces, torque)",
+  "signals": "high-frequency spindle motor current, cutting forces, torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:02:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1891,
+  "output_tokens": 347,
+  "article_id": "1108",
+  "doi": "10.1016/j.procir.2023.06.083",
+  "title": "tool flank wear prediction using high-frequency machine data from industrial edge device",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Industrial machining (drilling) tool wear prediction with an LSTM, using spindle motor current collected by an industrial edge device and dynamometer data from real tests, framed as predictive maintenance. Edge deployment is only suggested as easy to implement, so C4 is uncertain (NR), but that does not exclude it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"industrial edge device (model NR)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"drilling tool (flank wear) on a machine tool\",\"sensors\":\"spindle motor current via industrial edge device; rotary dynamometer (cutting forces, torque)\",\"signals\":\"high-frequency spindle motor current, cutting forces, torque\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

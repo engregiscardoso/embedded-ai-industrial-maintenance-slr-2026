@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The study concerns residential, laboratory, and commercial electrical loads, and explicitly places industrial-safety validation outside its scope, so the required industrial context is not met. It focuses on anomaly detection and protective relay actuation rather than maintenance, diagnosis, prognosis, or equipment health monitoring.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "M5StickC (ESP32-based microcontroller)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "12 W LED lamp, 24-port PoE network switch, and approximately 1000 W toaster/heater",
+  "sensors": "NR",
+  "signals": "Power anomalies, including surges or fluctuations; specific sensor signals NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T20:17:18-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1142,
+  "output_tokens": 638,
+  "article_id": "S01204",
+  "doi": "10.1016/j.array.2026.101340",
+  "title": "An intelligent IoT-Based system for real-time electrical anomaly detection and protective relay actuation using machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The study concerns residential, laboratory, and commercial electrical loads, and explicitly places industrial-safety validation outside its scope, so the required industrial context is not met. It focuses on anomaly detection and protective relay actuation rather than maintenance, diagnosis, prognosis, or equipment health monitoring.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"M5StickC (ESP32-based microcontroller)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"12 W LED lamp, 24-port PoE network switch, and approximately 1000 W toaster/heater\",\"sensors\":\"NR\",\"signals\":\"Power anomalies, including surges or fluctuations; specific sensor signals NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

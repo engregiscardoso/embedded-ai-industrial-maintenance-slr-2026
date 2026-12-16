@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study uses time-domain features and an MSVM on real bearing test-bench vibration data, which meets C1, C2, C3 and C5. However, it never states that inference runs on an embedded or edge device, and it only mentions \"real time\" diagnosis by voting. Without any edge, embedded or constrained-hardware evidence, it does not meet the review's focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling element ball bearings",
+  "sensors": "accelerometer (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:27:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01254",
+  "title": "multi-fault diagnosis of ball bearing based on features extracted from time-domain and multi-class support vector machine(msvm)",
+  "file": "S01254 - multi-fault diagnosis of ball bearing based on features extracted from time-domain and multi-class support vector machine(msvm).pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. FEATURE EXTRACTION",
+    "method: III. SVM",
+    "method: IV. EXPERIMENTAL PROCEDURE",
+    "method: V. TEST BEARINGS",
+    "method: VI. FIGURES ANO TABLES"
+  ],
+  "chars_sent": 17569,
+  "truncated": false,
+  "input_tokens": 8695,
+  "output_tokens": 307,
+  "usage": {
+    "input_tokens": 8695,
+    "output_tokens": 307,
+    "estimated_cost_usd": 0.02046,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study uses time-domain features and an MSVM on real bearing test-bench vibration data, which meets C1, C2, C3 and C5. However, it never states that inference runs on an embedded or edge device, and it only mentions \\\"real time\\\" diagnosis by voting. Without any edge, embedded or constrained-hardware evidence, it does not meet the review's focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling element ball bearings\",\"sensors\":\"accelerometer (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

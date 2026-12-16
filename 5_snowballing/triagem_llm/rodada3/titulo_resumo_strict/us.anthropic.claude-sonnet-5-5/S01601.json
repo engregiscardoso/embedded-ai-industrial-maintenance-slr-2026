@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C2",
+  "justification": "The paper proposes a lightweight YOLO for detecting freight train components, which is a foundational step for downstream fault analysis. Fault detection or health monitoring is not itself evaluated, so maintenance is not the central focus (C2 is weak). The abstract does not state deployment on embedded or edge hardware, only model size and speed. It also concerns rolling stock rather than industrial machine maintenance, which is borderline for C1.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "freight train components (undercarriage)",
+  "sensors": "NR",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:20:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1888,
+  "output_tokens": 324,
+  "article_id": "S01601",
+  "doi": "10.1109/jsen.2024.3448308",
+  "title": "EF-Yolo: An Efficient and Lightweight Network for Real-Time Components Detection of Freight Trains",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C2\",\"justification\":\"The paper proposes a lightweight YOLO for detecting freight train components, which is a foundational step for downstream fault analysis. Fault detection or health monitoring is not itself evaluated, so maintenance is not the central focus (C2 is weak). The abstract does not state deployment on embedded or edge hardware, only model size and speed. It also concerns rolling stock rather than industrial machine maintenance, which is borderline for C1.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"freight train components (undercarriage)\",\"sensors\":\"NR\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

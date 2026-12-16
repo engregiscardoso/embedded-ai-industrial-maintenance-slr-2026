@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The LSTM_1DDGCR model is trained and evaluated on a workstation (Intel Core i5 laptop, PyTorch), and no deployment or inference on an embedded or edge device is reported. The model is described only as 'suitable' for resource-constrained IoT devices because it has fewer training parameters. C1, C2, C3 and C5 are met (C-MAPSS and a real molding machine dataset), but the edge-inference requirement is not shown, and all inference appears to run on the workstation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (C-MAPSS FD001); automatic molding machine",
+  "sensors": "21 turbofan sensors; displacement, speed and pressure sensors on the molding machine",
+  "signals": "multivariate time series sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00163",
+  "title": "a predictive maintenance model for internet of things devices using long short-term memory and one-dimensional dilated group convolution with residual connection",
+  "file": "S00163 - a predictive maintenance model for internet of things devices using long short-term memory and one-dimensional dilated group convolution.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed model",
+    "method: 4. Experiment",
+    "method: 5. Application",
+    "conclusion: 6. Conclusion and future work"
+  ],
+  "chars_sent": 41096,
+  "truncated": false,
+  "input_tokens": 16864,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 16864,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.037638,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The LSTM_1DDGCR model is trained and evaluated on a workstation (Intel Core i5 laptop, PyTorch), and no deployment or inference on an embedded or edge device is reported. The model is described only as 'suitable' for resource-constrained IoT devices because it has fewer training parameters. C1, C2, C3 and C5 are met (C-MAPSS and a real molding machine dataset), but the edge-inference requirement is not shown, and all inference appears to run on the workstation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (C-MAPSS FD001); automatic molding machine\",\"sensors\":\"21 turbofan sensors; displacement, speed and pressure sensors on the molding machine\",\"signals\":\"multivariate time series sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

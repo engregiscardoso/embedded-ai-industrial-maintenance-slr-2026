@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work implements Random Forest fault diagnosis of a physical 3HP induction motor on a Raspberry Pi 4 edge platform using multi-sensor experimental data, satisfying industrial context, maintenance focus, implemented ML, edge inference and real-data validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (Crompton Greaves 3HP)",
+  "sensors": "SCT013-030 current, ADXL335 triaxial vibration, DS18B20 temperature, ZMPT101B voltage (via dual ADS1115 ADCs)",
+  "signals": "current, vibration, temperature, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T23:15:29-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1238,
+  "output_tokens": 1295,
+  "article_id": "S01216",
+  "doi": "10.62441/actainnovations.vi.2619",
+  "title": "REAL-TIME FAULT CLASSIFICATION OF THREE-PHASE INDUCTION MOTOR USING MULTI-SENSOR MONITORING AND MACHINE LEARNING",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The work implements Random Forest fault diagnosis of a physical 3HP induction motor on a Raspberry Pi 4 edge platform using multi-sensor experimental data, satisfying industrial context, maintenance focus, implemented ML, edge inference and real-data validation.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 4\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"three-phase induction motor (Crompton Greaves 3HP)\",\n  \"sensors\": \"SCT013-030 current, ADXL335 triaxial vibration, DS18B20 temperature, ZMPT101B voltage (via dual ADS1115 ADCs)\",\n  \"signals\": \"current, vibration, temperature, voltage\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "C1–C4 are met: hydropower units are industrial equipment, vibration source separation is framed as edge-side diagnosis for maintenance decisions, an EfficientViT-FPN model is implemented, and edge inference latency is reported. C5 is NOT_MET because validation uses only a simulated monitoring dataset of 6,640 sequence windows.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "hydropower unit (guide-bearing, generator-frame, draft-tube)",
+  "sensors": "NR",
+  "signals": "vibration (spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:48:09-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1193,
+  "output_tokens": 233,
+  "article_id": "S00501",
+  "doi": "10.68406/mme.2026.vol7iss3nm5:56-68",
+  "title": "Edge-Aware EfficientViT-FPN Model for Vibration Source Separation in Hydropower Units",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"C1–C4 are met: hydropower units are industrial equipment, vibration source separation is framed as edge-side diagnosis for maintenance decisions, an EfficientViT-FPN model is implemented, and edge inference latency is reported. C5 is NOT_MET because validation uses only a simulated monitoring dataset of 6,640 sequence windows.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"hydropower unit (guide-bearing, generator-frame, draft-tube)\",\n \"sensors\": \"NR\",\n \"signals\": \"vibration (spectrograms)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

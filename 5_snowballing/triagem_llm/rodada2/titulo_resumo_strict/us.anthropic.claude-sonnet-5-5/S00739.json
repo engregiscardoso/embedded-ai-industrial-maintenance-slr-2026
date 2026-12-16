@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study applies a Random Forest to motor health classification (C1, C2, C3 met). However, the dataset is a Kaggle dataset that 'simulates industrial motor conditions', so validation is on simulated data (C5 NOT_MET). There is no mention of edge or embedded deployment; only a dashboard and 'ready for deployment' (C4 NR).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "DC electric motor",
+  "sensors": "NR",
+  "signals": "voltage, current, temperature, vibration, load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:21:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1756,
+  "output_tokens": 308,
+  "article_id": "S00739",
+  "doi": "10.1109/icicis65613.2025.11371090",
+  "title": "Predictive Maintenance of Industrial Equipment Failure Using Random Forest Algorithm",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study applies a Random Forest to motor health classification (C1, C2, C3 met). However, the dataset is a Kaggle dataset that 'simulates industrial motor conditions', so validation is on simulated data (C5 NOT_MET). There is no mention of edge or embedded deployment; only a dashboard and 'ready for deployment' (C4 NR).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"DC electric motor\",\"sensors\":\"NR\",\"signals\":\"voltage, current, temperature, vibration, load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

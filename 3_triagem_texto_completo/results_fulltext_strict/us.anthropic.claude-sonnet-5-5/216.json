@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The paper's central focus is product quality prediction (dimensional accuracy, surface finish) in CNC machining. Tool-wear image classification is used only as a quality input, and predictive maintenance is mentioned only as a general benefit without evaluation. Inference runs on local servers and cloud systems, and no embedded or edge hardware is reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "OKADA VM500 CNC milling machine (hinge manufacturing)",
+  "sensors": "temperature, vibration, displacement sensors; cameras for tool wear images",
+  "signals": "vibration, temperature, displacement, images, machining parameters",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "216",
+  "title": "an ai-driven framework for ensuring and predicting product quality in manufacturing operations",
+  "file": "an ai-driven framework for ensuring and predicting product quality in manufacturing operations.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL PROCEDURE",
+    "results: VI. RESULTS"
+  ],
+  "chars_sent": 18964,
+  "truncated": false,
+  "input_tokens": 8574,
+  "output_tokens": 349,
+  "usage": {
+    "input_tokens": 8574,
+    "output_tokens": 349,
+    "estimated_cost_usd": 0.020638,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The paper's central focus is product quality prediction (dimensional accuracy, surface finish) in CNC machining. Tool-wear image classification is used only as a quality input, and predictive maintenance is mentioned only as a general benefit without evaluation. Inference runs on local servers and cloud systems, and no embedded or edge hardware is reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"OKADA VM500 CNC milling machine (hinge manufacturing)\",\"sensors\":\"temperature, vibration, displacement sensors; cameras for tool wear images\",\"signals\":\"vibration, temperature, displacement, images, machining parameters\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

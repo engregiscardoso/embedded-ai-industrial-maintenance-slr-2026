@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4,C6 NR",
+  "justification": "The study evaluates machine-learning models for diesel-generator fault and maintenance-status prediction using data reported as collected from an electronic governor over 24 hours. The text does not establish where the model actually runs or explicitly report peer-review status; these are NR, not evidence of non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Diesel generator",
+  "sensors": "Electronic governor; sensor models NR",
+  "signals": "Battery voltage, coolant temperature, generator frequency, engine speed; other parameters are discussed but not clearly identified as evaluated inputs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:43:53-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1793",
+  "title": "Design and Implementation of Real Time Monitoring System of Diesel Generator using IoT",
+  "file": "design and implementation of real time monitoring system of diesel generator using iot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. NEED FOR MONITORING",
+    "method: IV. MACHINE LEARNING IN EQUIPMENT MAINTENANCE",
+    "method: V. EXPERIMENTAL METHODOLOGY",
+    "results: VI. RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 38464,
+  "truncated": false,
+  "input_tokens": 7774,
+  "output_tokens": 1069,
+  "usage": {
+    "input_tokens": 7774,
+    "output_tokens": 1069,
+    "estimated_cost_usd": 0.001312,
+    "latency_s": 9.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4,C6 NR\",\"justification\":\"The study evaluates machine-learning models for diesel-generator fault and maintenance-status prediction using data reported as collected from an electronic governor over 24 hours. The text does not establish where the model actually runs or explicitly report peer-review status; these are NR, not evidence of non-compliance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Diesel generator\",\"sensors\":\"Electronic governor; sensor models NR\",\"signals\":\"Battery voltage, coolant temperature, generator frequency, engine speed; other parameters are discussed but not clearly identified as evaluated inputs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies SVM and XGBoost to real vibration data from CNC milling tool fault diagnosis, so C1, C2 and C3 are met. However, no embedded or edge deployment is reported: it mentions only 'distributed computing' and 'real-time applicable', so C4 is NR. The strict reading excludes it since inference location is unclear and the on-device part is not evidenced.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "round insert face milling tool (CNC milling)",
+  "sensors": "spindle-integrated piezoelectric accelerometer",
+  "signals": "vibration (time-domain statistical features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:25:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "14",
+  "doi": "10.14445/23488360/IJME-V13I7P112",
+  "title": "time-domain vibration-based fault diagnosis of round insert face milling tools using svm and xgboost: a machine learning approach"
+}

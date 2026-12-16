@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study concerns design and lifecycle prediction of crusher blades using FEM simulation and an XGBoost regressor. Maintenance is only a secondary or future application, and there is no embedded or edge deployment. The data come from simulation, with augmentation from 6 to 60 samples, so there is no real validation data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "industrial crusher blades",
+  "sensors": "NR",
+  "signals": "images, FEM-simulated stress/deformation",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:02:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1951,
+  "output_tokens": 304,
+  "article_id": "430",
+  "doi": "10.3390/su17167543",
+  "title": "sustainable design and lifecycle prediction of crusher blades through a digital replica-based predictive prototyping framework and data-efficient machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study concerns design and lifecycle prediction of crusher blades using FEM simulation and an XGBoost regressor. Maintenance is only a secondary or future application, and there is no embedded or edge deployment. The data come from simulation, with augmentation from 6 to 60 samples, so there is no real validation data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"industrial crusher blades\",\"sensors\":\"NR\",\"signals\":\"images, FEM-simulated stress/deformation\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

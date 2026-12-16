@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is on CNC tool anomaly detection with real Bosch vibration data and implemented LSTM-Transformer models, so C1, C2, C3 and C5 are met. However, all training and inference ran on an NVIDIA A100 GPU. No edge or embedded hardware was used, and edge deployment is only suggested, with microcontroller and edge-device claims left as future work. The stated edge inference is therefore not demonstrated, and the model was never run on constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an NVIDIA A100 GPU was used)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC machine tool (tool anomalies)",
+  "sensors": "three-axis accelerometer (model NR)",
+  "signals": "vibration (2 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1732",
+  "title": "Research on CNC Tool Anomaly Detection with Knowledge-Distillation-Based Lightweight LSTM– Transformer",
+  "file": "research on cnc tool anomaly detection with knowledge-distillation-based lightweight lstm transformer.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VI. DISCUSSION"
+  ],
+  "chars_sent": 43465,
+  "truncated": false,
+  "input_tokens": 17578,
+  "output_tokens": 376,
+  "usage": {
+    "input_tokens": 17578,
+    "output_tokens": 376,
+    "estimated_cost_usd": 0.038916,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is on CNC tool anomaly detection with real Bosch vibration data and implemented LSTM-Transformer models, so C1, C2, C3 and C5 are met. However, all training and inference ran on an NVIDIA A100 GPU. No edge or embedded hardware was used, and edge deployment is only suggested, with microcontroller and edge-device claims left as future work. The stated edge inference is therefore not demonstrated, and the model was never run on constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an NVIDIA A100 GPU was used)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC machine tool (tool anomalies)\",\"sensors\":\"three-axis accelerometer (model NR)\",\"signals\":\"vibration (2 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

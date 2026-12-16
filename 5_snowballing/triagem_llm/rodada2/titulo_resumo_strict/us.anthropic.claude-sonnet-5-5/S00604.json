@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies lightweight deep learning with domain adaptation to bearing fault diagnosis, so C1, C2 and C3 are met. However, the abstract does not report embedded or edge deployment; it only says 'lightweight' and 'fast analysis in industry'. Strictly, lightweight design alone does not show that inference runs on constrained hardware. C4 is NR, which on its own is not a reason to exclude, but the strict reading of C4 and the weak evidence for industrial context (C1) make this EXCLUDE.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration spectrograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:15:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1884,
+  "output_tokens": 348,
+  "article_id": "S00604",
+  "doi": "10.1016/j.eswa.2020.113710",
+  "title": "A study on adaptation lightweight architecture based deep learning models for bearing fault diagnosis under varying working conditions",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies lightweight deep learning with domain adaptation to bearing fault diagnosis, so C1, C2 and C3 are met. However, the abstract does not report embedded or edge deployment; it only says 'lightweight' and 'fast analysis in industry'. Strictly, lightweight design alone does not show that inference runs on constrained hardware. C4 is NR, which on its own is not a reason to exclude, but the strict reading of C4 and the weak evidence for industrial context (C1) make this EXCLUDE.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration spectrograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

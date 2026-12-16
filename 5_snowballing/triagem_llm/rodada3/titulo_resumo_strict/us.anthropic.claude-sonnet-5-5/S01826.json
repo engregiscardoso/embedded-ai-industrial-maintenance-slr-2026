@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial oilfield setting (sucker-rod pumping) and centers on fault diagnosis with implemented ML (Hybrid-LAX with XGBoost) and LLM-style report generation. However, the abstract never states that inference runs on an embedded or edge device; 'lightweight' is not enough. Under the strict rule C4 is NR, which on its own does not exclude, but the maintenance/diagnosis evidence is only partly met. Overall the embedded/edge focus of the review is not evidenced, so I lean toward exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "sucker-rod pumping system",
+  "sensors": "NR",
+  "signals": "dynamometer-card images, operational parameters",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2048,
+  "output_tokens": 376,
+  "article_id": "S01826",
+  "doi": "10.1007/s44163-026-02856-y",
+  "title": "A multimodal knowledge augmented framework for transforming fault identification into engineering diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial oilfield setting (sucker-rod pumping) and centers on fault diagnosis with implemented ML (Hybrid-LAX with XGBoost) and LLM-style report generation. However, the abstract never states that inference runs on an embedded or edge device; 'lightweight' is not enough. Under the strict rule C4 is NR, which on its own does not exclude, but the maintenance/diagnosis evidence is only partly met. Overall the embedded/edge focus of the review is not evidenced, so I lean toward exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"sucker-rod pumping system\",\"sensors\":\"NR\",\"signals\":\"dynamometer-card images, operational parameters\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

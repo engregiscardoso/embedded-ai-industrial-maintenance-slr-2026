@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a comparative evaluation of ML models for predicting downtime on real semiconductor production data, so C1, C2, C3 and C5 are met. However, training and experiments ran on a GPU cluster/workstation (the text also mentions an Intel i7 CPU). Edge deployment is only a proposed architecture and a discussion of future feasibility, and no inference was run on embedded or edge hardware. The limitations section also says computational demands were not explored.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "semiconductor manufacturing machines (12 machines: lithography, etching, inspection)",
+  "sensors": "NR",
+  "signals": "daily downtime records (minutes per machine), event logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "671",
+  "title": "predictive maintenance in semiconductor manufacturing: comparative analysis of machine learning models for downtime reduction",
+  "file": "predictive maintenance in semiconductor manufacturing comparative analysis of machine learning models for downtime reduction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Result",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 75844,
+  "truncated": false,
+  "input_tokens": 27103,
+  "output_tokens": 361,
+  "usage": {
+    "input_tokens": 27103,
+    "output_tokens": 361,
+    "estimated_cost_usd": 0.057816,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a comparative evaluation of ML models for predicting downtime on real semiconductor production data, so C1, C2, C3 and C5 are met. However, training and experiments ran on a GPU cluster/workstation (the text also mentions an Intel i7 CPU). Edge deployment is only a proposed architecture and a discussion of future feasibility, and no inference was run on embedded or edge hardware. The limitations section also says computational demands were not explored.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"semiconductor manufacturing machines (12 machines: lithography, etching, inspection)\",\"sensors\":\"NR\",\"signals\":\"daily downtime records (minutes per machine), event logs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Vibration-based predictive maintenance of industrial pumps and bearings using an LSTM autoencoder that was actually implemented and evaluated on the IMS dataset and on real pump data. The abstract highlights edge constraints and a TensorFlow Lite model under 70 KB, but states that embedded runtime was not evaluated, so C4 is only weakly supported and is rated NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (IoT development kit used for acquisition only; TFLite model conversion, no embedded runtime evaluation)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (IMS dataset) and industrial aquaculture pumps",
+  "sensors": "three-axis MEMS accelerometer on an IoT development kit",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:43:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1986,
+  "output_tokens": 385,
+  "article_id": "S01237",
+  "doi": "10.1109/controlo67943.2026.11772132",
+  "title": "Anomaly Detection on Vibration Bearing Data Using AutoEncoder",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Vibration-based predictive maintenance of industrial pumps and bearings using an LSTM autoencoder that was actually implemented and evaluated on the IMS dataset and on real pump data. The abstract highlights edge constraints and a TensorFlow Lite model under 70 KB, but states that embedded runtime was not evaluated, so C4 is only weakly supported and is rated NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (IoT development kit used for acquisition only; TFLite model conversion, no embedded runtime evaluation)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (IMS dataset) and industrial aquaculture pumps\",\"sensors\":\"three-axis MEMS accelerometer on an IoT development kit\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

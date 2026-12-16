@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study deploys a compact neural network with TinyML on a microcontroller to detect acoustic anomalies and faults in UAV servo motors, with local inference. The context is mechanical equipment condition monitoring, and the data were collected experimentally under multiple fault scenarios. The industrial framing is weaker because the equipment is UAV servos, but the hardware is mechanical equipment tested experimentally, so C1 is accepted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Ultra-lightweight microcontroller (under 100 g), model NR",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "UAV servo motors",
+  "sensors": "Microphone (acoustic sensor), model NR",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:33:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1919,
+  "output_tokens": 355,
+  "article_id": "S01009",
+  "doi": "10.1016/j.mlwa.2025.100755",
+  "title": "Real-time detection of acoustic anomalies in drone servo motors using edge-based machine learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study deploys a compact neural network with TinyML on a microcontroller to detect acoustic anomalies and faults in UAV servo motors, with local inference. The context is mechanical equipment condition monitoring, and the data were collected experimentally under multiple fault scenarios. The industrial framing is weaker because the equipment is UAV servos, but the hardware is mechanical equipment tested experimentally, so C1 is accepted.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Ultra-lightweight microcontroller (under 100 g), model NR\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"UAV servo motors\",\"sensors\":\"Microphone (acoustic sensor), model NR\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

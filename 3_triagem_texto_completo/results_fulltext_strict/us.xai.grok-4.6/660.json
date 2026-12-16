@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper is set in IIoT/manufacturing monitoring and experimentally evaluates compact CNNs (baseline, quantized, MobileNet, Tiny-YOLO) for fault detection and anomaly detection on stated real industrial sensor data, with inference latency reported on edge platforms (CPU, GPU, TPU Edge). Local anomaly detection is tied to early fault prediction and maintenance scheduling, so C1–C3 and C4–C5 are met; venue/year/peer-review are not stated (C6 NR).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "CPU, GPU, TPU Edge (unspecified models)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "manufacturing equipment, motor",
+  "sensors": "vibration, temperature, pressure, environmental sensors",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:06:14-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "660",
+  "title": "application of edge-based deep learning in industrial iot: employing the compact neural networks for local industrial monitoring",
+  "file": "Application_of_Edge-Based_Deep_Learning_in_Industrial_IoT_Employing_the_Compact_Neural_Networks_for_Local_Industrial_Monitoring.pdf",
+  "sections_status": "sections | NOISY",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. SYSTEM IMPLEMENTATION",
+    "results: 4. RESULT AND DISCUSSION:",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 21767,
+  "truncated": false,
+  "input_tokens": 5705,
+  "output_tokens": 3384,
+  "usage": {
+    "input_tokens": 5705,
+    "output_tokens": 3384,
+    "estimated_cost_usd": 0.034885,
+    "latency_s": 30.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper is set in IIoT/manufacturing monitoring and experimentally evaluates compact CNNs (baseline, quantized, MobileNet, Tiny-YOLO) for fault detection and anomaly detection on stated real industrial sensor data, with inference latency reported on edge platforms (CPU, GPU, TPU Edge). Local anomaly detection is tied to early fault prediction and maintenance scheduling, so C1–C3 and C4–C5 are met; venue/year/peer-review are not stated (C6 NR).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"CPU, GPU, TPU Edge (unspecified models)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"manufacturing equipment, motor\",\n  \"sensors\": \"vibration, temperature, pressure, environmental sensors\",\n  \"signals\": \"vibration, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

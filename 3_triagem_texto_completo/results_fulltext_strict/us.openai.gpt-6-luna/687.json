@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The edge hardware is described as acquiring, buffering, and transmitting vehicle telemetry, while processing is assigned to the Cloud Layer and machine-learning strategies to the Application Layer. The text does not place model inference on the edge hardware; the edge role is data acquisition and transmission.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno with MCP2515, ESP32, and Raspberry Pi Control Unit",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Comet S.r.l. terminal truck engine",
+  "sensors": "Intake Air Temperature (IAT) sensor; model NR",
+  "signals": "Intake air temperature; CANBus engine telemetry, GPS/geolocation",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:59-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "687",
+  "title": "from reactive to proactive: a data-driven approach to vehicle maintenance",
+  "file": "from reactive to proactive a data-driven approach to vehicle maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Case Study",
+    "results: 4. Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 16262,
+  "truncated": false,
+  "input_tokens": 4555,
+  "output_tokens": 1175,
+  "usage": {
+    "input_tokens": 4555,
+    "output_tokens": 1175,
+    "estimated_cost_usd": 0.001043,
+    "latency_s": 9.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The edge hardware is described as acquiring, buffering, and transmitting vehicle telemetry, while processing is assigned to the Cloud Layer and machine-learning strategies to the Application Layer. The text does not place model inference on the edge hardware; the edge role is data acquisition and transmission.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno with MCP2515, ESP32, and Raspberry Pi Control Unit\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Comet S.r.l. terminal truck engine\",\"sensors\":\"Intake Air Temperature (IAT) sensor; model NR\",\"signals\":\"Intake air temperature; CANBus engine telemetry, GPS/geolocation\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

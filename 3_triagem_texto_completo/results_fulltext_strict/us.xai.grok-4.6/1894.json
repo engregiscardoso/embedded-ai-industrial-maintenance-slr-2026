@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses industrial equipment health via a complete data-driven PdM policy that implements LSTM classification plus KDE for dynamic RUL probability distributions and then optimizes recommended maintenance time; validation uses the real IMS bearing vibration dataset. C4 is unreported (Python/TensorFlow implementation with no hardware stated) and therefore does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:30:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1894",
+  "title": "Data-Driven Predictive Maintenance Policy Based on Dynamic Probability Distribution Prediction of Remaining Useful Life",
+  "file": "data-driven predictive maintenance policy based on dynamic probability distribution prediction of remaining useful life.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Problem Description",
+    "method: 4. Dynamic Predictive Maintenance Policy Based on LSTM Network",
+    "results: 5. Case Verification and Performance Evaluation Based on Bearing Vibration Data",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 61706,
+  "truncated": false,
+  "input_tokens": 14243,
+  "output_tokens": 2304,
+  "usage": {
+    "input_tokens": 14243,
+    "output_tokens": 2304,
+    "estimated_cost_usd": 0.046541,
+    "latency_s": 15.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses industrial equipment health via a complete data-driven PdM policy that implements LSTM classification plus KDE for dynamic RUL probability distributions and then optimizes recommended maintenance time; validation uses the real IMS bearing vibration dataset. C4 is unreported (Python/TensorFlow implementation with no hardware stated) and therefore does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing\",\n  \"sensors\": \"accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

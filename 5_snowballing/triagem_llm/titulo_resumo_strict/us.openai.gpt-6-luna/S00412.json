@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET); C4,C6 (NR)",
+  "justification": "The study applies supervised machine-learning classifiers to detect structural damage in railway sleepers, with vibration data collected from physical sleepers, making damage diagnosis the central task. It discusses implementation on edge hardware such as the ESP32, but does not explicitly state that model inference was performed there; publication type, year, and English-language status are also not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Low-cost embedded acquisition system; ESP32 cited as an example edge device, but actual model deployment hardware is not specified",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Steel railway sleepers",
+  "sensors": "MEMS accelerometers",
+  "signals": "Vibration; frequency-domain features extracted using FFT",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T13:01:10-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1087,
+  "output_tokens": 1432,
+  "article_id": "S00412",
+  "doi": "10.21528/cbic2025-1191831",
+  "title": "Detecção de danos em dormentes ferroviários baseada em aprendizado de máquina usando FFT",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET); C4,C6 (NR)\",\"justification\":\"The study applies supervised machine-learning classifiers to detect structural damage in railway sleepers, with vibration data collected from physical sleepers, making damage diagnosis the central task. It discusses implementation on edge hardware such as the ESP32, but does not explicitly state that model inference was performed there; publication type, year, and English-language status are also not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Low-cost embedded acquisition system; ESP32 cited as an example edge device, but actual model deployment hardware is not specified\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Steel railway sleepers\",\"sensors\":\"MEMS accelerometers\",\"signals\":\"Vibration; frequency-domain features extracted using FFT\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

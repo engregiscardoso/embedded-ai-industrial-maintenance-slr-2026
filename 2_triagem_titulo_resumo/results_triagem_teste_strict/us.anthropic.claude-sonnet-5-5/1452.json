@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The paper proposes a physics-informed RetNet for battery RUL, SoC and SoH prediction, trained on public datasets, which fits predictive maintenance and ML. However, the abstract only mentions EVs and ESS in general terms and says nothing about an industrial equipment setting (C1 NR). It also does not mention edge or embedded deployment (C4 NR). Per the decision rule, an NR on C1 leads to exclusion.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "battery (EV/ESS)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:25:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1824,
+  "output_tokens": 319,
+  "article_id": "1452",
+  "doi": "10.1109/EECT68756.2026.11517819",
+  "title": "Physics-Informed RetNet for Joint Battery RUL, SoC, and SoH Prediction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4\",\"justification\":\"The paper proposes a physics-informed RetNet for battery RUL, SoC and SoH prediction, trained on public datasets, which fits predictive maintenance and ML. However, the abstract only mentions EVs and ESS in general terms and says nothing about an industrial equipment setting (C1 NR). It also does not mention edge or embedded deployment (C4 NR). Per the decision rule, an NR on C1 leads to exclusion.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"battery (EV/ESS)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

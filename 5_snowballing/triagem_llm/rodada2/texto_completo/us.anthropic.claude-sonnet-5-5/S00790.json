@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A 1-D CNN for bearing fault classification (healthy, inner ring, outer ring) was trained on the Paderborn real test-rig dataset. It was deployed and timed on a Kendryte K210 edge SoC (212 ms inference), so the industrial, maintenance, AI, edge and real-data criteria are all met. Sensor data were replayed from files via UART rather than acquired live, which does not violate any criterion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Kendryte K210 SoC (dual-core CPU at 400 MHz, CNN accelerator, 8 MB SRAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings in an electric motor drive train (Paderborn test rig)",
+  "sensors": "accelerometer, current sensor, torque sensor, thermometer (dataset); only the accelerometer vibration signal is used by the CNN",
+  "signals": "vibration (raw, 64 kHz), motor current, torque, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00790",
+  "title": "fault diagnosis for industrial rotary machinery based on edge computing and neural networking",
+  "file": "S00790 - fault diagnosis for industrial rotary machinery based on edge computing and neural networking.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. VIBRATION DIAGNOSTICS IN ROTARY MACHINERY",
+    "method: V. FEASIBILITY STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 22353,
+  "truncated": false,
+  "input_tokens": 9251,
+  "output_tokens": 450,
+  "usage": {
+    "input_tokens": 9251,
+    "output_tokens": 450,
+    "estimated_cost_usd": 0.023002,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A 1-D CNN for bearing fault classification (healthy, inner ring, outer ring) was trained on the Paderborn real test-rig dataset. It was deployed and timed on a Kendryte K210 edge SoC (212 ms inference), so the industrial, maintenance, AI, edge and real-data criteria are all met. Sensor data were replayed from files via UART rather than acquired live, which does not violate any criterion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Kendryte K210 SoC (dual-core CPU at 400 MHz, CNN accelerator, 8 MB SRAM)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings in an electric motor drive train (Paderborn test rig)\",\"sensors\":\"accelerometer, current sensor, torque sensor, thermometer (dataset); only the accelerometer vibration signal is used by the CNN\",\"signals\":\"vibration (raw, 64 kHz), motor current, torque, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

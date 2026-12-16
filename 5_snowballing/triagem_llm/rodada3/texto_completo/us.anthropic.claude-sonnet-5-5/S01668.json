@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial-motor acoustic fault classification with an ANN on real bench data, so C1, C2, C3 and C5 are met. However, no embedded or edge deployment is described: the ANN is trained and tested on a computer, and embedded suitability is only mentioned generically in the introduction. With no evidence of inference on constrained hardware, the paper does not fit the Embedded/Edge AI scope. Under the stated rule NR on C4 would not by itself exclude, but there is no embedded or edge element to review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motors (1.5 kW, TECO)",
+  "sensors": "microphone with sound card",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01668",
+  "title": "perceptual linear prediction for machine learning-based fault classification in electric motors",
+  "file": "S01668 - perceptual linear prediction for machine learning-based fault classification in electric motors.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PERCEPTUAL LINEAR PREDICTION",
+    "method: III. DEEP LEANING MODEL",
+    "method: IV. EXPERIMENT SETUP",
+    "method: VI. CONCLUION",
+    "results: V. RESULT AND ANALYSIS"
+  ],
+  "chars_sent": 25122,
+  "truncated": false,
+  "input_tokens": 10786,
+  "output_tokens": 362,
+  "usage": {
+    "input_tokens": 10786,
+    "output_tokens": 362,
+    "estimated_cost_usd": 0.025192,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial-motor acoustic fault classification with an ANN on real bench data, so C1, C2, C3 and C5 are met. However, no embedded or edge deployment is described: the ANN is trained and tested on a computer, and embedded suitability is only mentioned generically in the introduction. With no evidence of inference on constrained hardware, the paper does not fit the Embedded/Edge AI scope. Under the stated rule NR on C4 would not by itself exclude, but there is no embedded or edge element to review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motors (1.5 kW, TECO)\",\"sensors\":\"microphone with sound card\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

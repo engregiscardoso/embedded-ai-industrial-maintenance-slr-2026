@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C4 (NR), C6 (NR)",
+  "justification": "The study addresses predictive maintenance of rotating equipment, implements and evaluates machine-learning classifiers, and validates them using measurements from a physical rotor–bearing test rig. The text describes ESP32-based acquisition and PC-side data logging but does not explicitly state where model inference or training runs; it also does not explicitly report peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 NodeMCU with IIS3DWB triaxial MEMS accelerometer",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Rotor–bearing test rig: electric motor, shaft, and rolling-element bearings",
+  "sensors": "IIS3DWB triaxial MEMS accelerometers; reference piezoelectric accelerometer (model NR)",
+  "signals": "Triaxial vibration (X, Y, Z)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:58-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "453",
+  "title": "design and validation of low-cost mems sensor networks for ai-based predictive maintenance in industry 4.0",
+  "file": "Design_and_Validation_of_Low-Cost_MEMS_Sensor_Networks_for_AI-Based_Predictive_Maintenance_in_Industry_4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DESIGN AND IMPLEMENTATION",
+    "method: III. EXPERIMENTAL SETUP AND MEASUREMENT STAND",
+    "method: IV. METHODOLOGY",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 22094,
+  "truncated": false,
+  "input_tokens": 5684,
+  "output_tokens": 1927,
+  "usage": {
+    "input_tokens": 5684,
+    "output_tokens": 1927,
+    "estimated_cost_usd": 0.001532,
+    "latency_s": 15.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C4 (NR), C6 (NR)\",\"justification\":\"The study addresses predictive maintenance of rotating equipment, implements and evaluates machine-learning classifiers, and validates them using measurements from a physical rotor–bearing test rig. The text describes ESP32-based acquisition and PC-side data logging but does not explicitly state where model inference or training runs; it also does not explicitly report peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 NodeMCU with IIS3DWB triaxial MEMS accelerometer\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Rotor–bearing test rig: electric motor, shaft, and rolling-element bearings\",\"sensors\":\"IIS3DWB triaxial MEMS accelerometers; reference piezoelectric accelerometer (model NR)\",\"signals\":\"Triaxial vibration (X, Y, Z)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

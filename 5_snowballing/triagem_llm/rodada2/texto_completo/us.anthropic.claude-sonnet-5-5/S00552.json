@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: an SVM broken-bar classifier on real induction motor current in an industrial setting. However, no embedded or edge deployment is reported. Data acquisition uses an NI-USB-6251 card with a LEM probe, and the paper only claims suitability for 'real-time online' use, so the hardware and inference location are not stated. This is NR, and under the stated rule it is not a reason to exclude by itself. The decision is still EXCLUDE because the paper never shows edge or embedded inference, which is the core of the review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "induction motors (1.5, 7.5, 22 kW), rotor broken bar",
+  "sensors": "LEM LA-55P current probe, NI USB-6251 DAQ",
+  "signals": "one-phase stator current (5 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00552",
+  "title": "svm broken bar detection based on analysis of phase current",
+  "file": "S00552 - svm broken bar detection based on analysis of phase current.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: II. ROTOR BROKEN BAR DETECTION",
+    "method: V. SUPPORT VECTOR MACHINES CLASSIFIER",
+    "results: SVM Broken Bar Detection Based on Analysis of Phase Current",
+    "results: III. MOTOR CURRENT SIGNATURE ANALYSIS"
+  ],
+  "chars_sent": 16417,
+  "truncated": false,
+  "input_tokens": 7184,
+  "output_tokens": 410,
+  "usage": {
+    "input_tokens": 7184,
+    "output_tokens": 410,
+    "estimated_cost_usd": 0.018468,
+    "latency_s": 4.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: an SVM broken-bar classifier on real induction motor current in an industrial setting. However, no embedded or edge deployment is reported. Data acquisition uses an NI-USB-6251 card with a LEM probe, and the paper only claims suitability for 'real-time online' use, so the hardware and inference location are not stated. This is NR, and under the stated rule it is not a reason to exclude by itself. The decision is still EXCLUDE because the paper never shows edge or embedded inference, which is the core of the review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"induction motors (1.5, 7.5, 22 kW), rotor broken bar\",\"sensors\":\"LEM LA-55P current probe, NI USB-6251 DAQ\",\"signals\":\"one-phase stator current (5 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

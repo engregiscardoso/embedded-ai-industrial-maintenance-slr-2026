@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies an autoencoder to real nozzle images for oxidation detection in selective soldering, so C1, C2, C3 and C5 are met. It does not report any embedded or edge deployment. It only says the model's low parameter count enables inference on 'standard industrial hardware without GPU acceleration', which is a claim and not an implementation on an edge device. Because the model is not shown to run on an edge device, the text lacks the core embedded/edge aspect and C4 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "selective soldering nozzle (PCB manufacturing)",
+  "sensors": "high-resolution camera 1024x1024, 30 fps",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00516",
+  "title": "enhancing pcb reliability with autoencoder-based anomaly detection for oxidation degradation in selective soldering nozzles",
+  "file": "S00516 - enhancing pcb reliability with autoencoder-based anomaly detection for oxidation degradation in selective soldering nozzles.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Autoencoders",
+    "method: 3. Application case",
+    "method: 6. Outlook",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 18547,
+  "truncated": false,
+  "input_tokens": 7492,
+  "output_tokens": 359,
+  "usage": {
+    "input_tokens": 7492,
+    "output_tokens": 359,
+    "estimated_cost_usd": 0.018574,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies an autoencoder to real nozzle images for oxidation detection in selective soldering, so C1, C2, C3 and C5 are met. It does not report any embedded or edge deployment. It only says the model's low parameter count enables inference on 'standard industrial hardware without GPU acceleration', which is a claim and not an implementation on an edge device. Because the model is not shown to run on an edge device, the text lacks the core embedded/edge aspect and C4 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"selective soldering nozzle (PCB manufacturing)\",\"sensors\":\"high-resolution camera 1024x1024, 30 fps\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

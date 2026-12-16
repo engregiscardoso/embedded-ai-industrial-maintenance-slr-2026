@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies fCWT with XGBoost to diagnose ball bearing faults from acoustic data, so C1, C2 and C3 are met. The abstract only mentions 'embedded feature selection', which is an algorithmic term, not embedded hardware. It never mentions edge or embedded deployment, so C4 is NR. Under the decision rule, NR in C4 alone does not force exclusion, but the work is a methodological evaluation with no edge focus. Strictly, the core criteria are met, so INCLUDE would follow the rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball bearings",
+  "sensors": "NR (acoustic)",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:28:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1984,
+  "output_tokens": 688,
+  "article_id": "S00531",
+  "doi": "10.3390/app162211433",
+  "title": "Fault Diagnosis of Ball Bearings Using Fast Continuous Wavelet Transform and XGBoost on a Multi-Condition Acoustic Dataset",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies fCWT with XGBoost to diagnose ball bearing faults from acoustic data, so C1, C2 and C3 are met. The abstract only mentions 'embedded feature selection', which is an algorithmic term, not embedded hardware. It never mentions edge or embedded deployment, so C4 is NR. Under the decision rule, NR in C4 alone does not force exclusion, but the work is a methodological evaluation with no edge focus. Strictly, the core criteria are met, so INCLUDE would follow the rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball bearings\",\"sensors\":\"NR (acoustic)\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, C1, C2 and C3 are MET and none of C4, C5 or C6 is NOT_MET, so the correct output is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (C4 NR)\",\"justification\":\"Bearing fault diagnosis on a real multi-condition acoustic dataset with fCWT and XGBoost meets the industrial, maintenance and AI criteria. Edge or embedded inference is not stated (NR), which is not a reason to exclude under the rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball bearings\",\"sensors\":\"NR (acoustic)\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

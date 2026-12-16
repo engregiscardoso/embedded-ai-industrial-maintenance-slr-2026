@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is a machine learning predictive maintenance framework for milling tool wear, validated on a real milling data set, so C1, C2, C3 and C5 are met. However, the abstract never mentions embedded, edge or on-device inference, so C4 is not shown. The decision rule's INCLUDE condition requires C1-C3 met and no C4-C6 NOT_MET, so strictly NR on C4 does not by itself trigger exclusion; the lack of any edge evidence makes this a borderline case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "milling cutting tool (tool wear)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:38:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1860,
+  "output_tokens": 345,
+  "article_id": "1323",
+  "doi": "10.1016/j.ifacol.2019.11.172",
+  "title": "machine learning framework for predictive maintenance in milling",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is a machine learning predictive maintenance framework for milling tool wear, validated on a real milling data set, so C1, C2, C3 and C5 are met. However, the abstract never mentions embedded, edge or on-device inference, so C4 is not shown. The decision rule's INCLUDE condition requires C1-C3 met and no C4-C6 NOT_MET, so strictly NR on C4 does not by itself trigger exclusion; the lack of any edge evidence makes this a borderline case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"milling cutting tool (tool wear)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

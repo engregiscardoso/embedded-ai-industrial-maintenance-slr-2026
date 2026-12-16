@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study centers on industrial transformer vibration fault detection and classification, implements and evaluates a GAT model, and validates it using a physical vibration testbed and operational transformers. Model inference is reported on a MacBook Pro, but the text does not identify it as embedded, edge, or resource-constrained hardware; this leaves C4 NR rather than establishing non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "MacBook Pro with Apple M2 and 16 GB RAM (reported for signal processing and offline model inference); USRP N210 RFID reader",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench; real industrial",
+  "monitored_equipment": "Power transformers (distribution, dry-type, and power-frequency test transformers)",
+  "sensors": "PZT transducers; laser Doppler vibrometer (ground truth)",
+  "signals": "Vibration; RFID backscatter amplitude; vibration frequency",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:25:31-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1435",
+  "title": "Battery-Free Monitoring of Micron-Level Vibrations With Sub-Hertz Frequency Accuracy: Toward Robust and Accurate Industrial Sensing",
+  "file": "battery-free monitoring of micron-level vibrations with sub-hertz frequency accuracy toward robust and accurate industri.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. BATTERY-FREE ANALOG TAG DESIGN FOR VIBRATION SENSING",
+    "method: IV. GAT-BASED VIBRATION FAULT DETECTION",
+    "results: V. IMPLEMENTATION AND EVALUATION",
+    "results: VI. DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 68489,
+  "truncated": false,
+  "input_tokens": 15655,
+  "output_tokens": 1049,
+  "usage": {
+    "input_tokens": 15655,
+    "output_tokens": 1049,
+    "estimated_cost_usd": 0.00209,
+    "latency_s": 9.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study centers on industrial transformer vibration fault detection and classification, implements and evaluates a GAT model, and validates it using a physical vibration testbed and operational transformers. Model inference is reported on a MacBook Pro, but the text does not identify it as embedded, edge, or resource-constrained hardware; this leaves C4 NR rather than establishing non-compliance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"MacBook Pro with Apple M2 and 16 GB RAM (reported for signal processing and offline model inference); USRP N210 RFID reader\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench; real industrial\",\"monitored_equipment\":\"Power transformers (distribution, dry-type, and power-frequency test transformers)\",\"sensors\":\"PZT transducers; laser Doppler vibrometer (ground truth)\",\"signals\":\"Vibration; RFID backscatter amplitude; vibration frequency\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

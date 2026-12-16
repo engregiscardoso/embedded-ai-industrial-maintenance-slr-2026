@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates implemented machine-learning models for CNC spindle remaining-useful-life prediction and reports factory deployment on an NVIDIA Jetson Xavier NX edge gateway. It uses 14 months of data from 12 machines under real factory conditions; the text identifies an IEEE conference publication but does not explicitly report peer review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX edge gateway",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC spindles",
+  "sensors": "Vibration, temperature, current sensors; process parameters and textual maintenance logs",
+  "signals": "Vibration, temperature, current, spindle speed, load, textual maintenance records",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:26:45-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1483",
+  "title": "Multimodal Data-Driven Machine Learning for High-End Equipment Remaining-Useful-Life Prediction: An Industrial Engineering Practice",
+  "file": "multimodal data-driven machine learning for high-end equipment remaining-useful-life prediction an industrial engineerin.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. EXPERIMENT",
+    "method: I. Economic Impact (factory audit)",
+    "results: IV. DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 16395,
+  "truncated": false,
+  "input_tokens": 4503,
+  "output_tokens": 659,
+  "usage": {
+    "input_tokens": 4503,
+    "output_tokens": 659,
+    "estimated_cost_usd": 0.00078,
+    "latency_s": 6.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates implemented machine-learning models for CNC spindle remaining-useful-life prediction and reports factory deployment on an NVIDIA Jetson Xavier NX edge gateway. It uses 14 months of data from 12 machines under real factory conditions; the text identifies an IEEE conference publication but does not explicitly report peer review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX edge gateway\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC spindles\",\"sensors\":\"Vibration, temperature, current sensors; process parameters and textual maintenance logs\",\"signals\":\"Vibration, temperature, current, spindle speed, load, textual maintenance records\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

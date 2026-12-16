@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work implements MCSA-based fault detection (broken rotor bars and eccentricity) via FFT plus an SVM classifier as the core of a predictive-maintenance ICPS, evaluated on a real laboratory lathe. Inference (FFT and SVM) runs locally on Arduino hardware, satisfying the industrial, maintenance-focus and implemented-ML requirements.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Mega (Arduino Uno also used for acquisition)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "lathe induction motor (AEG AM 100 LZ 4 / Pinacho A.75)",
+  "sensors": "current clamp SCT-013-030",
+  "signals": "stator current (MCSA)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:38:28-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1956",
+  "title": "Predictive Maintenance in Electrical Machines: An Edge Computing Approach",
+  "file": "predictive maintenance in electrical machines an edge computing approach.pdf",
+  "sections_status": "partial_no_method_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: Input power analysis.",
+    "results: IV. EXPERIMENTAL RESULTS"
+  ],
+  "chars_sent": 22517,
+  "truncated": false,
+  "input_tokens": 5885,
+  "output_tokens": 3049,
+  "usage": {
+    "input_tokens": 5885,
+    "output_tokens": 3049,
+    "estimated_cost_usd": 0.03307,
+    "latency_s": 26.5
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work implements MCSA-based fault detection (broken rotor bars and eccentricity) via FFT plus an SVM classifier as the core of a predictive-maintenance ICPS, evaluated on a real laboratory lathe. Inference (FFT and SVM) runs locally on Arduino hardware, satisfying the industrial, maintenance-focus and implemented-ML requirements.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Arduino Mega (Arduino Uno also used for acquisition)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"lathe induction motor (AEG AM 100 LZ 4 / Pinacho A.75)\",\n  \"sensors\": \"current clamp SCT-013-030\",\n  \"signals\": \"stator current (MCSA)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

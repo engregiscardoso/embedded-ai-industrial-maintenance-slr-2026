@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NOT_MET)",
+  "justification": "The system monitors an industrial reciprocating compressor and performs vibration severity classification on an ESP32, but the abstract explicitly states that it does not use predictive or machine-learning algorithms. It instead uses ISO-based classification and signal processing.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "reciprocating compressor",
+  "sensors": "Two ADXL345 vibration sensors and two temperature sensors (models unspecified)",
+  "signals": "vibration and temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:11-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1115,
+  "output_tokens": 332,
+  "article_id": "S01513",
+  "doi": "10.58291/ijec.v5i1.519",
+  "title": "IoT-Based Real-Time Vibration and Temperature Monitoring System for Industrial Machinery Using ESP32 and MQTT",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NOT_MET)\",\"justification\":\"The system monitors an industrial reciprocating compressor and performs vibration severity classification on an ESP32, but the abstract explicitly states that it does not use predictive or machine-learning algorithms. It instead uses ISO-based classification and signal processing.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"reciprocating compressor\",\"sensors\":\"Two ADXL345 vibration sensors and two temperature sensors (models unspecified)\",\"signals\":\"vibration and temperature\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,47 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a device-physics paper on a flexible memristor, with bearing fault diagnosis as an application demonstration. The CNN with FFT features is trained and tested on the public JUST Slewing dataset, and no embedded or edge hardware actually runs the inference. The edge claim is only a potential, and the memristor's frequency response was not used to process the bearing signals, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "slewing bearing",
+  "sensors": "NR",
+  "signals": "vibration, acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01785",
+  "title": "flexible capacitive memristor with intrinsic frequency-domain perception for intelligent mechanical fault diagnosis",
+  "file": "S01785 - flexible capacitive memristor with intrinsic frequency-domain perception for intelligent mechanical fault diagnosis.pdf",
+  "sections_status": "full_text",
+  "sections_used": [
+    "full_text"
+  ],
+  "chars_sent": 28229,
+  "truncated": false,
+  "input_tokens": 12419,
+  "output_tokens": 308,
+  "usage": {
+    "input_tokens": 12419,
+    "output_tokens": 308,
+    "estimated_cost_usd": 0.027918,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a device-physics paper on a flexible memristor, with bearing fault diagnosis as an application demonstration. The CNN with FFT features is trained and tested on the public JUST Slewing dataset, and no embedded or edge hardware actually runs the inference. The edge claim is only a potential, and the memristor's frequency response was not used to process the bearing signals, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"slewing bearing\",\"sensors\":\"NR\",\"signals\":\"vibration, acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

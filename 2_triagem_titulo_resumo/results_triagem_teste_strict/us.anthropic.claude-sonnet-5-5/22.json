@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5",
+  "justification": "The study implements federated learning with local MLPs for predictive maintenance in smart manufacturing, so C1-C3 are met. However, nothing indicates edge or embedded inference; local training is at simulated factory clients and aggregation on a central server. The AI4I 2020 dataset is synthetic, and the factories are simulated by partitioning it, so validation is not on real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic manufacturing machines (AI4I 2020 dataset)",
+  "sensors": "NR",
+  "signals": "machine operational data (tabular process parameters)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:25:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "22",
+  "doi": "10.3390/app16105084",
+  "title": "a federated learning framework for data-sovereign predictive maintenance in distributed smart manufacturing"
+}

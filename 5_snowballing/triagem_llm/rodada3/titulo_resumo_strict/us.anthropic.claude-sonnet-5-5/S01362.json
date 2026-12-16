@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a TCN with attention to diagnose motor faults from vibration signals, so C1 to C3 are met. However, it describes only 'real-time' diagnosis and never mentions edge, embedded, or constrained hardware. C4 is NR, and the decision rule does not exclude on NR in C4, but the industrial context (C1) is only weakly evident: motors are mentioned, but no industrial or bench setting is stated. Under strict review, C1 is NR, so the article is excluded.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "motor",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:09:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1701,
+  "output_tokens": 331,
+  "article_id": "S01362",
+  "doi": "10.3390/machines10040249",
+  "title": "Real-Time Motor Fault Diagnosis Based on TCN and Attention",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a TCN with attention to diagnose motor faults from vibration signals, so C1 to C3 are met. However, it describes only 'real-time' diagnosis and never mentions edge, embedded, or constrained hardware. C4 is NR, and the decision rule does not exclude on NR in C4, but the industrial context (C1) is only weakly evident: motors are mentioned, but no industrial or bench setting is stated. Under strict review, C1 is NR, so the article is excluded.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"motor\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

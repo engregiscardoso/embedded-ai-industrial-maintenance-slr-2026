@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial predictive maintenance (RUL) application with ML models (RF, XGB, MLP, autoencoder) trained on real IoT data from a production line, so C1-C3 and C5 are met. However, the text never describes edge, embedded, or on-device inference. The model is only described as 'deployed on the live system', with data sent to a database, and the authors cite limited computational resources for training. Nothing in the text shows inference on constrained hardware, so there is no evidence for the edge/embedded focus of the review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "consumer hygiene product assembly/production line",
+  "sensors": "IoT sensors (weight, speed, temperature, electric current, vacuum, air pressure); models NR",
+  "signals": "weight, speed, temperature, current, vacuum, air pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1174",
+  "title": "remaining useful lifetime prediction for predictive maintenance in manufacturing",
+  "file": "remaining useful lifetime prediction for predictive maintenance in manufacturing.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "results: 3. Methods & analysis",
+    "results: 4. Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 54924,
+  "truncated": false,
+  "input_tokens": 20204,
+  "output_tokens": 408,
+  "usage": {
+    "input_tokens": 20204,
+    "output_tokens": 408,
+    "estimated_cost_usd": 0.044488,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial predictive maintenance (RUL) application with ML models (RF, XGB, MLP, autoencoder) trained on real IoT data from a production line, so C1-C3 and C5 are met. However, the text never describes edge, embedded, or on-device inference. The model is only described as 'deployed on the live system', with data sent to a database, and the authors cite limited computational resources for training. Nothing in the text shows inference on constrained hardware, so there is no evidence for the edge/embedded focus of the review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"consumer hygiene product assembly/production line\",\"sensors\":\"IoT sensors (weight, speed, temperature, electric current, vacuum, air pressure); models NR\",\"signals\":\"weight, speed, temperature, current, vacuum, air pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study covers vibration fault detection on a steam turbine using wireless sensors and a neural network, so C1-C3 are met. However, the abstract states that signal processing and the neural network run on a main computer in MATLAB, and the sensors only handle communication and data acquisition. This is the case where the edge part is acquisition only and the AI runs elsewhere, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "steam turbine",
+  "sensors": "wireless vibration sensors (model NR)",
+  "signals": "vibration (time and frequency domain)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:24:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1750,
+  "output_tokens": 321,
+  "article_id": "S01693",
+  "doi": "10.22271/27083969.2025.v6.i2b.83",
+  "title": "Integrating wireless sensors and artificial intelligence for vibration fault detection",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study covers vibration fault detection on a steam turbine using wireless sensors and a neural network, so C1-C3 are met. However, the abstract states that signal processing and the neural network run on a main computer in MATLAB, and the sensors only handle communication and data acquisition. This is the case where the edge part is acquisition only and the AI runs elsewhere, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"steam turbine\",\"sensors\":\"wireless vibration sensors (model NR)\",\"signals\":\"vibration (time and frequency domain)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

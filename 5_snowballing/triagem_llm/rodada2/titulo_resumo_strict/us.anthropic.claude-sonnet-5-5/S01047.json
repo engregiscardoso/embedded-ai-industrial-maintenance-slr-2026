@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The industrial context (water treatment motors), the predictive maintenance focus and the implemented ML (Random Forest, LSTM, GAN augmentation) are all met. However, the Arduino/ESP32 microcontroller only acquires data. The data is sent over MQTT to a cloud platform for storage and analysis, so inference runs in the cloud and C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino/ESP32 (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC electric motor agitators in water treatment plant",
+  "sensors": "vibration, temperature, rotation sensors",
+  "signals": "vibration, temperature, rotation speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:35:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1995,
+  "output_tokens": 349,
+  "article_id": "S01047",
+  "doi": "10.31284/j.iptek.2025.v29i2.8230",
+  "title": "Development of IOT-Based Predictive System for Water Treatment for Monitoring Electric Motor Agitators",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The industrial context (water treatment motors), the predictive maintenance focus and the implemented ML (Random Forest, LSTM, GAN augmentation) are all met. However, the Arduino/ESP32 microcontroller only acquires data. The data is sent over MQTT to a cloud platform for storage and analysis, so inference runs in the cloud and C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino/ESP32 (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC electric motor agitators in water treatment plant\",\"sensors\":\"vibration, temperature, rotation sensors\",\"signals\":\"vibration, temperature, rotation speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

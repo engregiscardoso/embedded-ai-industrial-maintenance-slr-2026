@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is about industrial predictive maintenance (RUL on CMAPSS) with a federated CNN-TAM. However, the architecture has the fog server generating the feature map and running the TAM and FC layers, while the edge devices only collect data and do local training. Edge devices are merely simulated as Raspberry Pi units as virtual workers on a GPU workstation, and no on-device inference is demonstrated. The edge role is mainly data acquisition and federated training, with inference at the fog server, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (simulated as virtual workers, not actually deployed)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (CMAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1060",
+  "title": "predictive maintenance in iot networks using a temporal attention mechanism based federated convolutional neural network",
+  "file": "Predictive_Maintenance_in_IoT_Networks_Using_a_Temporal_Attention_Mechanism_Based_Federated_Convolutional_Neural_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED FEDCNN-TAM FRAMEWORK",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20699,
+  "truncated": false,
+  "input_tokens": 8620,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 8620,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.02114,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is about industrial predictive maintenance (RUL on CMAPSS) with a federated CNN-TAM. However, the architecture has the fog server generating the feature map and running the TAM and FC layers, while the edge devices only collect data and do local training. Edge devices are merely simulated as Raspberry Pi units as virtual workers on a GPU workstation, and no on-device inference is demonstrated. The edge role is mainly data acquisition and federated training, with inference at the fog server, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (simulated as virtual workers, not actually deployed)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (CMAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

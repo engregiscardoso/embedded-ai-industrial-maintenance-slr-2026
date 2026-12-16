@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "SEGMN, a lightweight MobileNetV2-based CNN, diagnoses bearing faults from STFT images and runs with uint8 quantization on a K230 edge board (1.85 ms, 1.05 MB). It was validated on the real CWRU data, a private dataset from a test bench, and an online test on a motor/gearbox bench (98.6% accuracy). The work is an IEEE Sensors Journal paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "CanMV K230 (RISC-V CPU + NPU, bare-metal, MicroPython)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings in a motor-gearbox-load test bench (CWRU and private datasets)",
+  "sensors": "K230 built-in microphone (12 kHz); KeyVES-U microphone array (private dataset); CWRU accelerometer data",
+  "signals": "vibration/acoustic signals converted to STFT grayscale time-frequency images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:53:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01083",
+  "title": "segmn: a lightweight model for bearing fault diagnosis on iot edge device",
+  "file": "S01083 - segmn a lightweight model for bearing fault diagnosis on iot edge device.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 44214,
+  "truncated": false,
+  "input_tokens": 17106,
+  "output_tokens": 445,
+  "usage": {
+    "input_tokens": 17106,
+    "output_tokens": 445,
+    "estimated_cost_usd": 0.038662,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"SEGMN, a lightweight MobileNetV2-based CNN, diagnoses bearing faults from STFT images and runs with uint8 quantization on a K230 edge board (1.85 ms, 1.05 MB). It was validated on the real CWRU data, a private dataset from a test bench, and an online test on a motor/gearbox bench (98.6% accuracy). The work is an IEEE Sensors Journal paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"CanMV K230 (RISC-V CPU + NPU, bare-metal, MicroPython)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings in a motor-gearbox-load test bench (CWRU and private datasets)\",\"sensors\":\"K230 built-in microphone (12 kHz); KeyVES-U microphone array (private dataset); CWRU accelerometer data\",\"signals\":\"vibration/acoustic signals converted to STFT grayscale time-frequency images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

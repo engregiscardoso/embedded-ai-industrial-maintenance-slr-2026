@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study proposes an online data-driven fault diagnosis method for DTP-PMSM drives, covering electrical faults and current sensor faults, which is industrial equipment health monitoring. It uses a classification model of 24 decision functions, which counts as ML. The abstract says the model is easy to implement on industrial microcontrollers, and experiments verify it. C4 is only suggested, not confirmed as deployed, so it is NR-leaning MET. This does not justify exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (industrial microcontrollers mentioned generically)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Dual three-phase PMSM drive",
+  "sensors": "current sensors",
+  "signals": "phase currents",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:15:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1710,
+  "output_tokens": 363,
+  "article_id": "S01488",
+  "doi": "10.1109/tim.2025.3541811",
+  "title": "Online Data-Driven Diagnosis for Common Electrical and Sensor Faults in Dual Three-Phase PMSM Drives",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study proposes an online data-driven fault diagnosis method for DTP-PMSM drives, covering electrical faults and current sensor faults, which is industrial equipment health monitoring. It uses a classification model of 24 decision functions, which counts as ML. The abstract says the model is easy to implement on industrial microcontrollers, and experiments verify it. C4 is only suggested, not confirmed as deployed, so it is NR-leaning MET. This does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (industrial microcontrollers mentioned generically)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Dual three-phase PMSM drive\",\"sensors\":\"current sensors\",\"signals\":\"phase currents\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The paper describes a proposed STM32 and NanoEdge AI predictive maintenance system for a 24V DC motor, but the abstract states that measured performance and motor test results must still be inserted after implementation. This indicates the AI model is not yet shown as implemented or evaluated, so C3 is not demonstrated. C5 is also unsupported because no real validation results are reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32F411CEU6 microcontroller",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "24V DC motor",
+  "sensors": "MPU6050 (vibration), DS18B20 (temperature), ACS712 (current)",
+  "signals": "vibration, temperature, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:43:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1815,
+  "output_tokens": 343,
+  "article_id": "S01245",
+  "doi": "10.55041/ijsrem69977",
+  "title": "AI-Based Predictive Maintenance and Automated Fault Detection System for Industrial Motors Using STM32",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The paper describes a proposed STM32 and NanoEdge AI predictive maintenance system for a 24V DC motor, but the abstract states that measured performance and motor test results must still be inserted after implementation. This indicates the AI model is not yet shown as implemented or evaluated, so C3 is not demonstrated. C5 is also unsupported because no real validation results are reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32F411CEU6 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"24V DC motor\",\"sensors\":\"MPU6050 (vibration), DS18B20 (temperature), ACS712 (current)\",\"signals\":\"vibration, temperature, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

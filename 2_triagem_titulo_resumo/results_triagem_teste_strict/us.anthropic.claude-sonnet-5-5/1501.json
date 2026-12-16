@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (sheet-metal manufacturing) and centers on maintenance, with an implemented Transformer anomaly detector and MLLM with CAG. The abstract does not state that inference runs on edge or embedded hardware, and MLLMs suggest server or cloud use. Because C4 is NR rather than NOT_MET, the strict rule would allow INCLUDE; however, no edge or embedded deployment is evident, so the study is excluded as out of the review's scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "sheet-metal manufacturing machines",
+  "sensors": "NR",
+  "signals": "sensor time series, images, text",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-11-26T16:28:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2149,
+  "output_tokens": 340,
+  "article_id": "1501",
+  "doi": "10.1016/j.cie.2026.112150",
+  "title": "Cache-augmented multimodal generative AI for energy-aware predictive maintenance: improving equipment efficiency and reducing carbon intensity",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (sheet-metal manufacturing) and centers on maintenance, with an implemented Transformer anomaly detector and MLLM with CAG. The abstract does not state that inference runs on edge or embedded hardware, and MLLMs suggest server or cloud use. Because C4 is NR rather than NOT_MET, the strict rule would allow INCLUDE; however, no edge or embedded deployment is evident, so the study is excluded as out of the review's scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"sheet-metal manufacturing machines\",\"sensors\":\"NR\",\"signals\":\"sensor time series, images, text\",\"maintenance_type\":\"BOTH\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The abstract covers tool wear and fault prognostics in manufacturing using K-means, DBSCAN, PCA and RL, so C1, C2 and C3 are met. It never says where inference runs: there is no edge, embedded or TinyML deployment, and 'embedded within the machinery' only describes the sensors. The data origin is also not stated. Under the decision rule, C4 and C5 being NR is not by itself a reason to exclude, but the abstract gives no evidence of embedded inference, and the model is unlikely to have been evaluated on real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "machine tools (tool wear)",
+  "sensors": "vibration, temperature, acoustic emission sensors (models NR)",
+  "signals": "vibration, temperature, acoustic emission",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-12-10T19:31:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1743,
+  "output_tokens": 393,
+  "article_id": "S00961",
+  "doi": "10.47001/irjiet/2025.inspire56",
+  "title": "Tool Wear and Fault Diagnosis and Prognostics Powered by AI",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The abstract covers tool wear and fault prognostics in manufacturing using K-means, DBSCAN, PCA and RL, so C1, C2 and C3 are met. It never says where inference runs: there is no edge, embedded or TinyML deployment, and 'embedded within the machinery' only describes the sensors. The data origin is also not stated. Under the decision rule, C4 and C5 being NR is not by itself a reason to exclude, but the abstract gives no evidence of embedded inference, and the model is unlikely to have been evaluated on real data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"machine tools (tool wear)\",\"sensors\":\"vibration, temperature, acoustic emission sensors (models NR)\",\"signals\":\"vibration, temperature, acoustic emission\",\"maintenance_type\":\"BOTH\"}"
+}

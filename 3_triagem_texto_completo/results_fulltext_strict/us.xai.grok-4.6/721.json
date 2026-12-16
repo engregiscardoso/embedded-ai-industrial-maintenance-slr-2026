@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper centers on a PdMDT framework for industrial predictive maintenance of a water pump, implements and evaluates CNN-LSTM and RF-LSTM models on a real public industrial dataset, and explicitly indicates edge computing plus a lightweight model suitable for resource-constrained/edge devices (hybrid architecture).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial water pump",
+  "sensors": "51 sensors including motor housing vibration (sensor_00), motor current (sensor_05), pump oil return temperature (sensor_38)",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:16:57-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "721",
+  "title": "optimizing predictive maintenance based on digital twins using artificial intelligence tools",
+  "file": "Optimizing_Predictive_Maintenance_Based_on_Digital_Twins_Using_Artificial_Intelligence_Tools.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "results: IV. EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20974,
+  "truncated": false,
+  "input_tokens": 5040,
+  "output_tokens": 3112,
+  "usage": {
+    "input_tokens": 5040,
+    "output_tokens": 3112,
+    "estimated_cost_usd": 0.031627,
+    "latency_s": 22.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper centers on a PdMDT framework for industrial predictive maintenance of a water pump, implements and evaluates CNN-LSTM and RF-LSTM models on a real public industrial dataset, and explicitly indicates edge computing plus a lightweight model suitable for resource-constrained/edge devices (hybrid architecture).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"industrial water pump\",\n  \"sensors\": \"51 sensors including motor housing vibration (sensor_00), motor current (sensor_05), pump oil return temperature (sensor_38)\",\n  \"signals\": \"vibration, current, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

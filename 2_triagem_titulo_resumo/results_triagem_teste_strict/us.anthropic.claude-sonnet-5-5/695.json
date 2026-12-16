@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about industrial motors with predictive maintenance using ML (random forest) on vibration, current and temperature data, so C1, C2 and C3 are met. The abstract never says where inference runs; it mentions only IIoT and MQTT, with no edge, embedded or on-device deployment. Under the strict decision rule, the missing embedded/edge evidence is an NR, which alone does not exclude, but I judge the core embedded/edge focus is not evident here.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial motor",
+  "sensors": "vibration, current, temperature sensors (models NR)",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:13:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1831,
+  "output_tokens": 344,
+  "article_id": "695",
+  "doi": "10.1109/ICCSAI64074.2025.11064125",
+  "title": "predictive maintenance for industrial equipment (motor) using iot",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about industrial motors with predictive maintenance using ML (random forest) on vibration, current and temperature data, so C1, C2 and C3 are met. The abstract never says where inference runs; it mentions only IIoT and MQTT, with no edge, embedded or on-device deployment. Under the strict decision rule, the missing embedded/edge evidence is an NR, which alone does not exclude, but I judge the core embedded/edge focus is not evident here.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial motor\",\"sensors\":\"vibration, current, temperature sensors (models NR)\",\"signals\":\"vibration, current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

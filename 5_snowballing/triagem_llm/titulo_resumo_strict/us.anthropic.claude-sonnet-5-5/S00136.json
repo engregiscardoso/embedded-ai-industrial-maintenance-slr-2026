@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract covers tool wear detection and failure prediction in chipboard milling with ML, which meets C1, C2 and C3. It never mentions edge, embedded or on-device inference, and \"real time\" alone does not show where inference runs. The wording \"analyze 11 signals generated during the milling process\" suggests real data, but this is not stated explicitly. The decision rule does not exclude on NR for C4, C5 or C6, so it should be INCLUDE, but the criterion on edge deployment is not visible and the study is borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "milling tool (chipboard milling machine)",
+  "sensors": "NR",
+  "signals": "11 signals from milling process (not specified)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:11:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1787,
+  "output_tokens": 709,
+  "article_id": "S00136",
+  "doi": "10.3390/s23135850",
+  "title": "Application of Machine Learning Algorithms for Tool Condition Monitoring in Milling Chipboard Process",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract covers tool wear detection and failure prediction in chipboard milling with ML, which meets C1, C2 and C3. It never mentions edge, embedded or on-device inference, and \\\"real time\\\" alone does not show where inference runs. The wording \\\"analyze 11 signals generated during the milling process\\\" suggests real data, but this is not stated explicitly. The decision rule does not exclude on NR for C4, C5 or C6, so it should be INCLUDE, but the criterion on edge deployment is not visible and the study is borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"milling tool (chipboard milling machine)\",\"sensors\":\"NR\",\"signals\":\"11 signals from milling process (not specified)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the stated decision rule, C1, C2 and C3 are MET and none of C4, C5 or C6 is NOT_MET, so the decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Tool condition monitoring in chipboard milling with ML (wear detection and failure prediction) meets the industrial, maintenance and ML criteria. Edge deployment, data origin and publication details are not reported, and NR on C4, C5 or C6 does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"milling tool (chipboard milling machine)\",\"sensors\":\"NR\",\"signals\":\"11 signals from milling process (not specified)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

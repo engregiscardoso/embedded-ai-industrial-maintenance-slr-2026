@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "CNNs for milling machine fault classification (predictive maintenance) are deployed and benchmarked on edge accelerators (Coral Edge TPU, Jetson Nano GPU, plus CGRA and FPGA via simulation or estimation). Reference accuracy is reported on a test dataset from a milling machine (microphone and vibration). No criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Coral Edge TPU, Jetson Nano (GPU/CPU); CGRA 4x4 PEs (simulated); Zynq-7020 FPGA with FINN (estimated)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "milling machine",
+  "sensors": "microphone and vibration sensor (models NR)",
+  "signals": "acoustic and vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01169",
+  "title": "design space exploration of convolutional neural network accelerators for predictive maintenance",
+  "file": "S01169 - design space exploration of convolutional neural network accelerators for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. METHODOLOGY",
+    "results: V. EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 14447,
+  "truncated": false,
+  "input_tokens": 7184,
+  "output_tokens": 383,
+  "usage": {
+    "input_tokens": 7184,
+    "output_tokens": 383,
+    "estimated_cost_usd": 0.018198,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"CNNs for milling machine fault classification (predictive maintenance) are deployed and benchmarked on edge accelerators (Coral Edge TPU, Jetson Nano GPU, plus CGRA and FPGA via simulation or estimation). Reference accuracy is reported on a test dataset from a milling machine (microphone and vibration). No criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Coral Edge TPU, Jetson Nano (GPU/CPU); CGRA 4x4 PEs (simulated); Zynq-7020 FPGA with FINN (estimated)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"milling machine\",\"sensors\":\"microphone and vibration sensor (models NR)\",\"signals\":\"acoustic and vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

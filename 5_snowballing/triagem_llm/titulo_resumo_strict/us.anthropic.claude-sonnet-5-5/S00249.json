@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study compares twelve ML models for machine failure prediction on two manufacturing datasets, so C1, C2 and C3 are met. Edge or embedded inference is not reported: real-time deployment is only mentioned as a potential suitability, with no embedded or edge implementation. Under the decision rule, NR on C4 alone is not an exclusion reason, but the abstract gives no evidence of the embedded focus, so the exclusion is weakly justified; a lenient reviewer could include it. Given the strict instruction, it is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machines with rotating parts (manufacturing datasets)",
+  "sensors": "NR",
+  "signals": "sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:16:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1834,
+  "output_tokens": 364,
+  "article_id": "S00249",
+  "doi": "10.3390/app15168841",
+  "title": "Random Forest-Based Machine Failure Prediction: A Performance Comparison",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study compares twelve ML models for machine failure prediction on two manufacturing datasets, so C1, C2 and C3 are met. Edge or embedded inference is not reported: real-time deployment is only mentioned as a potential suitability, with no embedded or edge implementation. Under the decision rule, NR on C4 alone is not an exclusion reason, but the abstract gives no evidence of the embedded focus, so the exclusion is weakly justified; a lenient reviewer could include it. Given the strict instruction, it is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machines with rotating parts (manufacturing datasets)\",\"sensors\":\"NR\",\"signals\":\"sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

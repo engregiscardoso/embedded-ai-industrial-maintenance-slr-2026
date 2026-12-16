@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a LAMSTAR deep learning model to bearing fault diagnosis, using acoustic emission signals from a bearing test rig, so C1, C2, C3 and C5 are met. The title and abstract do not say whether inference runs on embedded or edge hardware. Because C4 is NR rather than NOT_MET, this would not on its own justify exclusion. However, with no edge or embedded element visible, the paper falls outside the review's focus on embedded/edge AI, so I mark EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing (electrical and power drives)",
+  "sensors": "acoustic emission sensor",
+  "signals": "acoustic emission (STFT spectrum)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1952,
+  "output_tokens": 372,
+  "article_id": "S01261",
+  "doi": "10.1109/tia.2017.2661250",
+  "title": "Deep Learning Based Approach for Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a LAMSTAR deep learning model to bearing fault diagnosis, using acoustic emission signals from a bearing test rig, so C1, C2, C3 and C5 are met. The title and abstract do not say whether inference runs on embedded or edge hardware. Because C4 is NR rather than NOT_MET, this would not on its own justify exclusion. However, with no edge or embedded element visible, the paper falls outside the review's focus on embedded/edge AI, so I mark EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearing (electrical and power drives)\",\"sensors\":\"acoustic emission sensor\",\"signals\":\"acoustic emission (STFT spectrum)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

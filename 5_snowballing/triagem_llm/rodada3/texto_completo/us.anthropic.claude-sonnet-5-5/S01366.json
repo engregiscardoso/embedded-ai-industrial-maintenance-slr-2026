@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper deploys SVM+ANN and LSTM fault-diagnosis models on an STM32H743 MCU, with real-time inference on the device and cloud-based retraining. It validates them on the real NASA FLEA electromechanical actuator test-bench data set, covering jam, spall and motor-winding faults on industrial electromechanical equipment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32H743IIT6 MCU (200 MHz, RGB screen, 4G DTU)",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "Electromechanical actuators (NASA FLEA test bench: ball screw, motor)",
+  "sensors": "Accelerometer, thermocouple, load cell, rotary encoder, linear potentiometer, voltage sensor, current sensor",
+  "signals": "Vibration/acceleration, temperature, voltage, current, load, position",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:31:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01366",
+  "title": "a fault diagnosis platform of actuators on embedded iot microcontrollers",
+  "file": "S01366 - a fault diagnosis platform of actuators on embedded iot microcontrollers.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. IOT FRAMEWORK FOR INDUSTRIAL EQUIPMENT MONITORING AND DIAGNOSIS",
+    "results: IV. VALIDATION OF PHYSICAL PLATFORM RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 27187,
+  "truncated": false,
+  "input_tokens": 10533,
+  "output_tokens": 410,
+  "usage": {
+    "input_tokens": 10533,
+    "output_tokens": 410,
+    "estimated_cost_usd": 0.025166,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper deploys SVM+ANN and LSTM fault-diagnosis models on an STM32H743 MCU, with real-time inference on the device and cloud-based retraining. It validates them on the real NASA FLEA electromechanical actuator test-bench data set, covering jam, spall and motor-winding faults on industrial electromechanical equipment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32H743IIT6 MCU (200 MHz, RGB screen, 4G DTU)\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Electromechanical actuators (NASA FLEA test bench: ball screw, motor)\",\"sensors\":\"Accelerometer, thermocouple, load cell, rotary encoder, linear potentiometer, voltage sensor, current sensor\",\"signals\":\"Vibration/acceleration, temperature, voltage, current, load, position\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

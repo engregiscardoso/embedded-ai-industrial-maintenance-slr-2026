@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements a GNN with FFT/WT preprocessing for motor fault classification (rotational imbalance, bearing defects), which is fault diagnosis aimed at manufacturing and maintenance. Edge or embedded deployment is not stated, so C4 is NR, and C5 is also NR. Neither is a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electric motor (bearing, rotational imbalance faults)",
+  "sensors": "NR",
+  "signals": "vibration (inferred from FFT/wavelet frequency analysis, not explicitly stated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:12:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2000,
+  "output_tokens": 326,
+  "article_id": "682",
+  "doi": "10.37394/23201.2025.24.11",
+  "title": "graph neural network-based motor fault classification model",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper implements a GNN with FFT/WT preprocessing for motor fault classification (rotational imbalance, bearing defects), which is fault diagnosis aimed at manufacturing and maintenance. Edge or embedded deployment is not stated, so C4 is NR, and C5 is also NR. Neither is a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electric motor (bearing, rotational imbalance faults)\",\"sensors\":\"NR\",\"signals\":\"vibration (inferred from FFT/wavelet frequency analysis, not explicitly stated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

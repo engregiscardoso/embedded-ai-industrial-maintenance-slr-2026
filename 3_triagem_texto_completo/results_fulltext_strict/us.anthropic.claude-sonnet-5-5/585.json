@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3, C4, C5 (weak/NR)",
+  "justification": "The paper is a conceptual framework. It names RF, SVM, CNN and LSTM but gives no actual implementation, model details or accuracy metrics. The results are aggregate uptime, MTBF and cost tables that are not tied to any specific model or dataset. Edge gateways are mentioned only generically, with no evidence that inference runs on an edge or embedded device. The core requirement that AI/ML be actually implemented (C3) is therefore not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial motor, CNC machine, conveyor, hydraulic press (generic)",
+  "sensors": "NR",
+  "signals": "vibration, temperature, pressure, acoustic, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "585",
+  "title": "enhance predictive maintenance with ai models: utilizing real-time sensor data with industrial iot to prevent equipment failure",
+  "file": "Enhance_Predictive_Maintenance_with_AI_Models_Utilizing_Real-Time_Sensor_Data_with_Industrial_IoT_to_Prevent_Equipment_Failure.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. SYSTEM IMPLEMENTATION",
+    "results: 4. RESULT AND DISCUSSION:",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 23603,
+  "truncated": false,
+  "input_tokens": 9043,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 9043,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.021796,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3, C4, C5 (weak/NR)\",\"justification\":\"The paper is a conceptual framework. It names RF, SVM, CNN and LSTM but gives no actual implementation, model details or accuracy metrics. The results are aggregate uptime, MTBF and cost tables that are not tied to any specific model or dataset. Edge gateways are mentioned only generically, with no evidence that inference runs on an edge or embedded device. The core requirement that AI/ML be actually implemented (C3) is therefore not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial motor, CNC machine, conveyor, hydraulic press (generic)\",\"sensors\":\"NR\",\"signals\":\"vibration, temperature, pressure, acoustic, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

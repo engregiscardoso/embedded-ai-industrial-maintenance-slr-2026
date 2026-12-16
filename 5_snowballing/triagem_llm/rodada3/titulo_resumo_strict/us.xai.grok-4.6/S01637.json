@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work diagnoses faults on reciprocating compressors (industrial equipment) with an implemented auto-encoder anomaly detector that is verified experimentally on an STM32 DSP, satisfying the core industrial-maintenance-AI and embedded-inference requirements.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32G431RBT6 DSP",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "reciprocating compressor",
+  "sensors": "NR (no additional sensors; torque harmonics via heterodyning)",
+  "signals": "torque harmonics",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T17:47:27-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1080,
+  "output_tokens": 1450,
+  "article_id": "S01637",
+  "doi": "10.1109/ecce55643.2024.10861618",
+  "title": "Unsupervised Anomaly Detection of Reciprocating Compressors using Auto-Encoder",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The work diagnoses faults on reciprocating compressors (industrial equipment) with an implemented auto-encoder anomaly detector that is verified experimentally on an STM32 DSP, satisfying the core industrial-maintenance-AI and embedded-inference requirements.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"STM32G431RBT6 DSP\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"reciprocating compressor\",\n \"sensors\": \"NR (no additional sensors; torque harmonics via heterodyning)\",\n \"signals\": \"torque harmonics\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

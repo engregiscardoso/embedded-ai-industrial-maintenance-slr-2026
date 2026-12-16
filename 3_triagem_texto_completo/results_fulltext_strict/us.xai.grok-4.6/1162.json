@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements supervised ML classifiers (NN, DT, RF, KNN, SVM, NB) for real-time fault diagnosis of an industrial oil-injection screw compressor using vibration data from the 2021 PHM Data Challenge, with models executed on NVIDIA Jetson Nano edge boards and evaluated via accuracy, confusion matrices and execution times.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "oil-injection screw compressor",
+  "sensors": "vibration sensors (two-channel)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:08:15-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1162",
+  "title": "machine learning based real time predictive maintenance at the edge for manufacturing systems: a practical example",
+  "file": "Machine Learning based Real Time Predictive Maintenance at the Edge for Manufacturing Systems A Practical Example.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: IV. OBTAINED RESULTS OF IMPLEMENTED ALGORITHMS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 16776,
+  "truncated": false,
+  "input_tokens": 4262,
+  "output_tokens": 2050,
+  "usage": {
+    "input_tokens": 4262,
+    "output_tokens": 2050,
+    "estimated_cost_usd": 0.022906,
+    "latency_s": 22.1
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements supervised ML classifiers (NN, DT, RF, KNN, SVM, NB) for real-time fault diagnosis of an industrial oil-injection screw compressor using vibration data from the 2021 PHM Data Challenge, with models executed on NVIDIA Jetson Nano edge boards and evaluated via accuracy, confusion matrices and execution times.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NVIDIA Jetson Nano\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"oil-injection screw compressor\",\n \"sensors\": \"vibration sensors (two-channel)\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

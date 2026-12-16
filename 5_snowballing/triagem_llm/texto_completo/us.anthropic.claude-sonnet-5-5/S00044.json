@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (FFF machine) and applies LS-SVM and BPNN to vibration data for machine fault diagnosis (filament jam). However, signals are acquired by NI DAQ and processed on a laptop with LabVIEW/MATLAB, so the inference runs on a desktop computer. No embedded or edge deployment is reported, which makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Lenovo ThinkPad T460p laptop with NI cDAQ-9174/NI 9234 DAQ)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Markforged Two FFF 3D printer (filament jam, warpage, material stack)",
+  "sensors": "Endevco 7251A-500 single-axis and 65-10 three-axis piezoelectric accelerometers",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00044",
+  "title": "in-situ monitoring and diagnosing for fused filament fabrication process based on vibration sensors",
+  "file": "S00044 - in-situ monitoring and diagnosing for fused filament fabrication process based on vibration sensors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology and Experimental Setup",
+    "results: 3. Results and Discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 43300,
+  "truncated": false,
+  "input_tokens": 16957,
+  "output_tokens": 404,
+  "usage": {
+    "input_tokens": 16957,
+    "output_tokens": 404,
+    "estimated_cost_usd": 0.037954,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (FFF machine) and applies LS-SVM and BPNN to vibration data for machine fault diagnosis (filament jam). However, signals are acquired by NI DAQ and processed on a laptop with LabVIEW/MATLAB, so the inference runs on a desktop computer. No embedded or edge deployment is reported, which makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Lenovo ThinkPad T460p laptop with NI cDAQ-9174/NI 9234 DAQ)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Markforged Two FFF 3D printer (filament jam, warpage, material stack)\",\"sensors\":\"Endevco 7251A-500 single-axis and 65-10 three-axis piezoelectric accelerometers\",\"signals\":\"vibration (acceleration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

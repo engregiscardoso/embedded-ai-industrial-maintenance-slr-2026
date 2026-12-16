@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper implements ANFIS/fuzzy inference on a Xilinx Zynq xc7z020 FPGA acting as an edge device for a predictive maintenance decision (Control/Monitoring/Intervention) on a plastic injection molding machine. It uses a public Huawei predictive maintenance dataset of real sensor data (speed, vibration, temperature). The AI is implemented, although the results evaluation is weak and the fuzzy inference actually demonstrated uses the Mamdani model.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx Zynq xc7z020 FPGA (Vivado HLS, Vitis IDE 2020.2)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "plastic injection molding machine",
+  "sensors": "speed, vibration and temperature/humidity sensors (no models given)",
+  "signals": "vibration, speed, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00287",
+  "title": "importance of edge computing in critical manufacturing systems: fpga implementation",
+  "file": "S00287 - Importance of Edge Computing in Critical Manufacturing Systems FPGA Implementation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. System Design",
+    "method: 3. System Architecture",
+    "method: 4. Software System and ANFIS Effect",
+    "results: 5. Findings and Discussion",
+    "conclusion: 6. Conclusions and Recommendations"
+  ],
+  "chars_sent": 26815,
+  "truncated": false,
+  "input_tokens": 10396,
+  "output_tokens": 412,
+  "usage": {
+    "input_tokens": 10396,
+    "output_tokens": 412,
+    "estimated_cost_usd": 0.024912,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper implements ANFIS/fuzzy inference on a Xilinx Zynq xc7z020 FPGA acting as an edge device for a predictive maintenance decision (Control/Monitoring/Intervention) on a plastic injection molding machine. It uses a public Huawei predictive maintenance dataset of real sensor data (speed, vibration, temperature). The AI is implemented, although the results evaluation is weak and the fuzzy inference actually demonstrated uses the Mamdani model.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx Zynq xc7z020 FPGA (Vivado HLS, Vitis IDE 2020.2)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"plastic injection molding machine\",\"sensors\":\"speed, vibration and temperature/humidity sensors (no models given)\",\"signals\":\"vibration, speed, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The framework is applied to condition monitoring and anomaly detection of an industrial rotary machine (wastewater pumps). Isolation Forest models are trained and run on an ESP32 MCU with a Raspberry Pi gateway. Validation uses the real NASA bearing run-to-failure dataset, and the metrics reported are deployment, loading and inference latency, not detection accuracy.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-ROVER-E DevKit V4 (MicroPython) as the far edge device; Raspberry Pi 4B as the edge gateway",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "submersible pumps/rotary machine in a wastewater plant (validated with NASA bearing dataset)",
+  "sensors": "NR (vibration sensors via SPI/I2C; emulated by NASA bearing data)",
+  "signals": "vibration (features: kurtosis, skewness, mean)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00639",
+  "title": "tiny-mlops: a framework for orchestrating ml applications at the far edge of iot systems",
+  "file": "S00639 - tiny-mlops a framework for orchestrating ml applications at the far edge of iot systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. THE PROPOSED TINY-MLOPS PARADIGM",
+    "results: V. VALIDATION SCENARIO",
+    "results: VI. PRELIMINARY RESULTS",
+    "conclusion: VII. CONCLUSIONS AND FUTURE WORKS"
+  ],
+  "chars_sent": 32544,
+  "truncated": false,
+  "input_tokens": 12057,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 12057,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.028364,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The framework is applied to condition monitoring and anomaly detection of an industrial rotary machine (wastewater pumps). Isolation Forest models are trained and run on an ESP32 MCU with a Raspberry Pi gateway. Validation uses the real NASA bearing run-to-failure dataset, and the metrics reported are deployment, loading and inference latency, not detection accuracy.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-ROVER-E DevKit V4 (MicroPython) as the far edge device; Raspberry Pi 4B as the edge gateway\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real public\",\"monitored_equipment\":\"submersible pumps/rotary machine in a wastewater plant (validated with NASA bearing dataset)\",\"sensors\":\"NR (vibration sensors via SPI/I2C; emulated by NASA bearing data)\",\"signals\":\"vibration (features: kurtosis, skewness, mean)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

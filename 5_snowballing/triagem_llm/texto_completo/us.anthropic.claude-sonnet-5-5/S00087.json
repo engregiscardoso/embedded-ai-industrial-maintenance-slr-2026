@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work detects bearing anomalies from vibration for predictive maintenance using a spiking neural network and evaluates it on two public real bearing test-rig datasets (IBF, R2F). The BSNN runs on the DYNAP-SE neuromorphic processor as a proof of concept, which counts as embedded/edge inference, although the spike generation front-end is simulated and spike trains are generated on-chip with a Poisson process.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "DYNAP-SE neuromorphic processor",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (test rig and run-to-failure)",
+  "sensors": "accelerometers (models not given)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00087",
+  "title": "online detection of vibration anomalies using balanced spiking neural networks",
+  "file": "S00087 - online detection of vibration anomalies using balanced spiking neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. ANOMALY DETECTION PIPELINE",
+    "method: III. DATASETS",
+    "method: V. DYNAP-SE IMPLEMENTATION",
+    "results: IV. ANALYSIS AND RESULTS",
+    "conclusion: VI. DISCUSSIONS AND CONCLUSION"
+  ],
+  "chars_sent": 17442,
+  "truncated": false,
+  "input_tokens": 8158,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 8158,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.019816,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The work detects bearing anomalies from vibration for predictive maintenance using a spiking neural network and evaluates it on two public real bearing test-rig datasets (IBF, R2F). The BSNN runs on the DYNAP-SE neuromorphic processor as a proof of concept, which counts as embedded/edge inference, although the spike generation front-end is simulated and spike trains are generated on-chip with a Poisson process.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"DYNAP-SE neuromorphic processor\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (test rig and run-to-failure)\",\"sensors\":\"accelerometers (models not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

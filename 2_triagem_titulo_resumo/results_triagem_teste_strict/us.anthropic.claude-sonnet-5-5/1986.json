@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The paper describes an STM32F4-based acquisition and calculation platform for predictive maintenance in coal mines, with spectrum and envelope spectrum analysis. The abstract does not report any AI/ML model being implemented. Signal processing alone does not satisfy C3.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32F4 (ARM Cortex-M4, FPU, DSP), 8-channel 16-bit ADC",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "coal mine mechanical and electrical equipment",
+  "sensors": "vibration sensors via 8-channel 16-bit A/D module (200 Ksps)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:47:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1861,
+  "output_tokens": 336,
+  "article_id": "1986",
+  "doi": "10.1109/IAEAC50856.2021.9391123",
+  "title": "An Acquisition and Calculation Platform for Predictive Maintenance in Coal Mine",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The paper describes an STM32F4-based acquisition and calculation platform for predictive maintenance in coal mines, with spectrum and envelope spectrum analysis. The abstract does not report any AI/ML model being implemented. Signal processing alone does not satisfy C3.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32F4 (ARM Cortex-M4, FPU, DSP), 8-channel 16-bit ADC\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"coal mine mechanical and electrical equipment\",\"sensors\":\"vibration sensors via 8-channel 16-bit A/D module (200 Ksps)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

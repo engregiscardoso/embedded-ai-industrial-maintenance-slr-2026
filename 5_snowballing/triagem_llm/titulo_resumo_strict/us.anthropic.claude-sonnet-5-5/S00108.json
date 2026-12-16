@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system monitors machines in small and medium-sized manufacturing using federated deep learning. Low-level feature processing runs on an edge node (a camera on a Terasic DE2-115 board), while the cloud handles mid- and high-level features. C2 is borderline because monitoring is condition/event detection rather than explicit predictive maintenance. Real-data validation is not clearly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Terasic DE2-115 FPGA board with camera",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "manufacturing machines (general)",
+  "sensors": "camera",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:10:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1791,
+  "output_tokens": 323,
+  "article_id": "S00108",
+  "doi": "10.3390/app12105178",
+  "title": "Edge Computing Based on Federated Learning for Machine Monitoring",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system monitors machines in small and medium-sized manufacturing using federated deep learning. Low-level feature processing runs on an edge node (a camera on a Terasic DE2-115 board), while the cloud handles mid- and high-level features. C2 is borderline because monitoring is condition/event detection rather than explicit predictive maintenance. Real-data validation is not clearly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Terasic DE2-115 FPGA board with camera\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"manufacturing machines (general)\",\"sensors\":\"camera\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

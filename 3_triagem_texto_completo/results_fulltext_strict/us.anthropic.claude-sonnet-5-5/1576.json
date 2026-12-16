@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "C1, C2, C3 and C5 are met: the study uses an LSTM for anomaly detection and predictive maintenance on a real industrial testbed with real sensor data. The text never says the model runs on an embedded or edge device. Inference is executed in an 'external' LSTM module reached through the AAS interfaces and FA³ST middleware, with no edge or constrained hardware mentioned. Without evidence of edge inference, the paper does not satisfy the review's core embedded/edge focus, so I exclude it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "vibrator (feeding unit) in an industrial loading testbed with a weighing unit and a robotic arm",
+  "sensors": "vibration amplitude, current, power and temperature sensors (models NR), plus PLC binary state signals",
+  "signals": "vibration amplitude, current, power, temperature, PLC binary states",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:58:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1576",
+  "title": "Proxy Task Anomaly Detection with Asset Administration Shell Integration for Predictive Maintenance",
+  "file": "proxy task anomaly detection with asset administration shell integration for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 35796,
+  "truncated": false,
+  "input_tokens": 12937,
+  "output_tokens": 422,
+  "usage": {
+    "input_tokens": 12937,
+    "output_tokens": 422,
+    "estimated_cost_usd": 0.030094,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"C1, C2, C3 and C5 are met: the study uses an LSTM for anomaly detection and predictive maintenance on a real industrial testbed with real sensor data. The text never says the model runs on an embedded or edge device. Inference is executed in an 'external' LSTM module reached through the AAS interfaces and FA³ST middleware, with no edge or constrained hardware mentioned. Without evidence of edge inference, the paper does not satisfy the review's core embedded/edge focus, so I exclude it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"vibrator (feeding unit) in an industrial loading testbed with a weighing unit and a robotic arm\",\"sensors\":\"vibration amplitude, current, power and temperature sensors (models NR), plus PLC binary state signals\",\"signals\":\"vibration amplitude, current, power, temperature, PLC binary states\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

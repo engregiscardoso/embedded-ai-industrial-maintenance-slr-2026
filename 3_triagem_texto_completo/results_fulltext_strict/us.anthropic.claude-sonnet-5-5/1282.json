@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial cobot (UR3) health monitoring and failure/safe-stop prediction with real experimental data, using linear regression and H2O AutoML (GBM). The abstract mentions an ML tool 'on the edge of the network', and Node-RED runs on a local PC gateway. Inference location is not clearly detailed and training used an H2O cluster in R. Under the lenient C4 rule, no criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Standard PC as gateway (Node-RED); no dedicated embedded device",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Universal Robots UR3 collaborative robot (joints)",
+  "sensors": "Robot internal joint sensors via RTDE/Modbus (temperature, current, voltage, speed, load)",
+  "signals": "joint temperature, current, voltage, speed, load, power, protective stop events",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1282",
+  "title": "proposal of a monitoring system for collaborative robots to predict outages and to assess reliability factors exploiting machine learning",
+  "file": "Proposal-of-a-monitoring-system-for-collaborative-robots-to-predict-outages-and-to-assess-reliability-factors-exploiting-machine-learning_2021_MDPI-AG.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Research Hypothesis",
+    "method: 3. Methods",
+    "results: 4. Results And Discussions",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 43441,
+  "truncated": false,
+  "input_tokens": 16533,
+  "output_tokens": 416,
+  "usage": {
+    "input_tokens": 16533,
+    "output_tokens": 416,
+    "estimated_cost_usd": 0.037226,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial cobot (UR3) health monitoring and failure/safe-stop prediction with real experimental data, using linear regression and H2O AutoML (GBM). The abstract mentions an ML tool 'on the edge of the network', and Node-RED runs on a local PC gateway. Inference location is not clearly detailed and training used an H2O cluster in R. Under the lenient C4 rule, no criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Standard PC as gateway (Node-RED); no dedicated embedded device\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Universal Robots UR3 collaborative robot (joints)\",\"sensors\":\"Robot internal joint sensors via RTDE/Modbus (temperature, current, voltage, speed, load)\",\"signals\":\"joint temperature, current, voltage, speed, load, power, protective stop events\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

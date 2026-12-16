@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study targets fault detection in industrial induction motors (broken rotor bars, bearing defects, unbalance and their combinations) using fractal dimension features and an ANN. The methodology is implemented on an FPGA for online, real-time monitoring, which indicates embedded inference. Data origin is not explicitly stated, but vibration signals from motor startup suggest a physical test bench.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (model not specified)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor (broken rotor bars, outer-race bearing defects, unbalance)",
+  "sensors": "3-axis vibration sensor (accelerometer)",
+  "signals": "vibration (3-axis startup)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:17:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1770,
+  "output_tokens": 353,
+  "article_id": "S01542",
+  "doi": "10.1177/1077546314565685",
+  "title": "Fractal dimension-based approach for detection of multiple combined faults on induction motors",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study targets fault detection in industrial induction motors (broken rotor bars, bearing defects, unbalance and their combinations) using fractal dimension features and an ANN. The methodology is implemented on an FPGA for online, real-time monitoring, which indicates embedded inference. Data origin is not explicitly stated, but vibration signals from motor startup suggest a physical test bench.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA (model not specified)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor (broken rotor bars, outer-race bearing defects, unbalance)\",\"sensors\":\"3-axis vibration sensor (accelerometer)\",\"signals\":\"vibration (3-axis startup)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

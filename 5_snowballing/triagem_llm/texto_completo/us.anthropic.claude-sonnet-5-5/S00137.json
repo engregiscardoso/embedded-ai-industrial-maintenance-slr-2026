@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about bearing fault diagnosis with a few-shot Siamese WDCNN, evaluated on the CWRU bench dataset. It was trained and tested only on a desktop PC (Core i5 CPU, RTX 4080 GPU) with TensorFlow. The model is only made lighter by reducing its parameter count, and no embedded or edge deployment or inference is reported, so C4 is not demonstrated. The strict reading of C4 therefore leads to exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Intel i5-13600KF + RTX 4080 workstation only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU test rig)",
+  "sensors": "NR (accelerometers at drive end and fan end, per CWRU)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00137",
+  "title": "few-shot learning-based light-weight wdcnn model for bearing fault diagnosis in siamese network",
+  "file": "S00137 - few-shot learning-based light-weight wdcnn model for bearing fault diagnosis in siamese network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Few-Shot Learning Based Light-Weight WDCNN",
+    "results: 4. Experiment and Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 47454,
+  "truncated": false,
+  "input_tokens": 20416,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 20416,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.044692,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about bearing fault diagnosis with a few-shot Siamese WDCNN, evaluated on the CWRU bench dataset. It was trained and tested only on a desktop PC (Core i5 CPU, RTX 4080 GPU) with TensorFlow. The model is only made lighter by reducing its parameter count, and no embedded or edge deployment or inference is reported, so C4 is not demonstrated. The strict reading of C4 therefore leads to exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Intel i5-13600KF + RTX 4080 workstation only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU test rig)\",\"sensors\":\"NR (accelerometers at drive end and fan end, per CWRU)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

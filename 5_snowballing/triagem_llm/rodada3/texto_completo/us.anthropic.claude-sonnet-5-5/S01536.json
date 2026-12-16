@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Industrial VSD-fed induction motor fault detection (BRB, misalignment, unbalance) was tested on a physical bench. An MLP ANN plus statistical features and a speed observer run on a Spartan-3 FPGA SoC for real-time inference. Data came from real bench measurements, although the training set was partly generated synthetically from the statistics of real trials.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Spartan-3 FPGA board (custom embedded processor SoC)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "1-hp three-phase squirrel-cage induction motor (WEG) fed by an industrial VSD",
+  "sensors": "Hall-effect current sensor Tamura L08P050D15, voltage dividers with ISO124 isolation amplifier, ADS7809 16-bit ADC, incremental encoder (benchmark only)",
+  "signals": "stator current (one phase) and three-phase voltage from the VSD",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01536",
+  "title": "real‐time condition monitoring on vsd‐fed induction motors through statistical analysis and synchronous speed observation",
+  "file": "S01536 - real‐time condition monitoring on vsd‐fed induction motors through statistical analysis and synchronous speed observation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. EXPERIMENTAL SETUP",
+    "results: 4. RESULTS",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 26402,
+  "truncated": false,
+  "input_tokens": 10511,
+  "output_tokens": 440,
+  "usage": {
+    "input_tokens": 10511,
+    "output_tokens": 440,
+    "estimated_cost_usd": 0.025422,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Industrial VSD-fed induction motor fault detection (BRB, misalignment, unbalance) was tested on a physical bench. An MLP ANN plus statistical features and a speed observer run on a Spartan-3 FPGA SoC for real-time inference. Data came from real bench measurements, although the training set was partly generated synthetically from the statistics of real trials.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Spartan-3 FPGA board (custom embedded processor SoC)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1-hp three-phase squirrel-cage induction motor (WEG) fed by an industrial VSD\",\"sensors\":\"Hall-effect current sensor Tamura L08P050D15, voltage dividers with ISO124 isolation amplifier, ADS7809 16-bit ADC, incremental encoder (benchmark only)\",\"signals\":\"stator current (one phase) and three-phase voltage from the VSD\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

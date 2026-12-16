@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The abstract describes an Arduino Uno microcontroller and ESP8266 that collect sensor data from industrial machines and send processed data to an IoT cloud platform for remote monitoring and analysis from afar. AI-based analysis for fault detection and predictive maintenance is indicated but occurs in the cloud, not on the constrained embedded device. C1-C3 are MET but C4 is violated as inference is not local.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno (ATmega328P), ESP8266 NodeMCU",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR",
+  "sensors": "voltage, current, LM35 temperature, vibration, proximity, MPU6050",
+  "signals": "vibration, temperature, voltage, current, proximity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T18:52:53-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1263,
+  "output_tokens": 266,
+  "article_id": "50",
+  "doi": "10.1109/ICCPCT70290.2026.11654868",
+  "title": "smart ai-integrated system for predictive maintenance and condition monitoring in industries",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"The abstract describes an Arduino Uno microcontroller and ESP8266 that collect sensor data from industrial machines and send processed data to an IoT cloud platform for remote monitoring and analysis from afar. AI-based analysis for fault detection and predictive maintenance is indicated but occurs in the cloud, not on the constrained embedded device. C1-C3 are MET but C4 is violated as inference is not local.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Arduino Uno (ATmega328P), ESP8266 NodeMCU\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"voltage, current, LM35 temperature, vibration, proximity, MPU6050\",\n  \"signals\": \"vibration, temperature, voltage, current, proximity\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

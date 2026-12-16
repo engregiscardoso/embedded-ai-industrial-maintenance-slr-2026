@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A wireless device mounted on a grinding wheel runs a neural network on its microcontroller to compute anomaly scores. These scores detect wheel condition changes, speed abnormalities and grinding burn on a surface grinding machine. This is an industrial setting with edge inference and experimental bench data. The focus is condition monitoring and fault detection.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Compact microcontroller (model not specified) with wireless transmitter, mounted on grinding wheel",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Grinding wheel on a surface grinding machine",
+  "sensors": "Two accelerometers (biaxial, 24 kHz sampling)",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:40:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2027,
+  "output_tokens": 357,
+  "article_id": "S01179",
+  "doi": "10.20965/ijat.2026.p0454",
+  "title": "Development of a Wireless Measuring System for Grinding Vibrations",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A wireless device mounted on a grinding wheel runs a neural network on its microcontroller to compute anomaly scores. These scores detect wheel condition changes, speed abnormalities and grinding burn on a surface grinding machine. This is an industrial setting with edge inference and experimental bench data. The focus is condition monitoring and fault detection.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Compact microcontroller (model not specified) with wireless transmitter, mounted on grinding wheel\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Grinding wheel on a surface grinding machine\",\"sensors\":\"Two accelerometers (biaxial, 24 kHz sampling)\",\"signals\":\"vibration (acceleration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

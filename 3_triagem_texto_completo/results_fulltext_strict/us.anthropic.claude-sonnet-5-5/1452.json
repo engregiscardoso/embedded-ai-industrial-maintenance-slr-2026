@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper trains a physics-informed RetNet for battery RUL, SoC and SoH prediction on public NASA and TRI battery data, so AI and real data are present. However, it never mentions embedded, edge or on-device inference, and the experiments are run only in Python 3.10 on a workstation, so C4 is not shown. The industrial context (EV and ESS batteries) and the maintenance focus are also only weakly supported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "lithium-ion battery cells (EV/ESS)",
+  "sensors": "NR",
+  "signals": "voltage, current, temperature, cycle index",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1452",
+  "title": "Physics-Informed RetNet for Joint Battery RUL, SoC, and SoH Prediction",
+  "file": "physics-informed retnet for joint battery rul soc and soh prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULTS AND DISCUSSIONS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17784,
+  "truncated": false,
+  "input_tokens": 8187,
+  "output_tokens": 336,
+  "usage": {
+    "input_tokens": 8187,
+    "output_tokens": 336,
+    "estimated_cost_usd": 0.019734,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper trains a physics-informed RetNet for battery RUL, SoC and SoH prediction on public NASA and TRI battery data, so AI and real data are present. However, it never mentions embedded, edge or on-device inference, and the experiments are run only in Python 3.10 on a workstation, so C4 is not shown. The industrial context (EV and ESS batteries) and the maintenance focus are also only weakly supported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"lithium-ion battery cells (EV/ESS)\",\"sensors\":\"NR\",\"signals\":\"voltage, current, temperature, cycle index\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

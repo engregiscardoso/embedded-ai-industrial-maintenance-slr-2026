@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive maintenance setting on a Haas CNC turning centre, with a regression tree model trained on real temperature and vibration data. However, the data are stored in the cloud and the model is run there, so inference is not on embedded or edge hardware. C4 is therefore NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Haas CNC turning centre (machining process)",
+  "sensors": "NR (temperature and vibration sensors, models not given)",
+  "signals": "temperature, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:39:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1688,
+  "output_tokens": 303,
+  "article_id": "1336",
+  "doi": "10.1109/ICE.2018.8436307",
+  "title": "an industry 4.0-enabled low cost predictive maintenance approach for smes",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive maintenance setting on a Haas CNC turning centre, with a regression tree model trained on real temperature and vibration data. However, the data are stored in the cloud and the model is run there, so inference is not on embedded or edge hardware. C4 is therefore NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Haas CNC turning centre (machining process)\",\"sensors\":\"NR (temperature and vibration sensors, models not given)\",\"signals\":\"temperature, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

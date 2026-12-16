@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The paper is an industrial fault diagnosis study (TE, TPF, CSTR benchmarks and a marine diesel engine) and implements ML models. However, all experiments ran on a desktop workstation (i7-12700F, RTX 3060 GPU), and no embedded or edge deployment is reported. 'Knowledge distillation' here is a modeling technique for interpretability, not compression for edge hardware, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Tennessee Eastman process, three-phase flow facility, CSTR, marine diesel engine 6S35ME-B9",
+  "sensors": "NR",
+  "signals": "process variables (pressure, temperature, flow, etc.)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01689",
+  "title": "a linguistically interpretable fuzzy fault diagnosis model: knowledge distillation perspective",
+  "file": "S01689 - a linguistically interpretable fuzzy fault diagnosis model knowledge distillation perspective.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED LI-FNN-KD MODEL",
+    "method: IV. EXPERIMENTAL STUDIES",
+    "results: I. Model-Variation Evaluation",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 60537,
+  "truncated": false,
+  "input_tokens": 25639,
+  "output_tokens": 382,
+  "usage": {
+    "input_tokens": 25639,
+    "output_tokens": 382,
+    "estimated_cost_usd": 0.055098,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The paper is an industrial fault diagnosis study (TE, TPF, CSTR benchmarks and a marine diesel engine) and implements ML models. However, all experiments ran on a desktop workstation (i7-12700F, RTX 3060 GPU), and no embedded or edge deployment is reported. 'Knowledge distillation' here is a modeling technique for interpretability, not compression for edge hardware, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Tennessee Eastman process, three-phase flow facility, CSTR, marine diesel engine 6S35ME-B9\",\"sensors\":\"NR\",\"signals\":\"process variables (pressure, temperature, flow, etc.)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

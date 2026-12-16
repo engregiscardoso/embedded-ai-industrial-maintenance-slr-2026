@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets predictive fault detection of industrial rotating machinery/bearings (IMS test-bench data) and actually trains and evaluates RF, SVM and kNN. Edge inference on ESP32 is explicitly indicated via a proposed FreeRTOS firmware and an analytical energy model, even though physical on-device deployment is left as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 / ESP32-S3 (theoretically proposed; not physically implemented)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (Rexnord ZA-2115, IMS 2nd_test, outer race)",
+  "sensors": "accelerometer (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:21:21-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "350",
+  "title": "comparative evaluation of lightweight supervised machine learning techniques for industrial rotating machinery",
+  "file": "Comparative_Evaluation_of_Lightweight_Supervised_Machine_Learning_Techniques_for_Industrial_Rotating_Machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. FEATURE ENGINEERING AND SELECTION",
+    "method: IV. METHODOLOGY",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VI. DISCUSSION & COMPUTATIONAL ANALYSIS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 20541,
+  "truncated": false,
+  "input_tokens": 5707,
+  "output_tokens": 3115,
+  "usage": {
+    "input_tokens": 5707,
+    "output_tokens": 3115,
+    "estimated_cost_usd": 0.033114,
+    "latency_s": 26.0
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The paper targets predictive fault detection of industrial rotating machinery/bearings (IMS test-bench data) and actually trains and evaluates RF, SVM and kNN. Edge inference on ESP32 is explicitly indicated via a proposed FreeRTOS firmware and an analytical energy model, even though physical on-device deployment is left as future work.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"ESP32 / ESP32-S3 (theoretically proposed; not physically implemented)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"bearing (Rexnord ZA-2115, IMS 2nd_test, outer race)\",\n \"sensors\": \"accelerometer (model NR)\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

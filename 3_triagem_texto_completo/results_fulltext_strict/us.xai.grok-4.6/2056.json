@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study implements LSTM for RUL/prognostics of aircraft engines in a manufacturing context, but validation uses only synthetic exponential curves plus the NASA C-MAPSS simulation (explicitly called generated/simulation data and results). No real physical or industrial measurements are used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft engine (HPC/fan modules)",
+  "sensors": "T24, T30, T50, P30, Nf, Nc",
+  "signals": "temperature, pressure, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:47:31-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "2056",
+  "title": "Deep Learning for Improved System Remaining Life Prediction",
+  "file": "deep learning for improved system remaining life prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. LSTM-based Prognostic Method",
+    "method: 3. LSTM for Aircraft Engine RUL Prediction",
+    "results: 4. Data Analysis and Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 24617,
+  "truncated": false,
+  "input_tokens": 6462,
+  "output_tokens": 1904,
+  "usage": {
+    "input_tokens": 6462,
+    "output_tokens": 1904,
+    "estimated_cost_usd": 0.026783,
+    "latency_s": 12.3
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"The study implements LSTM for RUL/prognostics of aircraft engines in a manufacturing context, but validation uses only synthetic exponential curves plus the NASA C-MAPSS simulation (explicitly called generated/simulation data and results). No real physical or industrial measurements are used.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"aircraft engine (HPC/fan modules)\",\n \"sensors\": \"T24, T30, T50, P30, Nf, Nc\",\n \"signals\": \"temperature, pressure, rotational speed\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

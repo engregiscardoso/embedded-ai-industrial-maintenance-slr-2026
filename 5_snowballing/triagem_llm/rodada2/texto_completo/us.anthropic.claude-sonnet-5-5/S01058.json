@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The classifier is a fixed analog filter/RMS/differential-amplifier circuit. Only its cutoff frequencies are tuned offline with a cuckoo search optimizer, so no ML model is deployed. It is 'decision tree-inspired' but is not an ML model running on embedded hardware, which also makes C4 doubtful.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Pure analog circuit board (MAX261 filters, AD637 RMS, AD8605); STM32F103 only configures filter parameters",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "BLDC motor (bearing outer raceway faults, Hall sensor fault)",
+  "sensors": "Accelerometer with CT1010L signal conditioner",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01058",
+  "title": "machine learning-inspired analog circuit architecture for motor signal feature extraction and fault diagnosis",
+  "file": "S01058 - machine learning-inspired analog circuit architecture for motor signal feature extraction and fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DESIGN OF THE CLASSIFICATION SYSTEM",
+    "results: III. MODEL PERFORMANCE VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 19620,
+  "truncated": false,
+  "input_tokens": 8399,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 8399,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.020508,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The classifier is a fixed analog filter/RMS/differential-amplifier circuit. Only its cutoff frequencies are tuned offline with a cuckoo search optimizer, so no ML model is deployed. It is 'decision tree-inspired' but is not an ML model running on embedded hardware, which also makes C4 doubtful.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Pure analog circuit board (MAX261 filters, AD637 RMS, AD8605); STM32F103 only configures filter parameters\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BLDC motor (bearing outer raceway faults, Hall sensor fault)\",\"sensors\":\"Accelerometer with CT1010L signal conditioner\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

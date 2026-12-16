@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The edge layer (IIoT gateway) only performs signal conditioning, acquisition and preprocessing (DWT and relative wavelet energy). The LSTM anomaly detection runs on centralized cloud servers, so AI inference is not embedded or at the edge. This makes C4 NOT_MET even though the setting is industrial and uses real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "IIoT gateway (feature extraction only) and microcontroller-based smart sensor nodes; no model specified",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electronic component insertion machine",
+  "sensors": "MEMS accelerometers (1000 Hz sampling)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1184",
+  "title": "edge-to-cloud iiot for condition monitoring in manufacturing systems with ubiquitous smart sensors",
+  "file": "edge-to-cloud iiot for condition monitoring in manufacturing systems with ubiquitous smart sensors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Setup for Hardware Platform",
+    "method: 3. Methodology",
+    "method: 5. Discussions",
+    "results: 4. Experiments and Results",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 32999,
+  "truncated": false,
+  "input_tokens": 12577,
+  "output_tokens": 346,
+  "usage": {
+    "input_tokens": 12577,
+    "output_tokens": 346,
+    "estimated_cost_usd": 0.028614,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The edge layer (IIoT gateway) only performs signal conditioning, acquisition and preprocessing (DWT and relative wavelet energy). The LSTM anomaly detection runs on centralized cloud servers, so AI inference is not embedded or at the edge. This makes C4 NOT_MET even though the setting is industrial and uses real data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"IIoT gateway (feature extraction only) and microcontroller-based smart sensor nodes; no model specified\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"electronic component insertion machine\",\"sensors\":\"MEMS accelerometers (1000 Hz sampling)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

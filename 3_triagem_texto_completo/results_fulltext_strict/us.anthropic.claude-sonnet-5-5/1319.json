@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study trains SVR, Random Forest and XGBoost for RUL prediction on C-MAPSS, and it applies thresholds that turn the RUL into maintenance recommendations. Inference runs through a Python command line or a Streamlit web app on a workstation or server. No embedded or edge deployment is reported, and edge integration is mentioned only as future work. C-MAPSS is also simulated data, so C5 is doubtful.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan aircraft engines (NASA C-MAPSS)",
+  "sensors": "NR (simulated temperature, pressure and rotational speed channels)",
+  "signals": "multivariate time-series sensor data (temperature, pressure, rotational speed, operational settings)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1319",
+  "title": "application of machine learning in predictive maintenance",
+  "file": "application of machine learning in predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD UTILIZED FOR PREDICTIVE MAINTENANCE",
+    "method: IV. SYSTEM STRUCTURE",
+    "method: VI. SUMMARY",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 20724,
+  "truncated": false,
+  "input_tokens": 8421,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 8421,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.020772,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study trains SVR, Random Forest and XGBoost for RUL prediction on C-MAPSS, and it applies thresholds that turn the RUL into maintenance recommendations. Inference runs through a Python command line or a Streamlit web app on a workstation or server. No embedded or edge deployment is reported, and edge integration is mentioned only as future work. C-MAPSS is also simulated data, so C5 is doubtful.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan aircraft engines (NASA C-MAPSS)\",\"sensors\":\"NR (simulated temperature, pressure and rotational speed channels)\",\"signals\":\"multivariate time-series sensor data (temperature, pressure, rotational speed, operational settings)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

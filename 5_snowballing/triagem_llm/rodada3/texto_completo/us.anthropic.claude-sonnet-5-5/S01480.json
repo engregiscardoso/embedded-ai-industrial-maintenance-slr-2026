@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study meets C1, C2 and C3: it trains RF, ANN, kNN and DT models on vibration and temperature data from four induction motors for fault classification. However, all training and evaluation were done in a Jupyter Notebook on a workstation, and the text never mentions edge, embedded or on-device deployment. The conclusion only says the models hold promise for future industrial implementation, so the edge/embedded inference requirement (C4) is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motors (4 motors, 0.75-4 kW), bearing faults and load imbalance",
+  "sensors": "vibration and temperature sensors (models NR)",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:34:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01480",
+  "title": "prediction of induction motor faults using machine learning",
+  "file": "S01480 - prediction of induction motor faults using machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Materials and methods",
+    "results: 3. Result and discussion",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 46328,
+  "truncated": false,
+  "input_tokens": 16427,
+  "output_tokens": 374,
+  "usage": {
+    "input_tokens": 16427,
+    "output_tokens": 374,
+    "estimated_cost_usd": 0.036594,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study meets C1, C2 and C3: it trains RF, ANN, kNN and DT models on vibration and temperature data from four induction motors for fault classification. However, all training and evaluation were done in a Jupyter Notebook on a workstation, and the text never mentions edge, embedded or on-device deployment. The conclusion only says the models hold promise for future industrial implementation, so the edge/embedded inference requirement (C4) is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motors (4 motors, 0.75-4 kW), bearing faults and load imbalance\",\"sensors\":\"vibration and temperature sensors (models NR)\",\"signals\":\"vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

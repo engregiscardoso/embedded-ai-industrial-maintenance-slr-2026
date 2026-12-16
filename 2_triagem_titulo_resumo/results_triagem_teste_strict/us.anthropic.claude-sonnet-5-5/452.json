@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper covers substation operation and maintenance with a CNN-BiLSTM fault warning model (96.4% accuracy 48 h ahead), which is predictive maintenance in a power industrial setting. An edge gateway is part of the architecture, but the abstract does not say where the CNN-BiLSTM inference runs. The data are a measured dataset (SoCal 28-bus), so the edge criterion C4 is only partly shown and is not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "edge gateway (model NR)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "substation equipment (power system, 28-bus)",
+  "sensors": "NR (IEC 61850-9-2 merging/acquisition devices, 4 kHz sampling)",
+  "signals": "electrical measurements (sampled values), NR specifics",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:03:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2173,
+  "output_tokens": 392,
+  "article_id": "452",
+  "doi": "10.1109/PEEEC67807.2025.00120",
+  "title": "design of intelligent operation and maintenance management system for substation integrating digital twin and bim",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper covers substation operation and maintenance with a CNN-BiLSTM fault warning model (96.4% accuracy 48 h ahead), which is predictive maintenance in a power industrial setting. An edge gateway is part of the architecture, but the abstract does not say where the CNN-BiLSTM inference runs. The data are a measured dataset (SoCal 28-bus), so the edge criterion C4 is only partly shown and is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"edge gateway (model NR)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"substation equipment (power system, 28-bus)\",\"sensors\":\"NR (IEC 61850-9-2 merging/acquisition devices, 4 kHz sampling)\",\"signals\":\"electrical measurements (sampled values), NR specifics\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

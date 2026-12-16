@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "Industrial metal stamping machine with an LSTM failure-prediction model trained on real machine event logs (C1, C2, C3 met). The text does not say where the LSTM inference runs. The IoT nodes only acquire and transmit data, and the dashboards are in Node-RED. C4 is therefore NR, which does not trigger exclusion under the decision rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (IoT sensing nodes with microcontroller and Wi-Fi are used only for acquisition)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "400-ton metal stamping machine (Siemens S7 PLC, Sinamics motor controllers)",
+  "sensors": "atmospheric pressure, temperature, humidity, hydraulic pressure and vibration sensing modules (models NR)",
+  "signals": "vibration (300 Hz), hydraulic pressure, temperature, humidity, atmospheric pressure, machine warning/failure event logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1308",
+  "title": "deployment of a smart and predictive maintenance system in an industrial case study",
+  "file": "deployment of a smart and predictive maintenance system in an industrial case study.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM ARCHITECTURE",
+    "method: III. DYNAMIC MONITORING AND PREDICTION",
+    "method: IV. INTELLIGENT MAINTENANCE ASSISTANCE",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 23715,
+  "truncated": false,
+  "input_tokens": 8633,
+  "output_tokens": 445,
+  "usage": {
+    "input_tokens": 8633,
+    "output_tokens": 445,
+    "estimated_cost_usd": 0.021716,
+    "latency_s": 5.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"Industrial metal stamping machine with an LSTM failure-prediction model trained on real machine event logs (C1, C2, C3 met). The text does not say where the LSTM inference runs. The IoT nodes only acquire and transmit data, and the dashboards are in Node-RED. C4 is therefore NR, which does not trigger exclusion under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (IoT sensing nodes with microcontroller and Wi-Fi are used only for acquisition)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"400-ton metal stamping machine (Siemens S7 PLC, Sinamics motor controllers)\",\"sensors\":\"atmospheric pressure, temperature, humidity, hydraulic pressure and vibration sensing modules (models NR)\",\"signals\":\"vibration (300 Hz), hydraulic pressure, temperature, humidity, atmospheric pressure, machine warning/failure event logs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

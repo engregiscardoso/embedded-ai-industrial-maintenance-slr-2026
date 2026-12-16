@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial predictive maintenance case (curing presses in a tyre plant) using an LLM with real operational data, so C1-C3 are met. However, the LLM is combined with a plant data lake and queried by engineers, with no indication of edge, embedded or on-device inference. Because C4 is NR and not NOT_MET, it would not alone exclude the paper, but the inference appears to be server-based and the focus is GenAI for diagnostic query rather than embedded AI, so the review's core is not supported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "tyre curing presses",
+  "sensors": "NR",
+  "signals": "process data (cycle times, steam consumption)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:27:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1826,
+  "output_tokens": 354,
+  "article_id": "1477",
+  "doi": "10.1080/09537287.2026.2670524",
+  "title": "Harnessing Generative Artificial Intelligence for predictive maintenance: a case study in the tyre manufacturing industry",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial predictive maintenance case (curing presses in a tyre plant) using an LLM with real operational data, so C1-C3 are met. However, the LLM is combined with a plant data lake and queried by engineers, with no indication of edge, embedded or on-device inference. Because C4 is NR and not NOT_MET, it would not alone exclude the paper, but the inference appears to be server-based and the focus is GenAI for diagnostic query rather than embedded AI, so the review's core is not supported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"tyre curing presses\",\"sensors\":\"NR\",\"signals\":\"process data (cycle times, steam consumption)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

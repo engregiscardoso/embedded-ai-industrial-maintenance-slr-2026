@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets IIoT condition monitoring of electric motors with implemented NN classifiers plus HMM/Viterbi for fault detection and isolation, evaluated on a public real-audio motor dataset and deployed for inference on an ESP32 microcontroller. C1–C5 are therefore satisfied from the provided text; C6 is not explicitly documented.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino ESP32WROOM-32U",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "DC electric motors",
+  "sensors": "omnidirectional condenser microphone",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:59:37-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1554",
+  "title": "Hybrid Condition Monitoring for IIoT Applications",
+  "file": "Hybrid_Condition_Monitoring_for_IIoT_Applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. Introduction",
+    "method: II. Dataset description",
+    "method: III. Method",
+    "method: IV. Implementation",
+    "results: V. Results",
+    "conclusion: VI. Conclusion"
+  ],
+  "chars_sent": 22950,
+  "truncated": false,
+  "input_tokens": 5598,
+  "output_tokens": 2014,
+  "usage": {
+    "input_tokens": 5598,
+    "output_tokens": 2014,
+    "estimated_cost_usd": 0.025608,
+    "latency_s": 12.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper targets IIoT condition monitoring of electric motors with implemented NN classifiers plus HMM/Viterbi for fault detection and isolation, evaluated on a public real-audio motor dataset and deployed for inference on an ESP32 microcontroller. C1–C5 are therefore satisfied from the provided text; C6 is not explicitly documented.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Arduino ESP32WROOM-32U\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"DC electric motors\",\n  \"sensors\": \"omnidirectional condenser microphone\",\n  \"signals\": \"acoustic\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

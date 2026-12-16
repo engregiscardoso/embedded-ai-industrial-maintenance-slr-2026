@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract describes a TinyML predictive-maintenance system for low-cost industrial motors, pumps, fans and compressors, with an 8-bit quantized autoencoder running on-device on an ESP32-S3. C1–C3 are therefore met; C4 is met (on-microcontroller inference); C5 and C6 are not shown as violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "motors, pumps, fans, compressors",
+  "sensors": "ADXL345 three-axis accelerometer, clamp-on current sensor, casing temperature sensor",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:55:52-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1224,
+  "output_tokens": 2078,
+  "article_id": "S00521",
+  "doi": "10.22214/ijraset.2026.85424",
+  "title": "TinyML-Based Predictive Maintenance System for Low-Cost Industrial Equipment",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The abstract describes a TinyML predictive-maintenance system for low-cost industrial motors, pumps, fans and compressors, with an 8-bit quantized autoencoder running on-device on an ESP32-S3. C1–C3 are therefore met; C4 is met (on-microcontroller inference); C5 and C6 are not shown as violated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ESP32-S3\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"motors, pumps, fans, compressors\",\n \"sensors\": \"ADXL345 three-axis accelerometer, clamp-on current sensor, casing temperature sensor\",\n \"signals\": \"vibration, current, temperature\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

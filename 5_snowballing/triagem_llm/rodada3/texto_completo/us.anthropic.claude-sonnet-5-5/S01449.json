@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5, C4",
+  "justification": "The wind turbine data come from a FAST-based benchmark simulation, so validation is on simulated data (C5 NOT_MET). The TFF generalization dataset is real, but it is a secondary experiment and does not change the main validation. Edge inference is only described conceptually: clients download the model and diagnose 'locally'. All experiments ran on a desktop PC with a GPU, with no embedded hardware, so C4 is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (desktop PC with Intel i5-12490 and GPU used to simulate clients)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "offshore 5-MW wind turbine (benchmark); three-phase flow facility (generalization)",
+  "sensors": "SCADA sensor variables (15 in the benchmark); process variables (24 in the TFF)",
+  "signals": "multivariate SCADA time series (wind speed, rotor speed, power, etc.); flow, density, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01449",
+  "title": "a federated learning framework for cloud–edge collaborative fault diagnosis of wind turbines",
+  "file": "S01449 - a federated learning framework for cloud–edge collaborative fault diagnosis of wind turbines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROBLEM DESCRIPTION AND MOTIVATION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "method: V. GENERALIZATION EXPERIMENT",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 73390,
+  "truncated": false,
+  "input_tokens": 27064,
+  "output_tokens": 442,
+  "usage": {
+    "input_tokens": 27064,
+    "output_tokens": 442,
+    "estimated_cost_usd": 0.058548,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5, C4\",\"justification\":\"The wind turbine data come from a FAST-based benchmark simulation, so validation is on simulated data (C5 NOT_MET). The TFF generalization dataset is real, but it is a secondary experiment and does not change the main validation. Edge inference is only described conceptually: clients download the model and diagnose 'locally'. All experiments ran on a desktop PC with a GPU, with no embedded hardware, so C4 is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (desktop PC with Intel i5-12490 and GPU used to simulate clients)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"offshore 5-MW wind turbine (benchmark); three-phase flow facility (generalization)\",\"sensors\":\"SCADA sensor variables (15 in the benchmark); process variables (24 in the TFF)\",\"signals\":\"multivariate SCADA time series (wind speed, rotor speed, power, etc.); flow, density, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

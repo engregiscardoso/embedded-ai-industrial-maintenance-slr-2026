@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract describes an IoT/ESP32 prototype for predictive maintenance of rotating machines (fans, motors) that applies ML (anomaly detection/classification) to real vibration/acoustic measurements from a physical test under imbalance and wear, reporting ~73% detection accuracy. C4 is indicated by the microcontroller/embedded system even without an explicit on-device inference statement; C5 is met by the physical prototype; C6 is unstated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machinery (fans, low-power motors)",
+  "sensors": "MEMS accelerometer, MEMS microphone",
+  "signals": "vibration, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T14:23:00-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1078,
+  "output_tokens": 1926,
+  "article_id": "S00257",
+  "doi": "10.3390/s25216610",
+  "title": "Low-Cost IoT-Based Predictive Maintenance Using Vibration",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The abstract describes an IoT/ESP32 prototype for predictive maintenance of rotating machines (fans, motors) that applies ML (anomaly detection/classification) to real vibration/acoustic measurements from a physical test under imbalance and wear, reporting ~73% detection accuracy. C4 is indicated by the microcontroller/embedded system even without an explicit on-device inference statement; C5 is met by the physical prototype; C6 is unstated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"ESP32 microcontroller\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"rotating machinery (fans, low-power motors)\",\n  \"sensors\": \"MEMS accelerometer, MEMS microphone\",\n  \"signals\": \"vibration, acoustic\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

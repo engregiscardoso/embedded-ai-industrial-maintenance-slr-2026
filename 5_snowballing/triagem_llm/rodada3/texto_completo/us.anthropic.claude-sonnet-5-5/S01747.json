@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes FED-RepNet, a lightweight DL anomaly/fault detection model for power and industrial equipment (PRONOSTIA bearings, insulators, marine machinery). It is evaluated with inference latency, power and energy on ARM Cortex-A72, Raspberry Pi 4B, Jetson Nano/Orin Nano and edge gateways. Public real datasets are used. Maintenance focus is fault detection/condition monitoring, which is acceptable for C2, though the framing is somewhat generic.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ARM Cortex-A72, Raspberry Pi 4B, Jetson Nano, Jetson Orin Nano, Power-Grid MCU, Edge Gateway X1",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "Bearings (PRONOSTIA), power line insulators, marine machinery, power grid equipment",
+  "sensors": "NR",
+  "signals": "vibration, current/voltage waveforms, aerial images, multi-sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01747",
+  "title": "anomaly detection methods for power equipment based on lightweight deep learning and edge computing",
+  "file": "S01747 - anomaly detection methods for power equipment based on lightweight deep learning and edge computing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "method: 4. Experiments",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 45017,
+  "truncated": false,
+  "input_tokens": 17813,
+  "output_tokens": 461,
+  "usage": {
+    "input_tokens": 17813,
+    "output_tokens": 461,
+    "estimated_cost_usd": 0.040236,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper proposes FED-RepNet, a lightweight DL anomaly/fault detection model for power and industrial equipment (PRONOSTIA bearings, insulators, marine machinery). It is evaluated with inference latency, power and energy on ARM Cortex-A72, Raspberry Pi 4B, Jetson Nano/Orin Nano and edge gateways. Public real datasets are used. Maintenance focus is fault detection/condition monitoring, which is acceptable for C2, though the framing is somewhat generic.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ARM Cortex-A72, Raspberry Pi 4B, Jetson Nano, Jetson Orin Nano, Power-Grid MCU, Edge Gateway X1\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Bearings (PRONOSTIA), power line insulators, marine machinery, power grid equipment\",\"sensors\":\"NR\",\"signals\":\"vibration, current/voltage waveforms, aerial images, multi-sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

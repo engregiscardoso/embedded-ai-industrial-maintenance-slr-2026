@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "VARADE, a variational autoregressive CNN, runs real-time anomaly detection on Jetson Xavier NX and AGX Orin edge devices. It was tested on a KUKA cobot in a pilot production line using real IMU and power data. Maintenance focus is somewhat borderline, since the task is anomaly detection (collisions) motivated by early fault detection and preventive maintenance, but it is accepted as fault/anomaly detection for equipment monitoring.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX and Jetson AGX Orin (ESP32 used only for energy meter data collection)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "KUKA LBR iiwa collaborative robot arm in a pilot production line",
+  "sensors": "7 IMUs (DFRobot SEN0386), Eastron SDM230 energy meter",
+  "signals": "acceleration, angular velocity, quaternion orientation, temperature, current, voltage, power, frequency, power factor",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00921",
+  "title": "varade: a variational-based autoregressive model for anomaly detection on the edge",
+  "file": "S00921 - varade a variational-based autoregressive model for anomaly detection on the edge.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 METHODS",
+    "method: 4 INDUSTRIAL CASE STUDY",
+    "conclusion: 5 CONCLUSIONS AND FUTURE WORKS"
+  ],
+  "chars_sent": 28756,
+  "truncated": false,
+  "input_tokens": 12395,
+  "output_tokens": 463,
+  "usage": {
+    "input_tokens": 12395,
+    "output_tokens": 463,
+    "estimated_cost_usd": 0.02942,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"VARADE, a variational autoregressive CNN, runs real-time anomaly detection on Jetson Xavier NX and AGX Orin edge devices. It was tested on a KUKA cobot in a pilot production line using real IMU and power data. Maintenance focus is somewhat borderline, since the task is anomaly detection (collisions) motivated by early fault detection and preventive maintenance, but it is accepted as fault/anomaly detection for equipment monitoring.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX and Jetson AGX Orin (ESP32 used only for energy meter data collection)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"KUKA LBR iiwa collaborative robot arm in a pilot production line\",\"sensors\":\"7 IMUs (DFRobot SEN0386), Eastron SDM230 energy meter\",\"signals\":\"acceleration, angular velocity, quaternion orientation, temperature, current, voltage, power, frequency, power factor\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

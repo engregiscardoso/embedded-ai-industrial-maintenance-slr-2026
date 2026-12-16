@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (rotary asset, IoT sensors, OPC UA digital twin) and centers on predictive maintenance and fault classification using CNN/Siamese few-shot learning, so C1-C3 are met. However, the abstract never says the model runs on an embedded or edge device, so C4 is not demonstrated. Under the decision rule NR on C4 is not grounds for exclusion by itself, but the digital twin appears to be server-based, so I judged embedded/edge inference unsupported and lean toward exclusion for a strict review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rotary asset",
+  "sensors": "IoT vibration sensors (models NR)",
+  "signals": "vibration converted to 2D images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:32:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1890,
+  "output_tokens": 370,
+  "article_id": "1179",
+  "doi": "10.1049/icp.2023.2906",
+  "title": "vibration signal-based fault prediction using few-shot learning in the digital twin ecosystem",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (rotary asset, IoT sensors, OPC UA digital twin) and centers on predictive maintenance and fault classification using CNN/Siamese few-shot learning, so C1-C3 are met. However, the abstract never says the model runs on an embedded or edge device, so C4 is not demonstrated. Under the decision rule NR on C4 is not grounds for exclusion by itself, but the digital twin appears to be server-based, so I judged embedded/edge inference unsupported and lean toward exclusion for a strict review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rotary asset\",\"sensors\":\"IoT vibration sensors (models NR)\",\"signals\":\"vibration converted to 2D images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

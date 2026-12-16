@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 and C6 NR",
+  "justification": "The study experimentally evaluates SVM-based classification of induction-motor bearing conditions for predictive maintenance using measurements from a physical test bench. A Raspberry Pi 3 transfers data to AWS, but the text does not specify where model inference or training occurs; peer review is also not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3 (data transfer; model execution not reported)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Induction motor bearings",
+  "sensors": "VVB001 vibration IO-Link sensor; temperature measurement reported, sensor not specified",
+  "signals": "Vibration (V-RMS, a-RMS, a-Peak, crest factor) and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:28:28-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1564",
+  "title": "Intelligent Fault Diagnosis of Induction Motor Bearings Using SVM Algorithm for Predictive Maintenance Industrial Applications",
+  "file": "intelligent fault diagnosis of induction motor bearings using svm algorithm for predictive maintenance industrial applic.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MODEL TRAINING",
+    "conclusion: IV. CONCLUSIONS"
+  ],
+  "chars_sent": 23887,
+  "truncated": false,
+  "input_tokens": 6079,
+  "output_tokens": 847,
+  "usage": {
+    "input_tokens": 6079,
+    "output_tokens": 847,
+    "estimated_cost_usd": 0.001031,
+    "latency_s": 7.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 and C6 NR\",\"justification\":\"The study experimentally evaluates SVM-based classification of induction-motor bearing conditions for predictive maintenance using measurements from a physical test bench. A Raspberry Pi 3 transfers data to AWS, but the text does not specify where model inference or training occurs; peer review is also not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 3 (data transfer; model execution not reported)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Induction motor bearings\",\"sensors\":\"VVB001 vibration IO-Link sensor; temperature measurement reported, sensor not specified\",\"signals\":\"Vibration (V-RMS, a-RMS, a-Peak, crest factor) and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

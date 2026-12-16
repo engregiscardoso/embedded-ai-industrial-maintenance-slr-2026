@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system diagnoses faults in industrial machinery from vibration signals. SVM, random forest, k-NN and neural networks run on embedded hardware (NanoPi Neo, ESP32) at the edge, with inference times reported. A vibration dataset was collected for different failure scenarios, which indicates real experimental data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NanoPi Neo and ESP32",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial machinery (rotating machine, type not specified)",
+  "sensors": "IEPE piezoelectric vibration sensors (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:57:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1932,
+  "output_tokens": 324,
+  "article_id": "309",
+  "doi": "10.1016/j.sciaf.2026.e03367",
+  "title": "edge ai-powered vibration monitoring system with iepe sensors for predictive maintenance in industrial machinery",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system diagnoses faults in industrial machinery from vibration signals. SVM, random forest, k-NN and neural networks run on embedded hardware (NanoPi Neo, ESP32) at the edge, with inference times reported. A vibration dataset was collected for different failure scenarios, which indicates real experimental data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NanoPi Neo and ESP32\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"industrial machinery (rotating machine, type not specified)\",\"sensors\":\"IEPE piezoelectric vibration sensors (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

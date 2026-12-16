@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study deploys an SVM on a Raspberry Pi 4B edge device for real-time fault detection (anomaly detection) on lab test rigs (gear, bearing, induction motor) using MPU6050 vibration data. It is validated with real experimental bench data and real-time tests, so all core criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (Cortex-A72, 4 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "gear test rig, bearing test rig, induction motor",
+  "sensors": "MPU6050 MEMS accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1144",
+  "title": "artificial intelligence of things based approach for anomaly detection in rotating machines",
+  "file": "artificial intelligence of things based approach for anomaly detection in rotating machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed methodology",
+    "method: 4. Hardware and data acquisition",
+    "method: 6. Managerial and social implication",
+    "results: 5. Results and discussion",
+    "conclusion: 7. Conclusion and future scope"
+  ],
+  "chars_sent": 41349,
+  "truncated": false,
+  "input_tokens": 16474,
+  "output_tokens": 334,
+  "usage": {
+    "input_tokens": 16474,
+    "output_tokens": 334,
+    "estimated_cost_usd": 0.036288,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study deploys an SVM on a Raspberry Pi 4B edge device for real-time fault detection (anomaly detection) on lab test rigs (gear, bearing, induction motor) using MPU6050 vibration data. It is validated with real experimental bench data and real-time tests, so all core criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B (Cortex-A72, 4 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gear test rig, bearing test rig, induction motor\",\"sensors\":\"MPU6050 MEMS accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

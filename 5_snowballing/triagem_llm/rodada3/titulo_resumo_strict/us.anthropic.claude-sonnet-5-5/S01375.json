@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper proposes a lightweight deep learning network for fault diagnosis of bearings and gearboxes (C1, C2, C3 met). However, the abstract only says the model is lightweight and gives no evidence of edge or embedded deployment, and the reduced computational cost alone does not show inference on constrained hardware. Under the rules NR for C4 is not an exclusion reason, but the datasets, which are probably real public bearing and gearbox data, are not stated. The decision is borderline; per strict reading it is EXCLUDE because no embedded or edge inference is indicated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing, gearbox",
+  "sensors": "NR",
+  "signals": "vibration (implied)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:10:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1862,
+  "output_tokens": 371,
+  "article_id": "S01375",
+  "doi": "10.3390/machines10100879",
+  "title": "Lightweight Network with Variable Asymmetric Rebalancing Strategy for Small and Imbalanced Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper proposes a lightweight deep learning network for fault diagnosis of bearings and gearboxes (C1, C2, C3 met). However, the abstract only says the model is lightweight and gives no evidence of edge or embedded deployment, and the reduced computational cost alone does not show inference on constrained hardware. Under the rules NR for C4 is not an exclusion reason, but the datasets, which are probably real public bearing and gearbox data, are not stated. The decision is borderline; per strict reading it is EXCLUDE because no embedded or edge inference is indicated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing, gearbox\",\"sensors\":\"NR\",\"signals\":\"vibration (implied)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

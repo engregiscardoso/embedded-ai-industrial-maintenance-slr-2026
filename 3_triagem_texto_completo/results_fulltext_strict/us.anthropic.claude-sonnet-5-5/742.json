@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is industrial predictive maintenance with deep learning (LSTM/GRU/TCN) and appears to use real data (C-MAPSS and IIoT sensor data). However, the edge part is only mentioned as an option ('edge or cloud devices') and as future work ('integrating edge AI'). No embedded or edge hardware is described or evaluated, so the inference location is not demonstrated to be on the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC lathe, conveyor motor, pump, industrial fan, robotic arm (generic IIoT equipment; C-MAPSS turbofan)",
+  "sensors": "vibration, temperature, pressure, humidity, acoustic (models NR)",
+  "signals": "vibration, temperature, pressure, humidity, acoustic, operating cycles",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "742",
+  "title": "improve deep learning for industrial iot predictive maintenance: mechanisms for time-series forecasting to prevent equipment failure",
+  "file": "improve deep learning for industrial iot predictive maintenance mechanisms for time-series forecasting to prevent equipm.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM IMPLEMENTATION",
+    "results: IV. RESULTAND DISCUSSION:",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 26799,
+  "truncated": false,
+  "input_tokens": 10897,
+  "output_tokens": 408,
+  "usage": {
+    "input_tokens": 10897,
+    "output_tokens": 408,
+    "estimated_cost_usd": 0.025874,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is industrial predictive maintenance with deep learning (LSTM/GRU/TCN) and appears to use real data (C-MAPSS and IIoT sensor data). However, the edge part is only mentioned as an option ('edge or cloud devices') and as future work ('integrating edge AI'). No embedded or edge hardware is described or evaluated, so the inference location is not demonstrated to be on the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC lathe, conveyor motor, pump, industrial fan, robotic arm (generic IIoT equipment; C-MAPSS turbofan)\",\"sensors\":\"vibration, temperature, pressure, humidity, acoustic (models NR)\",\"signals\":\"vibration, temperature, pressure, humidity, acoustic, operating cycles\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

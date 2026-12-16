@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies a deep learning model (QTE-Net) to fault detection on multimodal industrial sensor data in an IIoT setting. It states that the model is optimized for edge deployment and reports model size, quantization, and latency. Validation uses public industrial IoT fault datasets, and no criterion is clearly violated. The edge hardware is never specified and no on-device test is described, so C4 rests on the authors' edge-deployment claims.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial machines/motors (bearings, shaft, heat sink, encoder, circuits)",
+  "sensors": "vibration, thermal, acoustic, current and voltage sensors (models NR)",
+  "signals": "vibration, temperature, acoustic, current, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00514",
+  "title": "qte-net: a quantum-inspired temporal learning network for intelligent fault detection in industrial iot",
+  "file": "S00514 - qte-net a quantum-inspired temporal learning network for intelligent fault detection in industrial iot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 26418,
+  "truncated": false,
+  "input_tokens": 10483,
+  "output_tokens": 383,
+  "usage": {
+    "input_tokens": 10483,
+    "output_tokens": 383,
+    "estimated_cost_usd": 0.024796,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies a deep learning model (QTE-Net) to fault detection on multimodal industrial sensor data in an IIoT setting. It states that the model is optimized for edge deployment and reports model size, quantization, and latency. Validation uses public industrial IoT fault datasets, and no criterion is clearly violated. The edge hardware is never specified and no on-device test is described, so C4 rests on the authors' edge-deployment claims.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial machines/motors (bearings, shaft, heat sink, encoder, circuits)\",\"sensors\":\"vibration, thermal, acoustic, current and voltage sensors (models NR)\",\"signals\":\"vibration, temperature, acoustic, current, voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

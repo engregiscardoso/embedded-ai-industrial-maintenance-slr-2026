@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies machine learning (random forest-based feature selection and classification) to stray flux signals from induction motors for stator fault detection, so C1, C2 and C3 are met. Embedded deployment is only mentioned as a potential future implementation, and no on-device or edge inference is shown. This leaves C4 as NR, but the strict reading of the abstract is that the embedded part is not implemented, which makes it a weak match.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (stator inter-turn short circuit)",
+  "sensors": "external search coil (stray flux sensor)",
+  "signals": "stray flux",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:22:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2019,
+  "output_tokens": 338,
+  "article_id": "S01648",
+  "doi": "10.3390/en18061516",
+  "title": "Detection of Stator Faults in Three-Phase Induction Motors Using Stray Flux and Machine Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies machine learning (random forest-based feature selection and classification) to stray flux signals from induction motors for stator fault detection, so C1, C2 and C3 are met. Embedded deployment is only mentioned as a potential future implementation, and no on-device or edge inference is shown. This leaves C4 as NR, but the strict reading of the abstract is that the embedded part is not implemented, which makes it a weak match.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (stator inter-turn short circuit)\",\"sensors\":\"external search coil (stray flux sensor)\",\"signals\":\"stray flux\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study evaluates RF, SVM, KNN and LSTM on the NASA C-MAPSS dataset for IIoT predictive maintenance (RUL). Edge deployment is only listed as future work, and no embedded or edge inference is reported. C-MAPSS is also simulated data, so C5 is doubtful. Because the edge part is only future work and nothing in the abstract shows edge inference, C4 is treated as not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "NR",
+  "signals": "multivariate sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:09:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1813,
+  "output_tokens": 325,
+  "article_id": "599",
+  "doi": "10.1109/ICCCA66364.2025.11325291",
+  "title": "evaluating machine learning models for iiot driven predictive maintenance using nasa c-mapss dataset",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study evaluates RF, SVM, KNN and LSTM on the NASA C-MAPSS dataset for IIoT predictive maintenance (RUL). Edge deployment is only listed as future work, and no embedded or edge inference is reported. C-MAPSS is also simulated data, so C5 is doubtful. Because the edge part is only future work and nothing in the abstract shows edge inference, C4 is treated as not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engine\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

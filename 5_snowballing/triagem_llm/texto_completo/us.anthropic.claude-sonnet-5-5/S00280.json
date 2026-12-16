@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study proposes an edge-cloud platform for self-diagnostics and intelligent maintenance of LMR infrastructure (IIoT, RF sites). It applies Prophet and SARIMA at the edge on Cisco IR829 industrial routers, plus Random Forest in the cloud, on real data from seven remote sites. C1-C5 are met; C6 is not stated in the text, though the paper is an IEEE conference paper from 2021.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Cisco IR829 Industrial Integrated Services Router (edge node)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Land Mobile Radio (LMR) infrastructure: RF sites, transmitters, antenna system, shelter",
+  "sensors": "motion, temperature, humidity, wind, cellular signal strength, non-contact AC sensors, MOTOTRBO and RF sensors (VSWR, forward and reflected power)",
+  "signals": "temperature, humidity, motion, signal status, AC power, VSWR, forward power, reflected power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00280",
+  "title": "edge-cloud intelligence in self-diagnostic of land mobile radio systems",
+  "file": "S00280 - edge-cloud intelligence in self-diagnostic of land mobile radio systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SELF-DIAGNOSTIC ANALYTICS IN IIOT",
+    "method: IV. EXPERIMENT",
+    "results: V. DISCUSSION OF RESULTS",
+    "conclusion: VI. CONCLUSIONS AND FUTURE RESEARCH WORK"
+  ],
+  "chars_sent": 20569,
+  "truncated": false,
+  "input_tokens": 8160,
+  "output_tokens": 467,
+  "usage": {
+    "input_tokens": 8160,
+    "output_tokens": 467,
+    "estimated_cost_usd": 0.02099,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study proposes an edge-cloud platform for self-diagnostics and intelligent maintenance of LMR infrastructure (IIoT, RF sites). It applies Prophet and SARIMA at the edge on Cisco IR829 industrial routers, plus Random Forest in the cloud, on real data from seven remote sites. C1-C5 are met; C6 is not stated in the text, though the paper is an IEEE conference paper from 2021.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Cisco IR829 Industrial Integrated Services Router (edge node)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Land Mobile Radio (LMR) infrastructure: RF sites, transmitters, antenna system, shelter\",\"sensors\":\"motion, temperature, humidity, wind, cellular signal strength, non-contact AC sensors, MOTOTRBO and RF sensors (VSWR, forward and reflected power)\",\"signals\":\"temperature, humidity, motion, signal status, AC power, VSWR, forward power, reflected power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

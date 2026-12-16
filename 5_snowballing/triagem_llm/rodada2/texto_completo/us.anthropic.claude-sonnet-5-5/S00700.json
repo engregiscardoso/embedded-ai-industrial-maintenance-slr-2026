@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study compresses a CNN by knowledge distillation and evaluates it on public CWRU and Ottawa bearing datasets, so C1-C3 and C5 are met. However, inference was run only on a laptop CPU (Intel i5-12500H), restricted to a single logical processor to 'simulate' limited resources. No embedded or edge device was used, and deployment on such devices is only stated as a future possibility, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (laptop CPU, single-thread, used to simulate constrained resources)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU and Ottawa test rigs)",
+  "sensors": "vibration accelerometers (models not given)",
+  "signals": "vibration (CWT scalograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:44:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00700",
+  "title": "an integrated framework for bearing fault diagnosis: convolutional neural network model compression through knowledge distillation",
+  "file": "S00700 - an integrated framework for bearing fault diagnosis convolutional neural network model compression through knowledge distillation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED FAULT DIAGNOSIS FRAMEWORK",
+    "results: IV. EXPERIMENTAL SETUP AND RESULT ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 46102,
+  "truncated": false,
+  "input_tokens": 17403,
+  "output_tokens": 376,
+  "usage": {
+    "input_tokens": 17403,
+    "output_tokens": 376,
+    "estimated_cost_usd": 0.038566,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study compresses a CNN by knowledge distillation and evaluates it on public CWRU and Ottawa bearing datasets, so C1-C3 and C5 are met. However, inference was run only on a laptop CPU (Intel i5-12500H), restricted to a single logical processor to 'simulate' limited resources. No embedded or edge device was used, and deployment on such devices is only stated as a future possibility, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (laptop CPU, single-thread, used to simulate constrained resources)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU and Ottawa test rigs)\",\"sensors\":\"vibration accelerometers (models not given)\",\"signals\":\"vibration (CWT scalograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

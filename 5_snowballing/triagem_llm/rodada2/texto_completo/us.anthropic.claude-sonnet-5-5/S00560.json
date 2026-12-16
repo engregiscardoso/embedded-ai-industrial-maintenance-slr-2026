@@ -1,0 +1,47 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial fault diagnosis application (wood slicing machine, electromagnetic valve) that trains and runs a real neural network on real sound data. However, inference runs in software on a desktop personal computer (NEC PC-9821, Pentium 166MHz) connected to an external FFT analyzer. That is a standard PC setup, not an embedded, edge or resource-constrained deployment, and the text does not describe it as edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (desktop PC NEC PC-9821-Xa16 with external FFT analyzer RION SA-74B)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wood slicing machine, electromagnetic valve piping",
+  "sensors": "RION NL-15 sound meter",
+  "signals": "acoustic (power spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00560",
+  "title": "study of machine fault diagnosis system using neural networks",
+  "file": "S00560 - study of machine fault diagnosis system using neural networks.pdf",
+  "sections_status": "full_text",
+  "sections_used": [
+    "full_text"
+  ],
+  "chars_sent": 19770,
+  "truncated": false,
+  "input_tokens": 9375,
+  "output_tokens": 383,
+  "usage": {
+    "input_tokens": 9375,
+    "output_tokens": 383,
+    "estimated_cost_usd": 0.02258,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial fault diagnosis application (wood slicing machine, electromagnetic valve) that trains and runs a real neural network on real sound data. However, inference runs in software on a desktop personal computer (NEC PC-9821, Pentium 166MHz) connected to an external FFT analyzer. That is a standard PC setup, not an embedded, edge or resource-constrained deployment, and the text does not describe it as edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (desktop PC NEC PC-9821-Xa16 with external FFT analyzer RION SA-74B)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wood slicing machine, electromagnetic valve piping\",\"sensors\":\"RION NL-15 sound meter\",\"signals\":\"acoustic (power spectrum)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

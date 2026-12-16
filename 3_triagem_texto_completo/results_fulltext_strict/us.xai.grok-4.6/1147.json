@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study implements association-rule mining (Apriori) for RUL-based predictive maintenance of turbojet engines in an industrial/CMMS setting, satisfying C1–C3. Validation uses exclusively the NASA C-MAPSS dataset, which the text itself describes as a simulation of turbojet degradation, so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbojet engine",
+  "sensors": "21 sensors (unspecified types) plus 3 operational parameters",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:06:01-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1147",
+  "title": "improving existing cmms software packages using association rules",
+  "file": "improving existing cmms software packages using association rules.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. PRINCIPLES AND OBJECTIVES",
+    "results: 4. APPROACH DESCRIPTION AND EXPERIMENTAL RESULTS",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 28201,
+  "truncated": false,
+  "input_tokens": 8743,
+  "output_tokens": 2416,
+  "usage": {
+    "input_tokens": 8743,
+    "output_tokens": 2416,
+    "estimated_cost_usd": 0.03518,
+    "latency_s": 16.2
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The study implements association-rule mining (Apriori) for RUL-based predictive maintenance of turbojet engines in an industrial/CMMS setting, satisfying C1–C3. Validation uses exclusively the NASA C-MAPSS dataset, which the text itself describes as a simulation of turbojet degradation, so C5 is NOT_MET.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"turbojet engine\",\n  \"sensors\": \"21 sensors (unspecified types) plus 3 operational parameters\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

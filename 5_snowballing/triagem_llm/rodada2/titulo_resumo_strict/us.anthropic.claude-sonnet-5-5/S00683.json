@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The study predicts thermal displacement of machine tools for error compensation, which is not maintenance, diagnosis, prognosis or equipment health monitoring. It uses ML models in an industrial machine tool context, and edge deployment on a Raspberry Pi is only proposed as a conclusion. Because C2 is not met, the article is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (proposed)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "lathe machine tool (five-axis thermal displacement)",
+  "sensors": "temperature sensors at multiple machine locations; speed and torque",
+  "signals": "temperature, speed, torque, displacement time series",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:19:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1958,
+  "output_tokens": 342,
+  "article_id": "S00683",
+  "doi": "10.3390/s24082531",
+  "title": "An Intelligent Thermal Compensation System Using Edge Computing for Machine Tools",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The study predicts thermal displacement of machine tools for error compensation, which is not maintenance, diagnosis, prognosis or equipment health monitoring. It uses ML models in an industrial machine tool context, and edge deployment on a Raspberry Pi is only proposed as a conclusion. Because C2 is not met, the article is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi (proposed)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"lathe machine tool (five-axis thermal displacement)\",\"sensors\":\"temperature sensors at multiple machine locations; speed and torque\",\"signals\":\"temperature, speed, torque, displacement time series\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (automated parking garage with PLC, motors and sensors) and centers on predictive maintenance. It implements an LLM-based health assessment validated on real operational data. However, the text never says where inference runs (no edge, embedded or on-device deployment), and the LLM approach suggests server-side processing. The strict reading gives C4 as not evidenced, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Siemens S7-1500 PLC used only for control and data acquisition)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "automated parking garage (lifting and traversing mechanisms, motors, bearings)",
+  "sensors": "current, voltage, vibration, bearing temperature sensors (models NR)",
+  "signals": "motor current, voltage, vibration, temperature, PLC status",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "212",
+  "title": "integrated digital twin and predictive maintenance for intelligent automated parking",
+  "file": "integrated digital twin and predictive maintenance for intelligent automated parking.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. OVERALL SYSTEM ARCHITECTURE",
+    "method: III. KEY TECHNICAL METHODOLOGIES",
+    "results: IV. SYSTEM FUNCTIONAL ANALYSIS",
+    "results: V. EXPERIMENTAL RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 14321,
+  "truncated": false,
+  "input_tokens": 6736,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 6736,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.017352,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (automated parking garage with PLC, motors and sensors) and centers on predictive maintenance. It implements an LLM-based health assessment validated on real operational data. However, the text never says where inference runs (no edge, embedded or on-device deployment), and the LLM approach suggests server-side processing. The strict reading gives C4 as not evidenced, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Siemens S7-1500 PLC used only for control and data acquisition)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"automated parking garage (lifting and traversing mechanisms, motors, bearings)\",\"sensors\":\"current, voltage, vibration, bearing temperature sensors (models NR)\",\"signals\":\"motor current, voltage, vibration, temperature, PLC status\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers bearing fault diagnosis with ML (a lightweight student model trained via distillation) on the CWRU and PU public datasets, so C1, C2, C3 and C5 are met. However, it never states that the model runs on an embedded or edge device. It only mentions a lightweight model (4.15K parameters, 0.46M FLOPs) and \"resource-constrained environments\" as a theoretical reference, so C4 is not demonstrated. Under the stated rule, NR on C4 alone is not an exclusion reason, so this is a borderline case, but the edge/embedded focus is only implied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:38:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2056,
+  "output_tokens": 372,
+  "article_id": "S01140",
+  "doi": "10.1088/2631-8695/ae86ae",
+  "title": "A limited-data rolling bearing fault diagnosis method based on reptile-optimized decoupled knowledge distillation",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers bearing fault diagnosis with ML (a lightweight student model trained via distillation) on the CWRU and PU public datasets, so C1, C2, C3 and C5 are met. However, it never states that the model runs on an embedded or edge device. It only mentions a lightweight model (4.15K parameters, 0.46M FLOPs) and \\\"resource-constrained environments\\\" as a theoretical reference, so C4 is not demonstrated. Under the stated rule, NR on C4 alone is not an exclusion reason, so this is a borderline case, but the edge/embedded focus is only implied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

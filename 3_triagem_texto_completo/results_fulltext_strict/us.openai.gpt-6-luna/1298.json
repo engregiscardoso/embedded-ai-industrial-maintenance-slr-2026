@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study evaluates fault diagnosis and condition monitoring on a physical small-scale wind-turbine test rig using an implemented ANN. Although the abstract mentions an edge-developed algorithm, the methodology states that data are sent to a centralized cloud computer to determine equipment health, so inference is not shown to run locally.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NI 9234 C-series module and cDAQ-9178 CompactDAQ chassis are used for data acquisition; no embedded inference hardware reported",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Small-scale wind-turbine test rig; bearings and shafts",
+  "sensors": "Two single-axis accelerometers, one tri-axial accelerometer, microphone, temperature sensor, light sensor for rotational speed",
+  "signals": "Vibration, acoustic, temperature, rotational speed",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:20:41-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1298",
+  "title": "an ai driven real-time 3-d representation of an off-shore wt for fault diagnosis and monitoring",
+  "file": "an ai driven real-time 3-d representation of an off-shore wt for fault diagnosis and monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHODOLOGY",
+    "results: 3. RESULTS",
+    "conclusion: 4. CONCLUSION"
+  ],
+  "chars_sent": 15522,
+  "truncated": false,
+  "input_tokens": 3978,
+  "output_tokens": 897,
+  "usage": {
+    "input_tokens": 3978,
+    "output_tokens": 897,
+    "estimated_cost_usd": 0.000846,
+    "latency_s": 7.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study evaluates fault diagnosis and condition monitoring on a physical small-scale wind-turbine test rig using an implemented ANN. Although the abstract mentions an edge-developed algorithm, the methodology states that data are sent to a centralized cloud computer to determine equipment health, so inference is not shown to run locally.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NI 9234 C-series module and cDAQ-9178 CompactDAQ chassis are used for data acquisition; no embedded inference hardware reported\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Small-scale wind-turbine test rig; bearings and shafts\",\"sensors\":\"Two single-axis accelerometers, one tri-axial accelerometer, microphone, temperature sensor, light sensor for rotational speed\",\"signals\":\"Vibration, acoustic, temperature, rotational speed\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

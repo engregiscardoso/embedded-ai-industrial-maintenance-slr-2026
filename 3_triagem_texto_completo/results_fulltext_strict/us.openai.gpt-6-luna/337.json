@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates predictive fault detection for an industrial oil-and-gas power supply using an implemented quantized neural network. Inference runs on an STM32H7 microcontroller, and validation uses telemetry from a physical prototype under controlled perturbations and endurance testing; the text identifies the article as accepted for IEEE Transactions on Industrial Informatics.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H7 microcontroller (STM32H743VIT6); ESP32-WROOM-32 gateway for connectivity",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Industrial AC–DC backbone power-supply prototype",
+  "sensors": "HLW8032 energy metering IC; INA226 digital power monitor; SHT31 temperature/humidity sensor; SC30 NTC thermistor probe with AD4114 ADC",
+  "signals": "AC input voltage and current; DC output voltage and load current; temperature; humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:45-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "337",
+  "title": "design and experimental validation of a secure, ml-enabled iiot power supply for the oil and gas industry",
+  "file": "Design_and_Experimental_Validation_of_a_Secure_ML-Enabled_IIoT_Power_Supply_for_the_Oil_and_Gas_Industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. PROPOSED SYSTEM DESIGN",
+    "results: IV. IMPLEMENTATION RESULTS",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 50576,
+  "truncated": false,
+  "input_tokens": 11637,
+  "output_tokens": 523,
+  "usage": {
+    "input_tokens": 11637,
+    "output_tokens": 523,
+    "estimated_cost_usd": 0.001425,
+    "latency_s": 4.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates predictive fault detection for an industrial oil-and-gas power supply using an implemented quantized neural network. Inference runs on an STM32H7 microcontroller, and validation uses telemetry from a physical prototype under controlled perturbations and endurance testing; the text identifies the article as accepted for IEEE Transactions on Industrial Informatics.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H7 microcontroller (STM32H743VIT6); ESP32-WROOM-32 gateway for connectivity\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Industrial AC–DC backbone power-supply prototype\",\"sensors\":\"HLW8032 energy metering IC; INA226 digital power monitor; SHT31 temperature/humidity sensor; SC30 NTC thermistor probe with AD4114 ADC\",\"signals\":\"AC input voltage and current; DC output voltage and load current; temperature; humidity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

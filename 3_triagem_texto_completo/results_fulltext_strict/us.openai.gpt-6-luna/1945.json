@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The study centers on industrial predictive maintenance and implements KNN-based fault candidate detection and PCA fault detection, with inference described for edge nodes. However, its validation uses only the Tennessee Eastman benchmark, which the text explicitly identifies as a process simulation, so validation with real data is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (edge nodes are described, but no specific hardware is identified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman process (simulated chemical process; specific equipment NR)",
+  "sensors": "Process features/variables; sensor types and models NR",
+  "signals": "Continuous and manipulated process measurements",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:48:44-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1945",
+  "title": "Empowering IoT Predictive Maintenance Solutions with AI: A Distributed System for Manufacturing Plant-Wide Monitoring",
+  "file": "empowering iot predictive maintenance solutions with ai a distributed system for manufacturing plant-wide monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. RELATED WORKS",
+    "conclusion: V. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 43984,
+  "truncated": false,
+  "input_tokens": 10532,
+  "output_tokens": 630,
+  "usage": {
+    "input_tokens": 10532,
+    "output_tokens": 630,
+    "estimated_cost_usd": 0.001368,
+    "latency_s": 5.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The study centers on industrial predictive maintenance and implements KNN-based fault candidate detection and PCA fault detection, with inference described for edge nodes. However, its validation uses only the Tennessee Eastman benchmark, which the text explicitly identifies as a process simulation, so validation with real data is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (edge nodes are described, but no specific hardware is identified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman process (simulated chemical process; specific equipment NR)\",\"sensors\":\"Process features/variables; sensor types and models NR\",\"signals\":\"Continuous and manipulated process measurements\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

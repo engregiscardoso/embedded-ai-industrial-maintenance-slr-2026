@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study benchmarks 20 AI models for stator inter-turn short circuit detection in industrial induction motors. Models are deployed and evaluated on a Raspberry Pi 4 for inference time, memory, and energy. It uses a public dataset of real current measurements from a Baldor motor test bench with induced shorts.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (quad-core 1.5 GHz, 2 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "three-phase induction motor (0.75 hp Baldor CM3542) with stator inter-turn short circuit",
+  "sensors": "split-core current transformers",
+  "signals": "three-phase stator current (sampled at 1 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01773",
+  "title": "benchmark-guided artificial intelligence deployment for real-time edge detection of stator inter-turn short circuit faults in electric motors",
+  "file": "S01773 - benchmark-guided artificial intelligence deployment for real-time edge detection of stator inter-turn short circuit faults in electric motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EXPERIMENTAL SETUP",
+    "method: III. BENCHMARKING METHODOLOGY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 19674,
+  "truncated": false,
+  "input_tokens": 9625,
+  "output_tokens": 370,
+  "usage": {
+    "input_tokens": 9625,
+    "output_tokens": 370,
+    "estimated_cost_usd": 0.02295,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study benchmarks 20 AI models for stator inter-turn short circuit detection in industrial induction motors. Models are deployed and evaluated on a Raspberry Pi 4 for inference time, memory, and energy. It uses a public dataset of real current measurements from a Baldor motor test bench with induced shorts.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (quad-core 1.5 GHz, 2 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"three-phase induction motor (0.75 hp Baldor CM3542) with stator inter-turn short circuit\",\"sensors\":\"split-core current transformers\",\"signals\":\"three-phase stator current (sampled at 1 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study evaluates industrial motor condition monitoring and fault diagnosis on a physical motor test bench, using an implemented neural-network TinyML model. The model performs inference on an ESP32 microcontroller; training is performed in the cloud. Publication venue and date are not reported, so C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM 32E microcontroller with an integrated MEMS accelerometer; accelerometer model NR",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Induction motors on a SpectraQuest Machinery Fault Simulator",
+  "sensors": "MEMS accelerometer; commercial sensor model NR",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:08:11-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "972",
+  "title": "a deployable edge computing solution for machine condition monitoring",
+  "file": "A_Deployable_Edge_Computing_Solution_for_Machine_Condition_Monitoring.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM DEVELOPMENT",
+    "results: III. EXPERIMENTAL EVALUATION",
+    "results: IV. RESULTS AND DISCUSSIONS"
+  ],
+  "chars_sent": 27835,
+  "truncated": false,
+  "input_tokens": 6417,
+  "output_tokens": 459,
+  "usage": {
+    "input_tokens": 6417,
+    "output_tokens": 459,
+    "estimated_cost_usd": 0.000871,
+    "latency_s": 4.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study evaluates industrial motor condition monitoring and fault diagnosis on a physical motor test bench, using an implemented neural-network TinyML model. The model performs inference on an ESP32 microcontroller; training is performed in the cloud. Publication venue and date are not reported, so C6 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 WROOM 32E microcontroller with an integrated MEMS accelerometer; accelerometer model NR\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Induction motors on a SpectraQuest Machinery Fault Simulator\",\"sensors\":\"MEMS accelerometer; commercial sensor model NR\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

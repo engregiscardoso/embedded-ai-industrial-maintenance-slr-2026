@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies a CNN-LSTM to real sensor data from a CNC mill, hydraulic press and conveyor for fault prediction in a smart factory, which satisfies C1, C2, C3 and C5. The model was integrated into the factory's edge computing platform, which satisfies C4 (no hardware details given). No criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Factory edge computing platform (model not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC milling machine, hydraulic press, belt conveyor",
+  "sensors": "accelerometers, thermocouples, current transducers, pressure and acoustic sensors (models NR)",
+  "signals": "vibration, temperature, current, pressure, acoustic emissions",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00457",
+  "title": "ai-driven predictive maintenance for smart manufacturing systems: a case study using deep learning on sensor data",
+  "file": "S00457 - AI-DRIVEN PREDICTIVE MAINTENANCE FOR SMART MANUFACTURING SYSTEMS A CASE STUDY USING DEEP LEARNING ON SENSOR DATA.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: INTRODUCTION",
+    "method: RESEARCH METHOD Research Design",
+    "results: RESULTS AND DISCUSSION",
+    "conclusion: CONCLUSION"
+  ],
+  "chars_sent": 29992,
+  "truncated": false,
+  "input_tokens": 10989,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 10989,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.025688,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies a CNN-LSTM to real sensor data from a CNC mill, hydraulic press and conveyor for fault prediction in a smart factory, which satisfies C1, C2, C3 and C5. The model was integrated into the factory's edge computing platform, which satisfies C4 (no hardware details given). No criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Factory edge computing platform (model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC milling machine, hydraulic press, belt conveyor\",\"sensors\":\"accelerometers, thermocouples, current transducers, pressure and acoustic sensors (models NR)\",\"signals\":\"vibration, temperature, current, pressure, acoustic emissions\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

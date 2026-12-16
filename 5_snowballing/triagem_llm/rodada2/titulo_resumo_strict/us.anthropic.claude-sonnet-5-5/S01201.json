@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper addresses bearing fault detection for predictive maintenance in rotating machinery and is evaluated on CWRU, Paderborn and MAFAULDA. The detector is implemented in fixed-point arithmetic on a Cyclone V FPGA (DE1-SoC), which meets the embedded requirement. C3 is borderline, since the SLD detector is a statistical spectral method rather than a learned ML model, but it is a quantitatively evaluated detection algorithm with a ROC-AUC. The criteria are therefore treated as met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Altera DE1-SoC (Cyclone V FPGA)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearings in rotating machinery",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2030,
+  "output_tokens": 385,
+  "article_id": "S01201",
+  "doi": "10.1109/icsipa69622.2026.11720062",
+  "title": "A Scale-Invariant Spectral Line Density Detector for Bearing Fault Detection on FPGA",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper addresses bearing fault detection for predictive maintenance in rotating machinery and is evaluated on CWRU, Paderborn and MAFAULDA. The detector is implemented in fixed-point arithmetic on a Cyclone V FPGA (DE1-SoC), which meets the embedded requirement. C3 is borderline, since the SLD detector is a statistical spectral method rather than a learned ML model, but it is a quantitatively evaluated detection algorithm with a ROC-AUC. The criteria are therefore treated as met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Altera DE1-SoC (Cyclone V FPGA)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling-element bearings in rotating machinery\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

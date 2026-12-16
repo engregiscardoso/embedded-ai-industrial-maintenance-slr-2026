@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study covers tool condition monitoring (tool wear classification) on a CNC lathe, an industrial machining context, as predictive maintenance. A logistic regression model is trained and run on a BeagleBone Black edge node, with the similarity index computed on an Arduino. Validation used real experimental data from the lathe (17 runs, 88% accuracy).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno WiFi Rev2 (sensing/edge node); BeagleBone Black (ML node, ARM Cortex-A8)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC lathe cutting tool (face turning insert)",
+  "sensors": "SCT013 50A/1V current clamp, KY-038 sound sensor, Mikroe LTC1968 RMS-to-DC converter",
+  "signals": "spindle motor current (RMS) and sound",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:47:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00831",
+  "title": "a tool condition monitoring system based on low-cost sensors and an iot platform for rapid deployment",
+  "file": "S00831 - a tool condition monitoring system based on low-cost sensors and an iot platform for rapid deployment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 50755,
+  "truncated": false,
+  "input_tokens": 17973,
+  "output_tokens": 408,
+  "usage": {
+    "input_tokens": 17973,
+    "output_tokens": 408,
+    "estimated_cost_usd": 0.040026,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study covers tool condition monitoring (tool wear classification) on a CNC lathe, an industrial machining context, as predictive maintenance. A logistic regression model is trained and run on a BeagleBone Black edge node, with the similarity index computed on an Arduino. Validation used real experimental data from the lathe (17 runs, 88% accuracy).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Uno WiFi Rev2 (sensing/edge node); BeagleBone Black (ML node, ARM Cortex-A8)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC lathe cutting tool (face turning insert)\",\"sensors\":\"SCT013 50A/1V current clamp, KY-038 sound sensor, Mikroe LTC1968 RMS-to-DC converter\",\"signals\":\"spindle motor current (RMS) and sound\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

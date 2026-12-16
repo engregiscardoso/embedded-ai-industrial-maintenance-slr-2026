@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study addresses leak detection and structural health monitoring of industrial pipelines using deep neural networks (ResNet101, VGG19, MobileNetV2) with an attachable OOD uncertainty module. It mentions resource-constrained industrial deployment, 263K parameters and 5 ms inference, but the edge hardware is not explicitly stated, so C4 is NR. Data includes real OOD samples, so C5 is likely met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial pipeline (leak detection)",
+  "sensors": "NR",
+  "signals": "NR (signal textures, likely vibration/acoustic)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:26:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1940,
+  "output_tokens": 342,
+  "article_id": "S01755",
+  "doi": "10.1016/j.ress.2026.113029",
+  "title": "Pipeline Posterior Scoring Module for out-of-distribution detection via attachable uncertainty quantification",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study addresses leak detection and structural health monitoring of industrial pipelines using deep neural networks (ResNet101, VGG19, MobileNetV2) with an attachable OOD uncertainty module. It mentions resource-constrained industrial deployment, 263K parameters and 5 ms inference, but the edge hardware is not explicitly stated, so C4 is NR. Data includes real OOD samples, so C5 is likely met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial pipeline (leak detection)\",\"sensors\":\"NR\",\"signals\":\"NR (signal textures, likely vibration/acoustic)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

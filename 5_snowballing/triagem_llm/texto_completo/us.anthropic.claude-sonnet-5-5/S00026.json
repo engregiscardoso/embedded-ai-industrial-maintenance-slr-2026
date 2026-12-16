@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "An LSTM fault detector runs on a Raspberry Pi 3 edge device attached to an industrial grinding robot manipulator. It uses real vibration data from the vacuum ejector, with faults induced deliberately on the real machine. It is a peer-reviewed Sensors 2018 paper. Maintenance focus is fault detection and condition monitoring with operator alarms.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 Model B with MCP3008 ADC",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Industrial grinding robot manipulator (vacuum ejector)",
+  "sensors": "Piezoelectric ceramic vibration sensor (analog) with MCP3008 ADC",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:18:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00026",
+  "title": "lired: a light-weight real-time fault detection system for edge computing using lstm recurrent neural networks",
+  "file": "S00026 - lired a light-weight real-time fault detection system for edge computing using lstm recurrent neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. LiReD: Light-Weight Real-Time Fault Detection System",
+    "method: 4. System Implementation",
+    "method: 5. Experiments",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 30993,
+  "truncated": false,
+  "input_tokens": 11931,
+  "output_tokens": 377,
+  "usage": {
+    "input_tokens": 11931,
+    "output_tokens": 377,
+    "estimated_cost_usd": 0.027632,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"An LSTM fault detector runs on a Raspberry Pi 3 edge device attached to an industrial grinding robot manipulator. It uses real vibration data from the vacuum ejector, with faults induced deliberately on the real machine. It is a peer-reviewed Sensors 2018 paper. Maintenance focus is fault detection and condition monitoring with operator alarms.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 Model B with MCP3008 ADC\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Industrial grinding robot manipulator (vacuum ejector)\",\"sensors\":\"Piezoelectric ceramic vibration sensor (analog) with MCP3008 ADC\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

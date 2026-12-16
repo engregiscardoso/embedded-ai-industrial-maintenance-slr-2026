@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET/NR), C5 (NOT_MET)",
+  "justification": "The study compares ML classifiers (KNN, DT, RF, SVM, XGBoost, ANN) for BLDC motor fault diagnosis, but the data come from ANSYS Maxwell/MATLAB simulation refined by AI, so validation uses simulated or synthetic data. No embedded or edge deployment is described; models are trained and evaluated in Python on a workstation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "24V BLDC motor",
+  "sensors": "NR",
+  "signals": "current, voltage (also vibration, temperature, power input listed as features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00742",
+  "title": "ai-enhanced predictive maintenance of bldc motors using machine learning for fault diagnosis and prevention",
+  "file": "S00742 - ai-enhanced predictive maintenance of bldc motors using machine learning for fault diagnosis and prevention.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: i) Electrical Faults ii) Mechanical faults iii) Environmental and other faults",
+    "method: II. OBJECTIVE",
+    "method: III. METHODOLOGY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 19406,
+  "truncated": false,
+  "input_tokens": 8286,
+  "output_tokens": 345,
+  "usage": {
+    "input_tokens": 8286,
+    "output_tokens": 345,
+    "estimated_cost_usd": 0.020022,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET/NR), C5 (NOT_MET)\",\"justification\":\"The study compares ML classifiers (KNN, DT, RF, SVM, XGBoost, ANN) for BLDC motor fault diagnosis, but the data come from ANSYS Maxwell/MATLAB simulation refined by AI, so validation uses simulated or synthetic data. No embedded or edge deployment is described; models are trained and evaluated in Python on a workstation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"24V BLDC motor\",\"sensors\":\"NR\",\"signals\":\"current, voltage (also vibration, temperature, power input listed as features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

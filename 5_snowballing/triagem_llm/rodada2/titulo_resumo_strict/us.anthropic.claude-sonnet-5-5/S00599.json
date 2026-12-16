@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract describes a lightweight CNN (SIRCNN) for rolling bearing fault diagnosis, so C2 and C3 are met and an industrial machine context is implied. However, it never states deployment or inference on embedded or edge hardware. It only mentions a smaller model and lower equipment requirements, so C4 is NR. The abstract also does not make the data source clear, so C5 is NR. Strictly, the edge/embedded core of the review is not evidenced, but under the decision rule NR in C4 alone would not exclude; C1 is the weak point, since only 'rolling bearing' is mentioned without an explicit industrial context.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:14:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1785,
+  "output_tokens": 383,
+  "article_id": "S00599",
+  "doi": "10.1016/j.measurement.2020.107756",
+  "title": "A lightweight neural network with strong robustness for bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract describes a lightweight CNN (SIRCNN) for rolling bearing fault diagnosis, so C2 and C3 are met and an industrial machine context is implied. However, it never states deployment or inference on embedded or edge hardware. It only mentions a smaller model and lower equipment requirements, so C4 is NR. The abstract also does not make the data source clear, so C5 is NR. Strictly, the edge/embedded core of the review is not evidenced, but under the decision rule NR in C4 alone would not exclude; C1 is the weak point, since only 'rolling bearing' is mentioned without an explicit industrial context.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

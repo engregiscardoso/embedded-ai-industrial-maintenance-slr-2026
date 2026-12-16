@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "An LSTM predictive maintenance model is implemented on vibration data (X, Y, Z) for drill bit monitoring, in a construction robot context. However, the LSTM is trained in MATLAB and no on-device or edge inference is described. The Raspberry Pi with Greengrass handles data collection and communication, and analytics run in the cloud (SiteWise), so the AI is not shown running on constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi (data acquisition, Greengrass edge), not shown running the LSTM",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "Hilti Jaibot drilling robot (drill bit)",
+  "sensors": "vibration sensor (model NR), ultrasonic sensor, camera",
+  "signals": "vibration, distance, video, CPU temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1900",
+  "title": "Enhancement of Jaibot: Developing Safety and Monitoring Features for Jaibot Using IoT Technologies",
+  "file": "enhancement of jaibot developing safety and monitoring features for jaibot using iot technologies.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Research Problem",
+    "method: 4. Methodology",
+    "results: 5. Testing and Evaluation",
+    "conclusion: 6. Conclusion and Future Works"
+  ],
+  "chars_sent": 22297,
+  "truncated": false,
+  "input_tokens": 10455,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 10455,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.02479,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"An LSTM predictive maintenance model is implemented on vibration data (X, Y, Z) for drill bit monitoring, in a construction robot context. However, the LSTM is trained in MATLAB and no on-device or edge inference is described. The Raspberry Pi with Greengrass handles data collection and communication, and analytics run in the cloud (SiteWise), so the AI is not shown running on constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi (data acquisition, Greengrass edge), not shown running the LSTM\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Hilti Jaibot drilling robot (drill bit)\",\"sensors\":\"vibration sensor (model NR), ultrasonic sensor, camera\",\"signals\":\"vibration, distance, video, CPU temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

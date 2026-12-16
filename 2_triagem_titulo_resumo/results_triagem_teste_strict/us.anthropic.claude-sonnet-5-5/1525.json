@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C3,C4",
+  "justification": "The system targets passenger vehicles (automotive), not industrial machinery. Processing and analysis are explicitly directed to the cloud, so inference is not embedded or edge. The abstract only reports engine temperature alert tests and does not clearly show an implemented ML model.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Low-cost onboard OBD-II device (Legacy IoV), used only for data acquisition/transmission",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "Legacy passenger vehicles (engine)",
+  "sensors": "OBD-II telemetry (engine temperature)",
+  "signals": "telemetry data, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:29:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1864,
+  "output_tokens": 334,
+  "article_id": "1525",
+  "doi": "10.1109/ETFA65518.2025.11205787",
+  "title": "Intelligent Maintenance System for Legacy Vehicles",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C3,C4\",\"justification\":\"The system targets passenger vehicles (automotive), not industrial machinery. Processing and analysis are explicitly directed to the cloud, so inference is not embedded or edge. The abstract only reports engine temperature alert tests and does not clearly show an implemented ML model.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Low-cost onboard OBD-II device (Legacy IoV), used only for data acquisition/transmission\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Legacy passenger vehicles (engine)\",\"sensors\":\"OBD-II telemetry (engine temperature)\",\"signals\":\"telemetry data, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work deploys an LSTM temperature predictor on a Raspberry Pi fog concentrator for AROL capping machines in an IIoT production line, with the explicit goal of anticipating faults for predictive maintenance; the model is trained and evaluated on real machine and sensor data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "capping machine (AROL J0700)",
+  "sensors": "Nicla Sense ME (Bosch temperature/humidity/pressure)",
+  "signals": "temperature, humidity, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:51:58-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1015",
+  "title": "optimizing lstm-based temperature prediction algorithm for embedded system deployment",
+  "file": "optimizing lstm-based temperature prediction algorithm for embedded system deployment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. STATE OF ART",
+    "method: III. METHODOLOGY AND ARCHITECTURE",
+    "results: IV. EXPERIMENT AND DISCUSSION",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 24457,
+  "truncated": false,
+  "input_tokens": 5394,
+  "output_tokens": 2895,
+  "usage": {
+    "input_tokens": 5394,
+    "output_tokens": 2895,
+    "estimated_cost_usd": 0.030974,
+    "latency_s": 19.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work deploys an LSTM temperature predictor on a Raspberry Pi fog concentrator for AROL capping machines in an IIoT production line, with the explicit goal of anticipating faults for predictive maintenance; the model is trained and evaluated on real machine and sensor data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 4 Model B\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"capping machine (AROL J0700)\",\n  \"sensors\": \"Nicla Sense ME (Bosch temperature/humidity/pressure)\",\n  \"signals\": \"temperature, humidity, pressure\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

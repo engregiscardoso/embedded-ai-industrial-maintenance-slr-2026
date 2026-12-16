@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses SHM and predictive damage assessment of composite structures (explicitly including jet-engine smart-skin applications) via physical coupon and impact-test benches. RF and ANN models are trained and evaluated on the collected voltage/force data to predict impact location, force and cycle. C4 is unstated rather than contradicted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CFRP/GFRP composite laminates (jet-engine smart skin)",
+  "sensors": "embedded PZT 5A1 piezoelectric ceramics (10 mm x 10 mm x 200 um)",
+  "signals": "voltage (piezo), impact force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:55:46-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1038",
+  "title": "feasibility of in-situ health monitoring for composite structure with embedded piezoelectric sensor networks",
+  "file": "feasibility of in-situ health monitoring for composite structure with embedded piezoelectric sensor networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. EMBEDDED PIEZOELECTRIC SENSORS IN COMPOSITE STRUCTURE",
+    "method: 3. IMPACT TEST ON SENSOR-EMBEDDED COMPOSITE STRUCTURE",
+    "results: 4. MACHINE LEARNING ALGORITHM DEVELOPMENT AND VALIDATION",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 35580,
+  "truncated": false,
+  "input_tokens": 8373,
+  "output_tokens": 2833,
+  "usage": {
+    "input_tokens": 8373,
+    "output_tokens": 2833,
+    "estimated_cost_usd": 0.037118,
+    "latency_s": 19.0
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper addresses SHM and predictive damage assessment of composite structures (explicitly including jet-engine smart-skin applications) via physical coupon and impact-test benches. RF and ANN models are trained and evaluated on the collected voltage/force data to predict impact location, force and cycle. C4 is unstated rather than contradicted.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"CFRP/GFRP composite laminates (jet-engine smart skin)\",\n \"sensors\": \"embedded PZT 5A1 piezoelectric ceramics (10 mm x 10 mm x 200 um)\",\n \"signals\": \"voltage (piezo), impact force\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

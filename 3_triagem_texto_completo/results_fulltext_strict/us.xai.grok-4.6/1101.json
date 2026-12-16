@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation uses exclusively the Tennessee Eastman Process (TEP) simulation benchmark (training on 1000 h NOC simulation data and testing on induced-fault simulation runs); the text explicitly states that simulation data were chosen and that no real plant data were used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "chemical process units (reactor, product stripper, vapor-liquid separator, recycle condenser)",
+  "sensors": "temperature, pressure, flow, level and composition sensors (XMEAS 1-41, XMV 1-11)",
+  "signals": "temperature, pressure, flow, level, composition",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:02:02-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1101",
+  "title": "knowledge-enhanced spatiotemporal analysis for anomaly detection in process manufacturing",
+  "file": "knowledge-enhanced spatiotemporal analysis for anomaly detection in process manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methods",
+    "method: 4. Case study Tennessee Eastman process",
+    "results: Knowledge-Enhanced Spatiotemporal Analysis for Anomaly Detection in Process Manufacturing",
+    "results: 5. Results and discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 59569,
+  "truncated": false,
+  "input_tokens": 14953,
+  "output_tokens": 2382,
+  "usage": {
+    "input_tokens": 14953,
+    "output_tokens": 2382,
+    "estimated_cost_usd": 0.048618,
+    "latency_s": 19.9
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"Validation uses exclusively the Tennessee Eastman Process (TEP) simulation benchmark (training on 1000 h NOC simulation data and testing on induced-fault simulation runs); the text explicitly states that simulation data were chosen and that no real plant data were used.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"chemical process units (reactor, product stripper, vapor-liquid separator, recycle condenser)\",\n \"sensors\": \"temperature, pressure, flow, level and composition sensors (XMEAS 1-41, XMV 1-11)\",\n \"signals\": \"temperature, pressure, flow, level, composition\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

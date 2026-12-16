@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements DBN and LSSVM for open-switch fault diagnosis in a PWM rectifier, which is industrial power electronics and fault diagnosis, and it reports experimental results. However, it never states that inference runs on embedded or edge hardware. It gives only a diagnostic time of 2.57 ms, with no mention of a device. C4 is NR, which alone would not exclude, but the application is power converter fault diagnosis. Industrial and maintenance context (C1) is only weakly shown, since the abstract never mentions an industrial setting or equipment health monitoring.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "PWM voltage source rectifier (IGBT switches)",
+  "sensors": "NR",
+  "signals": "current signals",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1858,
+  "output_tokens": 380,
+  "article_id": "S01278",
+  "doi": "10.1109/access.2019.2917311",
+  "title": "Open Switch Fault Diagnosis Method for PWM Voltage Source Rectifier Based on Deep Learning Approach",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements DBN and LSSVM for open-switch fault diagnosis in a PWM rectifier, which is industrial power electronics and fault diagnosis, and it reports experimental results. However, it never states that inference runs on embedded or edge hardware. It gives only a diagnostic time of 2.57 ms, with no mention of a device. C4 is NR, which alone would not exclude, but the application is power converter fault diagnosis. Industrial and maintenance context (C1) is only weakly shown, since the abstract never mentions an industrial setting or equipment health monitoring.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"PWM voltage source rectifier (IGBT switches)\",\"sensors\":\"NR\",\"signals\":\"current signals\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

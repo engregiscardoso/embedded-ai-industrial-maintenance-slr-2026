@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study evaluates regression-based anomaly detection for predictive maintenance of oxygenating compressors in a coal-fired power plant using real SCADA sensor data. Edge is mentioned as context, but the text does not explicitly report where model inference runs; this is NR rather than evidence of cloud-only inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Oxygenating compressors in a flue gas desulphurization installation",
+  "sensors": "Power, bearing temperature, vibration, oil pressure; sensor models NR",
+  "signals": "Power, temperature, vibration, oil pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:20:22-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1294",
+  "title": "regression methods for detecting anomalies in flue gas desulphurization installations in coal-fired power plants based on sensor data",
+  "file": "regression methods for detecting anomalies in flue gas desulphurization installations in coal-fired power plants based o.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Regression-Based Anomaly Detection",
+    "method: 4 Testing Prediction Capabilities",
+    "conclusion: 5 Discussion and Conclusions"
+  ],
+  "chars_sent": 19930,
+  "truncated": false,
+  "input_tokens": 5620,
+  "output_tokens": 465,
+  "usage": {
+    "input_tokens": 5620,
+    "output_tokens": 465,
+    "estimated_cost_usd": 0.000795,
+    "latency_s": 4.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study evaluates regression-based anomaly detection for predictive maintenance of oxygenating compressors in a coal-fired power plant using real SCADA sensor data. Edge is mentioned as context, but the text does not explicitly report where model inference runs; this is NR rather than evidence of cloud-only inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Oxygenating compressors in a flue gas desulphurization installation\",\"sensors\":\"Power, bearing temperature, vibration, oil pressure; sensor models NR\",\"signals\":\"Power, temperature, vibration, oil pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

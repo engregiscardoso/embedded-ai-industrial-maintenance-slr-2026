@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study uses interval-specific LightGBM models on real ship diesel engine data (Wärtsilä 8L20) for EGT-based fault early warning (predictive maintenance). Inference and MLOps run in a containerized, resource-constrained setup that simulates a shipboard edge server (i7 office PC, offline). Validation uses real operational data, with only the fault injections simulated, and no criterion is clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Intel Core i7-10875H, 16GB RAM office PC simulating a shipboard edge server (Docker containers)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Marine diesel engine (Wärtsilä 8L20 generator set), exhaust gas temperature",
+  "sensors": "Shipboard intelligent sensor system (models NR): exhaust temperature, turbocharger speed, turbocharger outlet temperature, load, pressures",
+  "signals": "Temperature, speed, pressure, load (time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01732",
+  "title": "research on dynamic threshold warning and mlops application for marine diesel engine exhaust gas temperature",
+  "file": "S01732 - research on dynamic threshold warning and mlops application for marine diesel engine exhaust gas temperature.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Related Theoretical and Technical Foundations",
+    "method: 3. Core Development Process of the Warning System",
+    "method: 4. MLOps Application",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 71028,
+  "truncated": false,
+  "input_tokens": 25422,
+  "output_tokens": 448,
+  "usage": {
+    "input_tokens": 25422,
+    "output_tokens": 448,
+    "estimated_cost_usd": 0.055324,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study uses interval-specific LightGBM models on real ship diesel engine data (Wärtsilä 8L20) for EGT-based fault early warning (predictive maintenance). Inference and MLOps run in a containerized, resource-constrained setup that simulates a shipboard edge server (i7 office PC, offline). Validation uses real operational data, with only the fault injections simulated, and no criterion is clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Intel Core i7-10875H, 16GB RAM office PC simulating a shipboard edge server (Docker containers)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Marine diesel engine (Wärtsilä 8L20 generator set), exhaust gas temperature\",\"sensors\":\"Shipboard intelligent sensor system (models NR): exhaust temperature, turbocharger speed, turbocharger outlet temperature, load, pressures\",\"signals\":\"Temperature, speed, pressure, load (time series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

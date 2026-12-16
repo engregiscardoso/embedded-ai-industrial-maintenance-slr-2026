@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive maintenance case (RUL of an injection moulding machine bearing) with a 1D CNN trained on real data, so C1, C2, C3 and C5 are met. However, the conclusion states the model runs on the CINECA HPC infrastructure, with data sent to the cloud hourly and RUL retrieved through a REST API. The edge server only does data acquisition and middleware. The statement that the model should run continuously on an edge device is a design intent, not what was implemented, so inference is cloud-only and C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (edge server with KepServerEX/ThingWorx used for data acquisition only; inference on CINECA HPC)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Plastic injection moulding machine (spindle/ball bearing of the toggle closing mechanism)",
+  "sensors": "Pruftechnik VIBGUARD COMPACT (vibration, temperature, rotation), Wago PLC (electric consumption), mould cavity temperature sensors",
+  "signals": "vibration velocity and acceleration, temperature, electric current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1205",
+  "title": "predictive maintenance based on machine learning model",
+  "file": "predictive maintenance based on machine learning model.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Problem Statement",
+    "method: 4 Overall Proposed Architecture",
+    "results: 5 Results and Discussion",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 21946,
+  "truncated": false,
+  "input_tokens": 8287,
+  "output_tokens": 494,
+  "usage": {
+    "input_tokens": 8287,
+    "output_tokens": 494,
+    "estimated_cost_usd": 0.021514,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive maintenance case (RUL of an injection moulding machine bearing) with a 1D CNN trained on real data, so C1, C2, C3 and C5 are met. However, the conclusion states the model runs on the CINECA HPC infrastructure, with data sent to the cloud hourly and RUL retrieved through a REST API. The edge server only does data acquisition and middleware. The statement that the model should run continuously on an edge device is a design intent, not what was implemented, so inference is cloud-only and C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (edge server with KepServerEX/ThingWorx used for data acquisition only; inference on CINECA HPC)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Plastic injection moulding machine (spindle/ball bearing of the toggle closing mechanism)\",\"sensors\":\"Pruftechnik VIBGUARD COMPACT (vibration, temperature, rotation), Wago PLC (electric consumption), mould cavity temperature sensors\",\"signals\":\"vibration velocity and acceleration, temperature, electric current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study diagnoses faults in power transformers (industrial assets) with a multimodal lightweight ViT. The model is distilled and deployed on a Jetson Xavier NX, with latency and power measured. It is evaluated on a real 3-year dataset from 112 transformers.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX (TensorRT)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "high-voltage power transformers (110-500 kV)",
+  "sensors": "accelerometer (vibration), acoustic emission sensor, DGA sensor, partial discharge sensor (models not given)",
+  "signals": "vibration, acoustic emission, dissolved gas, partial discharge (STFT spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01714",
+  "title": "design of transformer fault diagnosis model based on multimodal sensor fusion and edge computing",
+  "file": "S01714 - design of transformer fault diagnosis model based on multimodal sensor fusion and edge computing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. Introduction",
+    "method: II. Related Work",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 13829,
+  "truncated": false,
+  "input_tokens": 6881,
+  "output_tokens": 373,
+  "usage": {
+    "input_tokens": 6881,
+    "output_tokens": 373,
+    "estimated_cost_usd": 0.017492,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study diagnoses faults in power transformers (industrial assets) with a multimodal lightweight ViT. The model is distilled and deployed on a Jetson Xavier NX, with latency and power measured. It is evaluated on a real 3-year dataset from 112 transformers.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX (TensorRT)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"high-voltage power transformers (110-500 kV)\",\"sensors\":\"accelerometer (vibration), acoustic emission sensor, DGA sensor, partial discharge sensor (models not given)\",\"signals\":\"vibration, acoustic emission, dissolved gas, partial discharge (STFT spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

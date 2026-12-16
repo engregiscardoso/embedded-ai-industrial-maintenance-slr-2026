@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study centers on fault diagnosis of CNC manufacturing equipment and implements and evaluates a CNN-LSTM-based AI method using operational data collected from a machine-tool manufacturer’s workshop and user sites. Inference is reported on a GPU workstation, but the text does not establish whether the model is deployed on embedded or edge hardware, so C4 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machining center (spindle, feed system, tool library)",
+  "sensors": "Vibration acceleration sensors, current transformers, temperature sensors, photoelectric encoders, and CNC system state parameters",
+  "signals": "Vibration, current, temperature, encoder feedback, position deviation, control commands",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:41-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "261",
+  "title": "application of artificial intelligence and data mining technology in fault diagnosis of numerical control equipment",
+  "file": "application of artificial intelligence and data mining technology in fault diagnosis of numerical control equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 OPERATION AND MAINTENANCE STRUCTURE MODELING AND MULTI-SOURCE DATA ACQUISITION STRATEGY",
+    "method: 3 FAULT FEATURE EXTRACTION TECHNOLOGY BASED ON DATA MINING",
+    "method: 4 FAULT DIAGNOSIS MODEL BASED ON ARTIFICIAL INTELLIGENCE",
+    "results: 5 SIMULATION EXPERIMENT DESIGN AND RESULT ANALYSIS",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 22223,
+  "truncated": false,
+  "input_tokens": 5814,
+  "output_tokens": 1098,
+  "usage": {
+    "input_tokens": 5814,
+    "output_tokens": 1098,
+    "estimated_cost_usd": 0.00113,
+    "latency_s": 9.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study centers on fault diagnosis of CNC manufacturing equipment and implements and evaluates a CNN-LSTM-based AI method using operational data collected from a machine-tool manufacturer’s workshop and user sites. Inference is reported on a GPU workstation, but the text does not establish whether the model is deployed on embedded or edge hardware, so C4 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machining center (spindle, feed system, tool library)\",\"sensors\":\"Vibration acceleration sensors, current transformers, temperature sensors, photoelectric encoders, and CNC system state parameters\",\"signals\":\"Vibration, current, temperature, encoder feedback, position deviation, control commands\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

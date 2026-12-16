@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work implements ensemble ML (XGBoost and comparators) as the core of a predictive-maintenance framework for industrial centrifugal pumps, using 20 000 real multi-sensor records from a petrochemical plant plus a 30-day live SCADA trial; inference is profiled on Raspberry Pi 4B edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (4 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial centrifugal pumps",
+  "sensors": "temperature probe, vibration accelerometer, pressure transducer, flow meter",
+  "signals": "temperature, vibration, pressure, flow rate, rotational speed, operational hours",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:13:46-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1720",
+  "title": "Explainable Machine Learning for Pump Health Monitoring: Integrating Ensemble Methods with SHAP-based Critical Threshold Identification in Multi-Sensor Systems",
+  "file": "explainable machine learning for pump health monitoring integrating ensemble methods with shap-based critical threshold .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 17348,
+  "truncated": false,
+  "input_tokens": 4289,
+  "output_tokens": 3430,
+  "usage": {
+    "input_tokens": 4289,
+    "output_tokens": 3430,
+    "estimated_cost_usd": 0.032074,
+    "latency_s": 28.3
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The work implements ensemble ML (XGBoost and comparators) as the core of a predictive-maintenance framework for industrial centrifugal pumps, using 20 000 real multi-sensor records from a petrochemical plant plus a 30-day live SCADA trial; inference is profiled on Raspberry Pi 4B edge hardware.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"Raspberry Pi 4B (4 GB RAM)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"industrial centrifugal pumps\",\n \"sensors\": \"temperature probe, vibration accelerometer, pressure transducer, flow meter\",\n \"signals\": \"temperature, vibration, pressure, flow rate, rotational speed, operational hours\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

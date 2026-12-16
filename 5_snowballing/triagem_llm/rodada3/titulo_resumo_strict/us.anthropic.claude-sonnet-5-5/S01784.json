@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The study is on RUL prediction with a lightweight distilled model, which fits industrial predictive maintenance (engines) and implements ML. However, it only states a need for low computing resources and does not report deployment or inference on embedded or edge hardware, so C4 is not shown. N-CMAPSS is a simulated dataset, so C5 is questionable. Under the strict reading, the embedded/edge element is not evidenced.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines (N-CMAPSS)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1942,
+  "output_tokens": 327,
+  "article_id": "S01784",
+  "doi": "10.3390/make8080249",
+  "title": "Knowledge Transfer-Based Heterogeneous Distillation Network for Remaining Useful Life Prediction Under Cross-Working Conditions",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The study is on RUL prediction with a lightweight distilled model, which fits industrial predictive maintenance (engines) and implements ML. However, it only states a need for low computing resources and does not report deployment or inference on embedded or edge hardware, so C4 is not shown. N-CMAPSS is a simulated dataset, so C5 is questionable. Under the strict reading, the embedded/edge element is not evidenced.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engines (N-CMAPSS)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

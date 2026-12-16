@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The SPT-AD model was trained and evaluated on a Google Colab Tesla L4 GPU, so there is no embedded or edge inference. The 'Edge Computing Module' appears only in the data acquisition chain, and the computational savings are reported only as FLOPs. The study meets C1, C2, C3 and C5 (industrial bearing test bench, anomaly detection for predictive maintenance, transformer model, real vibration data), but C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings on Machinery Fault Simulator (MFS) testbed",
+  "sensors": "IEPE accelerometer (3-axis), signal conditioner, DAQ",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01496",
+  "title": "spt-ad: self-supervised pyramidal transformer network-based anomaly detection of time series vibration data",
+  "file": "S01496 - spt-ad self-supervised pyramidal transformer network-based anomaly detection of time series vibration data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. SPT-AD: Self-Supervised Pyramidal Transformer Network-Based Anomaly Detection",
+    "results: 4. Experiment and Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 35889,
+  "truncated": false,
+  "input_tokens": 14838,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 14838,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.033356,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The SPT-AD model was trained and evaluated on a Google Colab Tesla L4 GPU, so there is no embedded or edge inference. The 'Edge Computing Module' appears only in the data acquisition chain, and the computational savings are reported only as FLOPs. The study meets C1, C2, C3 and C5 (industrial bearing test bench, anomaly detection for predictive maintenance, transformer model, real vibration data), but C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings on Machinery Fault Simulator (MFS) testbed\",\"sensors\":\"IEPE accelerometer (3-axis), signal conditioner, DAQ\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

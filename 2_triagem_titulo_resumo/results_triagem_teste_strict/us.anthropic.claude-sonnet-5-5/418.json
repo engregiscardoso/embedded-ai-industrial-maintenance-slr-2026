@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper meets C1, C2 and C3: a CNN-LSTM attention model for fault diagnosis was deployed in a real production environment of 12 production lines. However, it never states that inference runs on edge or embedded hardware. It reports only 8.3 ms latency and 'real-time constraints', so C4 is NR. The decision rule says NR in C4 is not a reason to exclude, so this EXCLUDE is a strict judgment call and the rule would allow INCLUDE. The edge deployment is not evidenced in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial equipment on 12 production lines",
+  "sensors": "NR",
+  "signals": "heterogeneous industrial sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:01:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1832,
+  "output_tokens": 369,
+  "article_id": "418",
+  "doi": "10.1145/3744464.3744465",
+  "title": "data analysis algorithm design and implementation based on deep learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper meets C1, C2 and C3: a CNN-LSTM attention model for fault diagnosis was deployed in a real production environment of 12 production lines. However, it never states that inference runs on edge or embedded hardware. It reports only 8.3 ms latency and 'real-time constraints', so C4 is NR. The decision rule says NR in C4 is not a reason to exclude, so this EXCLUDE is a strict judgment call and the rule would allow INCLUDE. The edge deployment is not evidenced in the abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial equipment on 12 production lines\",\"sensors\":\"NR\",\"signals\":\"heterogeneous industrial sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

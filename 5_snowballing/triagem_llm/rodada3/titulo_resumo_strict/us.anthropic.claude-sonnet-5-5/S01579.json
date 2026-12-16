@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it applies MobileNetV2 transfer learning to detect bearing anomalies on a run-to-failure test platform for predictive maintenance. However, the abstract never says the model runs on embedded or edge hardware. MobileNetV2 is described only as 'lightweight', which does not show edge deployment. Under a strict reading, the embedded/edge focus of the review is not evidenced.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:19:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1936,
+  "output_tokens": 311,
+  "article_id": "S01579",
+  "doi": "10.20855/ijav.2023.28.41993",
+  "title": "Transfer Learning for Anomaly Detection Using Bearings' Vibration Signals",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it applies MobileNetV2 transfer learning to detect bearing anomalies on a run-to-failure test platform for predictive maintenance. However, the abstract never says the model runs on embedded or edge hardware. MobileNetV2 is described only as 'lightweight', which does not show edge deployment. Under a strict reading, the embedded/edge focus of the review is not evidenced.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

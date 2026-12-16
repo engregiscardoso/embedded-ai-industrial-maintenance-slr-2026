@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers fault diagnosis of rotating machinery with a Wasserstein-distance, feature-selection method validated on two benchmark data sets, so C1, C2 and C3 are plausibly met. Embedded use is only claimed as a possibility (\"can be used in embedded hardware\") and no embedded deployment or on-device inference is reported. The decision rule would normally allow INCLUDE when C4 is NR, but this is a strict reading: the embedded/edge aspect is only a future-use claim. C3 is also borderline because the method needs no trained classifier, although it is still a learning-based distance method. Taken together, the evidence is too weak for inclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery (bearings)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:09:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2043,
+  "output_tokens": 397,
+  "article_id": "S00083",
+  "doi": "10.1109/tase.2021.3069109",
+  "title": "Fault Diagnosis of Rotating Machinery Based on Wasserstein Distance and Feature Selection",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers fault diagnosis of rotating machinery with a Wasserstein-distance, feature-selection method validated on two benchmark data sets, so C1, C2 and C3 are plausibly met. Embedded use is only claimed as a possibility (\\\"can be used in embedded hardware\\\") and no embedded deployment or on-device inference is reported. The decision rule would normally allow INCLUDE when C4 is NR, but this is a strict reading: the embedded/edge aspect is only a future-use claim. C3 is also borderline because the method needs no trained classifier, although it is still a learning-based distance method. Taken together, the evidence is too weak for inclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery (bearings)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

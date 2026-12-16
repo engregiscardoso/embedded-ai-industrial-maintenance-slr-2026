@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies a deep neural network to vibration data from an induction motor/machine for fault detection (bearing and belt faults) in condition-based predictive maintenance. The model is optimized for and evaluated on an ESP32 microcontroller with TensorFlow Lite and the Edge Optimized Neural (EON) compiler. Data come from a machine running at 1720 rpm, which indicates a physical test setup.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor / machine with bearings and belt",
+  "sensors": "vibration sensor (model NR)",
+  "signals": "vibration (FFT spectral power, RMS, sampled at 1 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:19:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1767,
+  "output_tokens": 361,
+  "article_id": "859",
+  "doi": "10.1109/GECOST66002.2025.11324570",
+  "title": "low sampling rate of vibration analysis approach for induction motor condition-based predictive maintenance",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies a deep neural network to vibration data from an induction motor/machine for fault detection (bearing and belt faults) in condition-based predictive maintenance. The model is optimized for and evaluated on an ESP32 microcontroller with TensorFlow Lite and the Edge Optimized Neural (EON) compiler. Data come from a machine running at 1720 rpm, which indicates a physical test setup.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor / machine with bearings and belt\",\"sensors\":\"vibration sensor (model NR)\",\"signals\":\"vibration (FFT spectral power, RMS, sampled at 1 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

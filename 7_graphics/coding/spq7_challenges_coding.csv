@@ -1,0 +1,261 @@
+﻿study_id,bib_key,spq7_challenges,spq7_answer
+20,wei2026tfgmamba,Hardware resource constraints; Accuracy-efficiency trade-off; Robustness to noise and operating conditions; Communication and connectivity,Transformer models' high GFLOPs/memory exceed edge capabilities; extracting degradation features from high-frequency vibration is computationally intensive; balancing accuracy vs efficiency; memory-bandwidth/cache bottlenecks on ARM CPUs; robustness to noise and operating-condition variability.
+32,rajasekar2026smart,Robustness to noise and operating conditions; Similar or combined fault signatures; Sensing and physical installation,"Noise from environment/electrical sources; vibration patterns change with speed, load, environment and wear; overlapping patterns and transient disturbances; low-cost MEMS sensor has lower sensitivity/frequency range than industrial piezoelectric accelerometers."
+41,janani2026hybrid,"Hardware resource constraints; Robustness to noise and operating conditions; Similar or combined fault signatures; Data scarcity, labelling and imbalance; Integration, deployment and lifecycle","Deploying large networks on memory/compute-limited microcontrollers/FPGAs; lack of labeled fault data; non-stationarity from environment, component tolerances and operating modes affecting generalization; need for interpretability in safety-critical settings; confusion between similar faults (resistor drift vs capacitor failure)."
+44,sanchez2026framework,"Hardware resource constraints; Accuracy-efficiency trade-off; Data scarcity, labelling and imbalance; Communication and connectivity; Sensing and physical installation; Limited validation scope","Limited processing/memory and energy on MCUs; LoRaWAN low data rates, payload limits and duty-cycle rules (Estimated FL session time for the reference model ~18–20 h at SF9 — Table VI: 3,212 messages, min. 18.4 h — obtained under controlled conditions replicating LoRaWAN, not on a real LoRaWAN network; up to >70 h for larger topologies); packet loss, asynchronous fragment arrival and synchronization; slowest device delays aggregation; non-IID data; class imbalance; threshold selection; deeper models exceed RAM; LoRaWAN transmission energy not measured."
+57,qiao2026lightweight,Hardware resource constraints; Accuracy-efficiency trade-off; Real-time and latency requirements,Sophisticated DL/Transformer models have tens of millions of parameters exceeding edge memory/compute; cloud inference adds latency unsuitable for real time; lightweight models converge poorly without distillation; balancing accuracy and latency.
+72,fahmy2026predictive,"Hardware resource constraints; Robustness to noise and operating conditions; Integration, deployment and lifecycle; Sensing and physical installation",Deploying LSTMs on constrained hardware requires quantization/pruning; black-box models erode trust; translating probabilities into actions (alarm fatigue); vulnerability to sensor malfunction; uncertainty sources not captured; generalization limited to one company/domain; lower forecasting accuracy for volatile humidity and PM2.5.
+155,huang2026lmsconvnet,"Hardware resource constraints; Accuracy-efficiency trade-off; Real-time and latency requirements; Similar or combined fault signatures; Data scarcity, labelling and imbalance","Class imbalance of debris classes, large size variation of debris, real-time deployment constraints on edge devices (computational burden at high debris concentration), confusion among small fatigue/sliding debris."
+157,zhezherya2026lightweight,"Hardware resource constraints; Integration, deployment and lifecycle","Strict memory (<4 GB), compute (1–10 GFLOPS) and energy (1–10 W) limits of industrial hardware; integration of optimization techniques and hardware-specific compilation; Transformers need heavy optimization; GPU required for training."
+239,venkateswarlu2025hybrid,"Real-time and latency requirements; Robustness to noise and operating conditions; Communication and connectivity; Integration, deployment and lifecycle; Limited validation scope","Cloud dependence (latency, communication overhead, privacy), high-dimensional noisy dynamic data, integration with legacy systems, cybersecurity of edge–DT communication, need for broader validation."
+309,hakam2026edge,Hardware resource constraints; Robustness to noise and operating conditions; Limited validation scope,Limited compute/memory on embedded boards; DL models too slow (12–15 ms); controlled lab conditions limit generalization to variable-speed industrial settings.
+337,tran2026design,"Hardware resource constraints; Robustness to noise and operating conditions; Communication and connectivity; Integration, deployment and lifecycle","Integration with legacy SCADA (Modbus RTU/PROFIBUS), environmental hardening (heat, humidity, EMI), offline autonomy in remote sites, cybersecurity compliance (IEC 62443), determinism coexisting with control and protection."
+345,wang2026cryoformer,Hardware resource constraints; Real-time and latency requirements; Robustness to noise and operating conditions; Communication and connectivity,Severe multisource noise and variable operating conditions causing nonstationarity; weak/coupled fault signatures; heavy spatiotemporal models vs edge resources; bandwidth of high-frequency data; sensor amplitude uncertainty.
+361,badour2026calibrated,"Hardware resource constraints; Robustness to noise and operating conditions; Integration, deployment and lifecycle; Sensing and physical installation","Heterogeneous sensors with different rates, noisy ground truth, uncalibrated overconfident networks, embedded compute limits, sensor drift (thermocouple offset, load-cell creep), missing data, distribution shift across printers."
+363,shoba2026whispernet,Hardware resource constraints; Real-time and latency requirements,"Severe MCU constraints (<500 KB memory, <100 mW, <300 MHz); high sampling rates and complex temporal patterns; deterministic real-time execution; binary-only scope and data-specific training."
+411,kadechkar2025connected,Robustness to noise and operating conditions; Similar or combined fault signatures; Sensing and physical installation,Invasive/inaccessible ECU sensors; hardware constraints of on-sensor ML; overlapping vibration patterns in transient modes (acceleration/deceleration) causing poor generalization and ambiguous outputs/false positives.
+455,chen2025design,"Hardware resource constraints; Communication and connectivity; Integration, deployment and lifecycle","Heterogeneity of devices, protocols (OPC UA, Modbus, MQTT) and data formats complicating integration; limited edge compute resources."
+552,kim2025edge,"Hardware resource constraints; Communication and connectivity; Integration, deployment and lifecycle",Heterogeneous legacy protocols; resource-limited RTUs; security; scaling to thousands of machines; operator trust and training.
+567,martins2025edge,Real-time and latency requirements; Communication and connectivity,"Cloud latency and connectivity reliability; underutilization of edge devices; model updating, performance monitoring and coordination at the edge; lack of validation on real industrial systems."
+604,delafuente2025enhancing,Hardware resource constraints; Accuracy-efficiency trade-off; Real-time and latency requirements; Communication and connectivity,"Remote rugged sites with unreliable connectivity; MCU memory limits (~120 KB contiguous); accuracy loss with compression; battery constraints; trade-offs between accuracy, latency and energy; secure node provisioning."
+641,li2025fl,"Hardware resource constraints; Accuracy-efficiency trade-off; Real-time and latency requirements; Data scarcity, labelling and imbalance; Communication and connectivity; Integration, deployment and lifecycle","Data privacy and security, constrained edge compute, heterogeneity of devices, bandwidth and latency of cloud-centric fusion, malicious/faulty FL clients, data imbalance across clients."
+866,senthilkumar2025ai,Robustness to noise and operating conditions; Communication and connectivity; Limited validation scope,Controlled fault induction not representing natural degradation; electromagnetic interference and temperature effects on sensors; sensor bandwidth limitations; generalization across manufacturers.
+692,barbadekar2025optimized,Hardware resource constraints; Accuracy-efficiency trade-off; Communication and connectivity; Limited validation scope,Microcontroller memory/compute limits for complex/multi-class models; trade-off between model size and accuracy; controlled lab evaluation; cloud dependence for visualization.
+694,velasco2025interpretable,"Hardware resource constraints; Accuracy-efficiency trade-off; Robustness to noise and operating conditions; Integration, deployment and lifecycle; Limited validation scope",Trade-off between accuracy and interpretability; incomplete/noisy data; computational requirements; static BN lacking temporal memory; generalization beyond a single machine type.
+696,Montes_S_nchez_2025,Hardware resource constraints; Robustness to noise and operating conditions,"Limited MCU RAM (largest model exceeded RAM); RNN training cost; noise from nearby devices in field; different operating conditions (speed, liquid, tube); long-term monitoring."
+709,prakash2025hybrid,Hardware resource constraints; Robustness to noise and operating conditions; Sensing and physical installation,Noise and varying loads degrading temporal models; computational intensity of advanced models; false alerts; unseen operating regimes and sensor drift; longer training time.
+746,vashishth2025device,Hardware resource constraints; Accuracy-efficiency trade-off; Robustness to noise and operating conditions,Balancing accuracy with limited compute and energy; footprint limits; background industrial noise; dependence on preprocessing and complexity estimation limits transferability; threshold tuning.
+747,martinezrau2025ondevice,"Robustness to noise and operating conditions; Data scarcity, labelling and imbalance",Recognizing abnormal cycles; generalization across datasets and machine aging/drift; retraining needed for new machines; labeling effort.
+68,tran2026secure,"Hardware resource constraints; Robustness to noise and operating conditions; Communication and connectivity; Integration, deployment and lifecycle","Integrating SCADA communication, cybersecurity and ML in constrained controller; harsh environments (temperature, humidity, EMI); need for real-world fault signatures."
+855,safiullin2025investigation,"Hardware resource constraints; Robustness to noise and operating conditions; Data scarcity, labelling and imbalance; Communication and connectivity; Integration, deployment and lifecycle","Label scarcity, data/model silos due to privacy, concept drift, edge compute and power constraints, non-IID data, connectivity reliance (5G URLLC), digital twin fidelity limits, integration into PLC hardware."
+894,chen2025uav,"Integration, deployment and lifecycle","Airspace approval, data security (interception risk), extreme weather affecting batteries and motors, small target detection in complex backgrounds."
+898,keshavarz2025containerized,"Hardware resource constraints; Robustness to noise and operating conditions; Integration, deployment and lifecycle",Need for significant processing resources and complexity of scalable AI on edge; deep models need large data and degradation-stage data; overfitting; data drift.
+899,mayaluri2025computational,"Hardware resource constraints; Communication and connectivity; Integration, deployment and lifecycle","AI training overhead and periodic retraining, integration with heterogeneous legacy PLCs (protocols, firmware), cybersecurity risks, computational overhead."
+958,artiushenko2024resource,Hardware resource constraints; Real-time and latency requirements,"Limited compute and memory on edge devices, ML libraries mostly for x86 not ARM, data loss at high sampling rates, stacked model may lose real-time capability, scaling and versatility across equipment."
+972,Zhao_2024_I2MTC,Hardware resource constraints; Real-time and latency requirements; Similar or combined fault signatures,"Limited RAM/compute on MCU precluding complex models, continuous high-frequency sampling without data loss, power consumption for battery devices, phase loss fault hard to distinguish."
+973,lazzaro2024edgepd,"Hardware resource constraints; Robustness to noise and operating conditions; Integration, deployment and lifecycle","Limited computational power and storage of edge devices; non-linear relation between speed, power and cost of hardware; long-term model lifecycle (drift, retraining)."
+981,bonci2024echo,"Robustness to noise and operating conditions; Data scarcity, labelling and imbalance","Generalization across produced items (aluminum vs steel changes electrical signatures), high input dimensionality, labeling faults aligned with timestamps, machine performance degradation."
+1015,dagostino2024optimizing,Hardware resource constraints,"LSTM computational demand on limited hardware (high CPU/memory usage), poor prediction of abrupt spikes not represented in training data."
+1144,Mian_2023,Robustness to noise and operating conditions; Sensing and physical installation,Implementing algorithms on edge devices with remote monitoring cost-effectively; misclassification at higher speeds for multi-class problems; low-cost sensor noise.
+1162,Ringler_2023,Real-time and latency requirements,Obtaining separate fault data; real-time constraints; overfitting with many features.
+1176,Chen_2023_ISLPED,Hardware resource constraints; Accuracy-efficiency trade-off; Sensing and physical installation,"Battery replacement cost for many devices, energy supply/demand balance, signal distortion from half-wave rectification and low sampling, common-ground issues."
+1214,puertosantana2022asymmetric,"Hardware resource constraints; Real-time and latency requirements; Robustness to noise and operating conditions; Data scarcity, labelling and imbalance","No run-to-failure data, natural degradation and concept drift, real-time constraints in embedded electronics, code sensitivity to data structures/memory, low vectorization, operational threshold tuning."
+1216,Becker_2022,"Hardware resource constraints; Communication and connectivity; Integration, deployment and lifecycle","Limited memory of edge devices (full datasets did not fit on Raspberry Pi), unreliable low-bandwidth networks, privacy constraints, heterogeneous devices/CPU architectures."
+1219,Bertocco_2022,Hardware resource constraints; Similar or combined fault signatures,"Limited computational power of microcontrollers, on-device training still an open problem, discriminating fault types with similar spectral signatures."
+1265,xu2021multi,"Hardware resource constraints; Accuracy-efficiency trade-off; Similar or combined fault signatures; Integration, deployment and lifecycle; Sensing and physical installation","Setting up library environments across heterogeneous embedded platforms, sensor cost vs computational cost trade-off, distinguishing incipient high-impedance faults."
+1316,akhtari2019intelligent,Accuracy-efficiency trade-off; Robustness to noise and operating conditions,"Sensor coupling to casing (low-pass effect), accuracy loss with compression, robustness to noise and complex loads in real production lines."
+1332,burresi2019machine,Hardware resource constraints; Robustness to noise and operating conditions,Single novelty detector unable to cover all operating states; LOF instance-based cost growing with dataset size; sensitivity of accelerometers to small oscillations.
+1342,panfilov2018building,"Integration, deployment and lifecycle","Complexity of integrating shop-floor and enterprise data, interdisciplinary expertise required, combining edge and cloud predictions."
+1357,sui2026eclad,"Real-time and latency requirements; Communication and connectivity; Integration, deployment and lifecycle",Edge devices cannot host high-capacity models or LLMs; cloud-centric latency/bandwidth/reliability limits; interpretability of anomalies.
+1411,lee2026rt,"Hardware resource constraints; Accuracy-efficiency trade-off; Data scarcity, labelling and imbalance","Quadratic attention cost, large model sizes, unexploited periodicity, accuracy trade-off vs heavyweight models, extreme class imbalance."
+1468,garay2026multimodal,Hardware resource constraints; Robustness to noise and operating conditions; Sensing and physical installation; Limited validation scope,"Limited generalization (single motor, single-session data, overfitting/leakage risk), sensor remounting shifts, energy dominated by host processors and Wi-Fi, low host sampling cadence, 6G not yet tested."
+1480,xu2026research,Robustness to noise and operating conditions,"Excessive complexity of multimodal models for on-board devices, environmental noise interference, ECU compatibility, need for hardware optimization and real-vehicle validation."
+1483,xu2026multimodal,Hardware resource constraints; Real-time and latency requirements; Sensing and physical installation,"Edge memory/latency budgets, TensorRT tuning engineering time, sensor failures degrading accuracy, asset-specific modality relevance, uncertainty quantification."
+1493,elboughardini2026effective,"Robustness to noise and operating conditions; Similar or combined fault signatures; Integration, deployment and lifecycle","Compound faults, generalization to other bearing types and real industrial environments, concept drift, interpretability of black-box models."
+1554,markovic2025hybrid,Hardware resource constraints; Accuracy-efficiency trade-off; Robustness to noise and operating conditions,Computational and memory constraints of edge devices; compression causing accuracy drops; strong noise and disturbances.
+1623,congzhong2025research,"Hardware resource constraints; Integration, deployment and lifecycle","Integrating LLMs into industrial edge systems (computational limits, knowledge updating, interpretability and fast response)."
+1819,bengherbia2024design,"Hardware resource constraints; Data scarcity, labelling and imbalance; Integration, deployment and lifecycle","Reliable data collection, integrating Industry 4.0 into pre-existing manufacturing infrastructure, limited embedded resources."
+1956,delasmorenas2022predictive,Hardware resource constraints,"Computing effort for data processing at the edge, limited RAM restricting frequency resolution, difficulty implementing edge in industrial environments."
+2000,chen2021embedded,"Real-time and latency requirements; Robustness to noise and operating conditions; Integration, deployment and lifecycle","Expensive/fragile accelerometers affected by temperature, humidity and ground loops; low interpretability of DNNs; real-time requirement."
+S00002,camarenamartinez2014empirical,Hardware resource constraints,Implementing EMD with full spline-cubic interpolation in hardware; fixed-point rounding errors
+S00005,hou2012novel,Hardware resource constraints; Real-time and latency requirements; Communication and connectivity,"Limited computation, memory and energy of wireless nodes vs high sampling rates of industrial signals"
+S00008,uhlmann2015condition,Accuracy-efficiency trade-off; Robustness to noise and operating conditions; Sensing and physical installation,High cost and complexity of industrial sensor installation; accuracy drops at higher feed speeds
+S00026,park2018lired,Hardware resource constraints,Handling massive sensor data with limited edge resources
+S00039,lu2019situ,Hardware resource constraints,Limited embedded resources trade off accuracy against execution time
+S00041,liang2019fog,Real-time and latency requirements; Robustness to noise and operating conditions,High latency and traffic between shop floor and cloud; noisy and long signals hurt CNN accuracy
+S00043,ke2019single,Real-time and latency requirements,Many switching devices as failure points; need for fast detection with limited sampling rate
+S00050,markiewicz2019predictive,Hardware resource constraints,"Very limited MCU memory, compute and energy budget"
+S00077,v2021fog,Robustness to noise and operating conditions,Detecting malfunctions from sound in noisy industrial environments
+S00081,huang2021digital,"Real-time and latency requirements; Data scarcity, labelling and imbalance",Dependence on real-time data quality; coordinating edge and cloud
+S00096,shi2021cloud,"Accuracy-efficiency trade-off; Integration, deployment and lifecycle",Trade-off between edge model accuracy and data transfer; privacy of training data
+S00099,mostafavi2021novel,Hardware resource constraints,Training neural networks on memory-limited MCUs
+S00105,gultekin2022real,"Communication and connectivity; Integration, deployment and lifecycle",Bandwidth and cloud load bottlenecks; integrating heterogeneous equipment
+S00126,antonini2023adaptable,Hardware resource constraints; Robustness to noise and operating conditions; Communication and connectivity,Tight SRAM/flash limits; harsh environments with poor connectivity
+S00127,delasmorenas2023edge,Hardware resource constraints,Memory limits restrict FFT length and extractable features
+S00133,an2023edge,Hardware resource constraints; Accuracy-efficiency trade-off,Large DL models (27–352 MB) cannot run on MCUs; balancing RAM/ROM and accuracy
+S00135,chung2023cnn,Hardware resource constraints; Accuracy-efficiency trade-off,FPGA resource limits; choosing observation time vs accuracy
+S00142,chen2023lopdm,Hardware resource constraints,Low-power design; memory/compute limits; need for theory on model compression
+S00147,wang2023structurally,Hardware resource constraints; Robustness to noise and operating conditions,Noise in harsh environments; heavy deep models for edge hardware
+S00157,liao2023bearingpga,Robustness to noise and operating conditions,Small networks generalize poorly and need fine-tuning per machine
+S00162,aung2024embedded,Sensing and physical installation,Model tied to one specific fan and sensor position
+S00173,wang2024adaptive,Accuracy-efficiency trade-off,Balancing diagnostic capacity and efficiency on limited edge hardware
+S00176,chen2024novel,"Hardware resource constraints; Integration, deployment and lifecycle","Data volume, privacy and computation cost on edge devices"
+S00188,martinezrau2024tinyml,Real-time and latency requirements,Detecting duty-cycle misuse in real time on small MCUs
+S00218,li2025msdf,Hardware resource constraints; Real-time and latency requirements; Communication and connectivity,High cloud transmission latency and limited edge resources
+S00244,bolat2025decentralized,Hardware resource constraints; Communication and connectivity,Model too large for one MCU's SRAM; reliance on wireless links between nodes
+S00259,gao2025edge,"Hardware resource constraints; Data scarcity, labelling and imbalance",High data and compute demands of ML; limited labelled data
+S00264,jebari2025vision,Hardware resource constraints,Small or thin damage types are hard to segment; power budget of the drone
+S00270,strantzalis2022operational,Hardware resource constraints; Robustness to noise and operating conditions,Fitting audio preprocessing and CNN into small RAM; ambient noise
+S00273,dagostino2024scalable,Hardware resource constraints,Limited processing of edge nodes; adapting the platform to each customer
+S00277,arciniegas2025iot,Robustness to noise and operating conditions; Communication and connectivity,"Environmental noise, connectivity, scaling to many motors"
+S00295,ding2023edge,Hardware resource constraints,Offline PC-based algorithms are hard to port to embedded systems
+S00299,mp2023nn,"Accuracy-efficiency trade-off; Data scarcity, labelling and imbalance","Huge, diverse sensor data; threshold tuning for imbalanced data"
+S00323,cong2024real,"Data scarcity, labelling and imbalance",Dataset does not cover all fan states in industrial and residential settings
+S00326,liang2024one,Hardware resource constraints,Limited edge resources; real conditions differ from datasets
+S00333,li2025litediagnet,Robustness to noise and operating conditions,Noise in signals; model assumes the same fault categories across conditions
+S00361,martinezrau2025device,"Data scarcity, labelling and imbalance",Need for labelled internal machine modes in previous methods
+S00368,uselis2025signal,Hardware resource constraints,"Strict memory, processing and energy limits of low-cost MCUs; no FPU assumptions"
+S00385,araujo2025evaluating,Hardware resource constraints; Robustness to noise and operating conditions,LOF crashed under load; complex models strain CPU and memory
+S00402,linaresbarranco2025chiller,Hardware resource constraints,"Accelerator limited to 2,250 timesteps per sample"
+S00440,aasa2026physics,Robustness to noise and operating conditions; Communication and connectivity,Network jitter and electrical noise in plants; fixed robot topology
+S00445,arivazhagi2026pidl,Robustness to noise and operating conditions,Noise and load changes; physically inconsistent deep models
+S00450,oleslav2026edge,Hardware resource constraints; Robustness to noise and operating conditions; Communication and connectivity,"Cloud delays, network load and data loss; power per node"
+S00480,hnatushenko2026real,Real-time and latency requirements; Communication and connectivity,Remote sites with poor connectivity; strict 50 ms latency budget
+S00496,alhusaini2025ai,Hardware resource constraints,Limited RAM and flash of the ESP32
+S00497,carvalho2026edge,Hardware resource constraints,Parameter explosion with high-dimensional FFT features
+S00498,reyesmartinez2026edge,Hardware resource constraints; Accuracy-efficiency trade-off; Real-time and latency requirements,Single-precision numeric issues (SVM misclassification on hardware); sensitivity vs latency trade-off
+S00535,lin2026real,Real-time and latency requirements; Communication and connectivity,Poor connectivity and latency in oilfields; offline operation
+S00544,uselis2026reducing,Hardware resource constraints,Workload asymmetry between cores; memory access costs
+S00553,cabalyepez2012fpga,Real-time and latency requirements; Similar or combined fault signatures,Detecting multiple combined faults online
+S00563,garciaramirez2012smart,Similar or combined fault signatures,Detecting combined faults over a wide VSD frequency range (3–60 Hz)
+S00612,pham2020deep,Hardware resource constraints,CNN compute and memory are too high for embedded systems
+S00620,abbasi2021outliernets,Hardware resource constraints,Deep anomaly models are too heavy for factory devices
+S00639,antonini2022tiny,"Real-time and latency requirements; Communication and connectivity; Integration, deployment and lifecycle",Orchestrating models on non-Linux real-time devices; limited PLC bandwidth
+S00642,ren2022lm,"Accuracy-efficiency trade-off; Data scarcity, labelling and imbalance; Integration, deployment and lifecycle",Fault data scarcity and imbalance; heterogeneous equipment and conditions
+S00644,antonini2022tinyml,"Hardware resource constraints; Robustness to noise and operating conditions; Data scarcity, labelling and imbalance",Harsh conditions and scarce resources in extreme industrial environments
+S00668,chen2023self,Hardware resource constraints; Communication and connectivity,Energy for sensing and transmission in IMU-based systems
+S00691,vondaniken2024tiny,Hardware resource constraints; Accuracy-efficiency trade-off; Communication and connectivity,Limited bandwidth in wind farms; memory vs window size trade-off
+S00695,ren2024lightweight,Accuracy-efficiency trade-off,Compression usually hurts accuracy; iterative compress–fine-tune cycles are costly
+S00730,ciobotaru2025explainable,"Robustness to noise and operating conditions; Data scarcity, labelling and imbalance",Small dataset; no real-world noise or disturbances
+S00748,fu2022lightfd,Hardware resource constraints,Limited edge computing power and costly feature extraction
+S00751,huang2023ffkd,Hardware resource constraints,Complex networks need too many FLOPs and parameters for edge devices
+S00757,kayan2025real,Hardware resource constraints,64 KB RAM limits model size and float operations
+S00763,neuzil2013distributed,Real-time and latency requirements,Very weak node computing and limited network throughput
+S00773,wei2018machine,Hardware resource constraints,HHT not yet feasible on the constrained node
+S00778,khan2019system,Not reported,NA
+S00780,zamudioramirez2020smart,Robustness to noise and operating conditions,Current-based methods can give false diagnoses
+S00790,perminov2020fault,Hardware resource constraints,"Platform limits (SRAM, supported layers) when porting models"
+S00794,mukherjee2021light,Hardware resource constraints; Robustness to noise and operating conditions,Complex models exceed edge memory and speed
+S00799,liu2021automatically,"Hardware resource constraints; Data scarcity, labelling and imbalance",Few labelled data; manual architecture design and hyperparameter tuning
+S00802,zamudioramirez2021smart,Robustness to noise and operating conditions,Combining quantities reliably under transient and steady states
+S00808,bazan2022embedded,Hardware resource constraints,Memory limits of the DSP for larger topologies
+S00815,shim2022unsupervised,"Robustness to noise and operating conditions; Data scarcity, labelling and imbalance",Little abnormal data available; supervised models only detect trained faults
+S00816,shan2022fast,Hardware resource constraints,Massive monitoring data in resource-constrained embedded systems
+S00821,hou2022machine,Hardware resource constraints; Communication and connectivity,Limited WSN bandwidth and battery energy
+S00827,chen2022noise,"Integration, deployment and lifecycle",Massive training data and privacy concerns in cloud training
+S00829,li2023distributed,"Hardware resource constraints; Integration, deployment and lifecycle",Executives distrust pure cloud solutions; secure data exchange
+S00831,failing2023tool,"Integration, deployment and lifecycle; Sensing and physical installation",Invasive sensors and slow deployment in traditional TCM
+S00847,xie2023online,Real-time and latency requirements,Laptops cannot be placed in the field; models must be simplified for online use
+S00861,kozovsky2023implementation,Hardware resource constraints,Inference time of complex networks limits real use
+S00873,osorniorios2024fpga,"Data scarcity, labelling and imbalance; Sensing and physical installation",Infrared sensor limited to 9 fps
+S00883,hu2024fast,Hardware resource constraints; Real-time and latency requirements,Limited edge resources; slow and stationary-only online methods
+S00892,mehrabi2024real,Hardware resource constraints,Running SNNs efficiently on hardware
+S00897,huang2024edge,Communication and connectivity,High data rates (75 kB/s) strain wireless bandwidth
+S00901,lee2024frfconv,Hardware resource constraints; Robustness to noise and operating conditions,Noise robustness on resource-limited devices
+S00902,han2024mkd,Hardware resource constraints; Accuracy-efficiency trade-off,Growing model complexity vs limited industrial devices; pruning hurts accuracy
+S00920,prasetio2024sound,Robustness to noise and operating conditions,Noisy industrial environments
+S00921,mascolini2024varade,Hardware resource constraints,Deep anomaly models are computationally heavy for edge devices
+S00922,wang2024edge,Robustness to noise and operating conditions,Cross-domain shifts between working conditions and equipment
+S00931,Zhou_2024,Real-time and latency requirements,Real-time and accuracy limits in complex industrial settings
+S00939,ma2024predictive,Hardware resource constraints,Limited computing power; inflexible wired systems
+S00948,li2025sdmc,Hardware resource constraints; Robustness to noise and operating conditions,Growing model complexity vs edge limits; generalization of shallow networks
+S00950,lu2025unknown,Hardware resource constraints,Storage limits at edge nodes; catastrophic forgetting
+S00953,chen2024application,"Integration, deployment and lifecycle",Deploying deep models in real industrial environments
+S00958,jiao2025lightweight,Limited validation scope,Dependence on signal quality; limited validation in extreme conditions
+S00959,delasmorenas2025streamlined,Hardware resource constraints,Fundamental supply frequency masks fault harmonics; MCU memory too small for some models
+S00964,walani2025edge,Hardware resource constraints,Edge limited to lightweight models; energy not evaluated
+S00968,lee2025hybrid,"Robustness to noise and operating conditions; Data scarcity, labelling and imbalance",Scarce labelled faults and varying operating conditions
+S00970,zhu2025black,"Accuracy-efficiency trade-off; Robustness to noise and operating conditions; Data scarcity, labelling and imbalance","Noisy, class-imbalanced API predictions; domain shift"
+S00991,bao2025adaptive,Hardware resource constraints,Floating-point redundancy in DNNs on edge hardware
+S01002,zhu2025embedded,Real-time and latency requirements; Robustness to noise and operating conditions,"Large, noise-sensitive models hard to run in real time"
+S01008,luo2025multimodal,Hardware resource constraints,Limited edge resources and cross-modal feature gaps
+S01025,shukla2025intelligent,Real-time and latency requirements; Sensing and physical installation,Sensor read latency; dependence on accurate sensor readings
+S01027,jumaa2025deep,Robustness to noise and operating conditions; Similar or combined fault signatures,Noise and compound faults
+S01029,li2025physics,"Hardware resource constraints; Integration, deployment and lifecycle",Low storage and compute; interpretability
+S01035,ayadi2025leveraging,"Similar or combined fault signatures; Data scarcity, labelling and imbalance",Separability of similar faults; limited dataset
+S01036,huang2025mobikanvit,Hardware resource constraints,Large deep models and reliance on special hardware like FPGAs
+S01051,ji2026explainable,"Integration, deployment and lifecycle","Need for trustworthy, explainable AI in petrochemical plants"
+S01066,timmer2026low,Hardware resource constraints,Over-parameterized neural accelerators demand too much hardware
+S01067,zhu2026efficient,"Robustness to noise and operating conditions; Integration, deployment and lifecycle",Retraining and redeployment needed for new machine types
+S01083,li2026segmn,Hardware resource constraints; Robustness to noise and operating conditions,Noise and limited edge resources
+S01101,zhu2026selfpowered,Hardware resource constraints,Space and power limits of conventional sensor networks
+S01102,dsa2025wireless,Real-time and latency requirements; Robustness to noise and operating conditions,BLE latency; no on-device training or adaptation to drift
+S01103,han2026fedakd,Communication and connectivity,High computing and communication overhead of federated learning on edge devices
+S01114,tan2026array,Hardware resource constraints,Limited logic resources and power on WSN nodes
+S01117,zhan2026edge,Hardware resource constraints; Robustness to noise and operating conditions,Iterative pruning is slow and costly; scale-varying fault features
+S01124,bao2026adaptive,Hardware resource constraints,Uniform quantization loses accuracy; STE gradient bias
+S01129,matoscarvalho2026embedded,"Integration, deployment and lifecycle",Only on-board electrical signals available; X-CUBE-AI operator limits
+S01132,lu2026novel,Communication and connectivity,Unstable offshore links and limited bandwidth for high-rate AE
+S01142,pryma2026deployment,Hardware resource constraints; Accuracy-efficiency trade-off; Real-time and latency requirements,Balancing accuracy against latency and memory
+S01149,fei2026lightweight,Hardware resource constraints,High-capacity graph models too costly for embedded gateways
+S01150,wkoodtalang2026real,"Hardware resource constraints; Integration, deployment and lifecycle",PLC memory and scan-cycle limits
+S01151,savu2026low,Hardware resource constraints; Accuracy-efficiency trade-off,"Trade-off between accuracy, compute and energy on tiny MCUs"
+S01152,zhu2026edge,Hardware resource constraints,Transformer models too heavy for edge devices
+S01164,xu2026cpunpu,Real-time and latency requirements,Model conversion and consistency checks for NPU deployment; data access dominates latency
+S01165,zhou2026robust,Robustness to noise and operating conditions,Noise and aging of current sensors
+S01169,rokohl2026design,Hardware resource constraints,TPU 8 MB memory limit; FINN single-channel bottleneck
+S01173,mascolini2026varade,Hardware resource constraints; Accuracy-efficiency trade-off; Robustness to noise and operating conditions,"Trade-off between accuracy, speed and computation"
+S01174,zhu2026energy,Hardware resource constraints,Limited on-chip resources of FPGAs
+S01176,knap2026edge,"Robustness to noise and operating conditions; Integration, deployment and lifecycle; Sensing and physical installation",Spectral operators not supported by TensorRT; cross-sensor domain shift
+S01177,sewioo2026assembly,Hardware resource constraints,No hardware bit-count instruction limits sub-INT4 gains
+S01189,yang2026kd,"Hardware resource constraints; Accuracy-efficiency trade-off; Robustness to noise and operating conditions; Data scarcity, labelling and imbalance","Domain shift across conditions, class imbalance and weak edge compute"
+S01211,fukuda2026proposal,Hardware resource constraints,"Strict MCU memory, program size and inference time limits"
+S01216,shukla2026real,Limited validation scope,Tested on a single motor make
+S01217,silvajuarez2026fpga,"Robustness to noise and operating conditions; Data scarcity, labelling and imbalance",Speed-dependent normalization; small dataset
+S01218,zheng2026ewc,Robustness to noise and operating conditions,Distribution drift and catastrophic forgetting on limited edge hardware
+S01220,wu2026physical,Communication and connectivity,High-rate vibration overloads wireless links; packet loss distorts signals
+S01221,smaali2026secure,"Real-time and latency requirements; Integration, deployment and lifecycle",Host software stack dominates latency; secure field updates
+S01223,li2026directhf,Hardware resource constraints; Robustness to noise and operating conditions,Domain shift and heavy deep models on edge devices
+S01225,brigadoi2026tinyml,Communication and connectivity,"Bandwidth, network jitter and LoRaWAN duty-cycle limits"
+S01231,aziz2026iot,Sensing and physical installation,Low-cost sensors less sensitive than industrial ones
+S01242,andrianov2026resource,Hardware resource constraints; Accuracy-efficiency trade-off; Real-time and latency requirements,"Joint trade-off of detection quality, memory and latency; PTQ can lower ROC-AUC"
+S01247,hou2011induction,Hardware resource constraints; Communication and connectivity,Resource limits of wireless nodes vs industrial requirements
+S01290,bose2019adepos,"Hardware resource constraints; Data scarcity, labelling and imbalance",Battery limits and lack of failure data
+S01301,li2020edge,"Data scarcity, labelling and imbalance","New, unlabeled defects with few samples"
+S01311,qiao2020tool,Hardware resource constraints,Local devices are too weak and cloud is too slow
+S01316,wang2020mbnn,Hardware resource constraints,Complex models cause high delay and energy
+S01337,guerreirocarvalhocunha2021machine,Sensing and physical installation,Signal acquisition and preprocessing for common MCU ADCs
+S01341,tan2021fpga,"Data scarcity, labelling and imbalance",Factories rarely plan for deploying diagnosis algorithms
+S01356,wang2021fast,Hardware resource constraints,Intermediate data amplification in split DNNs
+S01387,loukatos2023device,Hardware resource constraints; Real-time and latency requirements,Memory limits restrict sampling rate and duration
+S01388,shubita2023fault,Limited validation scope,Mismatch between MATLAB and embedded feature extraction
+S01390,lu2023physics,Limited validation scope,Distribution differences between lab training and field data
+S01392,ji2023iterative,Hardware resource constraints,Large redundant networks are hard to deploy on embedded platforms
+S01395,knap2023boosted,Hardware resource constraints,Image-based methods need costly preprocessing
+S01398,he2023network,Hardware resource constraints,Growing model size vs limited embedded resources
+S01407,fu2023edgecog,"Hardware resource constraints; Integration, deployment and lifecycle",MCU cannot update weights remotely; fewer resources than Pi/Jetson
+S01418,lu2023compressed,Hardware resource constraints,Single-processor edge nodes need large resources
+S01422,wu2023hardware,Hardware resource constraints,Manual lightweight design ignores hardware capacity
+S01430,liang2023multiplier,Hardware resource constraints,Memory access and multipliers drive power and area
+S01431,hoyer2023hardware,Hardware resource constraints,Hardware resource use (57.4% LUTs)
+S01434,syu2023one,Hardware resource constraints,Batch norm breaks pure binary hardware advantages
+S01443,rui2024signal,"Robustness to noise and operating conditions; Integration, deployment and lifecycle",Poor interpretability and robustness of deep models
+S01461,pietrzak2024low,Other,Expensive conventional diagnostic setups
+S01488,kong2025online,Robustness to noise and operating conditions,Robust inputs; avoiding misdiagnosis among 24 fault modes
+S01505,qian2025real,Hardware resource constraints; Real-time and latency requirements,Server-based computation is costly; locating defects in real time
+S01522,fang2023lightweight,Robustness to noise and operating conditions,Noise robustness and cost limits of Transformer models
+S01524,yao2024online,Hardware resource constraints,FPGA logic limits; most CNN diagnosis is offline
+S01531,nguyen2025efficient,Hardware resource constraints,Heavy data processing and compute for embedded systems
+S01533,luo2026novel,"Robustness to noise and operating conditions; Integration, deployment and lifecycle",Lack of systematic deployment schemes; individual device differences
+S01534,lu2026tinylsn,Hardware resource constraints; Similar or combined fault signatures,Large networks don't fit edge nodes; similar signals from adjacent valves
+S01535,chen2026ltfanet,Hardware resource constraints,High compute and memory of conventional deep models
+S01536,cabalyepez2014realtime,Similar or combined fault signatures,VSD-fed motors complicate fault signatures
+S01542,amezquitasanchez2016fractal,Similar or combined fault signatures,Detecting multiple combined faults whose signatures overlap; keeping the hardware simple and low-cost
+S01546,contrerashernandez2019motor,Hardware resource constraints,Complex quaternion operations in hardware
+S01550,pham2021efficient,Accuracy-efficiency trade-off; Real-time and latency requirements; Robustness to noise and operating conditions,Balancing accuracy and latency at variable speeds
+S01555,zhu2022improved,Hardware resource constraints,Complex models normally need high-power servers
+S01589,wu2024iot,Robustness to noise and operating conditions,Noise and multiscale components; rigid models vs time-varying data
+S01592,kim2024voltage,Similar or combined fault signatures,Detecting single and compound open-circuit faults
+S01610,zhu2024cloud,Robustness to noise and operating conditions,Noisy API predictions and domain shift
+S01623,shim2024fault,Hardware resource constraints,DSP memory and computation limits
+S01636,xiao2025fault,Hardware resource constraints,ResNet complexity too high for embedded platforms
+S01637,kim2024unsupervised,"Data scarcity, labelling and imbalance",Faulty data are hard to obtain
+S01643,kozovsky2024pmsm,Hardware resource constraints,Conditional convolution not natively supported by TensorFlow
+S01645,garciarodriguez2025detection,Sensing and physical installation; Limited validation scope,Many methods are simulation-only or invasive
+S01646,kodric2025development,Sensing and physical installation,Gap between costly multi-sensor and inaccurate ultra-low-cost TCM
+S01650,chen2025research,Hardware resource constraints; Communication and connectivity,Cloud uploads need large bandwidth and storage
+S01654,ma2025real,Hardware resource constraints,FPGA/DSP logic resources are limited
+S01657,hu2025interpretable,"Communication and connectivity; Integration, deployment and lifecycle",Black-box models and data transmission security
+S01682,wang2025sample,Hardware resource constraints; Robustness to noise and operating conditions,Limited hardware and heavy noise interference
+S01711,lv2026real,Real-time and latency requirements,Most methods are offline and single-fault
+S01714,kuang2025design,Robustness to noise and operating conditions,"Non-linear, non-stationary fault signatures across modalities"
+S01723,kothandaramaiah2026edge,Robustness to noise and operating conditions; Similar or combined fault signatures,"Complex, time-varying nozzle wear"
+S01737,zhou2026extended,Accuracy-efficiency trade-off,Slightly longer diagnosis time; information loss in other image methods
+S01746,wu2026ldemf,"Hardware resource constraints; Accuracy-efficiency trade-off; Data scarcity, labelling and imbalance",Class imbalance and limited edge resources
+S01747,lin2026anomaly,Hardware resource constraints,Strict FLOPs and memory ceilings of ARM/FPGA gateways
+S01751,hu2026multilevel,Similar or combined fault signatures,Highly similar open-circuit fault modes; manual network design
+S01754,knoll2026predicting,Robustness to noise and operating conditions,Generalization to unknown faults
+S01768,jorge2026multi,"Robustness to noise and operating conditions; Data scarcity, labelling and imbalance","Noisy, non-stationary signals; fault data are scarce"
+S01773,hadjirahim2026benchmark,Hardware resource constraints; Real-time and latency requirements,"Edge-critical factors (latency, memory) often ignored"
+S01782,chillab2026efficient,Real-time and latency requirements,Most methods ignore latency and hardware cost
+S01801,alhusaini2025hybrid,Similar or combined fault signatures,Rule-based monitoring misses complex anomalies

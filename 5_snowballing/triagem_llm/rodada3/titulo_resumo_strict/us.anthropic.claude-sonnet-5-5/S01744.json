@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C3,C4",
+  "justification": "The study is an IoT retrofit for monitoring cutting force and sound on a lathe. Predictive maintenance is only mentioned as a capability in the conclusion, and no fault detection, diagnosis or prognosis is evaluated, so C2 is not met. The only model is a multiple linear regression for cutting force, which is statistical rather than AI/ML. The microcontroller only acquires and transmits data to a local database, so there is no embedded AI inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ATmega2560/ESP8266 hybrid board (data acquisition only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "conventional lathe machine (cutting tool, mild steel workpiece)",
+  "sensors": "MPU6050 MEMS accelerometer, sound-level sensor",
+  "signals": "acceleration (derived cutting force), acoustic sound pressure level",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:26:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2158,
+  "output_tokens": 423,
+  "article_id": "S01744",
+  "doi": "10.29284/907ta402",
+  "title": "Iot-Enabled Retrofitting Of A Conventional Lathe Machine For Real-Time Cutting Force And Acoustic Emission Monitoring Under Industry 4.0 Framework",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C3,C4\",\"justification\":\"The study is an IoT retrofit for monitoring cutting force and sound on a lathe. Predictive maintenance is only mentioned as a capability in the conclusion, and no fault detection, diagnosis or prognosis is evaluated, so C2 is not met. The only model is a multiple linear regression for cutting force, which is statistical rather than AI/ML. The microcontroller only acquires and transmits data to a local database, so there is no embedded AI inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ATmega2560/ESP8266 hybrid board (data acquisition only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"conventional lathe machine (cutting tool, mild steel workpiece)\",\"sensors\":\"MPU6050 MEMS accelerometer, sound-level sensor\",\"signals\":\"acceleration (derived cutting force), acoustic sound pressure level\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

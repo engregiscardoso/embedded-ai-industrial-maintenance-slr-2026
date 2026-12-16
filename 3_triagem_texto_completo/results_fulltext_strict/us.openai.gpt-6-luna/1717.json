@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study evaluates a Decision Tree classifier for bearing fault diagnosis using vibration data from public CWRU and KAIST bearing datasets, supporting industrial equipment condition monitoring and predictive maintenance. It describes the approach as suitable for resource-constrained applications but does not report actual embedded or edge inference; this is NR, not evidence that inference runs only on a server.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Bearings on a motor test rig",
+  "sensors": "Accelerometers; tachometer; current sensor (KAIST dataset; model NR)",
+  "signals": "Vibration, rotation speed, current (KAIST dataset)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:41:52-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1717",
+  "title": "Efficient and Explainable Bearing Condition Monitoring with Decision Tree-Based Feature Learning",
+  "file": "efficient and explainable bearing condition monitoring with decision tree-based feature learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Experimental Test",
+    "conclusion: 4. Conclusions and Future Work"
+  ],
+  "chars_sent": 49203,
+  "truncated": false,
+  "input_tokens": 11315,
+  "output_tokens": 463,
+  "usage": {
+    "input_tokens": 11315,
+    "output_tokens": 463,
+    "estimated_cost_usd": 0.001363,
+    "latency_s": 4.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study evaluates a Decision Tree classifier for bearing fault diagnosis using vibration data from public CWRU and KAIST bearing datasets, supporting industrial equipment condition monitoring and predictive maintenance. It describes the approach as suitable for resource-constrained applications but does not report actual embedded or edge inference; this is NR, not evidence that inference runs only on a server.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Bearings on a motor test rig\",\"sensors\":\"Accelerometers; tachometer; current sensor (KAIST dataset; model NR)\",\"signals\":\"Vibration, rotation speed, current (KAIST dataset)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

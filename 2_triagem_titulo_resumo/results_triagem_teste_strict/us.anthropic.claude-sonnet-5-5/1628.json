@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The system is an IIoT plus cloud architecture (AWS/Azure) in which LSTM data processing and real-time analysis run in the cloud, with no edge or embedded inference. C4 is therefore NOT_MET, even though the industrial context, predictive maintenance focus and LSTM use are present.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "sensor readings, machine logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:33:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2017,
+  "output_tokens": 277,
+  "article_id": "1628",
+  "doi": "10.1109/AUTOCOM64127.2025.10957042",
+  "title": "Enhancing Industrial Automation Through IIoT-Enabled Cloud Computing and LSTM for Scalable and Real-Time Data Analytics",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The system is an IIoT plus cloud architecture (AWS/Azure) in which LSTM data processing and real-time analysis run in the cloud, with no edge or embedded inference. C4 is therefore NOT_MET, even though the industrial context, predictive maintenance focus and LSTM use are present.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"sensor readings, machine logs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies a split-learning SCINet DNN to fault classification (five fault types) on AC motors with four sensors in an IIoT setting. The initial layers run on the edge devices, with the rest on a cloud server. Training is split-cloud, but edge-side processing counts as local inference. Validation uses real sensor data from motor benchmarks, and the paper is a conference proceedings paper (ICAIIT 2026).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC motors",
+  "sensors": "vibration, current, object temperature, ambient temperature (models NR)",
+  "signals": "vibration, current, temperature, ambient temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "30",
+  "title": "split learning for predictive maintenance in industrial internet of things",
+  "file": "Split Learning for Predictive Maintenance in Industrial Internet of Things.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 METHODOLOGIES",
+    "method: 4 PROPOSED SYSTEM DESIGN",
+    "results: 5 RESULTS AND DISCUSSION",
+    "conclusion: 6 CONCLUSIONS"
+  ],
+  "chars_sent": 15909,
+  "truncated": false,
+  "input_tokens": 6489,
+  "output_tokens": 347,
+  "usage": {
+    "input_tokens": 6489,
+    "output_tokens": 347,
+    "estimated_cost_usd": 0.016448,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies a split-learning SCINet DNN to fault classification (five fault types) on AC motors with four sensors in an IIoT setting. The initial layers run on the edge devices, with the rest on a cloud server. Training is split-cloud, but edge-side processing counts as local inference. Validation uses real sensor data from motor benchmarks, and the paper is a conference proceedings paper (ICAIIT 2026).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC motors\",\"sensors\":\"vibration, current, object temperature, ambient temperature (models NR)\",\"signals\":\"vibration, current, temperature, ambient temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

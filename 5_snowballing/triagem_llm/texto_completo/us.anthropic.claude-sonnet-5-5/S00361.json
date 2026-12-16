@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study addresses anomaly detection in duty cycles of mining hydraulic conveyor belts, with real operational data from the control system. It implements hybrid unsupervised and supervised TinyML models, and deploys them on two MCUs (Arduino Nano 33 BLE Sense, Raspberry Pi Pico) with measured energy and memory use. The maintenance focus is anomaly and fault detection for early mechanical failures and preventive maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE Sense Lite (nRF52840, Cortex-M4) and Raspberry Pi Pico (RP2040, Cortex-M0+)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "mining hydraulic conveyor belt (motor, hydraulic pumps)",
+  "sensors": "incremental encoder (motor rpm), high- and low-pressure hydraulic sensors (4-20 mA)",
+  "signals": "motor speed and hydraulic pressure (1-min aggregated time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00361",
+  "title": "an on-device hybrid machine learning approach for anomaly detection in conveyor belt operations",
+  "file": "S00361 - an on-device hybrid machine learning approach for anomaly detection in conveyor belt operations.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHODS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 25725,
+  "truncated": false,
+  "input_tokens": 10933,
+  "output_tokens": 466,
+  "usage": {
+    "input_tokens": 10933,
+    "output_tokens": 466,
+    "estimated_cost_usd": 0.026526,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study addresses anomaly detection in duty cycles of mining hydraulic conveyor belts, with real operational data from the control system. It implements hybrid unsupervised and supervised TinyML models, and deploys them on two MCUs (Arduino Nano 33 BLE Sense, Raspberry Pi Pico) with measured energy and memory use. The maintenance focus is anomaly and fault detection for early mechanical failures and preventive maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Nano 33 BLE Sense Lite (nRF52840, Cortex-M4) and Raspberry Pi Pico (RP2040, Cortex-M0+)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"mining hydraulic conveyor belt (motor, hydraulic pumps)\",\"sensors\":\"incremental encoder (motor rpm), high- and low-pressure hydraulic sensors (4-20 mA)\",\"signals\":\"motor speed and hydraulic pressure (1-min aggregated time series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

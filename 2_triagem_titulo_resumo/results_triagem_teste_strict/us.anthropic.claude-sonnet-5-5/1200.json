@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The abstract describes a CNN-LSTM framework for RUL prediction and health status detection validated on the NASA C-MAPSS dataset. It never mentions embedded, edge or on-device inference, so C4 is NR. Since the review's core also requires embedded/edge AI, no evidence of it is visible. The C-MAPSS data is simulated, so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multi-sensor condition monitoring data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:33:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1918,
+  "output_tokens": 320,
+  "article_id": "1200",
+  "doi": "10.1145/3486252",
+  "title": "a hybrid deep learning framework for intelligent predictive maintenance of cyber-physical systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The abstract describes a CNN-LSTM framework for RUL prediction and health status detection validated on the NASA C-MAPSS dataset. It never mentions embedded, edge or on-device inference, so C4 is NR. Since the review's core also requires embedded/edge AI, no evidence of it is visible. The C-MAPSS data is simulated, so C5 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engines (C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multi-sensor condition monitoring data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

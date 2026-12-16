@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The lightweight YOLOv8 model was trained and tested only on an RTX 3090 GPU workstation. Edge deployment (NVIDIA Jetson) is only discussed as a potential platform, and the conclusion lists embedded deployment as future work. No inference on embedded or edge hardware was performed. The text also frames the work as visual defect detection of train bodies with limited maintenance focus, but C4 is the decisive failure.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Jetson only proposed as future target)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "freight train bodies (ladders, support rods, door latches)",
+  "sensors": "fixed trackside cameras (TFDS system)",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00946",
+  "title": "defect detection in freight trains using a lightweight and effective multi-scale fusion framework with knowledge distillation",
+  "file": "S00946 - defect detection in freight trains using a lightweight and effective multi-scale fusion framework with knowledge distillation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Method",
+    "method: 4. Experiments",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 33561,
+  "truncated": false,
+  "input_tokens": 12786,
+  "output_tokens": 359,
+  "usage": {
+    "input_tokens": 12786,
+    "output_tokens": 359,
+    "estimated_cost_usd": 0.029162,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The lightweight YOLOv8 model was trained and tested only on an RTX 3090 GPU workstation. Edge deployment (NVIDIA Jetson) is only discussed as a potential platform, and the conclusion lists embedded deployment as future work. No inference on embedded or edge hardware was performed. The text also frames the work as visual defect detection of train bodies with limited maintenance focus, but C4 is the decisive failure.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Jetson only proposed as future target)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"freight train bodies (ladders, support rods, door latches)\",\"sensors\":\"fixed trackside cameras (TFDS system)\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes an edge-computing method for partial discharge and interference recognition in GIS equipment under Power IoT. Partial discharge detection supports equipment health monitoring and risk assessment. The algorithm (clustering, similarity matching, RSSI localization) is evaluated on an edge computing platform with test data. Whether it counts as ML is somewhat uncertain, since clustering is used, but it is acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (edge computing platform)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Gas insulated switchgear (GIS)",
+  "sensors": "UHF sensors (RSSI)",
+  "signals": "UHF partial discharge signals, impulse interference",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:07:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1748,
+  "output_tokens": 356,
+  "article_id": "S01324",
+  "doi": "10.1088/1742-6596/1659/1/012012",
+  "title": "An Edge Computing Method for Partial Discharge under the Power Internet of Things",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper proposes an edge-computing method for partial discharge and interference recognition in GIS equipment under Power IoT. Partial discharge detection supports equipment health monitoring and risk assessment. The algorithm (clustering, similarity matching, RSSI localization) is evaluated on an edge computing platform with test data. Whether it counts as ML is somewhat uncertain, since clustering is used, but it is acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (edge computing platform)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Gas insulated switchgear (GIS)\",\"sensors\":\"UHF sensors (RSSI)\",\"signals\":\"UHF partial discharge signals, impulse interference\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

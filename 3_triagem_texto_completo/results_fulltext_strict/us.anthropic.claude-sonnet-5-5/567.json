@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies autoencoder-based anomaly detection for predictive maintenance on real Porto Metro APU sensor data (an industrial/transport equipment context). Models were deployed and benchmarked on a Raspberry Pi 3B with PyTorch and TFLite, so inference runs on edge hardware. Real data were used for validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3B",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Air Production Unit (APU) compressor of Porto Metro trains",
+  "sensors": "pressure sensors (TP2, TP3, H1, DV pressure, Reservoirs), oil temperature, motor current, digital status signals (COMP, DV electric, TOWERS, MPG, LPS, pressure switch, oil level, flowmeter); models NR",
+  "signals": "pressure, temperature, motor current, digital on/off states (1 Hz time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "567",
+  "title": "edge-enabled predictive maintenance with autoencoders: a real-time approach",
+  "file": "Edge-Enabled Predictive Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Methods",
+    "results: 4. Results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 28556,
+  "truncated": false,
+  "input_tokens": 11181,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 11181,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.026662,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies autoencoder-based anomaly detection for predictive maintenance on real Porto Metro APU sensor data (an industrial/transport equipment context). Models were deployed and benchmarked on a Raspberry Pi 3B with PyTorch and TFLite, so inference runs on edge hardware. Real data were used for validation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 3B\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Air Production Unit (APU) compressor of Porto Metro trains\",\"sensors\":\"pressure sensors (TP2, TP3, H1, DV pressure, Reservoirs), oil temperature, motor current, digital status signals (COMP, DV electric, TOWERS, MPG, LPS, pressure switch, oil level, flowmeter); models NR\",\"signals\":\"pressure, temperature, motor current, digital on/off states (1 Hz time series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

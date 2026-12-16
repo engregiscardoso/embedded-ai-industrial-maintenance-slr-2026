@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is on predictive maintenance of electric motors with a Random Forest classifier and real sensor data, so C1, C2, C3 and C5 are met. However, the Arduino Uno only acquires data and transmits it to a separate system where the ML model processes it. This is the case where the edge part is only data acquisition and the AI runs elsewhere, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor",
+  "sensors": "vibration sensor, current sensor, speed sensor",
+  "signals": "vibration, current, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "56",
+  "doi": "10.1109/SCEECS68810.2026.11430013",
+  "title": "a method for developing low cost predictive maintenance system for electrical motors using random forest and iot sensor technology"
+}

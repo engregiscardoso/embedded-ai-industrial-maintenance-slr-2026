@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a CNN-LSTM for predictive maintenance of manufacturing machines (C1, C2, C3 met) using the Microsoft Azure telemetry dataset. The abstract never mentions edge, embedded or on-device inference, and the IoT mention concerns only data collection. C4 is therefore NR, and the data are not shown to be anything beyond a public dataset, which is accepted as real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "manufacturing machines (generic, Microsoft case study)",
+  "sensors": "NR",
+  "signals": "telemetry (voltage, rotation, pressure, vibration), error logs, maintenance history",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:34:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2211,
+  "output_tokens": 347,
+  "article_id": "1227",
+  "doi": "10.1109/ICSES55317.2022.9914172",
+  "title": "maximize the production process by using a novel hybrid model to predict the failure of machine",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a CNN-LSTM for predictive maintenance of manufacturing machines (C1, C2, C3 met) using the Microsoft Azure telemetry dataset. The abstract never mentions edge, embedded or on-device inference, and the IoT mention concerns only data collection. C4 is therefore NR, and the data are not shown to be anything beyond a public dataset, which is accepted as real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"manufacturing machines (generic, Microsoft case study)\",\"sensors\":\"NR\",\"signals\":\"telemetry (voltage, rotation, pressure, vibration), error logs, maintenance history\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

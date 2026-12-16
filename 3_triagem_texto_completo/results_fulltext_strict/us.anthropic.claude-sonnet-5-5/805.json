@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The results section states that the system was tested using \"simulated industrial settings\" with functional and faulty scenarios. Although a test bench with controlled parameters is mentioned in the methods, the text indicates that validation used simulated data, and the source of the data is not clearly real. C1-C4 are met: edge deployment on ESP32, Raspberry Pi 4 and Arduino Nano 33 BLE with TFLite Micro, using LSTM, decision tree and K-Means.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4, ESP32, Arduino Nano 33 BLE Sense",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic industrial machinery (test bench)",
+  "sensors": "MPU6050 vibration sensor, DHT22 temperature sensor, INA219 for power measurement",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "805",
+  "title": "ai-powered embedded systems for predictive maintenance in industrial iot devices",
+  "file": "AI-Powered_Embedded_Systems_for_Predictive_Maintenance_in_Industrial_IoT_Devices.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. MATERIALS AND METHODS",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 14638,
+  "truncated": false,
+  "input_tokens": 6424,
+  "output_tokens": 406,
+  "usage": {
+    "input_tokens": 6424,
+    "output_tokens": 406,
+    "estimated_cost_usd": 0.016908,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The results section states that the system was tested using \\\"simulated industrial settings\\\" with functional and faulty scenarios. Although a test bench with controlled parameters is mentioned in the methods, the text indicates that validation used simulated data, and the source of the data is not clearly real. C1-C4 are met: edge deployment on ESP32, Raspberry Pi 4 and Arduino Nano 33 BLE with TFLite Micro, using LSTM, decision tree and K-Means.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4, ESP32, Arduino Nano 33 BLE Sense\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic industrial machinery (test bench)\",\"sensors\":\"MPU6050 vibration sensor, DHT22 temperature sensor, INA219 for power measurement\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

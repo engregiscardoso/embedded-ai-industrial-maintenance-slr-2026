@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A hierarchical CNN for bearing fault diagnosis on the CWRU dataset is implemented as a 40-nm CMOS accelerator (post-layout simulation) and prototyped on a Virtex-7 FPGA. Inference runs on dedicated low-power hardware, and validation uses real public bearing vibration data. The industrial context is CNC and manufacturing, and the focus is fault diagnosis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Custom 40-nm CMOS HCNN ASIC (post-layout simulation) and Xilinx Virtex-7 VC707 FPGA prototype",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Bearings (CWRU dataset, CNC machine context)",
+  "sensors": "Accelerometer (CWRU fan-end data, 12 kHz); model NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00753",
+  "title": "a low-power hierarchical cnn hardware accelerator for bearing fault diagnosis",
+  "file": "S00753 - a low-power hierarchical cnn hardware accelerator for bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED HCNN ARCHITECTURE",
+    "method: IV. HARDWARE IMPLEMENTATION",
+    "results: V. EXPERIMENTAL AND SIMULATION RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 39799,
+  "truncated": false,
+  "input_tokens": 15003,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 15003,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.034076,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A hierarchical CNN for bearing fault diagnosis on the CWRU dataset is implemented as a 40-nm CMOS accelerator (post-layout simulation) and prototyped on a Virtex-7 FPGA. Inference runs on dedicated low-power hardware, and validation uses real public bearing vibration data. The industrial context is CNC and manufacturing, and the focus is fault diagnosis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Custom 40-nm CMOS HCNN ASIC (post-layout simulation) and Xilinx Virtex-7 VC707 FPGA prototype\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Bearings (CWRU dataset, CNC machine context)\",\"sensors\":\"Accelerometer (CWRU fan-end data, 12 kHz); model NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4 (NR)",
+  "justification": "The abstract describes a digital twin for tool condition monitoring on a CNC lathe, with real machining data acquired through a microcontroller. It does not state that an AI/ML model is actually implemented (ML is mentioned only as prior work), and the microcontroller is used only for data acquisition. C3 is therefore NR, and since the core criteria must be visible, the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "microcontroller (data acquisition only, model NR)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC lathe cutting tool (TiN coated inserts, aluminium 5052 turning)",
+  "sensors": "NR",
+  "signals": "cutting forces, tool wear (sensor data not detailed)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:30:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1839,
+  "output_tokens": 360,
+  "article_id": "1124",
+  "doi": "10.14429/dsj.73.18650",
+  "title": "digital twin framework for lathe tool condition monitoring in machining of aluminium 5052",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4 (NR)\",\"justification\":\"The abstract describes a digital twin for tool condition monitoring on a CNC lathe, with real machining data acquired through a microcontroller. It does not state that an AI/ML model is actually implemented (ML is mentioned only as prior work), and the microcontroller is used only for data acquisition. C3 is therefore NR, and since the core criteria must be visible, the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"microcontroller (data acquisition only, model NR)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC lathe cutting tool (TiN coated inserts, aluminium 5052 turning)\",\"sensors\":\"NR\",\"signals\":\"cutting forces, tool wear (sensor data not detailed)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A CNN for rolling bearing fault diagnosis is deployed and runs inference on a Xilinx Zynq-7000 FPGA/ARM SoC, with 0.3 s per-sample latency against a 0.5 s sampling time. Validation uses the real CWRU bench dataset. The industrial context is rotating machinery. Data is fed through a serial port to simulate acquisition, which does not affect the criteria.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Zynq-7000 SoC (FPGA + dual ARM Cortex-A9)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing (motor shaft support, CWRU test rig)",
+  "sensors": "accelerometers at drive end and fan end (models NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01341",
+  "title": "a fpga deployment system based on convolutional neural network for rolling bearing diagnosis",
+  "file": "S01341 - a fpga deployment system based on convolutional neural network for rolling bearing diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DATA AND ALGORITHM",
+    "conclusion: IV. CONCLUSIONS AND FUTURE WORKS"
+  ],
+  "chars_sent": 14137,
+  "truncated": false,
+  "input_tokens": 7036,
+  "output_tokens": 380,
+  "usage": {
+    "input_tokens": 7036,
+    "output_tokens": 380,
+    "estimated_cost_usd": 0.017872,
+    "latency_s": 5.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A CNN for rolling bearing fault diagnosis is deployed and runs inference on a Xilinx Zynq-7000 FPGA/ARM SoC, with 0.3 s per-sample latency against a 0.5 s sampling time. Validation uses the real CWRU bench dataset. The industrial context is rotating machinery. Data is fed through a serial port to simulate acquisition, which does not affect the criteria.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Zynq-7000 SoC (FPGA + dual ARM Cortex-A9)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing (motor shaft support, CWRU test rig)\",\"sensors\":\"accelerometers at drive end and fan end (models NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

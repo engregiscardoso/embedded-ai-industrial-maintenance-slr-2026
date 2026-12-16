@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study concerns condition monitoring of electric motors in manufacturing/workshop settings and implements a TinyML autoencoder for anomaly detection. The prototype uses an ESP32 microcontroller, and measurements were taken from physical motors; synthetic anomalies were used for detector testing, but validation was not exclusively simulated. Peer-review status and publication date are not stated in the title or abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Electric motors, including a lathe motor",
+  "sensors": "MPU6050 accelerometer; DS18B20 temperature sensor",
+  "signals": "Vibration and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:19:56-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1278,
+  "output_tokens": 602,
+  "article_id": "S01232",
+  "doi": "10.47772/ijriss.2026.102500007",
+  "title": "Design and Preliminary Experimental Characterization of a LowCost ESP32-Based System for Electric Motor Condition Monitoring",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study concerns condition monitoring of electric motors in manufacturing/workshop settings and implements a TinyML autoencoder for anomaly detection. The prototype uses an ESP32 microcontroller, and measurements were taken from physical motors; synthetic anomalies were used for detector testing, but validation was not exclusively simulated. Peer-review status and publication date are not stated in the title or abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Electric motors, including a lathe motor\",\"sensors\":\"MPU6050 accelerometer; DS18B20 temperature sensor\",\"signals\":\"Vibration and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

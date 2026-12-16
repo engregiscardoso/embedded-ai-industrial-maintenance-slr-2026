@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The title identifies a defense-industry framework, and the text centers on predictive maintenance and fault/anomaly assessment of military vehicles and equipment. It implements quantum-probability classification and CNN–M-GRU models; the classifier runs on Raspberry Pi 4 dew/edge nodes, while predictive analytics also runs in the cloud. The data are described as UCI public datasets with synthetic augmentation, but whether the original data are real is not explicitly established.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4, Quad-Core 64-bit ARM Cortex-A72, 4 GB RAM",
+  "inference_location": "edge and cloud",
+  "training_location": "workstation; QP training location also described as fog/cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "Military vehicles and defense assets, including engines, propulsion units, weapon mounts, control electronics, and chassis structures",
+  "sensors": "Vibration sensors, strain gauges, acoustic emission detectors, temperature and humidity sensors, gyroscopes; specific models NR",
+  "signals": "Vibration, strain, acoustic emission, temperature, humidity, gyroscopic/orientation, fuel and operational telemetry",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:27:00-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1489",
+  "title": "Intelligent defense industry-based predictive maintenance framework: Digital Twin perspective",
+  "file": "intelligent defense industry-based predictive maintenance framework digital twin perspective.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed model",
+    "method: i =1",
+    "results: 4. Performance evaluation",
+    "conclusion: 5. Conclusion and future directions"
+  ],
+  "chars_sent": 70046,
+  "truncated": false,
+  "input_tokens": 17445,
+  "output_tokens": 1786,
+  "usage": {
+    "input_tokens": 17445,
+    "output_tokens": 1786,
+    "estimated_cost_usd": 0.002638,
+    "latency_s": 15.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The title identifies a defense-industry framework, and the text centers on predictive maintenance and fault/anomaly assessment of military vehicles and equipment. It implements quantum-probability classification and CNN–M-GRU models; the classifier runs on Raspberry Pi 4 dew/edge nodes, while predictive analytics also runs in the cloud. The data are described as UCI public datasets with synthetic augmentation, but whether the original data are real is not explicitly established.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4, Quad-Core 64-bit ARM Cortex-A72, 4 GB RAM\",\"inference_location\":\"edge and cloud\",\"training_location\":\"workstation; QP training location also described as fog/cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Military vehicles and defense assets, including engines, propulsion units, weapon mounts, control electronics, and chassis structures\",\"sensors\":\"Vibration sensors, strain gauges, acoustic emission detectors, temperature and humidity sensors, gyroscopes; specific models NR\",\"signals\":\"Vibration, strain, acoustic emission, temperature, humidity, gyroscopic/orientation, fuel and operational telemetry\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

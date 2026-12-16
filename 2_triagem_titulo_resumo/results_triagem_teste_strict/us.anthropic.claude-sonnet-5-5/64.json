@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive maintenance deployment with ML models, but the models are trained and run on an external cloud IoT platform and integrated with Oracle Fusion Cloud through APIs. Nothing indicates embedded or edge inference, so the cloud-only architecture makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR (manufacturing equipment across multiple sites)",
+  "sensors": "NR",
+  "signals": "equipment telemetry",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-11-26T14:27:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "64",
+  "doi": "10.70917/ijcisim-2026-2704",
+  "title": "scalable predictive maintenance architecture for oracle fusion cloud using external ml models"
+}

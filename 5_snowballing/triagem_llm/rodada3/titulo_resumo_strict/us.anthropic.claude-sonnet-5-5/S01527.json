@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is on rolling bearing fault diagnosis with a lightweight CNN trained on vibration data, so C1-C3 are met. However, the abstract does not state deployment or inference on embedded or edge hardware; it only reports FLOPs, model size and iteration time. Strictly, 'lightweight' alone does not show embedded or edge inference, but NR on C4 is not a reason to exclude, so the decision depends on C1-C3 being met. Under the stated rule (C1-C3 MET and no NOT_MET), this should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration (CWT time-frequency images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:17:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1883,
+  "output_tokens": 696,
+  "article_id": "S01527",
+  "doi": "10.1109/access.2024.3441232",
+  "title": "A Lightweight Rolling Bearing Fault Diagnosis Method Based on Multiscale Depth-Wise Separable Convolutions and Network Pruning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is on rolling bearing fault diagnosis with a lightweight CNN trained on vibration data, so C1-C3 are met. However, the abstract does not state deployment or inference on embedded or edge hardware; it only reports FLOPs, model size and iteration time. Strictly, 'lightweight' alone does not show embedded or edge inference, but NR on C4 is not a reason to exclude, so the decision depends on C1-C3 being met. Under the stated rule (C1-C3 MET and no NOT_MET), this should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration (CWT time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: the justification above contradicts the decision field. Applying the rule, the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Rolling bearing fault diagnosis using a pruned multiscale depthwise-separable CNN on vibration CWT images is implemented and evaluated. The abstract does not state embedded or edge deployment (C4 NR), real data (C5 NR) or publication details (C6 NR), and NR on these is not exclusionary.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration (CWT time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

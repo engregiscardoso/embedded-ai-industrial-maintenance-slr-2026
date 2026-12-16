@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The embedded motor fault diagnosis system runs on an STM32H753 microcontroller. It uses DWT features and a machine learning anomaly detection model on real-time vibration signals, and targets industrial sites. C5 and C6 are not explicitly stated, but NR on those is not grounds for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32H753 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "motor",
+  "sensors": "vibration sensor (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:20:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1648,
+  "output_tokens": 291,
+  "article_id": "S00710",
+  "doi": "10.1145/3705391.3705407",
+  "title": "Design of Embedded Motor Diagnostic System Based on Vibration Signal Analysis and Machine Learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The embedded motor fault diagnosis system runs on an STM32H753 microcontroller. It uses DWT features and a machine learning anomaly detection model on real-time vibration signals, and targets industrial sites. C5 and C6 are not explicitly stated, but NR on those is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32H753 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"motor\",\"sensors\":\"vibration sensor (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

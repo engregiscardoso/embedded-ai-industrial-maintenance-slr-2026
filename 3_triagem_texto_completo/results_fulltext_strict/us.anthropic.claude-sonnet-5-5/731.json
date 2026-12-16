@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET), C2",
+  "justification": "The paper proposes evidence-theory BPA generation methods tested on UCI datasets and a rotor test-rig fault diagnosis case. All experiments ran on a desktop (AMD Ryzen 5, Windows 11), and edge deployment is only mentioned as a future prospect, so the inference does not run on embedded or edge hardware. Maintenance is also a secondary application: the focus is general classification, with one fault diagnosis case study.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation (laptop CPU, not edge)",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "flexible rotor test rig (rotor unbalance, misalignment, pedestal looseness)",
+  "sensors": "triaxial accelerometers, non-contact displacement sensors",
+  "signals": "vibration acceleration and displacement",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "731",
+  "title": "optimized methods for basic probability assignments in evidence theory: applications to fault diagnosis",
+  "file": "optimized methods for basic probability assignments in evidence theory applications to fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. The MNP method",
+    "method: 4. The SD method",
+    "method: 5. The MSD method",
+    "results: 6. Experimental validation and application analysis",
+    "results: (3) Methodological analysis:",
+    "conclusion: 7. Conclusion"
+  ],
+  "chars_sent": 67953,
+  "truncated": false,
+  "input_tokens": 27867,
+  "output_tokens": 398,
+  "usage": {
+    "input_tokens": 27867,
+    "output_tokens": 398,
+    "estimated_cost_usd": 0.059714,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET), C2\",\"justification\":\"The paper proposes evidence-theory BPA generation methods tested on UCI datasets and a rotor test-rig fault diagnosis case. All experiments ran on a desktop (AMD Ryzen 5, Windows 11), and edge deployment is only mentioned as a future prospect, so the inference does not run on embedded or edge hardware. Maintenance is also a secondary application: the focus is general classification, with one fault diagnosis case study.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation (laptop CPU, not edge)\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"flexible rotor test rig (rotor unbalance, misalignment, pedestal looseness)\",\"sensors\":\"triaxial accelerometers, non-contact displacement sensors\",\"signals\":\"vibration acceleration and displacement\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

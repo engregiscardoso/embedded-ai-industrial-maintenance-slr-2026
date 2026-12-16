@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets bearing fault detection and predictive maintenance on a Festo conveyor in smart manufacturing, and implements AE, VAE, RF and LSTM models. It describes an edge-enabled architecture (Raspberry Pi 4) and reports edge inference latency. The evaluation data are a mix of the Festo testbed and the NASA IMS public dataset, both real. Inference location is not stated explicitly, so C4 is judged MET on the edge claims.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Conveyor bearings (deep groove ball, cylindrical roller, linear ball) on a Festo conveyor system",
+  "sensors": "Wilcoxon 786A and ADXL345 accelerometers; Omega K-type and DS18B20 temperature; ICP and MAX4466 microphones; Keyence IL-1000 and Sharp IR displacement",
+  "signals": "vibration, temperature, acoustic, displacement",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "802",
+  "title": "intelligent bearing system health monitoring for smart manufacturing conveyors",
+  "file": "Intelligent_Bearing_System_Health_Monitoring_for_Smart_Manufacturing_Conveyors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. DATA VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 11701,
+  "truncated": false,
+  "input_tokens": 5633,
+  "output_tokens": 459,
+  "usage": {
+    "input_tokens": 5633,
+    "output_tokens": 459,
+    "estimated_cost_usd": 0.015856,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets bearing fault detection and predictive maintenance on a Festo conveyor in smart manufacturing, and implements AE, VAE, RF and LSTM models. It describes an edge-enabled architecture (Raspberry Pi 4) and reports edge inference latency. The evaluation data are a mix of the Festo testbed and the NASA IMS public dataset, both real. Inference location is not stated explicitly, so C4 is judged MET on the edge claims.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Conveyor bearings (deep groove ball, cylindrical roller, linear ball) on a Festo conveyor system\",\"sensors\":\"Wilcoxon 786A and ADXL345 accelerometers; Omega K-type and DS18B20 temperature; ICP and MAX4466 microphones; Keyence IL-1000 and Sharp IR displacement\",\"signals\":\"vibration, temperature, acoustic, displacement\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

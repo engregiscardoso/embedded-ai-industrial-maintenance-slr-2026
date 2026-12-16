@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study predicts RUL of CNC spindles in a real manufacturing case study using a cross-modal attention CNN-LSTM. The pruned 0.9 MB model is deployed on a Jetson Xavier NX edge gateway with 0.12 s inference latency. Data come from 12 real machines over 14 months.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX edge gateway",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine spindle",
+  "sensors": "vibration, temperature, current, speed and load sensors (models NR); textual maintenance logs",
+  "signals": "vibration, temperature, current, speed, load, text maintenance records",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:27:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2032,
+  "output_tokens": 350,
+  "article_id": "1483",
+  "doi": "10.1109/ICPEGE67691.2026.11451566",
+  "title": "Multimodal Data-Driven Machine Learning for High-End Equipment Remaining-Useful-Life Prediction: An Industrial Engineering Practice",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study predicts RUL of CNC spindles in a real manufacturing case study using a cross-modal attention CNN-LSTM. The pruned 0.9 MB model is deployed on a Jetson Xavier NX edge gateway with 0.12 s inference latency. Data come from 12 real machines over 14 months.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX edge gateway\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine spindle\",\"sensors\":\"vibration, temperature, current, speed and load sensors (models NR); textual maintenance logs\",\"signals\":\"vibration, temperature, current, speed, load, text maintenance records\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

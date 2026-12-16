@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is on CNC machine fault diagnosis with a CNN-LSTM model trained on real machining-center data. However, inference was timed on a GPU workstation (RTX 3080, 15.6 ms per sample). Edge deployment is mentioned only as a gap in prior research, and model lightweighting is listed as a limitation, so no embedded or edge inference is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (GPU workstation: Intel i7-12700K, RTX 3080)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machining center (spindle bearing, lead screws, tool, servo motor, cooling and lubrication systems)",
+  "sensors": "vibration accelerometers, current transformers, temperature sensors, photoelectric encoders, CNC internal parameters",
+  "signals": "vibration, current, temperature, encoder position, following error",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "261",
+  "title": "application of artificial intelligence and data mining technology in fault diagnosis of numerical control equipment",
+  "file": "application of artificial intelligence and data mining technology in fault diagnosis of numerical control equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 OPERATION AND MAINTENANCE STRUCTURE MODELING AND MULTI-SOURCE DATA ACQUISITION STRATEGY",
+    "method: 3 FAULT FEATURE EXTRACTION TECHNOLOGY BASED ON DATA MINING",
+    "method: 4 FAULT DIAGNOSIS MODEL BASED ON ARTIFICIAL INTELLIGENCE",
+    "results: 5 SIMULATION EXPERIMENT DESIGN AND RESULT ANALYSIS",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 22223,
+  "truncated": false,
+  "input_tokens": 9637,
+  "output_tokens": 406,
+  "usage": {
+    "input_tokens": 9637,
+    "output_tokens": 406,
+    "estimated_cost_usd": 0.023334,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is on CNC machine fault diagnosis with a CNN-LSTM model trained on real machining-center data. However, inference was timed on a GPU workstation (RTX 3080, 15.6 ms per sample). Edge deployment is mentioned only as a gap in prior research, and model lightweighting is listed as a limitation, so no embedded or edge inference is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (GPU workstation: Intel i7-12700K, RTX 3080)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machining center (spindle bearing, lead screws, tool, servo motor, cooling and lubrication systems)\",\"sensors\":\"vibration accelerometers, current transformers, temperature sensors, photoelectric encoders, CNC internal parameters\",\"signals\":\"vibration, current, temperature, encoder position, following error\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

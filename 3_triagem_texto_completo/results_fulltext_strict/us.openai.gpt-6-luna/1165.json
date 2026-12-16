@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4,C5 NR",
+  "justification": "The article evaluates a remaining-useful-life prediction use case for manufacturing equipment, implements an MLP in federated training, and specifies local edge devices for that training. The text does not explicitly locate inference or establish whether the engine dataset is real rather than simulated; neither is reported as a violation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (local edge devices are specified architecturally, but no hardware model is given; evaluation is simulated)",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "Engine",
+  "sensors": "NR",
+  "signals": "Engine degradation time-series observations",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:14:41-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1165",
+  "title": "blockchain-based decentralized model aggregation for cross-silo federated learning in industry 4.0",
+  "file": "Blockchain-Based Decentralized Model Aggregation for Cross-Silo Federated Learning in Industry 4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. FOUNDATIONS",
+    "method: IV. SYSTEM ARCHITECTURE",
+    "method: V. PROPOSED FRAMEWORK",
+    "results: VI. PERFORMANCE EVALUATION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 56280,
+  "truncated": false,
+  "input_tokens": 13598,
+  "output_tokens": 1493,
+  "usage": {
+    "input_tokens": 13598,
+    "output_tokens": 1493,
+    "estimated_cost_usd": 0.002106,
+    "latency_s": 12.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4,C5 NR\",\"justification\":\"The article evaluates a remaining-useful-life prediction use case for manufacturing equipment, implements an MLP in federated training, and specifies local edge devices for that training. The text does not explicitly locate inference or establish whether the engine dataset is real rather than simulated; neither is reported as a violation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (local edge devices are specified architecturally, but no hardware model is given; evaluation is simulated)\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Engine\",\"sensors\":\"NR\",\"signals\":\"Engine degradation time-series observations\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

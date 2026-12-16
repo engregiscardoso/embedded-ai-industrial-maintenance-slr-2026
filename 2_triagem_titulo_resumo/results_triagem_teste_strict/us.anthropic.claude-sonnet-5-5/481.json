@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an elevator fault diagnosis system with a hybrid LSTM-CNN model validated experimentally. However, the STM32 and ESP8266 only acquire data and transmit it to the cloud. The abstract describes cloud-based transmission and does not say the model runs on the device, so inference appears to run off-device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 microcontroller with ESP8266 (data acquisition and transmission only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "elevator (guide shoe wear, start-up anomalies)",
+  "sensors": "triaxial accelerometer, gyroscope, temperature, humidity, microwave radar",
+  "signals": "vibration, angular velocity, temperature, humidity, radar",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:04:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1878,
+  "output_tokens": 363,
+  "article_id": "481",
+  "doi": "10.1109/JSEN.2025.3606488",
+  "title": "a multimodal iot sensing system with hybrid lstm–cnn model for predictive fault diagnosis in elevators",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an elevator fault diagnosis system with a hybrid LSTM-CNN model validated experimentally. However, the STM32 and ESP8266 only acquire data and transmit it to the cloud. The abstract describes cloud-based transmission and does not say the model runs on the device, so inference appears to run off-device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32 microcontroller with ESP8266 (data acquisition and transmission only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"elevator (guide shoe wear, start-up anomalies)\",\"sensors\":\"triaxial accelerometer, gyroscope, temperature, humidity, microwave radar\",\"signals\":\"vibration, angular velocity, temperature, humidity, radar\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

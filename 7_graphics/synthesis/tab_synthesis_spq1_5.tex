@@ -1,0 +1,18 @@
+\begin{table*}[!t]
+\centering
+\caption{\hl{Cross-tabulation of hardware (SPQ1), training location (SPQ2), tools (SPQ3), main model family (SPQ4), and optimization strategies (SPQ5) in the 260 included studies. A study appears in every hardware row it used; numbers in parentheses are studies within the row, and only the three most frequent categories are listed. NR = not reported.}}
+\label{tab:comparative_analysis_edge_ai}
+\scriptsize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.3cm} r X X X >{\centering\arraybackslash}p{2.2cm}}
+\toprule
+\textbf{Hardware (SPQ1)} & \textbf{n} & \textbf{Main model families (SPQ4)} & \textbf{Main tools (SPQ3)} & \textbf{Main optimizations (SPQ5)} & \textbf{Training: off-device / cloud / edge / NR (SPQ2)} \\
+\midrule
+Microcontrollers & 90 & CNN (29), classical ML (26), MLP (21) & TensorFlow/Keras (36), TFLite/LiteRT (22), STM32Cube.AI and vendor tools (20) & quantization/fixed-point (30), input reduction (28), lightweight design (25) & 39 / 13 / 5 / 33 \\
+Raspberry Pi & 65 & CNN (26), classical ML (17), recurrent (9) & PyTorch (17), TensorFlow/Keras (12), scikit-learn/boosting (10) & lightweight design (24), input reduction (18), quantization/fixed-point (9) & 28 / 7 / 9 / 21 \\
+NVIDIA Jetson & 54 & CNN (32), recurrent (5), Transformers (5) & ONNX/TensorRT/RKNN (25), PyTorch (23), TensorFlow/Keras (7) & lightweight design (24), quantization/fixed-point (18), toolchains (18) & 27 / 8 / 6 / 13 \\
+FPGAs & 37 & CNN (17), MLP (10), spiking/other (4) & Vivado/Vitis/HLS/HDL (22), MATLAB (10), PyTorch (9) & quantization/fixed-point (21), hardware-level design (18), input reduction (5) & 16 / 0 / 3 / 18 \\
+Other SBCs/SoC boards & 19 & CNN (11), classical ML (4), Transformers (2) & PyTorch (10), ONNX/TensorRT/RKNN (8), scikit-learn/boosting (4) & lightweight design (10), distillation (5), quantization/fixed-point (4) & 11 / 0 / 4 / 4 \\
+PCs/gateways, accelerators, phones & 23 & CNN (11), autoencoders (4), Transformers (3) & PyTorch (7), TFLite/LiteRT (6), TensorFlow/Keras (5) & quantization/fixed-point (7), lightweight design (6), system-level (5) & 9 / 6 / 2 / 6 \\
+\bottomrule
+\end{tabularx}
+\end{table*}

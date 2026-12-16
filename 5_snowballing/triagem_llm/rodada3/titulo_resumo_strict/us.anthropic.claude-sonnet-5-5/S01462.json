@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a transformer-based model for bearing fault diagnosis on the CWRU and SEU benchmark datasets, so C1, C2 and C3 are met. The abstract mentions computational efficiency but never says the model runs on embedded or edge hardware, so there is no basis to mark C4 as met. Since C4 is NR rather than NOT_MET, this alone would not exclude the paper, but the review is strict about the embedded/edge focus, so it is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearing",
+  "sensors": "NR",
+  "signals": "vibration (1-D signal)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:14:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2020,
+  "output_tokens": 337,
+  "article_id": "S01462",
+  "doi": "10.1109/tim.2024.3440383",
+  "title": "DEViT: Deformable Convolution-Based Vision Transformer for Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a transformer-based model for bearing fault diagnosis on the CWRU and SEU benchmark datasets, so C1, C2 and C3 are met. The abstract mentions computational efficiency but never says the model runs on embedded or edge hardware, so there is no basis to mark C4 as met. Since C4 is NR rather than NOT_MET, this alone would not exclude the paper, but the review is strict about the embedded/edge focus, so it is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"motor bearing\",\"sensors\":\"NR\",\"signals\":\"vibration (1-D signal)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements and evaluates a CNN-LSTM model that predicts bearing RUL from vibration spectrograms and applies a replacement threshold, using the real Pronostia/PHM 2012 accelerated-degradation bench dataset in an explicit industrial/IIoT predictive-maintenance setting. The architecture and processing pipeline are repeatedly described as designed for low-cost edge/IIoT inference and embedded systems.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling-element bearings",
+  "sensors": "accelerometer (vertical and horizontal)",
+  "signals": "vibration",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:40:21-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1134",
+  "title": "bearing failure prognostics using recurrent neural networks: a spectral data based architecture",
+  "file": "Bearing_Failure_Prognostics_Using_Recurrent_Neural_Networks_A_Spectral_Data_Based_Architecture.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 25516,
+  "truncated": false,
+  "input_tokens": 6769,
+  "output_tokens": 3294,
+  "usage": {
+    "input_tokens": 6769,
+    "output_tokens": 3294,
+    "estimated_cost_usd": 0.036632,
+    "latency_s": 22.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements and evaluates a CNN-LSTM model that predicts bearing RUL from vibration spectrograms and applies a replacement threshold, using the real Pronostia/PHM 2012 accelerated-degradation bench dataset in an explicit industrial/IIoT predictive-maintenance setting. The architecture and processing pipeline are repeatedly described as designed for low-cost edge/IIoT inference and embedded systems.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"rolling-element bearings\",\n  \"sensors\": \"accelerometer (vertical and horizontal)\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

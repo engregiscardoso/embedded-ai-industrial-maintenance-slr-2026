@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper centers on Industry 4.0 predictive maintenance via ELM-based anomaly detection for machine health, with a VLSI architecture explicitly designed for low-energy edge inference and validated on the real NASA IMS bearing dataset; it is a 2019 ACM conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "custom VLSI (TSMC 65nm LP)",
+  "inference_location": "edge",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:41:35-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1331",
+  "title": "adepos: anomaly detection based power saving for predictive maintenance using edge computing",
+  "file": "ADEPOS Anomaly Detection based Power Saving for Predictive.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 OUR WORK",
+    "results: 4 RESULTS",
+    "conclusion: 5 CONCLUSION"
+  ],
+  "chars_sent": 18142,
+  "truncated": false,
+  "input_tokens": 5228,
+  "output_tokens": 2681,
+  "usage": {
+    "input_tokens": 5228,
+    "output_tokens": 2681,
+    "estimated_cost_usd": 0.029196,
+    "latency_s": 21.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper centers on Industry 4.0 predictive maintenance via ELM-based anomaly detection for machine health, with a VLSI architecture explicitly designed for low-energy edge inference and validated on the real NASA IMS bearing dataset; it is a 2019 ACM conference paper.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"custom VLSI (TSMC 65nm LP)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"device\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

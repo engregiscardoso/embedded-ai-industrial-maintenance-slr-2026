@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements TFG-Mamba for bearing RUL prediction (prognosis/predictive maintenance) on industrial rotating machinery, trains and evaluates the model on the real XJTU-SY and FEMTO bench datasets, and deploys inference on a Raspberry Pi 4B. It is a 2026 English journal article in Advanced Engineering Informatics.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (Broadcom BCM2711, Quad-core Cortex-A72 @ 1.5 GHz, 8 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "vibration sensors (horizontal and vertical)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:32:32-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "20",
+  "title": "tfg-mamba: temporal-frequency domain fusion via gating mamba for computationally efficient bearing rul prediction",
+  "file": "temporal-frequency domain fusion via gating mamba for computationally efficient bearing rul prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Method",
+    "method: 3. Data collection and pre-processing",
+    "results: 4. Results and discussions",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 83742,
+  "truncated": false,
+  "input_tokens": 20734,
+  "output_tokens": 1847,
+  "usage": {
+    "input_tokens": 20734,
+    "output_tokens": 1847,
+    "estimated_cost_usd": 0.057805,
+    "latency_s": 16.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements TFG-Mamba for bearing RUL prediction (prognosis/predictive maintenance) on industrial rotating machinery, trains and evaluates the model on the real XJTU-SY and FEMTO bench datasets, and deploys inference on a Raspberry Pi 4B. It is a 2026 English journal article in Advanced Engineering Informatics.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi 4B (Broadcom BCM2711, Quad-core Cortex-A72 @ 1.5 GHz, 8 GB RAM)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"rolling bearing\",\n  \"sensors\": \"vibration sensors (horizontal and vertical)\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

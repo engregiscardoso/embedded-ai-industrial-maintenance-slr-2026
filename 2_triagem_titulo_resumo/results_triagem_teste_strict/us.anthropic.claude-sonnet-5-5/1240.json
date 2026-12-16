@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (semiconductor ion mill etching), focuses on predictive maintenance and fault prognosis, and implements deep transfer learning (TCN with domain adversarial learning) on a real-world dataset. However, the abstract does not mention edge or embedded deployment, so no edge inference is shown. NR on C4 alone would not exclude, but the abstract describes only training and prediction on a dataset, so I judge the embedded/edge focus of the review to be absent.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "ion mill etching tool (semiconductor manufacturing)",
+  "sensors": "NR",
+  "signals": "time-series condition monitoring sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:35:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1850,
+  "output_tokens": 355,
+  "article_id": "1240",
+  "doi": "10.1109/TSM.2021.3059025",
+  "title": "two-stage transfer learning for fault prognosis of ion mill etching process",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (semiconductor ion mill etching), focuses on predictive maintenance and fault prognosis, and implements deep transfer learning (TCN with domain adversarial learning) on a real-world dataset. However, the abstract does not mention edge or embedded deployment, so no edge inference is shown. NR on C4 alone would not exclude, but the abstract describes only training and prediction on a dataset, so I judge the embedded/edge focus of the review to be absent.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"ion mill etching tool (semiconductor manufacturing)\",\"sensors\":\"NR\",\"signals\":\"time-series condition monitoring sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

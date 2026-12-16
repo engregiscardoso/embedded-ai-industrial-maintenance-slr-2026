@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper applies a lightweight CNN to bearing fault diagnosis on real benchmark data (CWRU, Paderborn) and targets edge deployment. Inference is only measured on a development CPU via ONNX, and the authors state this is not physical edge validation. The text describes a center-train/edge-infer architecture, so C4 is accepted as MET under the lenient rule. No criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only development CPU, Intel i9-12900H, ONNX Runtime single thread; no physical edge board)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearings (CWRU motor test rig, Paderborn bearings)",
+  "sensors": "NR (accelerometer drive-end vibration in CWRU; no models given)",
+  "signals": "vibration (FFT spectrum, 128-bin)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01181",
+  "title": "frequency-aware lightweight convolutional neural network for edge-enabled intelligent bearing fault diagnosis and health management",
+  "file": "S01181 - frequency-aware lightweight convolutional neural network for edge-enabled intelligent bearing fault diagnosis and health management.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Methods",
+    "method: 4. Experiments",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 77541,
+  "truncated": false,
+  "input_tokens": 30761,
+  "output_tokens": 418,
+  "usage": {
+    "input_tokens": 30761,
+    "output_tokens": 418,
+    "estimated_cost_usd": 0.065702,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper applies a lightweight CNN to bearing fault diagnosis on real benchmark data (CWRU, Paderborn) and targets edge deployment. Inference is only measured on a development CPU via ONNX, and the authors state this is not physical edge validation. The text describes a center-train/edge-infer architecture, so C4 is accepted as MET under the lenient rule. No criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only development CPU, Intel i9-12900H, ONNX Runtime single thread; no physical edge board)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling-element bearings (CWRU motor test rig, Paderborn bearings)\",\"sensors\":\"NR (accelerometer drive-end vibration in CWRU; no models given)\",\"signals\":\"vibration (FFT spectrum, 128-bin)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

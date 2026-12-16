@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Real quilting machine in a textile plant with predictive maintenance as the core focus, and BN and XGBoost models are actually trained and evaluated. Inference latency is reported on an NVIDIA Jetson Nano edge device, and the text says XGBoost can be deployed on embedded devices. Edge evidence is weak: the ESP32 only acquires data, the architecture uses cloud storage, and the conclusion lists embedded deployment as future work. Under the lenient C4 rule it is judged MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (inference latency tests); ESP32 for acquisition only",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "multi-needle quilting machine (belt, encoder, bearing, control module, motors)",
+  "sensors": "ADXL345 accelerometer, DHT21 temperature, SCT013 current clamp, PMS5003 particulate sensor",
+  "signals": "vibration, temperature, electric current, particulate matter",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "694",
+  "title": "an interpretable hybrid fault prediction framework using xgboost and a probabilistic graphical model for predictive maintenance: a case study in textile manufacturing",
+  "file": "an interpretable hybrid fault prediction framework.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Hybrid Fault Prediction Architecture with XGBoost and Bayesian Networks",
+    "results: 3. Results and Analysis",
+    "results: Evaluation Metrics",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 63466,
+  "truncated": false,
+  "input_tokens": 23073,
+  "output_tokens": 453,
+  "usage": {
+    "input_tokens": 23073,
+    "output_tokens": 453,
+    "estimated_cost_usd": 0.050676,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Real quilting machine in a textile plant with predictive maintenance as the core focus, and BN and XGBoost models are actually trained and evaluated. Inference latency is reported on an NVIDIA Jetson Nano edge device, and the text says XGBoost can be deployed on embedded devices. Edge evidence is weak: the ESP32 only acquires data, the architecture uses cloud storage, and the conclusion lists embedded deployment as future work. Under the lenient C4 rule it is judged MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (inference latency tests); ESP32 for acquisition only\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"multi-needle quilting machine (belt, encoder, bearing, control module, motors)\",\"sensors\":\"ADXL345 accelerometer, DHT21 temperature, SCT013 current clamp, PMS5003 particulate sensor\",\"signals\":\"vibration, temperature, electric current, particulate matter\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

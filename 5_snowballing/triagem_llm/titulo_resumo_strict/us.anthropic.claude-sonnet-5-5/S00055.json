@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract meets C1, C2 and C3: it describes an ANN fault detection and classification system for an induction motor, trained and tested on real data from a 0.33 HP motor. It never states where inference runs, and gives no mention of embedded, edge or constrained hardware. Under the decision rule, NR in C4 is not a reason to exclude, but a strict reading finds no evidence of the embedded/edge element that is central to this review. I lean toward INCLUDE under the formal rule, but the lack of any edge indication makes it borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "0.33 HP three-phase induction motor",
+  "sensors": "NR",
+  "signals": "three-phase voltage and current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:08:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1819,
+  "output_tokens": 364,
+  "article_id": "S00055",
+  "doi": "10.1109/iceeccot43722.2018.9001543",
+  "title": "Fault Analysis and Predictive Maintenance of Induction Motor Using Machine Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract meets C1, C2 and C3: it describes an ANN fault detection and classification system for an induction motor, trained and tested on real data from a 0.33 HP motor. It never states where inference runs, and gives no mention of embedded, edge or constrained hardware. Under the decision rule, NR in C4 is not a reason to exclude, but a strict reading finds no evidence of the embedded/edge element that is central to this review. I lean toward INCLUDE under the formal rule, but the lack of any edge indication makes it borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"0.33 HP three-phase induction motor\",\"sensors\":\"NR\",\"signals\":\"three-phase voltage and current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes and implements QTE-Net for real-time fault detection in IIoT, deployed on Jetson Nano and Raspberry Pi 5 edge devices. It reports results on a multi-class fault dataset with 10 real faults (bearing wear, misalignment, voltage spike), so C1-C4 are met and C5 is likely met. Peer-review status is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Jetson Nano, Raspberry Pi 5",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial machinery (bearings, motors; unspecified)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series (fault-related signals, e.g., voltage)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:28:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "99",
+  "doi": "10.1109/ICICIT69063.2026.11633966",
+  "title": "quantum-inspired temporal encoding network for ultra–low-latency fault detection in large-scale industrial iot deployments"
+}

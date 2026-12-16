@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements federated Linear/DNN/CNN/RNN/LSTM models on a Raspberry Pi SBC edge cluster to forecast voltage from real factory gauging-machine sensors and thereby predict failure-prone operating windows, satisfying industrial context, maintenance focus, actual ML use, local edge inference, real-data validation and journal publication.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 8GB cluster (2 units) + Raspberry Pi 3B+; ESP32/STM32 sensor nodes",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "gauging machines",
+  "sensors": "power/voltage sensor (plus mentioned current, temperature, vibration)",
+  "signals": "voltage (time-series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:49:41-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "991",
+  "title": "industrial iot sensor data federation in an enterprise for an early failure prediction",
+  "file": "industrial iot sensor data federation in an enterprise for an early failure prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. I ntroduction",
+    "method: 3. T he methodology",
+    "results: 4. R esults and discussions",
+    "conclusion: 5. C onclusions and F uture W ork"
+  ],
+  "chars_sent": 42339,
+  "truncated": false,
+  "input_tokens": 10104,
+  "output_tokens": 3299,
+  "usage": {
+    "input_tokens": 10104,
+    "output_tokens": 3299,
+    "estimated_cost_usd": 0.044002,
+    "latency_s": 28.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements federated Linear/DNN/CNN/RNN/LSTM models on a Raspberry Pi SBC edge cluster to forecast voltage from real factory gauging-machine sensors and thereby predict failure-prone operating windows, satisfying industrial context, maintenance focus, actual ML use, local edge inference, real-data validation and journal publication.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Raspberry Pi 4 8GB cluster (2 units) + Raspberry Pi 3B+; ESP32/STM32 sensor nodes\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"gauging machines\",\n \"sensors\": \"power/voltage sensor (plus mentioned current, temperature, vibration)\",\n \"signals\": \"voltage (time-series)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

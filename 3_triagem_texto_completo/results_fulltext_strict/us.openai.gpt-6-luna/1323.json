@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET); C4 (NR)",
+  "justification": "The study evaluates machine-learning models for milling cutting-tool wear, replacement classification, and remaining useful life using data from a physical CNC milling experiment. The text does not report where inference runs, but C4 is NR rather than NOT_MET and therefore does not prevent inclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Milling cutting tool (inserts) on a CNC milling machine",
+  "sensors": "Acoustic emission sensors, vibration sensors, and spindle motor current sensor; models NR",
+  "signals": "Acoustic emission, vibration, and spindle motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:21:59-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1323",
+  "title": "machine learning framework for predictive maintenance in milling",
+  "file": "machine learning framework for predictive maintenance in milling.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. WEAR MONITORING FOR MILLING",
+    "method: 3. FRAMEWORK",
+    "results: 4. USE CASE AND RESULTS",
+    "conclusion: 5. CONCLUSIONS AND FUTURE WORKS"
+  ],
+  "chars_sent": 30735,
+  "truncated": false,
+  "input_tokens": 7370,
+  "output_tokens": 448,
+  "usage": {
+    "input_tokens": 7370,
+    "output_tokens": 448,
+    "estimated_cost_usd": 0.000961,
+    "latency_s": 4.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET); C4 (NR)\",\"justification\":\"The study evaluates machine-learning models for milling cutting-tool wear, replacement classification, and remaining useful life using data from a physical CNC milling experiment. The text does not report where inference runs, but C4 is NR rather than NOT_MET and therefore does not prevent inclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Milling cutting tool (inserts) on a CNC milling machine\",\"sensors\":\"Acoustic emission sensors, vibration sensors, and spindle motor current sensor; models NR\",\"signals\":\"Acoustic emission, vibration, and spindle motor current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

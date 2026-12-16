@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ML models (LDA, kNN, DT, RF, SVM) were trained and evaluated offline in R-Studio on a PC. The Arduino/NodeMCU only acquires data and sends it to the cloud and phone. The notification thresholds were derived from the DT model but are applied by the app, so no model inference runs on the embedded device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno ATmega328P and NodeMCU (used only for data acquisition and transmission)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "universal electric motor with ball bearings (healthy vs non-oil/damaged)",
+  "sensors": "ADXL345 3-axis accelerometer, ACS712 current sensor, Hall sensor, MLX90614 IR temperature sensor, microphone, voltage divider",
+  "signals": "vibration, sound, rotational speed, current, voltage, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00070",
+  "title": "the experimental application of popular machine learning algorithms on predictive maintenance and the design of iiot based condition monitoring system",
+  "file": "S00070 - the experimental application of popular machine learning algorithms on predictive maintenance and the design of iiot based condition monitori.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 4. Materials",
+    "method: 5. Method",
+    "results: 6. Results and discussion",
+    "conclusion: 7. Conclusion and future work"
+  ],
+  "chars_sent": 36923,
+  "truncated": false,
+  "input_tokens": 13922,
+  "output_tokens": 414,
+  "usage": {
+    "input_tokens": 13922,
+    "output_tokens": 414,
+    "estimated_cost_usd": 0.031984,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ML models (LDA, kNN, DT, RF, SVM) were trained and evaluated offline in R-Studio on a PC. The Arduino/NodeMCU only acquires data and sends it to the cloud and phone. The notification thresholds were derived from the DT model but are applied by the app, so no model inference runs on the embedded device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Uno ATmega328P and NodeMCU (used only for data acquisition and transmission)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"universal electric motor with ball bearings (healthy vs non-oil/damaged)\",\"sensors\":\"ADXL345 3-axis accelerometer, ACS712 current sensor, Hall sensor, MLX90614 IR temperature sensor, microphone, voltage divider\",\"signals\":\"vibration, sound, rotational speed, current, voltage, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a multimodal CNN for bearing fault diagnosis on real CWRU and Paderborn data, so C1, C2, C3 and C5 are met. However, the abstract only says the model is computationally efficient 'suitable for real-time deployment'. It never states embedded, edge or on-device inference, so C4 is not demonstrated and no embedded-AI evidence is visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings",
+  "sensors": "NR",
+  "signals": "vibration (raw, Hilbert envelope, spectrum, spectrogram)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "51",
+  "doi": "10.1109/ICMI68585.2026.11539941",
+  "title": "signal processing-guided multimodal encoder for intelligent bearing fault diagnosis"
+}

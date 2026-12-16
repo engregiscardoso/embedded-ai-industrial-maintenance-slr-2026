@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR), C5 (NR), C6 (NR)",
+  "justification": "The study addresses fault detection in PV panels at solar farms, explicitly linking the system to maintenance, and states that CNNs are used to classify faults. A Raspberry Pi processes sensor data, but the abstract does not specify where CNN inference occurs; validation data and publication details are also not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Photovoltaic panels and associated inverters",
+  "sensors": "IoT sensors (models not specified); thermal and normal cameras on a UAV",
+  "signals": "Thermal and regular imagery, voltage, current, heat, and solar irradiance",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:28:24-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1104,
+  "output_tokens": 716,
+  "article_id": "S00735",
+  "doi": "10.1109/iceee67194.2025.11261973",
+  "title": "Design and Implementation of an IoT-Enabled Deep Learning-Based Fault Detection System for Solar Panels",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3; C4 (NR), C5 (NR), C6 (NR)\",\n  \"justification\": \"The study addresses fault detection in PV panels at solar farms, explicitly linking the system to maintenance, and states that CNNs are used to classify faults. A Raspberry Pi processes sensor data, but the abstract does not specify where CNN inference occurs; validation data and publication details are also not reported.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"Photovoltaic panels and associated inverters\",\n  \"sensors\": \"IoT sensors (models not specified); thermal and normal cameras on a UAV\",\n  \"signals\": \"Thermal and regular imagery, voltage, current, heat, and solar irradiance\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

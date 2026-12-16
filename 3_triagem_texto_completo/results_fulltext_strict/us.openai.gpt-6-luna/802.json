@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study addresses bearing health monitoring and fault detection for manufacturing conveyors, implements machine-learning models, and reports edge computing and edge inference latency. It validates the system on a physical Festo conveyor and also uses a real public bearing dataset; publication year and peer-review status are not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 (reported for sensor data collection); inference hardware not specified",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench; real public",
+  "monitored_equipment": "Conveyor bearings (deep groove ball, cylindrical roller, and linear ball bearings)",
+  "sensors": "Wilcoxon 786A and ADXL345 accelerometers; Omega K-type and DS18B20 temperature sensors; ICP and MAX4466 microphones; Keyence IL-1000 and Sharp IR displacement sensors",
+  "signals": "Vibration, temperature, acoustic, displacement; load and lubrication conditions are also mentioned",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:27-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "802",
+  "title": "intelligent bearing system health monitoring for smart manufacturing conveyors",
+  "file": "Intelligent_Bearing_System_Health_Monitoring_for_Smart_Manufacturing_Conveyors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. DATA VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 11701,
+  "truncated": false,
+  "input_tokens": 3267,
+  "output_tokens": 1065,
+  "usage": {
+    "input_tokens": 3267,
+    "output_tokens": 1065,
+    "estimated_cost_usd": 0.000859,
+    "latency_s": 9.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study addresses bearing health monitoring and fault detection for manufacturing conveyors, implements machine-learning models, and reports edge computing and edge inference latency. It validates the system on a physical Festo conveyor and also uses a real public bearing dataset; publication year and peer-review status are not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 (reported for sensor data collection); inference hardware not specified\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench; real public\",\"monitored_equipment\":\"Conveyor bearings (deep groove ball, cylindrical roller, and linear ball bearings)\",\"sensors\":\"Wilcoxon 786A and ADXL345 accelerometers; Omega K-type and DS18B20 temperature sensors; ICP and MAX4466 microphones; Keyence IL-1000 and Sharp IR displacement sensors\",\"signals\":\"Vibration, temperature, acoustic, displacement; load and lubrication conditions are also mentioned\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

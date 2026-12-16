@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4,C6 NR",
+  "justification": "The study applies implemented deep-learning clustering to real factory data to estimate piston wear and support predictive maintenance of an automotive die-casting injection machine. The text does not report where inference runs or explicitly establish peer review; neither is stated as non-compliant.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Piston head in an aluminum die-casting injection machine",
+  "sensors": "Injection-machine controller measurements; sensor types and models NR",
+  "signals": "Piston travel, real speed and desired speed setpoint, piston pressure and desired pressure setpoint",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:42:03-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1723",
+  "title": "Deep-Learning Clustering to Assess the Health State in a Die-Casting Process in the Automotive Industry",
+  "file": "deep-learning clustering to assess the health state in a die-casting process in the automotive industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CASE STUDY: THE ALUMINUM DIE-CASTING PROCESS IN AN AUTOMOTIVE FACTORY IN VALLADOLID, SPAIN",
+    "results: IV. PROPOSAL FOR ESTIMATING THE HEALTH STAGE OF THE PISTON AND RESULTS ON THE CASE STUDY",
+    "conclusion: V. DISCUSSION AND CONCLUSIONS"
+  ],
+  "chars_sent": 21615,
+  "truncated": false,
+  "input_tokens": 5680,
+  "output_tokens": 624,
+  "usage": {
+    "input_tokens": 5680,
+    "output_tokens": 624,
+    "estimated_cost_usd": 0.00088,
+    "latency_s": 5.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4,C6 NR\",\"justification\":\"The study applies implemented deep-learning clustering to real factory data to estimate piston wear and support predictive maintenance of an automotive die-casting injection machine. The text does not report where inference runs or explicitly establish peer review; neither is stated as non-compliant.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Piston head in an aluminum die-casting injection machine\",\"sensors\":\"Injection-machine controller measurements; sensor types and models NR\",\"signals\":\"Piston travel, real speed and desired speed setpoint, piston pressure and desired pressure setpoint\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

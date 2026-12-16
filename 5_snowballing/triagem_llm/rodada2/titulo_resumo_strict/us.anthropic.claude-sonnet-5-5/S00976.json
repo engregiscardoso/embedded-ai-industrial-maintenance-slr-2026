@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers harmonic drive fault diagnosis with GNNs, using data augmentation and knowledge distillation on bearing and industrial robot datasets, so C1, C2 and C3 are met. Knowledge distillation addresses computational cost, but the abstract never states that the model runs on embedded or edge hardware, so C4 is NR. C4 NR alone is not grounds for exclusion under the rule. However, the C4 evidence is very weak, so the decision is a strict borderline call. Under the stated rule (C1-C3 MET and no NOT_MET), this should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "harmonic drives (industrial robot), bearings",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:31:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1972,
+  "output_tokens": 383,
+  "article_id": "S00976",
+  "doi": "10.1109/jiot.2025.3580568",
+  "title": "A Diagnostic Framework for Harmonic Drives Based on Dynamic Graph Data Augmentation and Adaptive Knowledge Distillation for Graphs",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers harmonic drive fault diagnosis with GNNs, using data augmentation and knowledge distillation on bearing and industrial robot datasets, so C1, C2 and C3 are met. Knowledge distillation addresses computational cost, but the abstract never states that the model runs on embedded or edge hardware, so C4 is NR. C4 NR alone is not grounds for exclusion under the rule. However, the C4 evidence is very weak, so the decision is a strict borderline call. Under the stated rule (C1-C3 MET and no NOT_MET), this should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"harmonic drives (industrial robot), bearings\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

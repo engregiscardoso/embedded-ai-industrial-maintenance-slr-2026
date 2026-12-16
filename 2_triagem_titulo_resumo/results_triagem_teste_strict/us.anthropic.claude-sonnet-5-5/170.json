@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The induction motor condition monitoring and fault diagnosis system uses adaptive ML and was tested on a lab-scale motor setup. However, sensor data are sent to a cloud platform for storage, visualization and analysis, so inference appears to run in the cloud and not on an edge or embedded device. No edge or embedded deployment is mentioned.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "vibration, temperature, current, voltage and speed sensors (models NR)",
+  "signals": "vibration, temperature, current, voltage, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:27:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "170",
+  "doi": "10.1109/ICOEI68323.2026.11541609",
+  "title": "iot-based condition monitoring and adaptive learning for induction motor"
+}

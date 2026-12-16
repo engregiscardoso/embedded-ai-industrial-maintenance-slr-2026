@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive maintenance work that implements Random Forest, XGBoost and ANN (C1-C3 met). Training, serving and inference all run on the Google Cloud AI platform, so inference is cloud-only and there is no embedded or edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "engineering/manufacturing machines (machining/refining)",
+  "sensors": "NR",
+  "signals": "vibration, temperature, rotational speed, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:52:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1949,
+  "output_tokens": 290,
+  "article_id": "187",
+  "doi": "10.1109/ICSCSS69635.2026.11645932",
+  "title": "ai-driven predictive maintenance framework for industrial iot systems using google cloud",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive maintenance work that implements Random Forest, XGBoost and ANN (C1-C3 met). Training, serving and inference all run on the Google Cloud AI platform, so inference is cloud-only and there is no embedded or edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"engineering/manufacturing machines (machining/refining)\",\"sensors\":\"NR\",\"signals\":\"vibration, temperature, rotational speed, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

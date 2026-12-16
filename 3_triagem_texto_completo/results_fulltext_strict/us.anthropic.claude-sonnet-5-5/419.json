@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The work is a comparative review of ML/DL for PdM on CWRU, PU and IoT data, and its architecture sends sensor data to the cloud for model processing. No model is deployed on embedded or edge hardware; edge is only mentioned generically (TinyML, Edge Impulse for traffic prediction, 'edge applications'). Inference is therefore cloud-based and not evaluated at the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings, electrical panels, textile knitting machines, conveyor systems, smart home devices",
+  "sensors": "NR",
+  "signals": "vibration, current, voltage, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "419",
+  "title": "d2pdm:data-driven predictive maintenance - comparative evaluation of ml algorithms in industrial automation",
+  "file": "d2pdmdata-driven predictive maintenance - comparative evaluation of ml algorithms in industrial automation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED WORK",
+    "results: IV. RESULT ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 21166,
+  "truncated": false,
+  "input_tokens": 8539,
+  "output_tokens": 340,
+  "usage": {
+    "input_tokens": 8539,
+    "output_tokens": 340,
+    "estimated_cost_usd": 0.020478,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The work is a comparative review of ML/DL for PdM on CWRU, PU and IoT data, and its architecture sends sensor data to the cloud for model processing. No model is deployed on embedded or edge hardware; edge is only mentioned generically (TinyML, Edge Impulse for traffic prediction, 'edge applications'). Inference is therefore cloud-based and not evaluated at the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings, electrical panels, textile knitting machines, conveyor systems, smart home devices\",\"sensors\":\"NR\",\"signals\":\"vibration, current, voltage, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

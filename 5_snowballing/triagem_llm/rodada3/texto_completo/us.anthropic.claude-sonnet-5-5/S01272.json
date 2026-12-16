@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies ML (feature extraction/selection, LDA, Mahalanobis, SVM-based RFE) to condition monitoring and remaining-life prediction on a hydraulic test rig and an EMC lifetime bench. The text says the algorithms are simple enough for smart sensors (microprocessor/FPGA), and classification can run in real time on a low-cost microcontroller. Training was done offline on a PC. C4 is only weakly supported, because on-device deployment is claimed but not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (microcontroller/FPGA in smart sensor discussed, not specified)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "hydraulic test system; electromechanical cylinder (ball screw spindle)",
+  "sensors": "pressure, flow, temperature, electric power sensors; MEMS accelerometers (ADXL335, FXLN), vibration sensors, microphone, AMR sensors, motor current sensors, encoders",
+  "signals": "pressure, flow, temperature, power, vibration, motor current, force, torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01272",
+  "title": "industrial condition monitoring with smart sensors using automated feature extraction and selection",
+  "file": "S01272 - industrial condition monitoring with smart sensors using automated feature extraction and selection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction: state of the art and current trends",
+    "method: 2. Condition monitoring using data-based modeling",
+    "method: 3. Fully automated modular algorithm toolbox",
+    "method: 4. Lifetime prediction of EMCs",
+    "conclusion: 5. Conclusion and outlook"
+  ],
+  "chars_sent": 54489,
+  "truncated": false,
+  "input_tokens": 18705,
+  "output_tokens": 479,
+  "usage": {
+    "input_tokens": 18705,
+    "output_tokens": 479,
+    "estimated_cost_usd": 0.0422,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies ML (feature extraction/selection, LDA, Mahalanobis, SVM-based RFE) to condition monitoring and remaining-life prediction on a hydraulic test rig and an EMC lifetime bench. The text says the algorithms are simple enough for smart sensors (microprocessor/FPGA), and classification can run in real time on a low-cost microcontroller. Training was done offline on a PC. C4 is only weakly supported, because on-device deployment is claimed but not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (microcontroller/FPGA in smart sensor discussed, not specified)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"hydraulic test system; electromechanical cylinder (ball screw spindle)\",\"sensors\":\"pressure, flow, temperature, electric power sensors; MEMS accelerometers (ADXL335, FXLN), vibration sensors, microphone, AMR sensors, motor current sensors, encoders\",\"signals\":\"pressure, flow, temperature, power, vibration, motor current, force, torque\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The system detects anomalies in submersible pumps (wastewater plant) for condition monitoring. An isolation forest is both trained and run on an ESP32 microcontroller with MicroPython. Data come from a physical test bench (a vibrating fan with an IMU) and a pump installation; detection accuracy is not evaluated, but the data are real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 (ESP32_WROVER_IE, 4MB SPIRAM, 4MB flash) IoT Kit with MicroPython; Raspberry Pi 4 gateway",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "submersible wastewater pump (rotating engine, bearings, fan); DC fan test bed",
+  "sensors": "TDK InvenSense ICM-20948 IMU (accelerometer, gyroscope, magnetometer), temperature sensor",
+  "signals": "vibration (acceleration, gyroscope), temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00126",
+  "title": "an adaptable and unsupervised tinyml anomaly detection system for extreme industrial environments",
+  "file": "S00126 - an adaptable and unsupervised tinyml anomaly detection system for extreme industrial environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed System",
+    "results: 4. System Validation",
+    "results: 5. System Evaluation",
+    "conclusion: 6. Conclusions and Future Works"
+  ],
+  "chars_sent": 60325,
+  "truncated": false,
+  "input_tokens": 22613,
+  "output_tokens": 436,
+  "usage": {
+    "input_tokens": 22613,
+    "output_tokens": 436,
+    "estimated_cost_usd": 0.049586,
+    "latency_s": 4.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The system detects anomalies in submersible pumps (wastewater plant) for condition monitoring. An isolation forest is both trained and run on an ESP32 microcontroller with MicroPython. Data come from a physical test bench (a vibrating fan with an IMU) and a pump installation; detection accuracy is not evaluated, but the data are real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 (ESP32_WROVER_IE, 4MB SPIRAM, 4MB flash) IoT Kit with MicroPython; Raspberry Pi 4 gateway\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"submersible wastewater pump (rotating engine, bearings, fan); DC fan test bed\",\"sensors\":\"TDK InvenSense ICM-20948 IMU (accelerometer, gyroscope, magnetometer), temperature sensor\",\"signals\":\"vibration (acceleration, gyroscope), temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

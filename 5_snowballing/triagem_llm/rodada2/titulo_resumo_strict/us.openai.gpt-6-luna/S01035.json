@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5 (MET); C6 (NR)",
+  "justification": "The study implements and deploys a TinyML MLP for fault detection and condition monitoring of a DC motor, with predictive maintenance identified as an application. Inference is demonstrated on an Arduino edge device, and data were collected from a physical motor setup; publication details are not reported in the title or abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "32-bit ARM Cortex-M4F microcontroller; Arduino edge platform",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC electric motor / mechanical power transmission",
+  "sensors": "Built-in 3-axis IMU fusion sensor; model NR",
+  "signals": "Acceleration, angular rate, orientation",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:59:01-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1084,
+  "output_tokens": 461,
+  "article_id": "S01035",
+  "doi": "10.1051/epjconf/202534305014",
+  "title": "Leveraging Lightweight AI for Anomaly Detection in Mechanical Power Transmission At The Edge",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5 (MET); C6 (NR)\",\"justification\":\"The study implements and deploys a TinyML MLP for fault detection and condition monitoring of a DC motor, with predictive maintenance identified as an application. Inference is demonstrated on an Arduino edge device, and data were collected from a physical motor setup; publication details are not reported in the title or abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"32-bit ARM Cortex-M4F microcontroller; Arduino edge platform\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DC electric motor / mechanical power transmission\",\"sensors\":\"Built-in 3-axis IMU fusion sensor; model NR\",\"signals\":\"Acceleration, angular rate, orientation\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

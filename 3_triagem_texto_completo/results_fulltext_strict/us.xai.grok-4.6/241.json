@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements ML models (Random Forest, Isolation Forest, regression/classification families) plus LLM/SLM agents inside a hybrid MAS that performs end-to-end predictive and prescriptive maintenance on two public manufacturing datasets containing machine sensor readings; local SLM inference via Ollama is explicitly used for tactical edge/local reasoning while the LLM orchestrates from the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "machines",
+  "sensors": "temperature, vibration, pressure, acoustic, power consumption",
+  "signals": "vibration, temperature, pressure, acoustic, power, network latency/packet-loss",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:05:46-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "241",
+  "title": "hybrid agentic ai and multi-agent systems in smart manufacturing",
+  "file": "hybrid agentic ai and multi-agent systems in smart manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Result and discussion",
+    "conclusion: 5. Conclusion, limitation, and future work"
+  ],
+  "chars_sent": 49387,
+  "truncated": false,
+  "input_tokens": 9894,
+  "output_tokens": 3785,
+  "usage": {
+    "input_tokens": 9894,
+    "output_tokens": 3785,
+    "estimated_cost_usd": 0.046748,
+    "latency_s": 30.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements ML models (Random Forest, Isolation Forest, regression/classification families) plus LLM/SLM agents inside a hybrid MAS that performs end-to-end predictive and prescriptive maintenance on two public manufacturing datasets containing machine sensor readings; local SLM inference via Ollama is explicitly used for tactical edge/local reasoning while the LLM orchestrates from the cloud.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"machines\",\n  \"sensors\": \"temperature, vibration, pressure, acoustic, power consumption\",\n  \"signals\": \"vibration, temperature, pressure, acoustic, power, network latency/packet-loss\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "FPGA is used only as a miniaturized high-frequency data-acquisition system; the MS-ACDAN/1D-CNN fault-diagnosis model is not stated to run on that device or any other embedded/edge hardware. C1–C3 are met (industrial ECV fault diagnosis with an implemented CNN-based domain-adaptation network).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (DAQ only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electric control valve (ECV)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:37:49-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1284,
+  "output_tokens": 3283,
+  "article_id": "S00473",
+  "doi": "10.3390/s26175524",
+  "title": "Multi-Scale Attention Conditional Domain Adaptation for Electric Control Valve Fault Diagnosis Under Variable Working Conditions",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"FPGA is used only as a miniaturized high-frequency data-acquisition system; the MS-ACDAN/1D-CNN fault-diagnosis model is not stated to run on that device or any other embedded/edge hardware. C1–C3 are met (industrial ECV fault diagnosis with an implemented CNN-based domain-adaptation network).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"FPGA (DAQ only)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"electric control valve (ECV)\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

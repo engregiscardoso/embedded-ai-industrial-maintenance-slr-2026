@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight multi-scale 1D CNN for bearing fault diagnosis on CWRU and Paderborn data, so C1, C2, C3 and C5 are met. However, the abstract never states embedded or edge inference. It mentions only 'lightweight', a smaller model size and 'deployment' in general terms. Under the decision rule NR on C4 alone is not a reason to exclude, but the abstract shows no embedded deployment, so the strict review excludes it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings",
+  "sensors": "NR",
+  "signals": "vibration (FFT spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2015,
+  "output_tokens": 341,
+  "article_id": "S01780",
+  "doi": "10.1177/09574565261476407",
+  "title": "Source-only cross-condition bearing fault diagnosis via a lightweight multi-scale CNN with frequency-adaptive feature fusion",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight multi-scale 1D CNN for bearing fault diagnosis on CWRU and Paderborn data, so C1, C2, C3 and C5 are met. However, the abstract never states embedded or edge inference. It mentions only 'lightweight', a smaller model size and 'deployment' in general terms. Under the decision rule NR on C4 alone is not a reason to exclude, but the abstract shows no embedded deployment, so the strict review excludes it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings\",\"sensors\":\"NR\",\"signals\":\"vibration (FFT spectrum)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

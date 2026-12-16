@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NOT_MET)",
+  "justification": "The abstract claims machine-learning integration, but the described implementation covers sensor data collection, MQTT/Node-RED processing, database storage, and a dashboard; no AI/ML model, training, or model-based results are reported. The study does evaluate machinery monitoring at a physical water production plant and inspection-workflow changes.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Water production plant machinery; pumps, valves, and motors are identified as critical components",
+  "sensors": "BLE IoT sensors; sensor models and specific types are NR",
+  "signals": "Temperature, pressure, vibration, and fluid levels are listed as monitored parameters; specific signals actually collected are NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:08:27-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "974",
+  "title": "a development of an oee for machineries health monitoring in water production plant for specific community areas case study: water production plant unit, department of logistics engineering, engineering faculty rajamangala university of technology rattanakosin (rmutr)",
+  "file": "a development of an oee for machineries health monitoring in water prod.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 METHODOLOGY",
+    "method: 3 DATA COLLECTION",
+    "conclusion: 4 CONCLUSION"
+  ],
+  "chars_sent": 28107,
+  "truncated": false,
+  "input_tokens": 6692,
+  "output_tokens": 938,
+  "usage": {
+    "input_tokens": 6692,
+    "output_tokens": 938,
+    "estimated_cost_usd": 0.001138,
+    "latency_s": 8.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NOT_MET)\",\"justification\":\"The abstract claims machine-learning integration, but the described implementation covers sensor data collection, MQTT/Node-RED processing, database storage, and a dashboard; no AI/ML model, training, or model-based results are reported. The study does evaluate machinery monitoring at a physical water production plant and inspection-workflow changes.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Water production plant machinery; pumps, valves, and motors are identified as critical components\",\"sensors\":\"BLE IoT sensors; sensor models and specific types are NR\",\"signals\":\"Temperature, pressure, vibration, and fluid levels are listed as monitored parameters; specific signals actually collected are NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

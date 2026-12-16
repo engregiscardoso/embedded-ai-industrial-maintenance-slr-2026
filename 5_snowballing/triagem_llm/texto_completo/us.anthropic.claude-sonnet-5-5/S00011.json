@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The 1-D CNN for motor bearing fault detection was trained and tested on real motor current data, with a C++ implementation run on a CPU (a workstation, with forward-pass time under 1 ms). The authors state that a hardware implementation (FPGA/ASIC) is future work, so no embedded or edge deployment was demonstrated and C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Intel CPU with C++/OpenMP; FPGA/ASIC only proposed as future work)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (bearing cage fault)",
+  "sensors": "SquareD CM4000 industrial circuit monitor (current)",
+  "signals": "motor line current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:18:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00011",
+  "title": "real-time motor fault detection by 1-d convolutional neural networks",
+  "file": "S00011 - real-time motor fault detection by 1-d convolutional neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MOTOR FAULTS",
+    "method: III. MOTOR FAULT DATA PREPARATION",
+    "method: IV. PROPOSED SYSTEM WITH 1-D CNNS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 33343,
+  "truncated": false,
+  "input_tokens": 13888,
+  "output_tokens": 357,
+  "usage": {
+    "input_tokens": 13888,
+    "output_tokens": 357,
+    "estimated_cost_usd": 0.031346,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The 1-D CNN for motor bearing fault detection was trained and tested on real motor current data, with a C++ implementation run on a CPU (a workstation, with forward-pass time under 1 ms). The authors state that a hardware implementation (FPGA/ASIC) is future work, so no embedded or edge deployment was demonstrated and C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Intel CPU with C++/OpenMP; FPGA/ASIC only proposed as future work)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (bearing cage fault)\",\"sensors\":\"SquareD CM4000 industrial circuit monitor (current)\",\"signals\":\"motor line current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

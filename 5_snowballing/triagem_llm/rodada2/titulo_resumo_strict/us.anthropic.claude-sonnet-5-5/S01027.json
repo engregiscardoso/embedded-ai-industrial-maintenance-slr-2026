@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies a CNN-LSTM with attention and DWT denoising to bearing fault diagnosis in rotating machinery, which is industrial and maintenance-focused. It reports deployment on a Xilinx Zynq UltraScale+ MPSoC with 12.6 ms latency and under 4.3 W, so inference is embedded. Validation uses the public CWRU dataset, which contains real bench data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx Zynq UltraScale+ MPSoC",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:34:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1897,
+  "output_tokens": 334,
+  "article_id": "S01027",
+  "doi": "10.1109/icecce67514.2025.11257946",
+  "title": "A Deep Learning Approach Enhanced by Discrete Wavelet Transform for Precise Fault Classification in Rotating Machinery Systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies a CNN-LSTM with attention and DWT denoising to bearing fault diagnosis in rotating machinery, which is industrial and maintenance-focused. It reports deployment on a Xilinx Zynq UltraScale+ MPSoC with 12.6 ms latency and under 4.3 W, so inference is embedded. Validation uses the public CWRU dataset, which contains real bench data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx Zynq UltraScale+ MPSoC\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Bearing fault diagnosis with entropy features and ML classifiers is validated on real bench data (CWRU and the CISAR testbed). However, the models run on a workstation in Python/scikit-learn. The authors state that runtime, memory and edge deployment were not evaluated, and edge is mentioned only as a possible future use. This is a clear absence of embedded/edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor bearings (CWRU drive-end; CISAR 1.5 kW motor testbed)",
+  "sensors": "PCB 356A15 triaxial accelerometer via NI 9230 (CISAR); CWRU accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01793",
+  "title": "integrating multiscale entropy feature extraction with lightweight classifiers for robust bearing fault diagnosis in industrial systems",
+  "file": "S01793 - integrating multiscale entropy feature extraction with lightweight classifiers for robust bearing fault diagnosis in industrial systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: II. IMPLEMENTATION of BEARING FAULTS and DATA COLLECTION",
+    "method: III. THE PROPOSED FAULT CLASSIFICATION FRAMEWORK WITH ENTROPY-BASED FEATURES",
+    "results: IV. COMPARATIVE EVALUATION OF CLASSIFIERS and FEATURE SCALING SENSITIVITY",
+    "conclusion: V. DISCUSSION and CONCLUSION"
+  ],
+  "chars_sent": 58019,
+  "truncated": false,
+  "input_tokens": 23179,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 23179,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.049998,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"Bearing fault diagnosis with entropy features and ML classifiers is validated on real bench data (CWRU and the CISAR testbed). However, the models run on a workstation in Python/scikit-learn. The authors state that runtime, memory and edge deployment were not evaluated, and edge is mentioned only as a possible future use. This is a clear absence of embedded/edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor bearings (CWRU drive-end; CISAR 1.5 kW motor testbed)\",\"sensors\":\"PCB 356A15 triaxial accelerometer via NI 9230 (CISAR); CWRU accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

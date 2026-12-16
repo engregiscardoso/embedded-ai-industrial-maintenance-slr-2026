@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "An auto-encoder for anomaly detection in vibration sensor data is deployed on an ARM Cortex-M4 microcontroller (TinyML) for condition monitoring. The context is automotive vehicles and the validation data comes from \"previous machine data\", so C1 is borderline, but condition monitoring of vehicles and machines is accepted as industrial equipment. No criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ARM Cortex-M4 microcontroller (256KB SRAM, 1MB Flash)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "vehicle/automotive machine components (unspecified)",
+  "sensors": "vibration sensor",
+  "signals": "vibration time-series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1994,
+  "output_tokens": 361,
+  "article_id": "S01520",
+  "doi": "10.4271/2022-28-0406",
+  "title": "An Auto-Encoder Based TinyML Approach for Real-Time Anomaly Detection",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"An auto-encoder for anomaly detection in vibration sensor data is deployed on an ARM Cortex-M4 microcontroller (TinyML) for condition monitoring. The context is automotive vehicles and the validation data comes from \\\"previous machine data\\\", so C1 is borderline, but condition monitoring of vehicles and machines is accepted as industrial equipment. No criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ARM Cortex-M4 microcontroller (256KB SRAM, 1MB Flash)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"vehicle/automotive machine components (unspecified)\",\"sensors\":\"vibration sensor\",\"signals\":\"vibration time-series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

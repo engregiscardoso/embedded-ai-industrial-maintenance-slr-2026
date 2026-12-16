@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Edge is used only for data collection (MQTT, Kafka) and light pre-processing. The text states the DL models are 'less suited to run on the edge' and are trained and served in the cloud (Databricks). Inference runs in the cloud, so C4 is NOT_MET even though C1, C2 and C3 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (edge server PC/Kafka; inference benchmarked on an RTX 4070 GPU)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "shipboard machinery in general; evaluated on a motor bearing test rig (CWRU), a water circulation testbed (SKAB) and transmission line electrical data (EFDC, synthetic)",
+  "sensors": "accelerometers (DE, FE), current and voltage sensors, temperature, pressure and flow sensors (from the datasets; no models given)",
+  "signals": "vibration, current, voltage, temperature, pressure, flow rate",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1017",
+  "title": "an end-to-end deep learning framework for fault detection in marine machinery",
+  "file": "An-EndtoEnd-Deep-Learning-Framework-for-Fault-Detection-in-Marine-Machinery_2024_Multidisciplinary-Digital-Publishing-Institute-MDPI.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Proposed Framework",
+    "method: 3. Experiments",
+    "results: Results on the SKAB dataset",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 88535,
+  "truncated": false,
+  "input_tokens": 30587,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 30587,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.065474,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"Edge is used only for data collection (MQTT, Kafka) and light pre-processing. The text states the DL models are 'less suited to run on the edge' and are trained and served in the cloud (Databricks). Inference runs in the cloud, so C4 is NOT_MET even though C1, C2 and C3 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (edge server PC/Kafka; inference benchmarked on an RTX 4070 GPU)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"shipboard machinery in general; evaluated on a motor bearing test rig (CWRU), a water circulation testbed (SKAB) and transmission line electrical data (EFDC, synthetic)\",\"sensors\":\"accelerometers (DE, FE), current and voltage sensors, temperature, pressure and flow sensors (from the datasets; no models given)\",\"signals\":\"vibration, current, voltage, temperature, pressure, flow rate\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

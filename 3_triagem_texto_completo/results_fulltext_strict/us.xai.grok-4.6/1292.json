@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The paper implements SVR-based RUL prediction and MCTS active learning for predictive maintenance of manufacturing machines on an IoT/edge testbed, satisfying C1–C4 and C6. However, validation uses exclusively the NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set, which the text explicitly identifies as simulated RTF data, so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines / manufacturing machines",
+  "sensors": "26 sensors (voltage, pressure, etc.)",
+  "signals": "multivariate time series (voltage, pressure, etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:31:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1292",
+  "title": "active learning for iot data prioritization in edge nodes over wireless networks",
+  "file": "active learning for iot data prioritization in edge nodes over wireless networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED APPROACH",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 28360,
+  "truncated": false,
+  "input_tokens": 6818,
+  "output_tokens": 4291,
+  "usage": {
+    "input_tokens": 6818,
+    "output_tokens": 4291,
+    "estimated_cost_usd": 0.04332,
+    "latency_s": 27.5
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The paper implements SVR-based RUL prediction and MCTS active learning for predictive maintenance of manufacturing machines on an IoT/edge testbed, satisfying C1–C4 and C6. However, validation uses exclusively the NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set, which the text explicitly identifies as simulated RTF data, so C5 is NOT_MET.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"turbofan engines / manufacturing machines\",\n  \"sensors\": \"26 sensors (voltage, pressure, etc.)\",\n  \"signals\": \"multivariate time series (voltage, pressure, etc.)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

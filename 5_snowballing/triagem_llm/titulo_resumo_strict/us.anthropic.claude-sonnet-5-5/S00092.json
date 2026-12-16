@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about fault detection on a ship diesel engine (maritime industrial equipment) using an LSTM-VAE validated on real operation data. The abstract does not mention embedded or edge deployment, so C4 is NR. Under the decision rule, C1-C3 are MET and no criterion is NOT_MET, which would point to INCLUDE. However, nothing in the abstract suggests the embedded/edge focus of the review, so the decision is a strict EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "diesel engine on research vessel Gunnerus",
+  "sensors": "NR",
+  "signals": "operational sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:10:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1806,
+  "output_tokens": 344,
+  "article_id": "S00092",
+  "doi": "10.1109/jsen.2021.3105226",
+  "title": "Fault Detection With LSTM-Based Variational Autoencoder for Maritime Components",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about fault detection on a ship diesel engine (maritime industrial equipment) using an LSTM-VAE validated on real operation data. The abstract does not mention embedded or edge deployment, so C4 is NR. Under the decision rule, C1-C3 are MET and no criterion is NOT_MET, which would point to INCLUDE. However, nothing in the abstract suggests the embedded/edge focus of the review, so the decision is a strict EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"diesel engine on research vessel Gunnerus\",\"sensors\":\"NR\",\"signals\":\"operational sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

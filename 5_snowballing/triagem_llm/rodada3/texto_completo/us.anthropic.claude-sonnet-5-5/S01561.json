@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight CBAM-ResNet for bearing fault diagnosis and validates it on the CWRU and XJTU-SY datasets, which are real bench data. Training and evaluation ran on a workstation (R5-2600X CPU, RTX2080ti GPU). The paper never deploys or tests the model on an embedded or edge device, and the \"lightweight\" claim rests only on parameter counts and FLOPs. Edge or embedded inference is therefore not evidenced.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU and XJTU-SY test benches)",
+  "sensors": "accelerometer (models NR)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01561",
+  "title": "intelligent fault diagnosis of rolling bearings using efficient and lightweight resnet networks based on an attention mechanism (september 2022)",
+  "file": "S01561 - intelligent fault diagnosis of rolling bearings using efficient and lightweight resnet networks based on an attention mechanism (september 2022).pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "results: IV. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 24516,
+  "truncated": false,
+  "input_tokens": 9963,
+  "output_tokens": 367,
+  "usage": {
+    "input_tokens": 9963,
+    "output_tokens": 367,
+    "estimated_cost_usd": 0.023596,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight CBAM-ResNet for bearing fault diagnosis and validates it on the CWRU and XJTU-SY datasets, which are real bench data. Training and evaluation ran on a workstation (R5-2600X CPU, RTX2080ti GPU). The paper never deploys or tests the model on an embedded or edge device, and the \\\"lightweight\\\" claim rests only on parameter counts and FLOPs. Edge or embedded inference is therefore not evidenced.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU and XJTU-SY test benches)\",\"sensors\":\"accelerometer (models NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

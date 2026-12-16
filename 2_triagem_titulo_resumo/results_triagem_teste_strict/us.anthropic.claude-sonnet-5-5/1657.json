@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The RUL method is based on physics-based simulation (ISO 281/ISO 6336 damage calculation) and a LabVIEW interface. No AI or machine learning model is mentioned, so C3 is not met. Embedded inference is also not shown, since the sensors only acquire data and processing is done in LabVIEW.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox (gears and bearings)",
+  "sensors": "embedded sensors for torque, speed, temperature, vibration",
+  "signals": "torque, speed, temperature, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:34:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2021,
+  "output_tokens": 312,
+  "article_id": "1657",
+  "doi": "10.1109/JSEN.2025.3592180",
+  "title": "Utilizing a Digital Model-Based Approach for RUL Prediction in an Intelligent Gearbox",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The RUL method is based on physics-based simulation (ISO 281/ISO 6336 damage calculation) and a LabVIEW interface. No AI or machine learning model is mentioned, so C3 is not met. Embedded inference is also not shown, since the sensors only acquire data and processing is done in LabVIEW.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (gears and bearings)\",\"sensors\":\"embedded sensors for torque, speed, temperature, vibration\",\"signals\":\"torque, speed, temperature, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

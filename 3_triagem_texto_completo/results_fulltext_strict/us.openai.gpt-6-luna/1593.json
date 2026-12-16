@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates Isolation Forest-based anomaly detection for predictive maintenance in industrial manufacturing using turbofan-engine and hydraulic-system datasets. The architecture states that edge nodes perform initial anomaly detection; the UCI hydraulic-system dataset provides public equipment data, although the NASA dataset is explicitly simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge nodes; specific device or hardware model NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public (UCI hydraulic systems); simulated (NASA turbofan)",
+  "monitored_equipment": "Turbofan engines; hydraulic systems",
+  "sensors": "Temperature, pressure, vibration, fuel-flow sensors (NASA); pressure, volumetric-flow, temperature, and cooling-power sensors (UCI); models NR",
+  "signals": "Temperature, pressure, vibration, fuel flow, volumetric flow, cooling power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:29:31-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1593",
+  "title": "Application of IoT and blockchain technology in the integration of innovation and industrial chains in high-tech manufacturing",
+  "file": "application of iot and blockchain technology in the integration of innovation and industrial chains in high-tech manufac.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "method: 4. Experiment",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 64653,
+  "truncated": false,
+  "input_tokens": 14896,
+  "output_tokens": 890,
+  "usage": {
+    "input_tokens": 14896,
+    "output_tokens": 890,
+    "estimated_cost_usd": 0.001935,
+    "latency_s": 7.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates Isolation Forest-based anomaly detection for predictive maintenance in industrial manufacturing using turbofan-engine and hydraulic-system datasets. The architecture states that edge nodes perform initial anomaly detection; the UCI hydraulic-system dataset provides public equipment data, although the NASA dataset is explicitly simulated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge nodes; specific device or hardware model NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public (UCI hydraulic systems); simulated (NASA turbofan)\",\"monitored_equipment\":\"Turbofan engines; hydraulic systems\",\"sensors\":\"Temperature, pressure, vibration, fuel-flow sensors (NASA); pressure, volumetric-flow, temperature, and cooling-power sensors (UCI); models NR\",\"signals\":\"Temperature, pressure, vibration, fuel flow, volumetric flow, cooling power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

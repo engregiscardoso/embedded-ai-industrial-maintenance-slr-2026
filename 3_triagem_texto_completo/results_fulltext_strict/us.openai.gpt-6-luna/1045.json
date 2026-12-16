@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study addresses crack detection for steel rolling production equipment as a central condition-monitoring and predictive-maintenance task, and implements and evaluates deep-learning segmentation and GAN models. It uses named defect-image datasets, but reports no actual embedded or edge inference deployment; this is NR rather than evidence of cloud-only inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Steel rolling production equipment and its wear-prone components",
+  "sensors": "Machine-vision camera; model not specified",
+  "signals": "Surface crack images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:11:10-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1045",
+  "title": "high-precision surface crack detection for rolling steel production equipment in icps",
+  "file": "High-Precision Surface Crack Detection for Rolling Steel Production Equipment in ICPS.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. ARCHITECTURE",
+    "method: IV. PROPOSED DETECTION METHOD",
+    "results: V. SIMULATION EXPERIMENT AND RESULT ANALYSIS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 54433,
+  "truncated": false,
+  "input_tokens": 13457,
+  "output_tokens": 731,
+  "usage": {
+    "input_tokens": 13457,
+    "output_tokens": 731,
+    "estimated_cost_usd": 0.001711,
+    "latency_s": 6.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study addresses crack detection for steel rolling production equipment as a central condition-monitoring and predictive-maintenance task, and implements and evaluates deep-learning segmentation and GAN models. It uses named defect-image datasets, but reports no actual embedded or edge inference deployment; this is NR rather than evidence of cloud-only inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Steel rolling production equipment and its wear-prone components\",\"sensors\":\"Machine-vision camera; model not specified\",\"signals\":\"Surface crack images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (pharmaceutical bearings), maintenance-focused, uses an AutoEncoder, k-means and a neural network, and is validated on the real FEMTO dataset. However, all experiments ran on a laptop (Lenovo ThinkPad), and the conclusion lists embedded deployment as an open question. No embedded or edge inference is implemented, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (experiments on a Lenovo ThinkPad X390 laptop)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearings (FEMTO/PRONOSTIA run-to-failure)",
+  "sensors": "accelerometers (horizontal and vertical), model NR",
+  "signals": "vibration (25.6 kHz, downsampled to 12.8 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1949",
+  "title": "Predicting Bearings Degradation Stages for Predictive Maintenance in the Pharmaceutical Industry",
+  "file": "predicting bearings degradation stages for predictive maintenance in the pharmaceutical industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 DOMAIN KNOWLEDGE",
+    "method: 4 METHOD",
+    "method: 5 EXPERIMENTAL FRAMEWORK",
+    "results: 6 EXPERIMENTAL RESULTS",
+    "conclusion: 7 CONCLUSIONS"
+  ],
+  "chars_sent": 33417,
+  "truncated": false,
+  "input_tokens": 14231,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 14231,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.032402,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (pharmaceutical bearings), maintenance-focused, uses an AutoEncoder, k-means and a neural network, and is validated on the real FEMTO dataset. However, all experiments ran on a laptop (Lenovo ThinkPad), and the conclusion lists embedded deployment as an open question. No embedded or edge inference is implemented, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (experiments on a Lenovo ThinkPad X390 laptop)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling-element bearings (FEMTO/PRONOSTIA run-to-failure)\",\"sensors\":\"accelerometers (horizontal and vertical), model NR\",\"signals\":\"vibration (25.6 kHz, downsampled to 12.8 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

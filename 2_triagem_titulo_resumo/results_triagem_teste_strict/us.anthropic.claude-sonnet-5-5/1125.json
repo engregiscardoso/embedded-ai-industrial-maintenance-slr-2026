@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper detects anomalies in an AC motor's casing temperature for predictive maintenance. The ML model is trained with Edge Impulse and deployed on a Raspberry Pi Pico microcontroller, with reported accuracy of 91% and F1 of 0.91. Data appears to come from a real motor test setup.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi Pico microcontroller",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC motor (rotary machine)",
+  "sensors": "temperature sensor on motor casing (model NR)",
+  "signals": "temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:30:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1759,
+  "output_tokens": 315,
+  "article_id": "1125",
+  "doi": "10.11113/jurnalteknologi.v85.19416",
+  "title": "anomaly detection in the temperature of an ac motor using embedded machine learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper detects anomalies in an AC motor's casing temperature for predictive maintenance. The ML model is trained with Edge Impulse and deployed on a Raspberry Pi Pico microcontroller, with reported accuracy of 91% and F1 of 0.91. Data appears to come from a real motor test setup.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi Pico microcontroller\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC motor (rotary machine)\",\"sensors\":\"temperature sensor on motor casing (model NR)\",\"signals\":\"temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

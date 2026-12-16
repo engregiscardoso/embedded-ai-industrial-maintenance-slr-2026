@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study applies an LSTM-autoencoder to real packaging-line equipment data for downtime and anomaly prediction, so C1, C2, C3 and C5 are met. However, the model is stored on a server and served via BentoML in a Docker container as an API service. Inference is therefore server-based, with no embedded or edge hardware described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Bundle Packer and Half-Tray Packer in a beverage packaging line",
+  "sensors": "NR (process sensors, temperature modules, indoor temperature/humidity)",
+  "signals": "multivariate time-series process data (temperature, humidity, equipment status, alarms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00143",
+  "title": "enhanced anomaly detection in manufacturing processes through hybrid deep learning techniques",
+  "file": "S00143 - enhanced anomaly detection in manufacturing processes through hybrid deep learning techniques.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND EVALUATION",
+    "results: V. DISCUSSION AND IMPLICATIONS"
+  ],
+  "chars_sent": 46575,
+  "truncated": false,
+  "input_tokens": 16090,
+  "output_tokens": 361,
+  "usage": {
+    "input_tokens": 16090,
+    "output_tokens": 361,
+    "estimated_cost_usd": 0.03579,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study applies an LSTM-autoencoder to real packaging-line equipment data for downtime and anomaly prediction, so C1, C2, C3 and C5 are met. However, the model is stored on a server and served via BentoML in a Docker container as an API service. Inference is therefore server-based, with no embedded or edge hardware described.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Bundle Packer and Half-Tray Packer in a beverage packaging line\",\"sensors\":\"NR (process sensors, temperature modules, indoor temperature/humidity)\",\"signals\":\"multivariate time-series process data (temperature, humidity, equipment status, alarms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper evaluates implemented federated generative and fault-diagnosis models for industrial equipment using real-world bearing, motor, and gearbox datasets. It reports client-side execution on industrial edge computers, and reports diagnostic accuracy and other experimental results; the provided text does not explicitly state peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Intel Core i5-12400 industrial edge computers and Jetson AGX Orin; server workstation Intel Xeon 8375C",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Motor bearings, induction motors, gearboxes",
+  "sensors": "Not specified by model",
+  "signals": "Vibration, stator current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:23:25-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1349",
+  "title": "Federated Generative AI for Privacy-Preserving Industrial Fault Diagnosis An Adaptive Heterogeneity-Aware Framework",
+  "file": "federated generative ai for privacy-preserving industrial fault diagnosis an adaptive heterogeneity-aware framework.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 FL-GAN FRAMEWORK",
+    "method: 4 EXPERIMENTAL SETUP",
+    "results: 5 EXPERIMENTAL RESULTS AND DISCUSSION 5.1 Fidelity and Quality of Synthetic Data",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 14041,
+  "truncated": false,
+  "input_tokens": 4833,
+  "output_tokens": 982,
+  "usage": {
+    "input_tokens": 4833,
+    "output_tokens": 982,
+    "estimated_cost_usd": 0.000974,
+    "latency_s": 8.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper evaluates implemented federated generative and fault-diagnosis models for industrial equipment using real-world bearing, motor, and gearbox datasets. It reports client-side execution on industrial edge computers, and reports diagnostic accuracy and other experimental results; the provided text does not explicitly state peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Intel Core i5-12400 industrial edge computers and Jetson AGX Orin; server workstation Intel Xeon 8375C\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Motor bearings, induction motors, gearboxes\",\"sensors\":\"Not specified by model\",\"signals\":\"Vibration, stator current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

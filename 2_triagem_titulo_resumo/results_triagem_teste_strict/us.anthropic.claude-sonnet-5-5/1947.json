@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The paper predicts CO2 emission with regression/neural network on a PC using an open-source dataset. The MSP430 only receives predicted values to control peripherals, so AI inference is not on the MCU (C4 NOT_MET). Maintenance is only mentioned generically in the introduction, and the work is emission control, not fault detection or health monitoring (C2 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "TI MSP430 microcontroller (control actuation only)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "CO2 emission source (cooling hardware)",
+  "sensors": "NR",
+  "signals": "CO2 emission values (dataset)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:45:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1958,
+  "output_tokens": 343,
+  "article_id": "1947",
+  "doi": "10.1007/978-981-16-2422-3_32",
+  "title": "Regression-Based Optimization and Control in Autonomous Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The paper predicts CO2 emission with regression/neural network on a PC using an open-source dataset. The MSP430 only receives predicted values to control peripherals, so AI inference is not on the MCU (C4 NOT_MET). Maintenance is only mentioned generically in the introduction, and the work is emission control, not fault detection or health monitoring (C2 NOT_MET).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"TI MSP430 microcontroller (control actuation only)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CO2 emission source (cooling hardware)\",\"sensors\":\"NR\",\"signals\":\"CO2 emission values (dataset)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

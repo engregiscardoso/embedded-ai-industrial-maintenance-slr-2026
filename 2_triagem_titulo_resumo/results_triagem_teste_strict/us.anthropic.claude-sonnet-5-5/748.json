@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The study uses classical image processing (background subtraction, thresholding, morphology) for CNC tool breakage detection, with machine learning mentioned only as future work, so AI/ML is not implemented (C3 NOT_MET). Embedded or edge inference is also not indicated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine cutting tool",
+  "sensors": "consumer-grade camera, 60 fps",
+  "signals": "images/video",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:15:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1812,
+  "output_tokens": 286,
+  "article_id": "748",
+  "doi": "10.1007/s42452-024-06200-w",
+  "title": "novel and cost-effective cnc tool condition monitoring through image processing techniques",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The study uses classical image processing (background subtraction, thresholding, morphology) for CNC tool breakage detection, with machine learning mentioned only as future work, so AI/ML is not implemented (C3 NOT_MET). Embedded or edge inference is also not indicated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine cutting tool\",\"sensors\":\"consumer-grade camera, 60 fps\",\"signals\":\"images/video\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

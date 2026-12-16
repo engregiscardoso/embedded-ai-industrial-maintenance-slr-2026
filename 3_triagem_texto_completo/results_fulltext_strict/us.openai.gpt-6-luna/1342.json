@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study centers on predictive maintenance and implements Gaussian anomaly detection on a Raspberry Pi at the edge, using real temperature and humidity readings from an HVAC demonstrator. It presents an industrial/IIoT predictive-maintenance framework; the text identifies a conference symposium but does not report publication year or peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi single-board computer (Model A described)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "HVAC system",
+  "sensors": "HYT-221 digital temperature and humidity sensor",
+  "signals": "temperature, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:23:09-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1342",
+  "title": "building predictive maintenance framework for smart environment application systems",
+  "file": "Building-predictive-maintenance-framework-for-smart-environment-application-systems_2018_Danube-Adria-Association-for-Automation-and-Manufacturing-DAAAM-secretarydaaaminfo.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Smart maintenance management",
+    "method: 3. Predictive maintenance framework",
+    "results: 4. Experiments and results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 41402,
+  "truncated": false,
+  "input_tokens": 9432,
+  "output_tokens": 671,
+  "usage": {
+    "input_tokens": 9432,
+    "output_tokens": 671,
+    "estimated_cost_usd": 0.001279,
+    "latency_s": 6.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study centers on predictive maintenance and implements Gaussian anomaly detection on a Raspberry Pi at the edge, using real temperature and humidity readings from an HVAC demonstrator. It presents an industrial/IIoT predictive-maintenance framework; the text identifies a conference symposium but does not report publication year or peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi single-board computer (Model A described)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"HVAC system\",\"sensors\":\"HYT-221 digital temperature and humidity sensor\",\"signals\":\"temperature, humidity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

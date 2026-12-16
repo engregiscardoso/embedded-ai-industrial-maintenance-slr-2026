@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2, C3 and C5: it uses a CNN with MC dropout for bearing fault detection on real test-bench vibration data. However, the text never states that inference runs on an embedded, edge or resource-constrained device, so C4 is not reported. Under the strict instruction the paper is excluded because the edge/embedded focus of the review is not visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings on ISE OneX test bench (motor, rotating shaft)",
+  "sensors": "PCB Piezotronics triaxial accelerometers (100 mV/g), axial accelerometer, Banner tachometer, temperature sensor, DEWESoft SIRIUSi DAQ",
+  "signals": "vibration (acceleration) and envelope",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "554",
+  "title": "a novel benchmark for fault detection in rolling bearings using cnns and monte carlo dropout",
+  "file": "A_Novel_Benchmark_for_Fault_Detection_in_Rolling_Bearings_Using_CNNs_and_Monte_Carlo_Dropout.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROBLEM DESCRIPTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 21040,
+  "truncated": false,
+  "input_tokens": 8283,
+  "output_tokens": 389,
+  "usage": {
+    "input_tokens": 8283,
+    "output_tokens": 389,
+    "estimated_cost_usd": 0.020456,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2, C3 and C5: it uses a CNN with MC dropout for bearing fault detection on real test-bench vibration data. However, the text never states that inference runs on an embedded, edge or resource-constrained device, so C4 is not reported. Under the strict instruction the paper is excluded because the edge/embedded focus of the review is not visible.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings on ISE OneX test bench (motor, rotating shaft)\",\"sensors\":\"PCB Piezotronics triaxial accelerometers (100 mV/g), axial accelerometer, Banner tachometer, temperature sensor, DEWESoft SIRIUSi DAQ\",\"signals\":\"vibration (acceleration) and envelope\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

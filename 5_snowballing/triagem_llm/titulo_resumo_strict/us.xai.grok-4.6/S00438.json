@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work diagnoses broken-rotor-bar faults on a 1 HP induction motor using an implemented VAE-SVM pipeline validated on a public real-motor vibration dataset. Fault diagnosis is the central evaluated task. Title and abstract do not state cloud-only inference or purely synthetic data, so C4 and C6 remain NR and do not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "induction motor (rotor / broken bar)",
+  "sensors": "vibration sensors (multiple placements)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:23:50-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1115,
+  "output_tokens": 1741,
+  "article_id": "S00438",
+  "doi": "10.1177/10775463261460016",
+  "title": "VAE-based feature extraction for SVM classification of rotor broken bar faults in induction motors",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work diagnoses broken-rotor-bar faults on a 1 HP induction motor using an implemented VAE-SVM pipeline validated on a public real-motor vibration dataset. Fault diagnosis is the central evaluated task. Title and abstract do not state cloud-only inference or purely synthetic data, so C4 and C6 remain NR and do not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"induction motor (rotor / broken bar)\",\n  \"sensors\": \"vibration sensors (multiple placements)\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The evaluation is explicitly simulation-based (5 simulated clients, a template to be replaced later by field measurements), so C5 is NOT_MET. Edge inference is only mentioned as a possible implementation, and edge hardware latency is left as future work, so C4 is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic industrial equipment (motors, pumps, bearings, gearboxes), simulated",
+  "sensors": "NR",
+  "signals": "vibration, current, acoustic, thermal (simulated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:43:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01814",
+  "title": "federated learning for collaborative industrial equipment diagnostics",
+  "file": "S01814 - federated learning for collaborative industrial equipment diagnostics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: I. Training Procedure and Deployment",
+    "results: J. Evaluation Metrics and Validation Protocol",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND DEPLOYMENT DISCUSSION"
+  ],
+  "chars_sent": 16470,
+  "truncated": false,
+  "input_tokens": 6906,
+  "output_tokens": 311,
+  "usage": {
+    "input_tokens": 6906,
+    "output_tokens": 311,
+    "estimated_cost_usd": 0.016922,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The evaluation is explicitly simulation-based (5 simulated clients, a template to be replaced later by field measurements), so C5 is NOT_MET. Edge inference is only mentioned as a possible implementation, and edge hardware latency is left as future work, so C4 is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic industrial equipment (motors, pumps, bearings, gearboxes), simulated\",\"sensors\":\"NR\",\"signals\":\"vibration, current, acoustic, thermal (simulated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

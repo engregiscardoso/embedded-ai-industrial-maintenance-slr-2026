@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial case study of predictive maintenance on real ovens (C1, C2). It applies deep learning and outlier detection (C3) on real sensor and acoustic data. The abstract does not mention edge, embedded or on-device inference, so C4 is NR. Under the decision rule, NR on C4 alone would not exclude it, but the abstract gives no evidence of embedded deployment, so I judge it does not fit this review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial oven (medical devices manufacturer)",
+  "sensors": "existing oven temperature sensors, event logs, deployed acoustic sensors",
+  "signals": "temperature, event logs, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:49:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1788,
+  "output_tokens": 359,
+  "article_id": "2037",
+  "doi": "10.1007/978-3-030-20948-3_8",
+  "title": "Data analytics towards predictive maintenance for industrial ovens: A case study based on data analysis of various sensors data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial case study of predictive maintenance on real ovens (C1, C2). It applies deep learning and outlier detection (C3) on real sensor and acoustic data. The abstract does not mention edge, embedded or on-device inference, so C4 is NR. Under the decision rule, NR on C4 alone would not exclude it, but the abstract gives no evidence of embedded deployment, so I judge it does not fit this review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial oven (medical devices manufacturer)\",\"sensors\":\"existing oven temperature sensors, event logs, deployed acoustic sensors\",\"signals\":\"temperature, event logs, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

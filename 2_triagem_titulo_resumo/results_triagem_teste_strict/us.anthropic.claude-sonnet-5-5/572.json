@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies RF, XGBoost and gradient boosting to field data for failure prediction and RUL of diesel engine fuel systems. It does not deploy inference on embedded or edge hardware: 'embedded field performance data' refers to data collected from vehicles, and edge computing is listed only as future work. The context is automotive vehicles rather than industrial equipment, so C1 is also doubtful.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "diesel engine high-pressure common rail fuel system",
+  "sensors": "NR",
+  "signals": "embedded field performance data from vehicles",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:08:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1970,
+  "output_tokens": 324,
+  "article_id": "572",
+  "doi": "10.4271/2025-01-0377",
+  "title": "remaining useful life prediction of engine fuel system using machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies RF, XGBoost and gradient boosting to field data for failure prediction and RUL of diesel engine fuel systems. It does not deploy inference on embedded or edge hardware: 'embedded field performance data' refers to data collected from vehicles, and edge computing is listed only as future work. The context is automotive vehicles rather than industrial equipment, so C1 is also doubtful.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"diesel engine high-pressure common rail fuel system\",\"sensors\":\"NR\",\"signals\":\"embedded field performance data from vehicles\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper applies a neural network with KDE anomaly detection to bearing fault diagnosis on industrial motor test rigs (NYCU-CERES and CWRU real vibration data). Inference runs on a dedicated edge hardware accelerator, evaluated with TSMC 40-nm synthesis and a Xilinx Zynq-ZC706 FPGA. No criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Custom AI accelerator (TSMC 40-nm synthesis, 16-bit fixed-point) with CPU; FPGA prototype on Xilinx Zynq-ZC706",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Bearings (inner, outer, ball, cage faults) on induction motor test rigs; faulty gears as unknown data",
+  "sensors": "Triaxial accelerometer (100 mV/g) on NYCU-CERES; IMI 603C01 piezoelectric accelerometer on CWRU",
+  "signals": "Vibration (FFT, Hilbert envelope spectrum, PCA)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01662",
+  "title": "neural network-based anomaly detection architecture for bearing fault diagnosis",
+  "file": "S01662 - neural network-based anomaly detection architecture for bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED NEURAL NETWORK-BASED ANOMALY DETECTION ARCHITECTURE",
+    "method: V. HARDWARE ARCHITECTURE DESIGN",
+    "results: IV. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 52322,
+  "truncated": false,
+  "input_tokens": 20609,
+  "output_tokens": 480,
+  "usage": {
+    "input_tokens": 20609,
+    "output_tokens": 480,
+    "estimated_cost_usd": 0.046018,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper applies a neural network with KDE anomaly detection to bearing fault diagnosis on industrial motor test rigs (NYCU-CERES and CWRU real vibration data). Inference runs on a dedicated edge hardware accelerator, evaluated with TSMC 40-nm synthesis and a Xilinx Zynq-ZC706 FPGA. No criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Custom AI accelerator (TSMC 40-nm synthesis, 16-bit fixed-point) with CPU; FPGA prototype on Xilinx Zynq-ZC706\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Bearings (inner, outer, ball, cage faults) on induction motor test rigs; faulty gears as unknown data\",\"sensors\":\"Triaxial accelerometer (100 mV/g) on NYCU-CERES; IMI 603C01 piezoelectric accelerometer on CWRU\",\"signals\":\"Vibration (FFT, Hilbert envelope spectrum, PCA)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

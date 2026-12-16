@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The edge devices (Raspberry Pi/ESP32) only handle acquisition, filtering and RMS/FFT feature extraction. The algorithm states that features are sent to the cloud via the edge gateway for CNN-Autoencoder inference, so the AI does not run on constrained hardware. The paper also leaves its data source unclear (10 machines over 60 days).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi / ESP32 (acquisition and feature extraction only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "motors, gearboxes, compressors, pumps, CNC and conveyor machines (10 manufacturing machines)",
+  "sensors": "MEMS accelerometers, RTD/thermocouple temperature sensors, power sensors",
+  "signals": "vibration, temperature, power consumption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "162",
+  "title": "iot-powered predictive maintenance for manufacturing machinery using artificial intelligence",
+  "file": "iot-powered predictive maintenance for manufacturing machinery using artificial intelligence.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: 3. Extract features:",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 20342,
+  "truncated": false,
+  "input_tokens": 9833,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 9833,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.023566,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The edge devices (Raspberry Pi/ESP32) only handle acquisition, filtering and RMS/FFT feature extraction. The algorithm states that features are sent to the cloud via the edge gateway for CNN-Autoencoder inference, so the AI does not run on constrained hardware. The paper also leaves its data source unclear (10 machines over 60 days).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi / ESP32 (acquisition and feature extraction only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"motors, gearboxes, compressors, pumps, CNC and conveyor machines (10 manufacturing machines)\",\"sensors\":\"MEMS accelerometers, RTD/thermocouple temperature sensors, power sensors\",\"signals\":\"vibration, temperature, power consumption\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

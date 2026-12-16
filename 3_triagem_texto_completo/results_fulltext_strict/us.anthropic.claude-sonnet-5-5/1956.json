@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system does MCSA-based fault detection (broken rotor bars, eccentricity) on a lathe motor in a lab. FFT and an SVM classifier run locally on Arduino Mega, so C1, C2 and C4 are met. The SVM hyperplane is defined theoretically rather than trained, but it is still an ML classifier implemented in the system. Validation is on a real machine, but only a healthy motor was tested.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Mega (Arduino Uno discussed, ATmega328P), with SCT013-030 current clamp, AD623 and OP113 signal conditioning",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Three-phase induction motor (AEG AM 100 LZ 4, 4 kW) of a Pinacho A.75 lathe",
+  "sensors": "SCT013-030 non-invasive current clamp (YHDC), AD623 instrumentation amplifier, OP113 op-amp",
+  "signals": "Motor stator current (MCSA), FFT spectrum sidebands",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1956",
+  "title": "Predictive Maintenance in Electrical Machines: An Edge Computing Approach",
+  "file": "predictive maintenance in electrical machines an edge computing approach.pdf",
+  "sections_status": "partial_no_method_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: Input power analysis.",
+    "results: IV. EXPERIMENTAL RESULTS"
+  ],
+  "chars_sent": 22517,
+  "truncated": false,
+  "input_tokens": 9947,
+  "output_tokens": 467,
+  "usage": {
+    "input_tokens": 9947,
+    "output_tokens": 467,
+    "estimated_cost_usd": 0.024564,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system does MCSA-based fault detection (broken rotor bars, eccentricity) on a lathe motor in a lab. FFT and an SVM classifier run locally on Arduino Mega, so C1, C2 and C4 are met. The SVM hyperplane is defined theoretically rather than trained, but it is still an ML classifier implemented in the system. Validation is on a real machine, but only a healthy motor was tested.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Mega (Arduino Uno discussed, ATmega328P), with SCT013-030 current clamp, AD623 and OP113 signal conditioning\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Three-phase induction motor (AEG AM 100 LZ 4, 4 kW) of a Pinacho A.75 lathe\",\"sensors\":\"SCT013-030 non-invasive current clamp (YHDC), AD623 instrumentation amplifier, OP113 op-amp\",\"signals\":\"Motor stator current (MCSA), FFT spectrum sidebands\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Arduino Uno is used only for 1 kHz data acquisition and SD logging; PCA and k-means are implemented in Python and deployed as a Streamlit web application, so inference does not run on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Creality Ender 3 FDM printer (extruder/nozzle)",
+  "sensors": "INA169 current sensor, magnetic encoder",
+  "signals": "current, encoder position",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:40:49-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "484",
+  "title": "a method for algorithmic fault detection in material extrusion additive manufacturing via stepper motor current",
+  "file": "a method for algorithmic fault detection in material extrusion additive manufacturing via stepper motor current.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. MATERIALS AND METHODS",
+    "results: 3. RESULTS AND DISCUSSION",
+    "conclusion: 4. CONCLUSION"
+  ],
+  "chars_sent": 25533,
+  "truncated": false,
+  "input_tokens": 6521,
+  "output_tokens": 4543,
+  "usage": {
+    "input_tokens": 6521,
+    "output_tokens": 4543,
+    "estimated_cost_usd": 0.04433,
+    "latency_s": 40.4
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"Arduino Uno is used only for 1 kHz data acquisition and SD logging; PCA and k-means are implemented in Python and deployed as a Streamlit web application, so inference does not run on embedded or edge hardware.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Arduino Uno\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"Creality Ender 3 FDM printer (extruder/nozzle)\",\n \"sensors\": \"INA169 current sensor, magnetic encoder\",\n \"signals\": \"current, encoder position\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

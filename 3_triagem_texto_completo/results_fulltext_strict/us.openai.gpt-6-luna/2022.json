@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; C4 and C6 are NR, with no criterion marked NOT_MET",
+  "justification": "The study addresses predictive failure analysis and condition monitoring of a grinding-machine spindle and cutting fluid, and reports applying SVM and LVQ to sensor data. A NodeMCU microcontroller is described for data collection, but the inference location is not explicitly stated; the text also describes sensor-acquired data from the equipment, so validation is not exclusively simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NodeMCU microcontroller (described for sensor data collection; inference use not reported)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Grinding-machine spindle and bearing; cutting fluid/filter oil",
+  "sensors": "Piezoelectric accelerometer; pH, temperature, and sulphur-content sensors (models not reported)",
+  "signals": "Vibration/frequency-domain data, pH, temperature, sulphur concentration",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:51:24-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "2022",
+  "title": "Predictive Failure Analysis of Spindle Motor & Cutting Oil Condition Monitoring of Grinding Machine using Artificial Intelligence Models",
+  "file": "predictive failure analysis of spindle motor cutting oil condition monitoring of grinding machine using artificial intel.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM MODELLING AND SETUP",
+    "method: IV. Mathematical modelling",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 23507,
+  "truncated": false,
+  "input_tokens": 6124,
+  "output_tokens": 1396,
+  "usage": {
+    "input_tokens": 6124,
+    "output_tokens": 1396,
+    "estimated_cost_usd": 0.00131,
+    "latency_s": 11.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; C4 and C6 are NR, with no criterion marked NOT_MET\",\"justification\":\"The study addresses predictive failure analysis and condition monitoring of a grinding-machine spindle and cutting fluid, and reports applying SVM and LVQ to sensor data. A NodeMCU microcontroller is described for data collection, but the inference location is not explicitly stated; the text also describes sensor-acquired data from the equipment, so validation is not exclusively simulated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NodeMCU microcontroller (described for sensor data collection; inference use not reported)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Grinding-machine spindle and bearing; cutting fluid/filter oil\",\"sensors\":\"Piezoelectric accelerometer; pH, temperature, and sulphur-content sensors (models not reported)\",\"signals\":\"Vibration/frequency-domain data, pH, temperature, sulphur concentration\",\"maintenance_type\":\"BOTH\"}"
+}

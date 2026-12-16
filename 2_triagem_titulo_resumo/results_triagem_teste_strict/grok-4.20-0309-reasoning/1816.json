@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The title and abstract describe a cloud-based predictive maintenance system for vehicles that uses LSTM networks, with data explicitly stored, analyzed, and predicted on clouds. Inference location is cloud with no mention of embedded, edge, microcontroller, or on-device execution of the AI model. This violates C4; C1-C3 are MET from the industrial automobile IoT context, predictive maintenance focus, and LSTM implementation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "vehicle (automobile engine)",
+  "sensors": "temperature, oil pressure, vibration",
+  "signals": "temperature, oil pressure, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T23:26:24-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1298,
+  "output_tokens": 247,
+  "article_id": "1816",
+  "doi": "10.1109/ICICEC62498.2024.10808613",
+  "title": "Cloud-Enabled Predictive Vehicle Health Monitoring and Maintenance with LSTM Networks for Time-Series Analysis",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"The title and abstract describe a cloud-based predictive maintenance system for vehicles that uses LSTM networks, with data explicitly stored, analyzed, and predicted on clouds. Inference location is cloud with no mention of embedded, edge, microcontroller, or on-device execution of the AI model. This violates C4; C1-C3 are MET from the industrial automobile IoT context, predictive maintenance focus, and LSTM implementation.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"vehicle (automobile engine)\",\n  \"sensors\": \"temperature, oil pressure, vibration\",\n  \"signals\": \"temperature, oil pressure, vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study implements EO-HAN, a quantized hybrid attention network for fault diagnosis and early prediction in grid-interactive inverters. It runs inference on a Jetson Nano (profiled on-device), so C1-C4 are met. Data come from an IEEE-13 bus microgrid setup described as 'simulations', so C5 is uncertain (likely simulated) but not clearly NOT_MET, and C6 is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "grid-interactive inverter (power converter)",
+  "sensors": "NR (three-phase voltage and current, DC-link voltage, switching states)",
+  "signals": "three-phase voltage, current, DC-link voltage, residuals, S-transform time-frequency features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:53:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01109",
+  "title": "edge-ai co designed powered converter for fault predictive grid interactive inverters",
+  "file": "S01109 - edge-ai co designed powered converter for fault predictive grid interactive inverters.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 20776,
+  "truncated": false,
+  "input_tokens": 9247,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 9247,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.022404,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study implements EO-HAN, a quantized hybrid attention network for fault diagnosis and early prediction in grid-interactive inverters. It runs inference on a Jetson Nano (profiled on-device), so C1-C4 are met. Data come from an IEEE-13 bus microgrid setup described as 'simulations', so C5 is uncertain (likely simulated) but not clearly NOT_MET, and C6 is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Nano\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"grid-interactive inverter (power converter)\",\"sensors\":\"NR (three-phase voltage and current, DC-link voltage, switching states)\",\"signals\":\"three-phase voltage, current, DC-link voltage, residuals, S-transform time-frequency features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

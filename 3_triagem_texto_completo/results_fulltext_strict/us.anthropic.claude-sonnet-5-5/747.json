@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies TinyML classifiers (ET, MLP, etc.) to detect abnormal duty cycles of an industrial mining conveyor belt using real operational data. The models run on two MCUs (Raspberry Pi Pico, Arduino Nano 33 BLE Sense Lite) with measured energy use. Maintenance is the framing (anomaly detection, predictive and preventive maintenance), though the anomalies are operational misuse patterns that cause wear rather than component faults.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi Pico; Arduino Nano 33 BLE Sense Lite",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "hydraulic mining conveyor belt (duty cycles)",
+  "sensors": "incremental encoder on hydraulic motor shaft, high-pressure and low-pressure hydraulic transducers",
+  "signals": "motor speed (rpm), hydraulic high and low pressure (1-min averages)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "747",
+  "title": "on-device anomaly detection in conveyor belt operations",
+  "file": "On-Device_Anomaly_Detection_in_Conveyor_Belt_Operations.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CONVEYOR BELT OPERATION",
+    "method: III. MATERIALS AND METHODS A. DATASETS",
+    "results: IV. RESULTS AND DISCUSSION A. RECOGNITION PERFORMANCE",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 37212,
+  "truncated": false,
+  "input_tokens": 14267,
+  "output_tokens": 444,
+  "usage": {
+    "input_tokens": 14267,
+    "output_tokens": 444,
+    "estimated_cost_usd": 0.032974,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies TinyML classifiers (ET, MLP, etc.) to detect abnormal duty cycles of an industrial mining conveyor belt using real operational data. The models run on two MCUs (Raspberry Pi Pico, Arduino Nano 33 BLE Sense Lite) with measured energy use. Maintenance is the framing (anomaly detection, predictive and preventive maintenance), though the anomalies are operational misuse patterns that cause wear rather than component faults.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi Pico; Arduino Nano 33 BLE Sense Lite\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"hydraulic mining conveyor belt (duty cycles)\",\"sensors\":\"incremental encoder on hydraulic motor shaft, high-pressure and low-pressure hydraulic transducers\",\"signals\":\"motor speed (rpm), hydraulic high and low pressure (1-min averages)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper diagnoses IGBT open-circuit faults in a cascaded H-bridge inverter on a physical laboratory test bench, using a DARTS-searched CNN. The model is deployed and run on a Jetson Orin Nano with TensorRT, and the data are real voltage measurements from the prototype. The faults are emulated by disabling gate drives, but the data are still from physical equipment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin Nano (8 GB, TensorRT FP16)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Single-phase cascaded H-bridge five-level inverter (IGBTs)",
+  "sensors": "LV25-P voltage sensor; dSPACE MicroLabBox for gate-drive control",
+  "signals": "inverter output voltage (20 kHz sampling, cycle-level samples reshaped to 20x20 maps)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01751",
+  "title": "multilevel inverter fault diagnosis using differentiable architecture search for edge deployment",
+  "file": "S01751 - multilevel inverter fault diagnosis using differentiable architecture search for edge deployment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed CHMI Fault Diagnosis Method",
+    "results: 2. Fault Mechanism Analysis and Problem Description",
+    "results: 4. Experimental Verification and Analysis",
+    "results: 5. Discussion and Limitations",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 56956,
+  "truncated": false,
+  "input_tokens": 21314,
+  "output_tokens": 428,
+  "usage": {
+    "input_tokens": 21314,
+    "output_tokens": 428,
+    "estimated_cost_usd": 0.046908,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper diagnoses IGBT open-circuit faults in a cascaded H-bridge inverter on a physical laboratory test bench, using a DARTS-searched CNN. The model is deployed and run on a Jetson Orin Nano with TensorRT, and the data are real voltage measurements from the prototype. The faults are emulated by disabling gate drives, but the data are still from physical equipment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Orin Nano (8 GB, TensorRT FP16)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Single-phase cascaded H-bridge five-level inverter (IGBTs)\",\"sensors\":\"LV25-P voltage sensor; dSPACE MicroLabBox for gate-drive control\",\"signals\":\"inverter output voltage (20 kHz sampling, cycle-level samples reshaped to 20x20 maps)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

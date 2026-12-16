@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study diagnoses motor bearing faults with a pruned deep network (APTL-net) deployed and run on a Jetson Xavier NX edge device with TensorRT. It was validated on the public CWRU dataset and on a physical rotor test bench with real sensors, so all criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX (TensorRT, JetPack 5.1.2)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearings (bearing-rotor system test bench; CWRU bearings)",
+  "sensors": "OFV-505/5000 Xtra laser vibrometer, NI USB DAQ, FLIR A315 thermal imager (CWRU accelerometers implied)",
+  "signals": "vibration (velocity), temperature/thermal images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01117",
+  "title": "edge-oriented bearing fault diagnosis via triple-lightweight network with adaptive pruning",
+  "file": "S01117 - edge-oriented bearing fault diagnosis via triple-lightweight network with adaptive pruning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 35814,
+  "truncated": false,
+  "input_tokens": 15666,
+  "output_tokens": 397,
+  "usage": {
+    "input_tokens": 15666,
+    "output_tokens": 397,
+    "estimated_cost_usd": 0.035302,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study diagnoses motor bearing faults with a pruned deep network (APTL-net) deployed and run on a Jetson Xavier NX edge device with TensorRT. It was validated on the public CWRU dataset and on a physical rotor test bench with real sensors, so all criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX (TensorRT, JetPack 5.1.2)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"motor bearings (bearing-rotor system test bench; CWRU bearings)\",\"sensors\":\"OFV-505/5000 Xtra laser vibrometer, NI USB DAQ, FLIR A315 thermal imager (CWRU accelerometers implied)\",\"signals\":\"vibration (velocity), temperature/thermal images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

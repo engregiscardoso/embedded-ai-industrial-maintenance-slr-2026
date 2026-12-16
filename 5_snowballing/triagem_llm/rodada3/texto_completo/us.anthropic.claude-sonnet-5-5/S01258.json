@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies MFCC+PCA and a VQ classifier to acoustic data from a 10 kV transformer with simulated core looseness, which covers the industrial, fault-diagnosis and ML criteria. The text never mentions embedded, edge or on-device inference, and only reports recognition time on an unspecified platform. Because the edge/embedded part of the review's core is not visible, the paper is excluded as a strict judgment, even though NR on C4 alone is not a formal exclusion ground.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "10 kV dry-type power transformer (SCB10-800/10), core looseness",
+  "sensors": "sound sensors (microphones, models NR), 1 m distance, 5 kHz sampling",
+  "signals": "acoustic noise",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:27:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01258",
+  "title": "noise recognition of power transformers based on improved mfcc and vq",
+  "file": "S01258 - noise recognition of power transformers based on improved mfcc and vq.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. NOISE RECOGNITION METHOD OF TRANSFORMER",
+    "method: III. EXPERIMENT DESCRIPTION",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 18967,
+  "truncated": false,
+  "input_tokens": 8272,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 8272,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.020444,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies MFCC+PCA and a VQ classifier to acoustic data from a 10 kV transformer with simulated core looseness, which covers the industrial, fault-diagnosis and ML criteria. The text never mentions embedded, edge or on-device inference, and only reports recognition time on an unspecified platform. Because the edge/embedded part of the review's core is not visible, the paper is excluded as a strict judgment, even though NR on C4 alone is not a formal exclusion ground.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"10 kV dry-type power transformer (SCB10-800/10), core looseness\",\"sensors\":\"sound sensors (microphones, models NR), 1 m distance, 5 kHz sampling\",\"signals\":\"acoustic noise\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

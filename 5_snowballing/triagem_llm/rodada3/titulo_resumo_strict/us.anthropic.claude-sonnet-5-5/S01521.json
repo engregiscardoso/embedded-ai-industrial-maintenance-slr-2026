@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight CNN for bearing fault diagnosis on the CWRU dataset (industrial, maintenance-focused, AI implemented). The abstract reports only reduced computational cost and no embedded or edge deployment, so C4 is NR. The decision rule requires INCLUDE when C1-C3 are MET and C4-C6 are not NOT_MET, but this reads as lacking any embedded/edge evidence. Strictly, NR in C4 is not a reason to exclude, so this is a borderline case, and I lean toward INCLUDE for consistency with the rules.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (rotating machines)",
+  "sensors": "vibration sensor (accelerometer)",
+  "signals": "vibration (downsampled, spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2010,
+  "output_tokens": 733,
+  "article_id": "S01521",
+  "doi": "10.3390/s23063157",
+  "title": "Lite and Efficient Deep Learning Model for Bearing Fault Diagnosis Using the CWRU Dataset",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight CNN for bearing fault diagnosis on the CWRU dataset (industrial, maintenance-focused, AI implemented). The abstract reports only reduced computational cost and no embedded or edge deployment, so C4 is NR. The decision rule requires INCLUDE when C1-C3 are MET and C4-C6 are not NOT_MET, but this reads as lacking any embedded/edge evidence. Strictly, NR in C4 is not a reason to exclude, so this is a borderline case, and I lean toward INCLUDE for consistency with the rules.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing (rotating machines)\",\"sensors\":\"vibration sensor (accelerometer)\",\"signals\":\"vibration (downsampled, spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written (C1, C2 and C3 MET, and none of C4, C5, C6 NOT_MET), the decision should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"A lite CNN is applied to CWRU bearing vibration data for fault diagnosis in rotating machines. C1-C3 are met and the data is real public data. Embedded/edge deployment is not stated (C4 NR), which does not by itself justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing (rotating machines)\",\"sensors\":\"vibration sensor\",\"signals\":\"vibration (downsampled, spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

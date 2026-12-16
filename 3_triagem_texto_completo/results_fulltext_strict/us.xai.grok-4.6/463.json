@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The paper explicitly validates the Random Forest and XGBoost models exclusively on a synthetically generated dataset of 2000 observations produced by a physics-based degradation model (equations 1-12), with the authors stating this as the main limitation and no real equipment or industrial measurements used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "structural steel beam",
+  "sensors": "IoT sensors (humidity, temperature, load)",
+  "signals": "humidity, temperature, load (plus derived corrosion, fatigue, stress, crack length)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:36:36-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "463",
+  "title": "a hybrid physical-machine learning framework for predictive inspection scheduling in integrated bim-iot environments",
+  "file": "a hybrid physical-machine learning framework for predictive inspection scheduling in integrated bim-iot environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Research Objectives",
+    "method: 4. Materials and methods",
+    "method: 5. Experiments Preparation",
+    "results: 6. Results and discussion",
+    "conclusion: 7. Conclusions"
+  ],
+  "chars_sent": 25094,
+  "truncated": false,
+  "input_tokens": 6493,
+  "output_tokens": 4406,
+  "usage": {
+    "input_tokens": 6493,
+    "output_tokens": 4406,
+    "estimated_cost_usd": 0.043364,
+    "latency_s": 29.7
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"The paper explicitly validates the Random Forest and XGBoost models exclusively on a synthetically generated dataset of 2000 observations produced by a physics-based degradation model (equations 1-12), with the authors stating this as the main limitation and no real equipment or industrial measurements used.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"structural steel beam\",\n \"sensors\": \"IoT sensors (humidity, temperature, load)\",\n \"signals\": \"humidity, temperature, load (plus derived corrosion, fatigue, stress, crack length)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

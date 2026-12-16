@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The GAT model for fault classification is implemented and evaluated, but inference runs offline on a MacBook Pro (with USRP N210 reader); the passive RFID tags perform only analog sensing and backscatter with no on-device or constrained-hardware AI. This makes the edge/embedded part solely data acquisition.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial | real bench",
+  "monitored_equipment": "transformer",
+  "sensors": "PZT, dual-JFET RFID tags (EM4325)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:50:57-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1435",
+  "title": "Battery-Free Monitoring of Micron-Level Vibrations With Sub-Hertz Frequency Accuracy: Toward Robust and Accurate Industrial Sensing",
+  "file": "battery-free monitoring of micron-level vibrations with sub-hertz frequency accuracy toward robust and accurate industri.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. BATTERY-FREE ANALOG TAG DESIGN FOR VIBRATION SENSING",
+    "method: IV. GAT-BASED VIBRATION FAULT DETECTION",
+    "results: V. IMPLEMENTATION AND EVALUATION",
+    "results: VI. DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 68489,
+  "truncated": false,
+  "input_tokens": 15695,
+  "output_tokens": 3431,
+  "usage": {
+    "input_tokens": 15695,
+    "output_tokens": 3431,
+    "estimated_cost_usd": 0.057174,
+    "latency_s": 24.2
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The GAT model for fault classification is implemented and evaluated, but inference runs offline on a MacBook Pro (with USRP N210 reader); the passive RFID tags perform only analog sensing and backscatter with no on-device or constrained-hardware AI. This makes the edge/embedded part solely data acquisition.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial | real bench\",\n \"monitored_equipment\": \"transformer\",\n \"sensors\": \"PZT, dual-JFET RFID tags (EM4325)\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements CryoFormer-KANNet (MSCNN+Transformer+KAN) for vibration-based fault diagnosis of semiconductor cryopumps on a physical ECP200(N) test bench, with nine real health/fault states. Inference is deployed on an Orange Pi 5 edge platform (0.22 M params, 4.11 ms latency) within a cloud–edge architecture, and the work is a 2026 IEEE TIM journal article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Orange Pi 5 (8-core CPU, 7.739 GB RAM, Linux, CPU-only PyTorch)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "ECP200(N) G-M cryocooler-based semiconductor cryopump (sealing seat, frame bearing, first-stage piston ring, second-stage displacer)",
+  "sensors": "AC102-1A industrial piezoelectric accelerometer (100 mV/g); JYDAQ-8 IEPE DAQ",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:20:55-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "345",
+  "title": "cryoformer-kannet: an end-to-end cloud–edge fault diagnosis framework for semiconductor cryopumps",
+  "file": "CryoFormer-KANNet An End-to-End Cloud–Edge.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "results: IV. EXPERIMENTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 83663,
+  "truncated": false,
+  "input_tokens": 17636,
+  "output_tokens": 1902,
+  "usage": {
+    "input_tokens": 17636,
+    "output_tokens": 1902,
+    "estimated_cost_usd": 0.051352,
+    "latency_s": 16.2
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements CryoFormer-KANNet (MSCNN+Transformer+KAN) for vibration-based fault diagnosis of semiconductor cryopumps on a physical ECP200(N) test bench, with nine real health/fault states. Inference is deployed on an Orange Pi 5 edge platform (0.22 M params, 4.11 ms latency) within a cloud–edge architecture, and the work is a 2026 IEEE TIM journal article.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Orange Pi 5 (8-core CPU, 7.739 GB RAM, Linux, CPU-only PyTorch)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"ECP200(N) G-M cryocooler-based semiconductor cryopump (sealing seat, frame bearing, first-stage piston ring, second-stage displacer)\",\n \"sensors\": \"AC102-1A industrial piezoelectric accelerometer (100 mV/g); JYDAQ-8 IEPE DAQ\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

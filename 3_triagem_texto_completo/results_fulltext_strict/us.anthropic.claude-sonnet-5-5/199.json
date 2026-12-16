@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "An induction motor test bench is monitored for fault detection and RUL estimation with Random Forest models running on a Raspberry Pi 5 edge node (38 ms inference). Data come from a physical testbench, although some faults were simulated and some data were 'simulated fault circumstances', which is not exclusively synthetic. All core criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (data acquisition) + Raspberry Pi 5 (edge inference)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (bearing faults)",
+  "sensors": "ADXL345 accelerometer, SW-420 vibration, DHT22 temp/humidity, ACS712 30A current, analog microphone",
+  "signals": "vibration, current, temperature, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "199",
+  "title": "ai-powered fault diagnosis and estimation of remaining useful life using iot framework",
+  "file": "ai-powered fault diagnosis and estimation of remaining useful life using iot framework.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Implementation process of the proposed system",
+    "results: 4 Results and Discussion",
+    "conclusion: 5 Conclusion and Future Work"
+  ],
+  "chars_sent": 36035,
+  "truncated": false,
+  "input_tokens": 14242,
+  "output_tokens": 381,
+  "usage": {
+    "input_tokens": 14242,
+    "output_tokens": 381,
+    "estimated_cost_usd": 0.032294,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"An induction motor test bench is monitored for fault detection and RUL estimation with Random Forest models running on a Raspberry Pi 5 edge node (38 ms inference). Data come from a physical testbench, although some faults were simulated and some data were 'simulated fault circumstances', which is not exclusively synthetic. All core criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 (data acquisition) + Raspberry Pi 5 (edge inference)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (bearing faults)\",\"sensors\":\"ADXL345 accelerometer, SW-420 vibration, DHT22 temp/humidity, ACS712 30A current, analog microphone\",\"signals\":\"vibration, current, temperature, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

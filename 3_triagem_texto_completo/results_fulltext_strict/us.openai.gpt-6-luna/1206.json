@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 and C6 are NR and do not trigger exclusion",
+  "justification": "The study addresses predictive maintenance of coal-handling equipment and reports applying vibration monitoring and AI algorithms, including decision trees and neural-network regression, in the Yushen system. The text does not establish where AI inference runs or explicitly report peer-review status; these are NR, not demonstrated violations.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "IO-Link intelligent vibration sensors and IO-Link acquisition module; an IO-Link master/edge gateway is mentioned",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Motors and belt conveyors in a coal storage, transportation and loading system; reducers and rollers are also discussed",
+  "sensors": "IO-Link intelligent vibration sensor; model NR",
+  "signals": "Vibration (V-RMS, A-RMS, A-Peak, A-Peak/aRMS), temperature, current consumption and flow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:16:26-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1206",
+  "title": "health management of coal storage, transportation and loading equipment based on predictive maintenance with vibration perception",
+  "file": "health management of coal storage transportation and loading equipment based on predictive maintenance with vibration pe.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PREDICTIVE MAINTENANCE",
+    "method: III. IMPLEMENTATION PLAN",
+    "method: IV. APPLICATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 14427,
+  "truncated": false,
+  "input_tokens": 3581,
+  "output_tokens": 1014,
+  "usage": {
+    "input_tokens": 3581,
+    "output_tokens": 1014,
+    "estimated_cost_usd": 0.000865,
+    "latency_s": 8.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 and C6 are NR and do not trigger exclusion\",\"justification\":\"The study addresses predictive maintenance of coal-handling equipment and reports applying vibration monitoring and AI algorithms, including decision trees and neural-network regression, in the Yushen system. The text does not establish where AI inference runs or explicitly report peer-review status; these are NR, not demonstrated violations.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"IO-Link intelligent vibration sensors and IO-Link acquisition module; an IO-Link master/edge gateway is mentioned\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Motors and belt conveyors in a coal storage, transportation and loading system; reducers and rollers are also discussed\",\"sensors\":\"IO-Link intelligent vibration sensor; model NR\",\"signals\":\"Vibration (V-RMS, A-RMS, A-Peak, A-Peak/aRMS), temperature, current consumption and flow\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

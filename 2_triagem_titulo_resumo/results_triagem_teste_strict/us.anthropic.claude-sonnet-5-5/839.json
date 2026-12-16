@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The terminal for mobile cranes (industrial equipment) uses an AI-driven model on real-time CAN bus operational data for early fault warning and risk detection, which supports a fault-detection focus. It is built around a Cortex-M3 microcontroller, but the abstract does not say where inference runs, so C4 is NR. C5 and C6 are also not stated, so nothing is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Cortex-M3 microcontroller terminal (GPRS, GPS, CAN bus)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "mobile crane",
+  "sensors": "CAN bus data acquisition, GPS",
+  "signals": "CAN bus operational data, GPS position",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:18:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1665,
+  "output_tokens": 355,
+  "article_id": "839",
+  "doi": "10.1145/3773365.3773483",
+  "title": "ai-enabled design and implementation of a mobile crane monitoring communication terminal",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The terminal for mobile cranes (industrial equipment) uses an AI-driven model on real-time CAN bus operational data for early fault warning and risk detection, which supports a fault-detection focus. It is built around a Cortex-M3 microcontroller, but the abstract does not say where inference runs, so C4 is NR. C5 and C6 are also not stated, so nothing is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Cortex-M3 microcontroller terminal (GPRS, GPS, CAN bus)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"mobile crane\",\"sensors\":\"CAN bus data acquisition, GPS\",\"signals\":\"CAN bus operational data, GPS position\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

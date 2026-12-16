@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The study applies LSTM variants to RUL prediction for electric vehicle components, which is a predictive maintenance task. The abstract does not describe embedded or edge inference; it covers only data processing, model training and evaluation. The context is automotive/EV rather than clearly industrial machinery or manufacturing, so C1 is doubtful. Because the abstract never indicates where inference runs, C4 stays NR, but the weak industrial fit under C1 is enough to exclude.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electric vehicle battery, motors, brakes",
+  "sensors": "IoT smart sensors, telematics (models NR)",
+  "signals": "time-series telematics, environmental conditions, maintenance history",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:51:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1780,
+  "output_tokens": 370,
+  "article_id": "147",
+  "doi": "10.23919/INDIACom70271.2026.11525744",
+  "title": "lstm-based predictive maintenance for electric vehicles using sensor and iot data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4\",\"justification\":\"The study applies LSTM variants to RUL prediction for electric vehicle components, which is a predictive maintenance task. The abstract does not describe embedded or edge inference; it covers only data processing, model training and evaluation. The context is automotive/EV rather than clearly industrial machinery or manufacturing, so C1 is doubtful. Because the abstract never indicates where inference runs, C4 stays NR, but the weak industrial fit under C1 is enough to exclude.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electric vehicle battery, motors, brakes\",\"sensors\":\"IoT smart sensors, telematics (models NR)\",\"signals\":\"time-series telematics, environmental conditions, maintenance history\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

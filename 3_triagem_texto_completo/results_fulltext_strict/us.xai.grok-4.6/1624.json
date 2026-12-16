@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper centers on an IIoT PdM framework that implements ensemble ML (RF+AdaBoost) plus RUL regression for industrial fault diagnosis, using public PdM datasets and explicitly listing edge computing devices in the implementation system. C1–C3 are therefore met and C4–C6 are not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "manufacturing machine (tool-wear), battery",
+  "sensors": "temperature, torque, rotational speed, voltage, current",
+  "signals": "temperature, torque, rotational speed, voltage, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:06:32-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1624",
+  "title": "Intelligent IIoT-driven Machine Fault Diagnosis and Lifespan Forecasting: Advancing Predictive Maintenance in Industry",
+  "file": "intelligent iiot-driven machine fault diagnosis and lifespan forecasting advancing predictive maintenance in industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. PROBLEM DEFINITION AND FORMULATION",
+    "results: V. RESULT",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 26795,
+  "truncated": false,
+  "input_tokens": 7916,
+  "output_tokens": 4676,
+  "usage": {
+    "input_tokens": 7916,
+    "output_tokens": 4676,
+    "estimated_cost_usd": 0.048277,
+    "latency_s": 30.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper centers on an IIoT PdM framework that implements ensemble ML (RF+AdaBoost) plus RUL regression for industrial fault diagnosis, using public PdM datasets and explicitly listing edge computing devices in the implementation system. C1–C3 are therefore met and C4–C6 are not violated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"manufacturing machine (tool-wear), battery\",\n  \"sensors\": \"temperature, torque, rotational speed, voltage, current\",\n  \"signals\": \"temperature, torque, rotational speed, voltage, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET); C4,C6 (NR)",
+  "justification": "The study implements and evaluates deep-learning models for RUL prediction of an HFO purifier using operational vessel data, making industrial predictive maintenance its central focus. Edge deployment is discussed as a potential goal, but inference is not reported on embedded or edge hardware; publication type and date are also not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "HFO purifier",
+  "sensors": "NR",
+  "signals": "ME lubricating oil inlet pressure; turbocharger lubricating oil inlet pressure; ME air spring air pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:57-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "507",
+  "title": "a lightweight predictive maintenance strategy for marine hfo purification systems",
+  "file": "a lightweight predictive maintenance strategy for marine hfo purification systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "results: 4 Experimental Results",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 19643,
+  "truncated": false,
+  "input_tokens": 5180,
+  "output_tokens": 1132,
+  "usage": {
+    "input_tokens": 5180,
+    "output_tokens": 1132,
+    "estimated_cost_usd": 0.001084,
+    "latency_s": 9.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET); C4,C6 (NR)\",\"justification\":\"The study implements and evaluates deep-learning models for RUL prediction of an HFO purifier using operational vessel data, making industrial predictive maintenance its central focus. Edge deployment is discussed as a potential goal, but inference is not reported on embedded or edge hardware; publication type and date are also not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"HFO purifier\",\"sensors\":\"NR\",\"signals\":\"ME lubricating oil inlet pressure; turbocharger lubricating oil inlet pressure; ME air spring air pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

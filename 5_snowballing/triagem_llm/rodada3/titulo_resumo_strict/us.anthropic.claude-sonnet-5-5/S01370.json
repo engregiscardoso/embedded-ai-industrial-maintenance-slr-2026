@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Autoencoder and variational autoencoder models detect mechanical anomalies (unbalanced loads) on a washing machine, and the model runs on an Arduino Nano microcontroller mounted on the machine. The data were collected from the physical machine. Washing machine is an appliance rather than strictly industrial equipment, but it serves as a physical experimental test bench, and the focus is anomaly/fault detection.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Nano microcontroller",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "top-load washing machine (unbalanced load detection)",
+  "sensors": "NR",
+  "signals": "NR (mechanical/vibration data presumably)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:09:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1726,
+  "output_tokens": 345,
+  "article_id": "S01370",
+  "doi": "10.1109/csci54926.2021.00159",
+  "title": "Mechanical Anomaly Detection on an Embedded Microcontroller",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Autoencoder and variational autoencoder models detect mechanical anomalies (unbalanced loads) on a washing machine, and the model runs on an Arduino Nano microcontroller mounted on the machine. The data were collected from the physical machine. Washing machine is an appliance rather than strictly industrial equipment, but it serves as a physical experimental test bench, and the focus is anomaly/fault detection.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Nano microcontroller\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"top-load washing machine (unbalanced load detection)\",\"sensors\":\"NR\",\"signals\":\"NR (mechanical/vibration data presumably)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Predictive maintenance with ML (logistic regression, decision tree, random forest, XGBoost) on machinery sensor data (the AI4I-style dataset) is the central focus. However, the model is exported as a .pkl file and served through a web dashboard, and edge computing is only mentioned as a potential contribution. No embedded or edge inference is shown, so it fails C4 under a strict reading.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "machinery/vehicle components (generic machine)",
+  "sensors": "NR",
+  "signals": "air temperature, process temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:11:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1855,
+  "output_tokens": 342,
+  "article_id": "665",
+  "doi": "10.1109/ICECONF65644.2025.11379618",
+  "title": "predictive vehicle maintenance using simulated industrial conditions",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"Predictive maintenance with ML (logistic regression, decision tree, random forest, XGBoost) on machinery sensor data (the AI4I-style dataset) is the central focus. However, the model is exported as a .pkl file and served through a web dashboard, and edge computing is only mentioned as a potential contribution. No embedded or edge inference is shown, so it fails C4 under a strict reading.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"machinery/vehicle components (generic machine)\",\"sensors\":\"NR\",\"signals\":\"air temperature, process temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

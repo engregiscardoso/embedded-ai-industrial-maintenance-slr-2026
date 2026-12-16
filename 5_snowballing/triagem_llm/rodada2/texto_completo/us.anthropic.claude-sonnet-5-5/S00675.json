@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial motor bearing fault detection work using real bench data and implemented AI (Op-GAN + Self-ONN). However, all experiments ran on a workstation (Intel i7 with RTX 3080). Embedded or edge deployment is only mentioned as a potential ('potential to be implemented on mobile, low-power devices'), and no inference was run on constrained hardware. Under the criterion this is not shown as MET, and the evidence is that inference ran on a PC/server-class machine.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings in two electric motors (Machine A: 3-phase AC motor; Machine B: SpectraQuest DC motor fault simulator)",
+  "sensors": "PCB Piezotronics 352C33 ICP accelerometers (5 on Machine A, 6 on Machine B), NI-9234 modules",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:43:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00675",
+  "title": "zero-shot motor health monitoring by blind domain transition",
+  "file": "S00675 - zero-shot motor health monitoring by blind domain transition.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. The proposed approach",
+    "method: 5 different speeds: 240, 360, 480, 700, and 1020 RPM.",
+    "results: 3. Experimental results",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 50148,
+  "truncated": false,
+  "input_tokens": 19096,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 19096,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.042442,
+    "latency_s": 4.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial motor bearing fault detection work using real bench data and implemented AI (Op-GAN + Self-ONN). However, all experiments ran on a workstation (Intel i7 with RTX 3080). Embedded or edge deployment is only mentioned as a potential ('potential to be implemented on mobile, low-power devices'), and no inference was run on constrained hardware. Under the criterion this is not shown as MET, and the evidence is that inference ran on a PC/server-class machine.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings in two electric motors (Machine A: 3-phase AC motor; Machine B: SpectraQuest DC motor fault simulator)\",\"sensors\":\"PCB Piezotronics 352C33 ICP accelerometers (5 on Machine A, 6 on Machine B), NI-9234 modules\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

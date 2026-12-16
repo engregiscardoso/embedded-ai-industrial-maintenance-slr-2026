@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial gearbox/bearing fault-diagnosis paper with a CNN-LSTM implemented and validated on real bench and CWRU data. However, the model is trained on an NVIDIA A4000 GPU and deployed on a local workstation, and edge computing is mentioned only as future work. No embedded or edge inference is evidenced.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (local workstation with NVIDIA A4000 GPU)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "laboratory two-stage gearbox; CWRU bearings",
+  "sensors": "accelerometer, tachometer; dSPACE DS1006 acquisition at 20 kHz",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:43:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00687",
+  "title": "an interpretable parallel spatial cnn-lstm architecture for fault diagnosis in rotating machinery",
+  "file": "S00687 - an interpretable parallel spatial cnn-lstm architecture for fault diagnosis in rotating machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. INTERPRETABLE PARALLEL DEEP LEARNING MODEL",
+    "method: III. CASE INVESTIGATIONS",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 71098,
+  "truncated": false,
+  "input_tokens": 23846,
+  "output_tokens": 355,
+  "usage": {
+    "input_tokens": 23846,
+    "output_tokens": 355,
+    "estimated_cost_usd": 0.051242,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial gearbox/bearing fault-diagnosis paper with a CNN-LSTM implemented and validated on real bench and CWRU data. However, the model is trained on an NVIDIA A4000 GPU and deployed on a local workstation, and edge computing is mentioned only as future work. No embedded or edge inference is evidenced.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (local workstation with NVIDIA A4000 GPU)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"laboratory two-stage gearbox; CWRU bearings\",\"sensors\":\"accelerometer, tachometer; dSPACE DS1006 acquisition at 20 kHz\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

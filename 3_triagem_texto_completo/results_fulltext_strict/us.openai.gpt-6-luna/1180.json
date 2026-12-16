@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR),C5,C6",
+  "justification": "The study implements LSTM, GRU, and CNN anomaly detectors for predictive maintenance and evaluates them on real sensor time series recorded from a Renault car during circuit tests. Embedded inference is not reported; embedding the detectors in vehicles is described as future work, so C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Car/vehicle, including engine and oil-pressure system",
+  "sensors": "CAN-derived sensor variables; specific sensor hardware or models NR",
+  "signals": "Oil pressure, oil temperature, mean effective torque, engine RPM, engine coolant temperature, and other CAN time-series variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:15:15-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1180",
+  "title": "unsupervised anomaly detection for cars can sensors time series using small recurrent and convolutional neural networks",
+  "file": "unsupervised anomaly detection for cars can sensors time series using small recurrent and convolutional neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction and Related Work",
+    "method: 2. Car Time Series Extracted from the CAN Bus",
+    "method: 3. System Model and Problem Formulation",
+    "results: 4. Results",
+    "conclusion: 5. Discussion and Future Work"
+  ],
+  "chars_sent": 43441,
+  "truncated": false,
+  "input_tokens": 11659,
+  "output_tokens": 915,
+  "usage": {
+    "input_tokens": 11659,
+    "output_tokens": 915,
+    "estimated_cost_usd": 0.001623,
+    "latency_s": 8.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (NR),C5,C6\",\"justification\":\"The study implements LSTM, GRU, and CNN anomaly detectors for predictive maintenance and evaluates them on real sensor time series recorded from a Renault car during circuit tests. Embedded inference is not reported; embedding the detectors in vehicles is described as future work, so C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Car/vehicle, including engine and oil-pressure system\",\"sensors\":\"CAN-derived sensor variables; specific sensor hardware or models NR\",\"signals\":\"Oil pressure, oil temperature, mean effective torque, engine RPM, engine coolant temperature, and other CAN time-series variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

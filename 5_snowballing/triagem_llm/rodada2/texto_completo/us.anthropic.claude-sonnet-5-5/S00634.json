@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper addresses fault detection and condition monitoring of beam pumping units in oilfield IIoT, using a lightweight GoogLeNet-based CNN on real data from 50 oil wells. The architecture places data analysis on an edge server near the equipment, so C4 is accepted as MET, though no specific edge hardware is reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (edge server near the equipment, not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "beam pumping units (oil well pumps)",
+  "sensors": "acceleration sensor and load sensor at the suspension point (models NR)",
+  "signals": "acceleration, load, displacement-load indicator/pumping diagram images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00634",
+  "title": "edge-intelligence-based condition monitoring of beam pumping units under heavy noise in industrial internet of things for industry 4.0",
+  "file": "S00634 - edge-intelligence-based condition monitoring of beam pumping units under heavy noise in industrial internet of things for industry 4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "results: IV. EXPERIMENT AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 31325,
+  "truncated": false,
+  "input_tokens": 12693,
+  "output_tokens": 351,
+  "usage": {
+    "input_tokens": 12693,
+    "output_tokens": 351,
+    "estimated_cost_usd": 0.028896,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper addresses fault detection and condition monitoring of beam pumping units in oilfield IIoT, using a lightweight GoogLeNet-based CNN on real data from 50 oil wells. The architecture places data analysis on an edge server near the equipment, so C4 is accepted as MET, though no specific edge hardware is reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (edge server near the equipment, not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"beam pumping units (oil well pumps)\",\"sensors\":\"acceleration sensor and load sensor at the suspension point (models NR)\",\"signals\":\"acceleration, load, displacement-load indicator/pumping diagram images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 and C6 are NR but do not trigger exclusion",
+  "justification": "The study evaluates an implemented deep-learning model for fault diagnosis, condition monitoring, and predictive maintenance in an industrial manufacturing plant using its five-year operational dataset. The text does not report deployment of inference on embedded or edge hardware, nor explicitly confirm peer review; these are NR rather than demonstrated violations.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Manufacturing plant machinery and IoT-enabled equipment; specific machine types NR",
+  "sensors": "IoT sensors and industrial-grade monitoring devices; models NR",
+  "signals": "Vibration, temperature, pressure, acoustic, humidity, motor speed, torque, energy consumption, and operational indicators",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:06:53-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "923",
+  "title": "enhanced state monitoring and fault diagnosis method for intelligent manufacturing systems via rxet in digital twin technology",
+  "file": "enhanced state monitoring and fault diagnosis method for intelligent manufacturing systems via rxet in digital twin tech.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATED WORK",
+    "results: IV. SIMULATION RESULTS",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 57565,
+  "truncated": false,
+  "input_tokens": 12722,
+  "output_tokens": 905,
+  "usage": {
+    "input_tokens": 12722,
+    "output_tokens": 905,
+    "estimated_cost_usd": 0.001725,
+    "latency_s": 8.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 and C6 are NR but do not trigger exclusion\",\"justification\":\"The study evaluates an implemented deep-learning model for fault diagnosis, condition monitoring, and predictive maintenance in an industrial manufacturing plant using its five-year operational dataset. The text does not report deployment of inference on embedded or edge hardware, nor explicitly confirm peer review; these are NR rather than demonstrated violations.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Manufacturing plant machinery and IoT-enabled equipment; specific machine types NR\",\"sensors\":\"IoT sensors and industrial-grade monitoring devices; models NR\",\"signals\":\"Vibration, temperature, pressure, acoustic, humidity, motor speed, torque, energy consumption, and operational indicators\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

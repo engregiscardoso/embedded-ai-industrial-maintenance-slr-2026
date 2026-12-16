@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a quantized 1D CNN for bearing fault diagnosis as predictive maintenance, deploys inference on a Teensy 4.1 microcontroller, and validates on seven public real vibration datasets (CWRU, MFPT, PRONOSTIA, IMS, Paderborn, etc.). Industrial rotating-machinery context and on-device edge inference are explicit throughout.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Teensy 4.1 (ARM Cortex-M7); also STM32H743, ESP32-S3, Raspberry Pi Pico 2, Arduino Nano 33 BLE",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:55:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1493",
+  "title": "Effective Classification of Bearing Vibration Signals Using Supervised Machine Learning for Predictive Maintenance: A Lightweight 1D CNN for Embedded Deployment",
+  "file": "effective classification of bearing vibration signals using supervised machine learning for predictive maintenance a lig.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. METHODOLOGY",
+    "results: 4. RESULTS AND ANALYSIS",
+    "results: 5. DISCUSSION",
+    "conclusion: 6. CONCLUSIONS"
+  ],
+  "chars_sent": 73822,
+  "truncated": false,
+  "input_tokens": 17376,
+  "output_tokens": 2048,
+  "usage": {
+    "input_tokens": 17376,
+    "output_tokens": 2048,
+    "estimated_cost_usd": 0.051744,
+    "latency_s": 13.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements a quantized 1D CNN for bearing fault diagnosis as predictive maintenance, deploys inference on a Teensy 4.1 microcontroller, and validates on seven public real vibration datasets (CWRU, MFPT, PRONOSTIA, IMS, Paderborn, etc.). Industrial rotating-machinery context and on-device edge inference are explicit throughout.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Teensy 4.1 (ARM Cortex-M7); also STM32H743, ESP32-S3, Raspberry Pi Pico 2, Arduino Nano 33 BLE\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"rolling-element bearings\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

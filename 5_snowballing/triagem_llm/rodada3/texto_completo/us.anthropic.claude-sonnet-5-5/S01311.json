@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Tool wear monitoring and prediction on a CNC machining center (industrial manufacturing, condition monitoring and prognosis) using MCLSTM and BiLSTM deep learning models. The MCLSTM runs on a local fog node (Intel Celeron microprocessor) in the workshop, which counts as edge inference. Validation used real drilling experiment data with vibration and current signals.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Fog node: Intel Celeron 2.70GHz, 2GB RAM (local microprocessor); NI cRIO-9047 used for data acquisition only",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Twist drill on a four-axis CNC machining center (TSIMVMA8050V4)",
+  "sensors": "LC0110 triaxial piezoelectric accelerometer (100 mV/g); three current sensors (0.1 V/A); NI-9234 and NI-9221 modules",
+  "signals": "vibration (3-axis) and spindle motor current (3-phase), 10.24 kHz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01311",
+  "title": "a tool wear monitoring and prediction system based on multiscale deep learning models and fog computing",
+  "file": "S01311 - a tool wear monitoring and prediction system based on multiscale deep learning models and fog computing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 The proposed models",
+    "method: 4 Fog computing architecture and offloading strategy for tool condition monitoring",
+    "results: 5 Performance evaluation of the proposed TWMP system",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 48480,
+  "truncated": false,
+  "input_tokens": 18596,
+  "output_tokens": 464,
+  "usage": {
+    "input_tokens": 18596,
+    "output_tokens": 464,
+    "estimated_cost_usd": 0.041832,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Tool wear monitoring and prediction on a CNC machining center (industrial manufacturing, condition monitoring and prognosis) using MCLSTM and BiLSTM deep learning models. The MCLSTM runs on a local fog node (Intel Celeron microprocessor) in the workshop, which counts as edge inference. Validation used real drilling experiment data with vibration and current signals.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Fog node: Intel Celeron 2.70GHz, 2GB RAM (local microprocessor); NI cRIO-9047 used for data acquisition only\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Twist drill on a four-axis CNC machining center (TSIMVMA8050V4)\",\"sensors\":\"LC0110 triaxial piezoelectric accelerometer (100 mV/g); three current sensors (0.1 V/A); NI-9234 and NI-9221 modules\",\"signals\":\"vibration (3-axis) and spindle motor current (3-phase), 10.24 kHz\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

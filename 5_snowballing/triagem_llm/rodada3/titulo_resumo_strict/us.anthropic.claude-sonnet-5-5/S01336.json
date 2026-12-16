@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The device runs on an STM32 and uses vibration frequency detection with a threshold alarm sent by SMS over NB-IoT. No AI or ML model is mentioned; the method is periodic cycle frequency measurement against a safe range. C3 is therefore not met, and the industrial context (C1) is also not clearly stated.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 MCU with cm-01b contact sensor, LCD12864, NB-IoT module",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "mechanical equipment (unspecified)",
+  "sensors": "cm-01b contact vibration sensor",
+  "signals": "vibration frequency",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:08:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1607,
+  "output_tokens": 333,
+  "article_id": "S01336",
+  "doi": "10.1109/iaeac50856.2021.9390607",
+  "title": "Design and Realization of Intelligent Device for Remote Mechanical Failure Detection and Early Warning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The device runs on an STM32 and uses vibration frequency detection with a threshold alarm sent by SMS over NB-IoT. No AI or ML model is mentioned; the method is periodic cycle frequency measurement against a safe range. C3 is therefore not met, and the industrial context (C1) is also not clearly stated.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32 MCU with cm-01b contact sensor, LCD12864, NB-IoT module\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"mechanical equipment (unspecified)\",\"sensors\":\"cm-01b contact vibration sensor\",\"signals\":\"vibration frequency\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

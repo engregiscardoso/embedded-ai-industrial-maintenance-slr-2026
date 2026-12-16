@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET)",
+  "justification": "The title and abstract describe an edge AI system (lightweight CNN on Raspberry Pi with temperature sensor and camera) for real-time hazard/fire detection from lithium-ion batteries in smart waste collection fleets. Maintenance, predictive maintenance, fault detection or equipment health monitoring of industrial machines is not the central focus or even mentioned; the work targets safety in municipal waste logistics (C2 NOT_MET). C1 is MET as an IIoT/industrial logistics application but this is irrelevant given C2.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "DHT22 temperature sensor, USB camera",
+  "signals": "temperature, images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:16:55-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1271,
+  "output_tokens": 259,
+  "article_id": "93",
+  "doi": "10.1145/3793811.3793814",
+  "title": "a sensor-based framework for early hazard detection of lithium-ion battery incidents in smart waste collection fleets",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2 (NOT_MET)\",\n  \"justification\": \"The title and abstract describe an edge AI system (lightweight CNN on Raspberry Pi with temperature sensor and camera) for real-time hazard/fire detection from lithium-ion batteries in smart waste collection fleets. Maintenance, predictive maintenance, fault detection or equipment health monitoring of industrial machines is not the central focus or even mentioned; the work targets safety in municipal waste logistics (C2 NOT_MET). C1 is MET as an IIoT/industrial logistics application but this is irrelevant given C2.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"NOT_MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"DHT22 temperature sensor, USB camera\",\n  \"signals\": \"temperature, images\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

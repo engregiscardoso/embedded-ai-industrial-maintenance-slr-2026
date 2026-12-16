@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial fault detection work on CWRU bearing vibration data and applies ML (MDC, MTS, SVM, RF). However, no embedded or edge deployment is described, and all models were trained and evaluated offline. The paper only mentions 'real-time' and 'fast and convenient to apply'. C4 is therefore not demonstrated, and the work is a generic offline classifier comparison, not Embedded/Edge AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "ball bearing in rotating machinery (CWRU bearing data)",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00797",
+  "title": "evaluation of one-class classifiers for fault detection: mahalanobis classifiers and the mahalanobis–taguchi system",
+  "file": "S00797 - evaluation of one-class classifiers for fault detection mahalanobis classifiers and the mahalanobis–taguchi system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Fault Detection Based on Vibration Data",
+    "method: 1. Standardization of abnormal data",
+    "method: 4. Experiments",
+    "conclusion: 5. Conclusions and Future Work"
+  ],
+  "chars_sent": 38867,
+  "truncated": false,
+  "input_tokens": 17747,
+  "output_tokens": 336,
+  "usage": {
+    "input_tokens": 17747,
+    "output_tokens": 336,
+    "estimated_cost_usd": 0.038854,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial fault detection work on CWRU bearing vibration data and applies ML (MDC, MTS, SVM, RF). However, no embedded or edge deployment is described, and all models were trained and evaluated offline. The paper only mentions 'real-time' and 'fast and convenient to apply'. C4 is therefore not demonstrated, and the work is a generic offline classifier comparison, not Embedded/Edge AI.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"ball bearing in rotating machinery (CWRU bearing data)\",\"sensors\":\"accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,47 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper applies a BP neural network to dynamometer card fault diagnosis of oilfield pumping units. This is an industrial setting with fault diagnosis as the focus, and the model is implemented. The text never mentions embedded, edge, or on-device inference; the only hardware-related remarks are general claims about low computation and real-time suitability. By the strict rule, the core embedded/edge requirement is not visible, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "sucker rod pumping unit (oilfield)",
+  "sensors": "NR",
+  "signals": "dynamometer card (load vs displacement) images/curves",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01331",
+  "title": "a fault diagnosis model of pumping unit based on bp neural network",
+  "file": "S01331 - a fault diagnosis model of pumping unit based on bp neural network.pdf",
+  "sections_status": "full_text",
+  "sections_used": [
+    "full_text"
+  ],
+  "chars_sent": 21333,
+  "truncated": false,
+  "input_tokens": 8639,
+  "output_tokens": 346,
+  "usage": {
+    "input_tokens": 8639,
+    "output_tokens": 346,
+    "estimated_cost_usd": 0.020738,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper applies a BP neural network to dynamometer card fault diagnosis of oilfield pumping units. This is an industrial setting with fault diagnosis as the focus, and the model is implemented. The text never mentions embedded, edge, or on-device inference; the only hardware-related remarks are general claims about low computation and real-time suitability. By the strict rule, the core embedded/edge requirement is not visible, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"sucker rod pumping unit (oilfield)\",\"sensors\":\"NR\",\"signals\":\"dynamometer card (load vs displacement) images/curves\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

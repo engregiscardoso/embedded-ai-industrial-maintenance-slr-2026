@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper presents a real SME manufacturing case study whose central objective is predictive maintenance and machine health monitoring via implemented logistic regression and K-means models trained and evaluated on 13 800 IIoT records collected from production machines. C4 is not stated (no mention of where inference executes) and is therefore NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "hydraulic and pneumatic pressing machines",
+  "sensors": "IIoT sensors (unspecified type)",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:24:13-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1259",
+  "title": "sme 4.0: machine learning framework for real-time machine health monitoring system",
+  "file": "sme 40 machine learning framework for real-time machine health monitoring system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Method of smart maintenance system",
+    "results: 4. Result and Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 21239,
+  "truncated": false,
+  "input_tokens": 5368,
+  "output_tokens": 2765,
+  "usage": {
+    "input_tokens": 5368,
+    "output_tokens": 2765,
+    "estimated_cost_usd": 0.030059,
+    "latency_s": 17.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper presents a real SME manufacturing case study whose central objective is predictive maintenance and machine health monitoring via implemented logistic regression and K-means models trained and evaluated on 13 800 IIoT records collected from production machines. C4 is not stated (no mention of where inference executes) and is therefore NR, which does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"hydraulic and pneumatic pressing machines\",\n  \"sensors\": \"IIoT sensors (unspecified type)\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

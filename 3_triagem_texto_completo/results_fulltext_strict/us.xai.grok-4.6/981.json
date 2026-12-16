@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements an ESN (and LSTM baseline) for online fault/anomaly detection on electrical time-series from a real industrial metal-filter press machine, with both training and inference executed on a Raspberry Pi 4 edge device using data acquired via an IIoT smart meter. All six inclusion criteria are explicitly satisfied by the provided text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (1 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "automatic hydraulic press machine for metal filter mats (unwinding spindle, shaping press, buffering module)",
+  "sensors": "Seneca S604 three-phase IIoT smart meter / network analyzer",
+  "signals": "voltage, current, active/reactive/apparent power, power factor, frequency, voltage/current THD and harmonics (focus on 3rd current harmonic)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:49:12-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "981",
+  "title": "an echo state network-based light framework for online anomaly detection: an approach to using ai at the edge",
+  "file": "An-Echo-State-NetworkBased-Light-Framework-for-Online-Anomaly-Detection-An-Approach-to-Using-AI-at-the-Edge_2024_Multidisciplinary-Digital-Publishing-Institute-MDPI.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Material and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 47823,
+  "truncated": false,
+  "input_tokens": 10938,
+  "output_tokens": 2585,
+  "usage": {
+    "input_tokens": 10938,
+    "output_tokens": 2585,
+    "estimated_cost_usd": 0.041125,
+    "latency_s": 16.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements an ESN (and LSTM baseline) for online fault/anomaly detection on electrical time-series from a real industrial metal-filter press machine, with both training and inference executed on a Raspberry Pi 4 edge device using data acquired via an IIoT smart meter. All six inclusion criteria are explicitly satisfied by the provided text.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi 4 Model B (1 GB RAM)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"automatic hydraulic press machine for metal filter mats (unwinding spindle, shaping press, buffering module)\",\n  \"sensors\": \"Seneca S604 three-phase IIoT smart meter / network analyzer\",\n  \"signals\": \"voltage, current, active/reactive/apparent power, power factor, frequency, voltage/current THD and harmonics (focus on 3rd current harmonic)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

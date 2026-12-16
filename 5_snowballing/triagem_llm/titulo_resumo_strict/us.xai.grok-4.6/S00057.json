@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The Arduino MEGA 2560 is used only for current-signal data acquisition, while the ANN is developed, trained and applied in the Matlab toolbox, so inference is not performed on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino MEGA 2560",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing (induction motor)",
+  "sensors": "SCT013 current sensors",
+  "signals": "motor current (time-domain)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:59:09-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1137,
+  "output_tokens": 1900,
+  "article_id": "S00057",
+  "doi": "10.18517/ijaseit.10.1.10629",
+  "title": "Bearing Fault Diagnosis Using Motor Current Signature Analysis and the Artificial Neural Network",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The Arduino MEGA 2560 is used only for current-signal data acquisition, while the ANN is developed, trained and applied in the Matlab toolbox, so inference is not performed on embedded or edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Arduino MEGA 2560\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"bearing (induction motor)\",\n  \"sensors\": \"SCT013 current sensors\",\n  \"signals\": \"motor current (time-domain)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

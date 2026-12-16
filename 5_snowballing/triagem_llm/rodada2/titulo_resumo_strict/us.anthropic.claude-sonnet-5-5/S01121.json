@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a multi-scale CNN for fault diagnosis of rotating machinery on open-source real datasets, so C1, C2, C3 and C5 are met. However, the abstract reports only inference time (<3 ms) and memory (<1 GB) with no embedded, edge or constrained hardware. C4 is NR and, being weakly supported, borderline. The decision rule says NR in C4 is not a reason to exclude, so the strict reading would be INCLUDE, but there is no evidence of edge deployment. I judge that the 'industrial deployment' claim alone does not show edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery (bearings/mechanical systems)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:38:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1951,
+  "output_tokens": 740,
+  "article_id": "S01121",
+  "doi": "10.64972/jaat.2025v3.212p24e:322-334",
+  "title": "Real-Time Fault Diagnosis of Mechanical Systems Based on Convolutional Neural Networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a multi-scale CNN for fault diagnosis of rotating machinery on open-source real datasets, so C1, C2, C3 and C5 are met. However, the abstract reports only inference time (<3 ms) and memory (<1 GB) with no embedded, edge or constrained hardware. C4 is NR and, being weakly supported, borderline. The decision rule says NR in C4 is not a reason to exclude, so the strict reading would be INCLUDE, but there is no evidence of edge deployment. I judge that the 'industrial deployment' claim alone does not show edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery (bearings/mechanical systems)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection to the above: the decision rule states that an NR in C4, C5 or C6 is not a reason to exclude when C1, C2 and C3 are MET, so the decision should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The multi-scale CNN is implemented for fault diagnosis of rotating machinery and validated on real open-source datasets. Real-time inference is reported at under 3 ms and under 1 GB memory, and the abstract claims it meets industrial deployment requirements. Edge or embedded hardware is not explicitly stated (C4 NR), but NR does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

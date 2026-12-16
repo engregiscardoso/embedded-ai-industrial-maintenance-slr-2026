@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The methodology explicitly states that the AI4I 2020 Predictive Maintenance Dataset used for all validation is artificially generated to mimic industrial situations, so evaluation relies exclusively on synthetic data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "industrial machine",
+  "sensors": "air/process temperature, rotational speed, torque, tool wear",
+  "signals": "temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:15:47-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "308",
+  "title": "edge analytics for real-time process optimization in smart manufacturing: a hybrid machine learning approach",
+  "file": "edge analytics for real-time process optimization in smart manufacturing a hybrid machine learning approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. METHODS AND MATERIALS",
+    "results: IV. RESULT AND DISCUSSION",
+    "results: ABLATION STUDY RESULTS FOR THE RF + LSTM HYBRID MODEL USING REGRESSION METRICS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 23708,
+  "truncated": false,
+  "input_tokens": 6037,
+  "output_tokens": 4002,
+  "usage": {
+    "input_tokens": 6037,
+    "output_tokens": 4002,
+    "estimated_cost_usd": 0.039695,
+    "latency_s": 26.5
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The methodology explicitly states that the AI4I 2020 Predictive Maintenance Dataset used for all validation is artificially generated to mimic industrial situations, so evaluation relies exclusively on synthetic data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"industrial machine\",\n  \"sensors\": \"air/process temperature, rotational speed, torque, tool wear\",\n  \"signals\": \"temperature, rotational speed, torque, tool wear\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

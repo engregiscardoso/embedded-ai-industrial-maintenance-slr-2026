@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation used exclusively synthetic voltage signals generated from the IEEE 9-bus system in PSCAD/EMTDC, which violates C5. The work implements transformer-based DL for real-time PQD/fault classification but does not report embedded or edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "electrical power system (IEEE 9-bus)",
+  "sensors": "NR",
+  "signals": "voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T13:52:48-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1204,
+  "output_tokens": 3487,
+  "article_id": "S00178",
+  "doi": "10.1016/j.ijepes.2024.110069",
+  "title": "Development of a real-time fault detection method for electric power system via transformer-based deep learning model",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"Validation used exclusively synthetic voltage signals generated from the IEEE 9-bus system in PSCAD/EMTDC, which violates C5. The work implements transformer-based DL for real-time PQD/fault classification but does not report embedded or edge deployment.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"electrical power system (IEEE 9-bus)\",\n \"sensors\": \"NR\",\n \"signals\": \"voltage\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

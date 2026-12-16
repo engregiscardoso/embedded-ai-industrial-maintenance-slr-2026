@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A GA-evolved MLP classifier runs on an ESP32-S3 microcontroller for real-time fault detection (13 fault classes) in a rotary hay tedder, using five-channel vibration data. This is agricultural machinery diagnostics, so the industrial/equipment context holds. Edge inference on a microcontroller is explicit, and the dataset comes from the physical machine.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "P12 rotary hay tedder (agricultural machinery)",
+  "sensors": "NR (five-channel vibration)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:40:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1874,
+  "output_tokens": 340,
+  "article_id": "S01177",
+  "doi": "10.1109/mmar70562.2026.11667967",
+  "title": "Assembly-Accelerated Sub-Byte Inference on Edge AI Device: GA Feature Selection with Integer Precision Sweep for Agricultural Machinery Diagnostics",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A GA-evolved MLP classifier runs on an ESP32-S3 microcontroller for real-time fault detection (13 fault classes) in a rotary hay tedder, using five-channel vibration data. This is agricultural machinery diagnostics, so the industrial/equipment context holds. Edge inference on a microcontroller is explicit, and the dataset comes from the physical machine.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"P12 rotary hay tedder (agricultural machinery)\",\"sensors\":\"NR (five-channel vibration)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

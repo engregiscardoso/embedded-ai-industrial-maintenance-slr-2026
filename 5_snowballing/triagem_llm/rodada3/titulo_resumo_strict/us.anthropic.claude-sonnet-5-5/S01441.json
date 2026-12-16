@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract shows bearing fault diagnosis with a deep CNN, so industrial context, maintenance focus and AI implementation are met. It says nothing about embedded or edge inference, and no real-data validation is stated. The C4 gap alone would not justify exclusion, but C1 is only implied ('industrial systems') and the decision is borderline. Under the strict rule, C1, C2 and C3 are met and no criterion is NOT_MET, so the paper is included.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:13:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1806,
+  "output_tokens": 599,
+  "article_id": "S01441",
+  "doi": "10.1109/tim.2024.3374311",
+  "title": "Deep Learning-Based Bearing Fault Diagnosis Using a Trusted Multiscale Quadratic Attention-Embedded Convolutional Neural Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract shows bearing fault diagnosis with a deep CNN, so industrial context, maintenance focus and AI implementation are met. It says nothing about embedded or edge inference, and no real-data validation is stated. The C4 gap alone would not justify exclusion, but C1 is only implied ('industrial systems') and the decision is borderline. Under the strict rule, C1, C2 and C3 are met and no criterion is NOT_MET, so the paper is included.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the decision rule, the correct output is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The abstract shows an implemented deep-learning (CNN) bearing fault diagnosis method for industrial systems, so C1, C2 and C3 are met. C4, C5 and C6 are not reported (NR), which is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "An MLP detects current sensor faults in a PMSM drive, with experimental tests on a physical bench. Online detection ran on a DS1103 controller, which suggests real-time execution on dedicated hardware, but the abstract does not clearly say this is embedded or edge inference, so C4 is NR. No criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "dSPACE DS1103 controller",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "PMSM drive system (current sensors)",
+  "sensors": "current sensors (phases A and B)",
+  "signals": "phase current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:18:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1794,
+  "output_tokens": 314,
+  "article_id": "S01560",
+  "doi": "10.3390/electronics12051170",
+  "title": "Experimental Analysis of the Current Sensor Fault Detection Mechanism Based on Neural Networks in the PMSM Drive System",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"An MLP detects current sensor faults in a PMSM drive, with experimental tests on a physical bench. Online detection ran on a DS1103 controller, which suggests real-time execution on dedicated hardware, but the abstract does not clearly say this is embedded or edge inference, so C4 is NR. No criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"dSPACE DS1103 controller\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"PMSM drive system (current sensors)\",\"sensors\":\"current sensors (phases A and B)\",\"signals\":\"phase current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

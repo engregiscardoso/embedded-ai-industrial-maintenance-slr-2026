@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Bearing fault diagnosis (equipment health monitoring) in an industrial IoT context. A lightweight MobiKanViT model is trained and then deployed with INT8 quantization on three smartphones, which run the inference on-device. Validation uses the public CWRU and SEU bench datasets, which hold real bearing and gearbox vibration data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Google Pixel 3a (emulator), Huawei Honor 10, Huawei Nova 5 Pro smartphones (TensorFlow Lite)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU bearing test rig; Southeast University gearbox dataset)",
+  "sensors": "NR",
+  "signals": "vibration (1-D converted to 64x64 grayscale images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01036",
+  "title": "mobikanvit: feature-enhanced lightweight cnn in mobile edge computing for real-time bearing fault diagnosis",
+  "file": "S01036 - mobikanvit feature-enhanced lightweight cnn in mobile edge computing for real-time bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. PROPOSED METHOD",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 35871,
+  "truncated": false,
+  "input_tokens": 14373,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 14373,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.032626,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Bearing fault diagnosis (equipment health monitoring) in an industrial IoT context. A lightweight MobiKanViT model is trained and then deployed with INT8 quantization on three smartphones, which run the inference on-device. Validation uses the public CWRU and SEU bench datasets, which hold real bearing and gearbox vibration data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Google Pixel 3a (emulator), Huawei Honor 10, Huawei Nova 5 Pro smartphones (TensorFlow Lite)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU bearing test rig; Southeast University gearbox dataset)\",\"sensors\":\"NR\",\"signals\":\"vibration (1-D converted to 64x64 grayscale images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

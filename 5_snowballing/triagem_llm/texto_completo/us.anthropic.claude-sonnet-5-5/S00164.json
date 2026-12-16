@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements a DRL (TD3) with a ResNet autoencoder for bearing RUL prediction on the XJTU-SY run-to-failure dataset, so C1, C2, C3 and C5 are met. There is no embedded, edge, or on-device deployment. Only IIoT is mentioned, and integration with it is left as future work. With no edge component in the text, C4 is not shown, so the paper falls outside the Embedded/Edge AI scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (XJTU-SY test rig)",
+  "sensors": "PCB 352C33 accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00164",
+  "title": "a remaining useful life prediction method of rolling bearings based on deep reinforcement learning",
+  "file": "S00164 - a remaining useful life prediction method of rolling bearings based on deep reinforcement learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATED THEORIES",
+    "method: III. PROPOSED METHOD",
+    "results: IV. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 41114,
+  "truncated": false,
+  "input_tokens": 15813,
+  "output_tokens": 346,
+  "usage": {
+    "input_tokens": 15813,
+    "output_tokens": 346,
+    "estimated_cost_usd": 0.035086,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements a DRL (TD3) with a ResNet autoencoder for bearing RUL prediction on the XJTU-SY run-to-failure dataset, so C1, C2, C3 and C5 are met. There is no embedded, edge, or on-device deployment. Only IIoT is mentioned, and integration with it is left as future work. With no edge component in the text, C4 is not shown, so the paper falls outside the Embedded/Edge AI scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (XJTU-SY test rig)\",\"sensors\":\"PCB 352C33 accelerometers\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

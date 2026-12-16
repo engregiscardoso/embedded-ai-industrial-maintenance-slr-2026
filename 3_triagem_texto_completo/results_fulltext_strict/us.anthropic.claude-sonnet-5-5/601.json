@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The framework orchestrates cloud-hosted LLMs (Claude-2/3) calling analytics tools within SAP cloud environments, and no inference runs on embedded or edge hardware. Evaluation was a manual one on unspecified datasets, including a weather history dataset, with no clear real equipment data, so it also fails the real-data criterion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "601",
+  "title": "enhancing sap predictive maintenance and industrial analytics with llm-driven automation",
+  "file": "enhancing sap predictive maintenance and industrial analytics with llm-driven automation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. METHODOLOGY: INTEGRATING LANGUAGE MODELS WITH EXTERNAL TOOLS",
+    "method: III. WORKFLOW EXECUTION",
+    "method: VI. FUTURE WORK",
+    "results: IV. RESULTS AND DISCUSSION",
+    "results: V. DISCUSSION AND PRACTICAL IMPLICATIONS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 20837,
+  "truncated": false,
+  "input_tokens": 8375,
+  "output_tokens": 286,
+  "usage": {
+    "input_tokens": 8375,
+    "output_tokens": 286,
+    "estimated_cost_usd": 0.01961,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The framework orchestrates cloud-hosted LLMs (Claude-2/3) calling analytics tools within SAP cloud environments, and no inference runs on embedded or edge hardware. Evaluation was a manual one on unspecified datasets, including a weather history dataset, with no clear real equipment data, so it also fails the real-data criterion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

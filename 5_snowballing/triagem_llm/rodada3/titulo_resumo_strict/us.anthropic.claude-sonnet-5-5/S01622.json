@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial predictive-maintenance work (bearing degradation assessment) that implements online transfer learning with K-NN classifiers. The abstract never says the model runs on embedded or edge hardware. Online updating is not evidence of edge inference, so C4 is not demonstrated. Although NR in C4 would not by itself exclude, the strict reading here is that no embedded/edge element is visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:21:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1912,
+  "output_tokens": 301,
+  "article_id": "S01622",
+  "doi": "10.1177/09544054241302666",
+  "title": "MSOTL: Multi-source online transfer learning-enabled performance degradation assessment of machinery",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial predictive-maintenance work (bearing degradation assessment) that implements online transfer learning with K-NN classifiers. The abstract never says the model runs on embedded or edge hardware. Online updating is not evidence of edge inference, so C4 is not demonstrated. Although NR in C4 would not by itself exclude, the strict reading here is that no embedded/edge element is visible.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

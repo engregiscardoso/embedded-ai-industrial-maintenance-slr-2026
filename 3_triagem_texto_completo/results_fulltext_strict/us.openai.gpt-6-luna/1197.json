@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study implements an autoencoder for anomaly-based predictive maintenance on an Arduino BLE Sense microcontroller, using sensor readings from a washing machine emulating industrial equipment. It is presented as a 2022 international conference paper, but peer-review status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino BLE Sense board based on nRF52840 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Washing machine emulating industrial equipment",
+  "sensors": "Accelerometer; DHT temperature and humidity sensor",
+  "signals": "Vibration (accelerometer x, y, z), temperature, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:15:46-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1197",
+  "title": "an efficient predictive alimentary system using machine learning on the edge",
+  "file": "An_Efficient_Predictive_Alimentary_System_using_Machine_Learning_on_the_edge (1).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED WORK",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 8743,
+  "truncated": false,
+  "input_tokens": 2679,
+  "output_tokens": 799,
+  "usage": {
+    "input_tokens": 2679,
+    "output_tokens": 799,
+    "estimated_cost_usd": 0.000667,
+    "latency_s": 7.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study implements an autoencoder for anomaly-based predictive maintenance on an Arduino BLE Sense microcontroller, using sensor readings from a washing machine emulating industrial equipment. It is presented as a 2022 international conference paper, but peer-review status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino BLE Sense board based on nRF52840 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Washing machine emulating industrial equipment\",\"sensors\":\"Accelerometer; DHT temperature and humidity sensor\",\"signals\":\"Vibration (accelerometer x, y, z), temperature, humidity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

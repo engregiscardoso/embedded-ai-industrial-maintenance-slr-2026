@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial fault diagnosis of induction motors (stator inter-turn faults) using stray flux harmonics and an MLP, validated experimentally on a test bench. However, embedded deployment is only mentioned as suitability ('suitable for embedded monitoring'); no embedded or edge inference is stated. Under the decision rule, C4 NR alone would not exclude, but this is a strict reading where embedded suitability is not implementation. On balance the abstract does not show deployment, so this is borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (stator inter-turn faults)",
+  "sensors": "external stray flux sensor",
+  "signals": "stray magnetic flux harmonics (frequency domain)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1933,
+  "output_tokens": 734,
+  "article_id": "S01219",
+  "doi": "10.1109/icem68283.2026.11757834",
+  "title": "Non-Intrusive Diagnosis of Stator Inter-Turn Faults in Induction Motors Using Stray Flux Harmonics",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial fault diagnosis of induction motors (stator inter-turn faults) using stray flux harmonics and an MLP, validated experimentally on a test bench. However, embedded deployment is only mentioned as suitability ('suitable for embedded monitoring'); no embedded or edge inference is stated. Under the decision rule, C4 NR alone would not exclude, but this is a strict reading where embedded suitability is not implementation. On balance the abstract does not show deployment, so this is borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (stator inter-turn faults)\",\"sensors\":\"external stray flux sensor\",\"signals\":\"stray magnetic flux harmonics (frequency domain)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the stated decision rule, C1, C2 and C3 are MET and none of C4, C5 or C6 is NOT_MET, so the correct decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Induction motor stator inter-turn fault diagnosis using stray flux harmonics and an MLP classifier, validated experimentally under load variation and voltage unbalance. Embedded suitability is claimed but deployment is not detailed (C4 NR), which is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (stator inter-turn faults)\",\"sensors\":\"external stray flux sensor\",\"signals\":\"stray magnetic flux harmonics (frequency domain)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

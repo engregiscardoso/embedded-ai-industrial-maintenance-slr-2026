@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is a motor fault-classification task on a physical test bench using SVM, KNN, RF, SHAP and LSTM-AE, so C1, C2, C3 and C5 are met. The text never says the models run on an embedded or edge device. It mentions no edge, TinyML or microcontroller deployment, and the title's \"real-time\" is not supported by any deployment. Without evidence of embedded inference, the paper does not fit the Embedded/Edge AI scope of the review. Under the decision rule, NR on C4 alone does not force exclusion, but I judge the paper out of scope on that gap.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "3-phase induction motor (0.75 kW) with shaft, bearings and coupling",
+  "sensors": "Hansford 717615 vibration sensors, VB-310 SCB accelerometers, MAX6675 thermocouples",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1747",
+  "title": "Automating Motor Predictive Maintenance (PdM) by real-time Explainable AI (XAI) and Deep Learning",
+  "file": "automating motor predictive maintenance pdm by real-time explainable ai xai and deep learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20202,
+  "truncated": false,
+  "input_tokens": 7916,
+  "output_tokens": 436,
+  "usage": {
+    "input_tokens": 7916,
+    "output_tokens": 436,
+    "estimated_cost_usd": 0.020192,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is a motor fault-classification task on a physical test bench using SVM, KNN, RF, SHAP and LSTM-AE, so C1, C2, C3 and C5 are met. The text never says the models run on an embedded or edge device. It mentions no edge, TinyML or microcontroller deployment, and the title's \\\"real-time\\\" is not supported by any deployment. Without evidence of embedded inference, the paper does not fit the Embedded/Edge AI scope of the review. Under the decision rule, NR on C4 alone does not force exclusion, but I judge the paper out of scope on that gap.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3-phase induction motor (0.75 kW) with shaft, bearings and coupling\",\"sensors\":\"Hansford 717615 vibration sensors, VB-310 SCB accelerometers, MAX6675 thermocouples\",\"signals\":\"vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

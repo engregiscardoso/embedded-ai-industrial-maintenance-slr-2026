@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 and C6 NR",
+  "justification": "The study evaluates a trained CNN for multi-object acoustic anomaly detection on recordings of industrial machines, explicitly framing the task as predictive maintenance. It proposes in-network deployment but does not report inference on a network device or other embedded/edge hardware; the evaluation used a CPU-only environment, whose location is unspecified.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "valves, pumps, fans, slide rails",
+  "sensors": "NR",
+  "signals": "acoustic sound",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:49:20-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1955",
+  "title": "You Only Hear Once: Lightweight In-Network AI Design for Multi-object Anomaly Detection",
+  "file": "you only hear once lightweight in-network ai design for multi-object anomaly detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. OUR SOLUTION: YOHO",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 22193,
+  "truncated": false,
+  "input_tokens": 6098,
+  "output_tokens": 1420,
+  "usage": {
+    "input_tokens": 6098,
+    "output_tokens": 1420,
+    "estimated_cost_usd": 0.00132,
+    "latency_s": 12.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 and C6 NR\",\"justification\":\"The study evaluates a trained CNN for multi-object acoustic anomaly detection on recordings of industrial machines, explicitly framing the task as predictive maintenance. It proposes in-network deployment but does not report inference on a network device or other embedded/edge hardware; the evaluation used a CPU-only environment, whose location is unspecified.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"valves, pumps, fans, slide rails\",\"sensors\":\"NR\",\"signals\":\"acoustic sound\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

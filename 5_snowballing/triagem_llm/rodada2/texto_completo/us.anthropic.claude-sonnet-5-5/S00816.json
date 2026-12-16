@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper proposes a CS-DKELM fault diagnosis method for rotating machinery (bearings, gears, shaft) in industrial embedded systems. It is implemented and evaluated on the CWRU dataset and a physical test bench, and run on a Xilinx Zynq UltraScale+ MPSoC embedded board. Fault diagnosis is the central focus, and the paper is a peer-reviewed Sensors 2022 article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ALINX FPGA development board with Xilinx Zynq UltraScale+ MPSoC XCZU9EG (quad Cortex-A53 1.5 GHz, 8 GB DDR4), running Linux",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery: bearings (inner race, outer race, ball), gears, shaft; XZZZ-1 test platform and CWRU bearings",
+  "sensors": "NR (vibration sensors on the CWRU rig and the XZZZ-1 platform, models not given)",
+  "signals": "vibration (48 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00816",
+  "title": "fast fault diagnosis in industrial embedded systems based on compressed sensing and deep kernel extreme learning machines",
+  "file": "S00816 - fast fault diagnosis in industrial embedded systems based on compressed sensing and deep kernel extreme learning machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Proposed CS-DKELM Method",
+    "results: 3. Experimental Results and Analysis",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 48680,
+  "truncated": false,
+  "input_tokens": 19206,
+  "output_tokens": 479,
+  "usage": {
+    "input_tokens": 19206,
+    "output_tokens": 479,
+    "estimated_cost_usd": 0.043202,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper proposes a CS-DKELM fault diagnosis method for rotating machinery (bearings, gears, shaft) in industrial embedded systems. It is implemented and evaluated on the CWRU dataset and a physical test bench, and run on a Xilinx Zynq UltraScale+ MPSoC embedded board. Fault diagnosis is the central focus, and the paper is a peer-reviewed Sensors 2022 article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ALINX FPGA development board with Xilinx Zynq UltraScale+ MPSoC XCZU9EG (quad Cortex-A53 1.5 GHz, 8 GB DDR4), running Linux\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery: bearings (inner race, outer race, ball), gears, shaft; XZZZ-1 test platform and CWRU bearings\",\"sensors\":\"NR (vibration sensors on the CWRU rig and the XZZZ-1 platform, models not given)\",\"signals\":\"vibration (48 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper addresses machinery (gearbox) fault diagnosis with a noise-robust self-supervised domain adaptation method. The target model is adapted and run on a Raspberry Pi 4B and a Jetson Nano, with inference latency and on-device training time reported. Validation uses real vibration data from an experimental gearbox platform, and the paper is an IEEE conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B and NVIDIA Jetson Nano",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox",
+  "sensors": "accelerometer PCB-356A16",
+  "signals": "vibration (FFT amplitude spectrum, 5 kHz sampling)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01610",
+  "title": "from cloud to edge: black-box domain adaptation for on-device machinery fault diagnosis via noise-robust self-supervised learning",
+  "file": "S01610 - from cloud to edge black-box domain adaptation for on-device machinery fault diagnosis via noise-robust self-supervised learning.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. EXPERIMENTS"
+  ],
+  "chars_sent": 23790,
+  "truncated": false,
+  "input_tokens": 10794,
+  "output_tokens": 360,
+  "usage": {
+    "input_tokens": 10794,
+    "output_tokens": 360,
+    "estimated_cost_usd": 0.025188,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper addresses machinery (gearbox) fault diagnosis with a noise-robust self-supervised domain adaptation method. The target model is adapted and run on a Raspberry Pi 4B and a Jetson Nano, with inference latency and on-device training time reported. Validation uses real vibration data from an experimental gearbox platform, and the paper is an IEEE conference paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B and NVIDIA Jetson Nano\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"accelerometer PCB-356A16\",\"signals\":\"vibration (FFT amplitude spectrum, 5 kHz sampling)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

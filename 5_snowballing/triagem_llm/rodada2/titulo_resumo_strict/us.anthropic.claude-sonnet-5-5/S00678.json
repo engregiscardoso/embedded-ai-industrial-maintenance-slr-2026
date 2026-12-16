@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract describes a CNN-based fault diagnosis model (TFFNet) for rotating machinery that is robust to noise and load changes, so C1, C2 and C3 are met. It never mentions embedded, edge or on-device inference, so C4 is not reported. Under the strict decision rule, a missing edge or embedded deployment is not a reason to exclude on its own, but nothing in the abstract suggests the review's embedded-AI focus. Evidence of real data is only implied (noisy conditions, load variation).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rotating machinery (bearings/gears likely, not stated)",
+  "sensors": "NR",
+  "signals": "vibration (implied, time-frequency)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:18:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1726,
+  "output_tokens": 370,
+  "article_id": "S00678",
+  "doi": "10.1177/10775463241234960",
+  "title": "TFFNet: A robust approach with anti-noise and domain shift adaptation for intelligent fault diagnosis of rotating machinery",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract describes a CNN-based fault diagnosis model (TFFNet) for rotating machinery that is robust to noise and load changes, so C1, C2 and C3 are met. It never mentions embedded, edge or on-device inference, so C4 is not reported. Under the strict decision rule, a missing edge or embedded deployment is not a reason to exclude on its own, but nothing in the abstract suggests the review's embedded-AI focus. Evidence of real data is only implied (noisy conditions, load variation).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rotating machinery (bearings/gears likely, not stated)\",\"sensors\":\"NR\",\"signals\":\"vibration (implied, time-frequency)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

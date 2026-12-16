@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Gearbox fault diagnosis on an industrial rotary machine group, tested on a physical drivetrain test bench (DPS) with vibration data. A ResNet18 trained by deep mutual learning in the cloud is transferred to edge nodes, retrained locally, and used for monitoring. The edge deployment is described only conceptually and the edge hardware is not specified. The experiments ran on a workstation GPU, so C4 is weakly supported but not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (edge nodes not specified; experiments on a GTX 1660Ti GPU and i7-8700K workstation)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "parallel shaft gearbox of a rotary machine group (Drivetrain Prognostics Simulator)",
+  "sensors": "14 uniaxial vibration accelerometers (PCB-A11608), 12.8 kHz sampling",
+  "signals": "vibration (converted to pixel images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00750",
+  "title": "fault diagnosis scheme for the rotary machine group: a deep mutual learning-based approach with cloud-edge-end collaboration",
+  "file": "S00750 - fault diagnosis scheme for the rotary machine group a deep mutual learning-based approach with cloud-edge-end collaboration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. FAULT DIAGNOSIS SCHEME FOR THE PARALLEL SHAFT GEARBOX",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 18966,
+  "truncated": false,
+  "input_tokens": 8565,
+  "output_tokens": 439,
+  "usage": {
+    "input_tokens": 8565,
+    "output_tokens": 439,
+    "estimated_cost_usd": 0.02152,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Gearbox fault diagnosis on an industrial rotary machine group, tested on a physical drivetrain test bench (DPS) with vibration data. A ResNet18 trained by deep mutual learning in the cloud is transferred to edge nodes, retrained locally, and used for monitoring. The edge deployment is described only conceptually and the edge hardware is not specified. The experiments ran on a workstation GPU, so C4 is weakly supported but not violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (edge nodes not specified; experiments on a GTX 1660Ti GPU and i7-8700K workstation)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"parallel shaft gearbox of a rotary machine group (Drivetrain Prognostics Simulator)\",\"sensors\":\"14 uniaxial vibration accelerometers (PCB-A11608), 12.8 kHz sampling\",\"signals\":\"vibration (converted to pixel images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

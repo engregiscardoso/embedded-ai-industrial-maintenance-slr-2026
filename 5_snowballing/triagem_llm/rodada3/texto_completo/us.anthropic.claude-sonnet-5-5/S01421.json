@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper compresses GNN models by knowledge distillation for fault diagnosis of HSR bogie bearings on a real test rig. It motivates the work with IoT devices, but all experiments run on an RTX 3060 GPU workstation. No inference is deployed or evaluated on any embedded or edge hardware; only FLOPs and parameter counts are reported. Compression is a proxy and not edge inference, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an NVIDIA RTX 3060 GPU used for experiments)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "HSR bogie bearings (test rig, 1:1 scale)",
+  "sensors": "three-axis accelerometers (driving end, girder, non-driving end), 12 kHz sampling",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01421",
+  "title": "graph-based model compression for hsr bogies fault diagnosis at iot edge via adversarial knowledge distillation",
+  "file": "S01421 - graph-based model compression for hsr bogies fault diagnosis at iot edge via adversarial knowledge distillation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 52567,
+  "truncated": false,
+  "input_tokens": 22451,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 22451,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.048802,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper compresses GNN models by knowledge distillation for fault diagnosis of HSR bogie bearings on a real test rig. It motivates the work with IoT devices, but all experiments run on an RTX 3060 GPU workstation. No inference is deployed or evaluated on any embedded or edge hardware; only FLOPs and parameter counts are reported. Compression is a proxy and not edge inference, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an NVIDIA RTX 3060 GPU used for experiments)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"HSR bogie bearings (test rig, 1:1 scale)\",\"sensors\":\"three-axis accelerometers (driving end, girder, non-driving end), 12 kHz sampling\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper addresses cross-domain machinery fault diagnosis (bearings, gearboxes) with a deep learning framework (HDSSL, ResNet-based). The target model is trained on an NVIDIA Jetson Nano edge device, and validation uses real public datasets (CWRU, PU, PHM) plus a real gearbox test bench. The Jetson Nano is used to simulate on-device training, and the resource-constrained edge hardware is explicit.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings and gearboxes (CWRU, Paderborn, PHM 2009 helical gearbox, self-collected one-stage gearbox test bench)",
+  "sensors": "accelerometers (PCB 356A16 on the gearbox bench; drive-end accelerometer for CWRU)",
+  "signals": "vibration (FFT amplitude spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00970",
+  "title": "black-box domain adaptation for cross-domain on-device machinery fault diagnosis via hierarchical debiased self-supervised learning",
+  "file": "S00970 - black-box domain adaptation for cross-domain on-device machinery fault diagnosis via hierarchical debiased self-supervised learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Experimental verification",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 91239,
+  "truncated": false,
+  "input_tokens": 37037,
+  "output_tokens": 440,
+  "usage": {
+    "input_tokens": 37037,
+    "output_tokens": 440,
+    "estimated_cost_usd": 0.078474,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper addresses cross-domain machinery fault diagnosis (bearings, gearboxes) with a deep learning framework (HDSSL, ResNet-based). The target model is trained on an NVIDIA Jetson Nano edge device, and validation uses real public datasets (CWRU, PU, PHM) plus a real gearbox test bench. The Jetson Nano is used to simulate on-device training, and the resource-constrained edge hardware is explicit.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings and gearboxes (CWRU, Paderborn, PHM 2009 helical gearbox, self-collected one-stage gearbox test bench)\",\"sensors\":\"accelerometers (PCB 356A16 on the gearbox bench; drive-end accelerometer for CWRU)\",\"signals\":\"vibration (FFT amplitude spectrum)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

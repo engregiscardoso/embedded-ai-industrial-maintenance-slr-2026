@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper applies five ML models to vibration, current and temperature data from industrial electrical motors for failure prediction and maintenance recommendations. Inference location is unclear: MQTT links sensors, gateways and a cloud server, so C4 is NR rather than NOT_MET. Real data is likely (an operational motors dataset) but not explicitly confirmed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electrical motors",
+  "sensors": "vibration, current and temperature sensors (models NR)",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:30:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1896,
+  "output_tokens": 313,
+  "article_id": "1119",
+  "doi": "10.18280/jesa.560414",
+  "title": "an iot and machine learning-based predictive maintenance system for electrical motors",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper applies five ML models to vibration, current and temperature data from industrial electrical motors for failure prediction and maintenance recommendations. Inference location is unclear: MQTT links sensors, gateways and a cloud server, so C4 is NR rather than NOT_MET. Real data is likely (an operational motors dataset) but not explicitly confirmed.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"electrical motors\",\"sensors\":\"vibration, current and temperature sensors (models NR)\",\"signals\":\"vibration, current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

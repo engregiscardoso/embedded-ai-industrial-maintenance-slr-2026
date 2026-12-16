@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study uses a physical motor test bench with real vibration data for anomaly detection and fault severity estimation, which counts as PHM. It uses PCA and an autoencoder for edge-based compression and detection, and the text frames this as running on edge devices. No specific edge hardware or on-device inference test is reported, so C4 is met only on the basis of the text's edge framing.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "0.75 kW three-phase induction motor (Siemens) with eccentricity and bearing faults",
+  "sensors": "IFM VSA005 accelerometer (±25 g, 0-10 kHz)",
+  "signals": "vibration (FFT spectra)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00181",
+  "title": "motor phm on edge computing with anomaly detection and fault severity estimation through compressed data using pca and autoencoder",
+  "file": "S00181 - motor phm on edge computing with anomaly detection and fault severity estimation through compressed data using pca and autoencoder.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Experimental Platform and Data Acquisition",
+    "method: 3. Methodology",
+    "results: 4. Result",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 41919,
+  "truncated": false,
+  "input_tokens": 16447,
+  "output_tokens": 357,
+  "usage": {
+    "input_tokens": 16447,
+    "output_tokens": 357,
+    "estimated_cost_usd": 0.036464,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study uses a physical motor test bench with real vibration data for anomaly detection and fault severity estimation, which counts as PHM. It uses PCA and an autoencoder for edge-based compression and detection, and the text frames this as running on edge devices. No specific edge hardware or on-device inference test is reported, so C4 is met only on the basis of the text's edge framing.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"0.75 kW three-phase induction motor (Siemens) with eccentricity and bearing faults\",\"sensors\":\"IFM VSA005 accelerometer (±25 g, 0-10 kHz)\",\"signals\":\"vibration (FFT spectra)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

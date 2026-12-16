@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract describes sensors on CNC machines with local edge devices processing machine health data via MQTT, but explicitly states predictive maintenance uses cloud-based AI models for tool failure anticipation. This indicates edge only for data acquisition/processing while AI inference runs in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "local edge devices",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine",
+  "sensors": "vibration, temperature, spindle load, current",
+  "signals": "vibration, temperature, spindle load, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:52:20-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1279,
+  "output_tokens": 223,
+  "article_id": "206",
+  "doi": "10.1007/978-3-032-20533-9_23",
+  "title": "integration of artificial intelligence – internet of things (ai-iot) for empowering industrial automation under industry 5.0",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract describes sensors on CNC machines with local edge devices processing machine health data via MQTT, but explicitly states predictive maintenance uses cloud-based AI models for tool failure anticipation. This indicates edge only for data acquisition/processing while AI inference runs in the cloud.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"local edge devices\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"CNC machine\",\n  \"sensors\": \"vibration, temperature, spindle load, current\",\n  \"signals\": \"vibration, temperature, spindle load, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

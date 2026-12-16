@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The model is a lightweight CNN for bearing fault diagnosis, tested on CWRU and a self-built bench. However, training and inference ran only on a desktop PC with an RTX 4060 GPU. Deployment on edge devices is mentioned only as potential and future work ('evaluate its performance across different edge devices'), so no embedded or edge inference was implemented.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only a desktop AMD Ryzen 7945HX CPU with RTX 4060 GPU was used)",
+  "inference_location": "workstation (desktop GPU/CPU; not edge)",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (6206) driven by a 0.55 kW three-phase induction motor; CWRU dataset",
+  "sensors": "1C330ET three-axis vibration and temperature sensor (self-built bench); CWRU accelerometers",
+  "signals": "vibration (converted to CWT time-frequency maps)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00960",
+  "title": "hfdf-effnetv2: a lightweight, noise-robust model for fault diagnosis in rolling bearings",
+  "file": "S00960 - hfdf-effnetv2 a lightweight, noise-robust model for fault diagnosis in rolling bearings.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 57429,
+  "truncated": false,
+  "input_tokens": 24131,
+  "output_tokens": 427,
+  "usage": {
+    "input_tokens": 24131,
+    "output_tokens": 427,
+    "estimated_cost_usd": 0.052532,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The model is a lightweight CNN for bearing fault diagnosis, tested on CWRU and a self-built bench. However, training and inference ran only on a desktop PC with an RTX 4060 GPU. Deployment on edge devices is mentioned only as potential and future work ('evaluate its performance across different edge devices'), so no embedded or edge inference was implemented.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only a desktop AMD Ryzen 7945HX CPU with RTX 4060 GPU was used)\",\"inference_location\":\"workstation (desktop GPU/CPU; not edge)\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (6206) driven by a 0.55 kW three-phase induction motor; CWRU dataset\",\"sensors\":\"1C330ET three-axis vibration and temperature sensor (self-built bench); CWRU accelerometers\",\"signals\":\"vibration (converted to CWT time-frequency maps)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

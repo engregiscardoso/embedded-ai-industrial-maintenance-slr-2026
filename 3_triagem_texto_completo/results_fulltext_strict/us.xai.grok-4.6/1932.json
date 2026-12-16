@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper centers on industrial maintenance planning for oil drilling equipment and fully implements a GNN (ACRGCN) for link prediction of faults and solutions on a KG built from real maintenance records. C4 is unreported and therefore does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "oil drilling equipment (crankshaft, pinion shaft, power end)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:35:06-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1932",
+  "title": "A Knowledge Graph-based Link Prediction for Interpretable Maintenance Planning in Complex Equipment",
+  "file": "a knowledge graph-based link prediction for interpretable maintenance planning in complex equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. CASE STUDY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17308,
+  "truncated": false,
+  "input_tokens": 4586,
+  "output_tokens": 3485,
+  "usage": {
+    "input_tokens": 4586,
+    "output_tokens": 3485,
+    "estimated_cost_usd": 0.03309,
+    "latency_s": 23.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper centers on industrial maintenance planning for oil drilling equipment and fully implements a GNN (ACRGCN) for link prediction of faults and solutions on a KG built from real maintenance records. C4 is unreported and therefore does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"oil drilling equipment (crankshaft, pinion shaft, power end)\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

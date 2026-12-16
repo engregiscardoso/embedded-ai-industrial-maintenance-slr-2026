@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers vibration-based fault diagnosis of PMSM drive modules (C1, C2 met) with a 1D-CNN-BiLSTM trained and evaluated on real bench data (C3, C5 met). The model is described only as 'lightweight' and 'compact' (20.20 M MACs). The abstract never states deployment on embedded or edge hardware, so C4 is NR. The decision rule says NR in C4 is not a reason to exclude, which would lead to INCLUDE. However, the review is on Embedded/Edge AI and nothing in the abstract indicates edge inference. This is a borderline case, so I exclude it strictly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "PMSM drive modules",
+  "sensors": "triaxial vibration sensor",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1961,
+  "output_tokens": 398,
+  "article_id": "S01796",
+  "doi": "10.1038/s41598-026-73197-0",
+  "title": "Temporal max pooling for robust multi-class fault diagnosis of PMSM-based drive modules at unseen sensor locations",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers vibration-based fault diagnosis of PMSM drive modules (C1, C2 met) with a 1D-CNN-BiLSTM trained and evaluated on real bench data (C3, C5 met). The model is described only as 'lightweight' and 'compact' (20.20 M MACs). The abstract never states deployment on embedded or edge hardware, so C4 is NR. The decision rule says NR in C4 is not a reason to exclude, which would lead to INCLUDE. However, the review is on Embedded/Edge AI and nothing in the abstract indicates edge inference. This is a borderline case, so I exclude it strictly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"PMSM drive modules\",\"sensors\":\"triaxial vibration sensor\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

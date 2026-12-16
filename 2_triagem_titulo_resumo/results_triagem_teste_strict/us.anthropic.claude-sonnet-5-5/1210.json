@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study builds a data-driven digital twin of a turbocharger with ML for failure prognosis, so it covers predictive maintenance with ML. However, the digital twin is described as cloud-based, with telematics data flowing to it, and there is no sign of edge or embedded inference. Inference appears to run in the cloud, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "automotive turbocharger",
+  "sensors": "vehicle telematics sensors (coolant temperature, ambient pressure, demand torque, engine rpm), TPMS, fault codes",
+  "signals": "vehicle operational parameters, fault codes, service history",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:33:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1978,
+  "output_tokens": 350,
+  "article_id": "1210",
+  "doi": "10.4271/2022-28-0075",
+  "title": "predictive maintenance of automotive component using digital twin model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study builds a data-driven digital twin of a turbocharger with ML for failure prognosis, so it covers predictive maintenance with ML. However, the digital twin is described as cloud-based, with telematics data flowing to it, and there is no sign of edge or embedded inference. Inference appears to run in the cloud, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"automotive turbocharger\",\"sensors\":\"vehicle telematics sensors (coolant temperature, ambient pressure, demand torque, engine rpm), TPMS, fault codes\",\"signals\":\"vehicle operational parameters, fault codes, service history\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

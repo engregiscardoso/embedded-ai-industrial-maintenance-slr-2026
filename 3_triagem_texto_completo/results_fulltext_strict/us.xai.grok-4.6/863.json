@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "AI inference (CNN/ResNet/EfficientNet) is performed on a central high-performance GPU server (NVIDIA Tesla/RTX 3090) and cloud services (AWS S3/Lambda), with cameras used only for data acquisition; no embedded, microcontroller or on-device/edge inference is described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial surveillance cameras",
+  "sensors": "4K industrial cameras",
+  "signals": "video, images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:36:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "863",
+  "title": "ai and iot-based automated camera maintenance system: a study of improving production efficiency and safety through predictive maintenance",
+  "file": "ai and iot-based automated camera maintenance system a study of improving production efficiency and safety through predi.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 AIoT-based Predictive and Autonomous Maintenance System 3.1 System Architecture",
+    "results: 4 Experiments and result",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 45455,
+  "truncated": false,
+  "input_tokens": 9426,
+  "output_tokens": 2713,
+  "usage": {
+    "input_tokens": 9426,
+    "output_tokens": 2713,
+    "estimated_cost_usd": 0.038643,
+    "latency_s": 18.0
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"AI inference (CNN/ResNet/EfficientNet) is performed on a central high-performance GPU server (NVIDIA Tesla/RTX 3090) and cloud services (AWS S3/Lambda), with cameras used only for data acquisition; no embedded, microcontroller or on-device/edge inference is described.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"industrial surveillance cameras\",\n \"sensors\": \"4K industrial cameras\",\n \"signals\": \"video, images\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

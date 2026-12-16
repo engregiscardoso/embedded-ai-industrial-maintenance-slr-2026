@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 MET; C5,C6 NR",
+  "justification": "The paper centers on oil-and-gas predictive maintenance and RUL prediction, and reports using machine-learning and Bi-LSTM models. It states that the trained model can be deployed to the IoT edge; the data origin and peer-review status are not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "Oil and gas industry equipment (specific equipment NR)",
+  "sensors": "Sensors installed on target equipment (models NR)",
+  "signals": "Equipment operation data; specific signal types NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:16:36-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1208",
+  "title": "iiot-based predictive maintenance for oil and gas industry",
+  "file": "IIoT-based Predictive Maintenance for Oil and Gas Industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 INTRODUCTION",
+    "method: ABSTRACT",
+    "method: 2 PREDICTIVE MAINTENANCE SYSTEM",
+    "method: 3 PREDICTION MODEL",
+    "conclusion: 4 SUMMARY AND CHALLENGES"
+  ],
+  "chars_sent": 18039,
+  "truncated": false,
+  "input_tokens": 4118,
+  "output_tokens": 566,
+  "usage": {
+    "input_tokens": 4118,
+    "output_tokens": 566,
+    "estimated_cost_usd": 0.000695,
+    "latency_s": 5.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 MET; C5,C6 NR\",\"justification\":\"The paper centers on oil-and-gas predictive maintenance and RUL prediction, and reports using machine-learning and Bi-LSTM models. It states that the trained model can be deployed to the IoT edge; the data origin and peer-review status are not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Oil and gas industry equipment (specific equipment NR)\",\"sensors\":\"Sensors installed on target equipment (models NR)\",\"signals\":\"Equipment operation data; specific signal types NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

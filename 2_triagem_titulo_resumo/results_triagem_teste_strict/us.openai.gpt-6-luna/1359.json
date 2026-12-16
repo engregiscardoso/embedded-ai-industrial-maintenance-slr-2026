@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5 MET; C6 NR",
+  "justification": "The abstract describes bearing fault diagnosis for industrial condition monitoring, using supervised learning and CNNs for fault classification, with predictive maintenance as an evaluated goal. It reports real-time implementation on embedded hardware and benchmarked experiments on a motor test bench; publication details are not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "CompactRIO 9039 controller with Xilinx Kintex-7 FPGA 7K325T",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Bearing faults in a three-phase Dahlander motor used for train traction-chain ventilation systems",
+  "sensors": "Microphone array; accelerometers and standalone ultrasonic microphones are mentioned as baselines; models NR",
+  "signals": "Ultrasonic acoustic emission and acoustic signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:55:33-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1219,
+  "output_tokens": 611,
+  "article_id": "1359",
+  "doi": "10.1109/ISSATK69667.2026.11566780",
+  "title": "Microphone Array-Driven Acoustic Emission Analysis for Advanced Bearing Fault Detection",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5 MET; C6 NR\",\"justification\":\"The abstract describes bearing fault diagnosis for industrial condition monitoring, using supervised learning and CNNs for fault classification, with predictive maintenance as an evaluated goal. It reports real-time implementation on embedded hardware and benchmarked experiments on a motor test bench; publication details are not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"CompactRIO 9039 controller with Xilinx Kintex-7 FPGA 7K325T\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Bearing faults in a three-phase Dahlander motor used for train traction-chain ventilation systems\",\"sensors\":\"Microphone array; accelerometers and standalone ultrasonic microphones are mentioned as baselines; models NR\",\"signals\":\"Ultrasonic acoustic emission and acoustic signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

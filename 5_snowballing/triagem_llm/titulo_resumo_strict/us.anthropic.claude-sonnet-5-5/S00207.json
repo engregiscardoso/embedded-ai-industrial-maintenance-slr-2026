@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a hybrid CNN-BiLSTM-MHSA model for bearing fault diagnosis on real rotor motor vibration data, but the abstract never mentions embedded, edge or on-device inference. C1 is also doubtful, since the application is UAV rotor motors rather than clearly industrial equipment. Under the strict rule the item is excluded on the weak C1 context and the missing evidence of embedded deployment.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "UAV rotor motor rolling bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:15:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1996,
+  "output_tokens": 327,
+  "article_id": "S00207",
+  "doi": "10.3390/math13030334",
+  "title": "Hybrid CNN-BiLSTM-MHSA Model for Accurate Fault Diagnosis of Rotor Motor Bearings",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a hybrid CNN-BiLSTM-MHSA model for bearing fault diagnosis on real rotor motor vibration data, but the abstract never mentions embedded, edge or on-device inference. C1 is also doubtful, since the application is UAV rotor motors rather than clearly industrial equipment. Under the strict rule the item is excluded on the weak C1 context and the missing evidence of embedded deployment.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"UAV rotor motor rolling bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

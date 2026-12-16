@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a 1D-CNN for roller-bearing fault classification (balls, inner/outer race, healthy) on the real CWRU accelerometer test-bench dataset and converts the model (TFLite, quantized and full-precision) for STM32 Cortex-M7 deployment, reporting on-device RAM/Flash/latency figures as part of a predictive-maintenance condition-monitoring node.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32 Cortex-M7 microcontroller",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "roller bearing",
+  "sensors": "piezo accelerometer (48 kHz)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:19:54-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1219",
+  "title": "roller bearing failures classification with low computational cost embedded machine learning",
+  "file": "Roller Bearing Failures Classification with Low Computational Cost Embedded Machine Learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DATASET DESCRIPTION",
+    "method: III. MACHINE LEARNING MODEL",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 19649,
+  "truncated": false,
+  "input_tokens": 4841,
+  "output_tokens": 1632,
+  "usage": {
+    "input_tokens": 4841,
+    "output_tokens": 1632,
+    "estimated_cost_usd": 0.021421,
+    "latency_s": 14.1
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements a 1D-CNN for roller-bearing fault classification (balls, inner/outer race, healthy) on the real CWRU accelerometer test-bench dataset and converts the model (TFLite, quantized and full-precision) for STM32 Cortex-M7 deployment, reporting on-device RAM/Flash/latency figures as part of a predictive-maintenance condition-monitoring node.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"STM32 Cortex-M7 microcontroller\",\n \"inference_location\": \"device\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"roller bearing\",\n \"sensors\": \"piezo accelerometer (48 kHz)\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

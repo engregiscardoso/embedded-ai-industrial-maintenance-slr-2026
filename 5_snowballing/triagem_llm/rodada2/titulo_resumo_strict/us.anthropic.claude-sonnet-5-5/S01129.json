@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "An LSTM-autoencoder is deployed on an STM32H563 microcontroller for BLDC motor fault/anomaly detection using three-phase current, validated on factory datasets. The setting is manufacturing end-of-line testing, which is close to fault detection and diagnosis, so C2 is accepted. Peer-review status is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32H563 microcontroller (X-CUBE-AI)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "BLDC motors (production testing)",
+  "sensors": "on-board three-phase current measurements",
+  "signals": "three-phase current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:38:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1999,
+  "output_tokens": 329,
+  "article_id": "S01129",
+  "doi": "10.1007/s44163-026-01397-8",
+  "title": "Embedded LSTM-autoencoder for FFT-guided BLDC motor fault detection",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"An LSTM-autoencoder is deployed on an STM32H563 microcontroller for BLDC motor fault/anomaly detection using three-phase current, validated on factory datasets. The setting is manufacturing end-of-line testing, which is close to fault detection and diagnosis, so C2 is accepted. Peer-review status is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32H563 microcontroller (X-CUBE-AI)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"BLDC motors (production testing)\",\"sensors\":\"on-board three-phase current measurements\",\"signals\":\"three-phase current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

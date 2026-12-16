@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets predictive maintenance of rotating components (bearing health indicator construction) in an IIoT setting. It trains the LITA transformer-UNet autoencoder and runs inference at KubeEdge edge nodes, with edge metrics measured on a Jetson Orin NX. It is validated on the real IMS bearing run-to-failure test-rig dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin NX (edge node; ablation metrics measured on it)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (IMS bearing run-to-failure test rig)",
+  "sensors": "accelerometers (IMS dataset; models not given)",
+  "signals": "vibration converted to CWT RGB images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "898",
+  "title": "a containerized edge ai predictive maintenance infrastructure for rotating components using continuous wavelet transform images and transformer unet autoencoder for industry 4.0",
+  "file": "a containerized edge ai predictive maintenance infrastructure for rotating components using continuous wavelet transform images and transformer unet autoencoder for industry 4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 The proposed predictive maintenance solution",
+    "results: 4 Experimental results and discussion",
+    "conclusion: 5 Conclusion and future work"
+  ],
+  "chars_sent": 78033,
+  "truncated": false,
+  "input_tokens": 28471,
+  "output_tokens": 373,
+  "usage": {
+    "input_tokens": 28471,
+    "output_tokens": 373,
+    "estimated_cost_usd": 0.060672,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper targets predictive maintenance of rotating components (bearing health indicator construction) in an IIoT setting. It trains the LITA transformer-UNet autoencoder and runs inference at KubeEdge edge nodes, with edge metrics measured on a Jetson Orin NX. It is validated on the real IMS bearing run-to-failure test-rig dataset.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Orin NX (edge node; ablation metrics measured on it)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (IMS bearing run-to-failure test rig)\",\"sensors\":\"accelerometers (IMS dataset; models not given)\",\"signals\":\"vibration converted to CWT RGB images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C2",
+  "justification": "The study implements an LSTM predictive maintenance model for a construction drilling robot (Jaibot) using IoT sensors, with results on real robot data presumably. However, the abstract never says the model runs on an embedded or edge device; it only mentions IoT integration. The maintenance focus is also weak, since the work mixes safety monitoring with a predictive model whose outputs (X, Y, Z) are not clearly health-related. The setting is construction robotics, which is arguably outside the industrial/manufacturing scope. C1 is only borderline and C4 is NR, so the decision rests on the weak C1/C2 fit rather than on C4 alone.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Hilti Jaibot construction drilling robot",
+  "sensors": "NR (sensors and cameras mentioned generically)",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:43:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2065,
+  "output_tokens": 412,
+  "article_id": "1900",
+  "doi": "10.14716/ijtech.v14i6.6627",
+  "title": "Enhancement of Jaibot: Developing Safety and Monitoring Features for Jaibot Using IoT Technologies",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C2\",\"justification\":\"The study implements an LSTM predictive maintenance model for a construction drilling robot (Jaibot) using IoT sensors, with results on real robot data presumably. However, the abstract never says the model runs on an embedded or edge device; it only mentions IoT integration. The maintenance focus is also weak, since the work mixes safety monitoring with a predictive model whose outputs (X, Y, Z) are not clearly health-related. The setting is construction robotics, which is arguably outside the industrial/manufacturing scope. C1 is only borderline and C4 is NR, so the decision rests on the weak C1/C2 fit rather than on C4 alone.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Hilti Jaibot construction drilling robot\",\"sensors\":\"NR (sensors and cameras mentioned generically)\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

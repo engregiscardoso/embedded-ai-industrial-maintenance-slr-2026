@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper implements an edge-cloud anomaly detection framework for predictive maintenance, with an LSTM autoencoder running on a Raspberry Pi 4 for edge screening, a cloud LSTM for verification, and LLM agents for reports. It is evaluated on the public CATS dataset. Whether CATS is real or simulated data is unclear, so C5 is NR, which does not trigger exclusion. The venue is a WWW Companion demo paper, so peer review status is only partly clear.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (Cortex-A72, 1GB RAM)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Generic industrial machinery / spacecraft-like telemetry system (CATS dataset)",
+  "sensors": "NR (daqhats DAQ interface; 17-channel telemetry, commands, environmental stimuli)",
+  "signals": "multivariate time-series (telemetry, temperature, pressure, control commands)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1357",
+  "title": "ECLAD: An Edge-Cloud Collaborative Agentic Framework for Interpretable Anomaly Detection in Predictive Maintenance",
+  "file": "eclad an edge-cloud collaborative agentic framework for interpretable anomaly detection in predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Framework",
+    "method: 3 Implementation",
+    "method: 6 Ethical Use of Data and Informed Consent",
+    "results: 4 Demonstration and Results",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 16635,
+  "truncated": false,
+  "input_tokens": 7518,
+  "output_tokens": 448,
+  "usage": {
+    "input_tokens": 7518,
+    "output_tokens": 448,
+    "estimated_cost_usd": 0.019516,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper implements an edge-cloud anomaly detection framework for predictive maintenance, with an LSTM autoencoder running on a Raspberry Pi 4 for edge screening, a cloud LSTM for verification, and LLM agents for reports. It is evaluated on the public CATS dataset. Whether CATS is real or simulated data is unclear, so C5 is NR, which does not trigger exclusion. The venue is a WWW Companion demo paper, so peer review status is only partly clear.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (Cortex-A72, 1GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Generic industrial machinery / spacecraft-like telemetry system (CATS dataset)\",\"sensors\":\"NR (daqhats DAQ interface; 17-channel telemetry, commands, environmental stimuli)\",\"signals\":\"multivariate time-series (telemetry, temperature, pressure, control commands)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

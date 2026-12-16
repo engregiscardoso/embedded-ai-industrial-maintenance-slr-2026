@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about industrial fault diagnosis of beam pumping units, with AI implemented (TSAN, HGNN, prototypical inference) and validated on real indicator diagram data. The abstract does not mention embedded or edge deployment. Since C4 is NR rather than NOT_MET, the strict rule does not exclude on that basis alone, but the review's focus on Embedded/Edge AI is not visible. By the stated rule, however, C1-C3 are MET and no criterion is NOT_MET, so INCLUDE would apply.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "beam pumping unit",
+  "sensors": "NR",
+  "signals": "indicator diagram (load-displacement) signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1943,
+  "output_tokens": 679,
+  "article_id": "S01790",
+  "doi": "10.1016/j.petsci.2026.09.010",
+  "title": "Few-shot fault diagnosis of pumping units via time series adaptive network and knowledge-enhanced heterogeneous graphs",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about industrial fault diagnosis of beam pumping units, with AI implemented (TSAN, HGNN, prototypical inference) and validated on real indicator diagram data. The abstract does not mention embedded or edge deployment. Since C4 is NR rather than NOT_MET, the strict rule does not exclude on that basis alone, but the review's focus on Embedded/Edge AI is not visible. By the stated rule, however, C1-C3 are MET and no criterion is NOT_MET, so INCLUDE would apply.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"beam pumping unit\",\"sensors\":\"NR\",\"signals\":\"indicator diagram (load-displacement) signals\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, this should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Fault diagnosis of industrial beam pumping units is the central focus, with implemented deep learning models (TSAN, HGNN, prototypical inference) tested on real-world indicator diagram data. Edge or embedded deployment is not stated (C4 NR), which does not warrant exclusion under the rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"beam pumping unit\",\"sensors\":\"NR\",\"signals\":\"indicator diagram (load-displacement) signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

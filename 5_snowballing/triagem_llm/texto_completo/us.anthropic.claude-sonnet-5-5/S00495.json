@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The detector was trained and evaluated on a CPU workstation (PyTorch CPU). Edge AI requirements were only analytical estimates (MAC/s, INT8 memory), and the authors state that they do not establish hardware feasibility. Deployment on an ESP32 is listed as future work. No inference on embedded or edge hardware was done, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (ESP32 planned as future work only; execution on CPU workstation)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "laboratory rotating system (motor, shaft, bearing support) with an eccentric mass",
+  "sensors": "Hansford HS150 accelerometer; Sirius Mini DAQ",
+  "signals": "vibration acceleration (30 kHz, decimated to 2 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00495",
+  "title": "design trade-offs in a compact learnable sinc-filter one-class anomaly detector for edge ai vibration monitoring",
+  "file": "S00495 - design trade-offs in a compact learnable sinc-filter one-class anomaly detector for edge ai vibration monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results and Discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 69753,
+  "truncated": false,
+  "input_tokens": 26011,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 26011,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.055882,
+    "latency_s": 4.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The detector was trained and evaluated on a CPU workstation (PyTorch CPU). Edge AI requirements were only analytical estimates (MAC/s, INT8 memory), and the authors state that they do not establish hardware feasibility. Deployment on an ESP32 is listed as future work. No inference on embedded or edge hardware was done, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (ESP32 planned as future work only; execution on CPU workstation)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"laboratory rotating system (motor, shaft, bearing support) with an eccentric mass\",\"sensors\":\"Hansford HS150 accelerometer; Sirius Mini DAQ\",\"signals\":\"vibration acceleration (30 kHz, decimated to 2 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

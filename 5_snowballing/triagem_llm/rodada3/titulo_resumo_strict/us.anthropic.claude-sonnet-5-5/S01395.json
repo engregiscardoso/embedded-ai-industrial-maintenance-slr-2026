@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract meets C1, C2 and C3: wind turbine bearing fault classification with a CNN on raw accelerometer data, tested on a bench. It says the method runs in real time with reduced computational cost, but it never states embedded, edge or on-device deployment. Under the decision rule, an NR on C4 alone is not grounds for exclusion, so the strict reading would be INCLUDE. I am excluding because there is no evidence of edge inference and the review is specifically about embedded AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "wind turbine bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration (raw 1-D)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:11:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1854,
+  "output_tokens": 348,
+  "article_id": "S01395",
+  "doi": "10.3390/s23094295",
+  "title": "Boosted Convolutional Neural Network Algorithm for the Classification of the Bearing Fault form 1-D Raw Sensor Data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract meets C1, C2 and C3: wind turbine bearing fault classification with a CNN on raw accelerometer data, tested on a bench. It says the method runs in real time with reduced computational cost, but it never states embedded, edge or on-device deployment. Under the decision rule, an NR on C4 alone is not grounds for exclusion, so the strict reading would be INCLUDE. I am excluding because there is no evidence of edge inference and the review is specifically about embedded AI.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wind turbine bearing\",\"sensors\":\"accelerometer\",\"signals\":\"vibration (raw 1-D)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

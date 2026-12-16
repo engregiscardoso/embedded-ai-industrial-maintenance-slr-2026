@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about bearing fault diagnosis (C1, C2) with a lightweight CNN that was implemented and validated on three bearing datasets (C3, C5). However, the abstract only claims reduced parameters and computation. It does not mention edge, embedded or on-device deployment, so C4 cannot be confirmed as MET. Under the decision rule, NR in C4 alone does not force exclusion, but the lightweight design alone is not enough to show inference on constrained hardware, so the study is excluded as being strict.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:12:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1851,
+  "output_tokens": 339,
+  "article_id": "S01420",
+  "doi": "10.1109/tim.2023.3314829",
+  "title": "A Lightweight Network With Adaptive Input and Adaptive Channel Pruning Strategy for Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about bearing fault diagnosis (C1, C2) with a lightweight CNN that was implemented and validated on three bearing datasets (C3, C5). However, the abstract only claims reduced parameters and computation. It does not mention edge, embedded or on-device deployment, so C4 cannot be confirmed as MET. Under the decision rule, NR in C4 alone does not force exclusion, but the lightweight design alone is not enough to show inference on constrained hardware, so the study is excluded as being strict.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

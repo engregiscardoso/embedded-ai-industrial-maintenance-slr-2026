@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial fault diagnosis case (thermal power plant) with ML models (VAEs, LOF, ridge regression) validated on real process data, so C1, C2, C3 and C5 are met. However, the 'edge' clients are factory datacenters in a cross-silo federated setting. No embedded or resource-constrained hardware is used, and inference on constrained devices is not demonstrated. The only hardware-related content is a BOP complexity analysis, so C4 is not shown. The paper's own mention of 'edge' is conceptual, not an implemented embedded deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "1000-MW ultrasupercritical thermal power units (coal mills, fans, turbines, generators)",
+  "sensors": "NR",
+  "signals": "process variables (temperature, pressure, water level, flow rate, opening, vibration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:31:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01389",
+  "title": "federated zero-shot industrial fault diagnosis with cloud-shared semantic knowledge base",
+  "file": "S01389 - federated zero-shot industrial fault diagnosis with cloud-shared semantic knowledge base.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROBLEM STATEMENT AND MOTIVATION",
+    "method: III. METHODOLOGY",
+    "method: IV. CASE STUDY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 55458,
+  "truncated": false,
+  "input_tokens": 21645,
+  "output_tokens": 419,
+  "usage": {
+    "input_tokens": 21645,
+    "output_tokens": 419,
+    "estimated_cost_usd": 0.04748,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial fault diagnosis case (thermal power plant) with ML models (VAEs, LOF, ridge regression) validated on real process data, so C1, C2, C3 and C5 are met. However, the 'edge' clients are factory datacenters in a cross-silo federated setting. No embedded or resource-constrained hardware is used, and inference on constrained devices is not demonstrated. The only hardware-related content is a BOP complexity analysis, so C4 is not shown. The paper's own mention of 'edge' is conceptual, not an implemented embedded deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"1000-MW ultrasupercritical thermal power units (coal mills, fans, turbines, generators)\",\"sensors\":\"NR\",\"signals\":\"process variables (temperature, pressure, water level, flow rate, opening, vibration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

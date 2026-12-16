@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The described application is energy metering for battery performance and household appliances; industrial automation is mentioned only as a potential beneficiary, not as an evaluated industrial context. Predictive maintenance is described as an enabled possibility rather than the central evaluated task, and the abstract reports no implemented AI/ML model.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 Wi-Fi module (data collection)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Lithium-ion batteries; household appliances are also monitored for energy consumption",
+  "sensors": "SCT-013 current sensors; ZMPT101B voltage sensors",
+  "signals": "Current, voltage, energy consumption, energy density, charge-discharge cycles",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:10:01-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1287,
+  "output_tokens": 926,
+  "article_id": "1520",
+  "doi": "10.1201/9781003634645-10",
+  "title": "IoT-based energy meter for performance evaluation of nanowire-enhanced lithium-ion batteries",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The described application is energy metering for battery performance and household appliances; industrial automation is mentioned only as a potential beneficiary, not as an evaluated industrial context. Predictive maintenance is described as an enabled possibility rather than the central evaluated task, and the abstract reports no implemented AI/ML model.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 Wi-Fi module (data collection)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Lithium-ion batteries; household appliances are also monitored for energy consumption\",\"sensors\":\"SCT-013 current sensors; ZMPT101B voltage sensors\",\"signals\":\"Current, voltage, energy consumption, energy density, charge-discharge cycles\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

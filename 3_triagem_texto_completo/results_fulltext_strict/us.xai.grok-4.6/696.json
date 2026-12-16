@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements RNN (LSTM/GRU) models for predictive aging detection of peristaltic-pump tubes on a physical hydraulic-block test bench from commercial biomedical equipment, framed as IIoT/Industry 4.0 PdM. Selected models are deployed and profiled for inference time, memory and power on four STM32 MCUs (edge devices). Data are real sensor recordings; the work is a 2024 IEEE Transactions on Reliability article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F401RE, STM32L4R9AII6, STM32F746NG, STM32U585AII6Q (NUCLEO-F401RE, 32L4R9IDISCOVERY, STM32F746G-DISCO, B-U585I-IOT02A)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "peristaltic pumps (Thomas SR10/30) and cassettes/tubes",
+  "sensors": "accelerometers (incl. LSM6DSOX), gyroscope, magnetometer, microphone (ST SensorTile.box)",
+  "signals": "vibration, angular rate, magnetic field, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:12:19-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "696",
+  "title": "predictive maintenance edge artificial intelligence application study using recurrent neural networks for early aging detection in peristaltic pumps",
+  "file": "Predictive_Maintenance_Edge_Artificial_Intelligence_Application_Study_Using_Recurrent_Neural_Networks_for_Early_Aging_Detection_in_Peristaltic_Pumps (1).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHODS",
+    "method: IV. NETWORK TRAINING",
+    "method: V. EDGE AI DEVICE",
+    "results: VI. RESULTS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 53137,
+  "truncated": false,
+  "input_tokens": 12228,
+  "output_tokens": 2292,
+  "usage": {
+    "input_tokens": 12228,
+    "output_tokens": 2292,
+    "estimated_cost_usd": 0.042029,
+    "latency_s": 18.8
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements RNN (LSTM/GRU) models for predictive aging detection of peristaltic-pump tubes on a physical hydraulic-block test bench from commercial biomedical equipment, framed as IIoT/Industry 4.0 PdM. Selected models are deployed and profiled for inference time, memory and power on four STM32 MCUs (edge devices). Data are real sensor recordings; the work is a 2024 IEEE Transactions on Reliability article.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"STM32F401RE, STM32L4R9AII6, STM32F746NG, STM32U585AII6Q (NUCLEO-F401RE, 32L4R9IDISCOVERY, STM32F746G-DISCO, B-U585I-IOT02A)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"peristaltic pumps (Thomas SR10/30) and cassettes/tubes\",\n \"sensors\": \"accelerometers (incl. LSM6DSOX), gyroscope, magnetometer, microphone (ST SensorTile.box)\",\n \"signals\": \"vibration, angular rate, magnetic field, acoustic\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

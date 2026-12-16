@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The LSTM anomaly-detection model (the AI/ML component) is explicitly executed on centralized cloud servers; the edge/IIoT-gateway layer performs only signal conditioning, discrete-wavelet-transform feature extraction and relative-wavelet-energy computation before transmitting features to the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "IIoT gateway + sensor-node microcontroller",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electronic component insertion machine",
+  "sensors": "MEMS accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:13:34-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1184",
+  "title": "edge-to-cloud iiot for condition monitoring in manufacturing systems with ubiquitous smart sensors",
+  "file": "edge-to-cloud iiot for condition monitoring in manufacturing systems with ubiquitous smart sensors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Setup for Hardware Platform",
+    "method: 3. Methodology",
+    "method: 5. Discussions",
+    "results: 4. Experiments and Results",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 32999,
+  "truncated": false,
+  "input_tokens": 7732,
+  "output_tokens": 2588,
+  "usage": {
+    "input_tokens": 7732,
+    "output_tokens": 2588,
+    "estimated_cost_usd": 0.034091,
+    "latency_s": 16.1
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The LSTM anomaly-detection model (the AI/ML component) is explicitly executed on centralized cloud servers; the edge/IIoT-gateway layer performs only signal conditioning, discrete-wavelet-transform feature extraction and relative-wavelet-energy computation before transmitting features to the cloud.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"IIoT gateway + sensor-node microcontroller\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"electronic component insertion machine\",\n  \"sensors\": \"MEMS accelerometers\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

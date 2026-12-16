@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements CNN-based vibration fault diagnosis of bearings (CWRU) as the main task and deploys inference on an NVIDIA Jetson edge platform. CWRU is a public real experimental-bench dataset; publication venue/year is not stated in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "drive-end (DE) and fan-end (FE) vibration sensors",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:58:21-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1200,
+  "output_tokens": 1286,
+  "article_id": "S01176",
+  "doi": "10.1109/mmar70562.2026.11667889",
+  "title": "Edge Deployment of Cross-Sensor Bearing Fault Diagnosis: Accuracy–Cost Trade-Offs in Signal Representation",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper implements CNN-based vibration fault diagnosis of bearings (CWRU) as the main task and deploys inference on an NVIDIA Jetson edge platform. CWRU is a public real experimental-bench dataset; publication venue/year is not stated in the abstract.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NVIDIA Jetson\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing\",\n  \"sensors\": \"drive-end (DE) and fan-end (FE) vibration sensors\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

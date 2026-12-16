@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The study addresses ventricular arrhythmia detection on implantable cardioverter-defibrillators, which is a medical application and not industrial maintenance. It has no industrial context and no equipment maintenance or health-monitoring focus, even though TinyML on a microcontroller (NUCLEO-L432KC) is used.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NUCLEO-L432KC (STMicroelectronics) microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR (human cardiac IEGM in implantable cardioverter-defibrillators)",
+  "sensors": "NR",
+  "signals": "intracardiac electrograms (IEGM)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:12:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1884,
+  "output_tokens": 344,
+  "article_id": "S00145",
+  "doi": "10.1109/tcad.2023.3309744",
+  "title": "TinyML Design Contest for Life-Threatening Ventricular Arrhythmia Detection",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The study addresses ventricular arrhythmia detection on implantable cardioverter-defibrillators, which is a medical application and not industrial maintenance. It has no industrial context and no equipment maintenance or health-monitoring focus, even though TinyML on a microcontroller (NUCLEO-L432KC) is used.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NUCLEO-L432KC (STMicroelectronics) microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR (human cardiac IEGM in implantable cardioverter-defibrillators)\",\"sensors\":\"NR\",\"signals\":\"intracardiac electrograms (IEGM)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

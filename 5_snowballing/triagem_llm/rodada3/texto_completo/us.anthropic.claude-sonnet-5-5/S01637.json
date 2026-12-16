@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "An auto-encoder anomaly detector for fault detection in reciprocating compressors is implemented and runs on an STM32G431 DSP (6.91 kB memory, 51.68 µs compute). It was validated on real experimental compressor data covering demagnetization, no-oil and no-oil/refrigerant faults.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32G431RBT6 DSP (128 kB flash, 32 kB SRAM)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "reciprocating compressor (IPMSM-driven, commercial refrigerator)",
+  "sensors": "three-phase shunt-resistor current sensing (no additional sensors); sensorless control",
+  "signals": "motor current-derived torque, torque harmonics (2nd/3rd via heterodyning), estimated flux linkage, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:38:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01637",
+  "title": "unsupervised anomaly detection of reciprocating compressors using auto-encoder",
+  "file": "S01637 - unsupervised anomaly detection of reciprocating compressors using auto-encoder.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. INPUT DATA SELECTION",
+    "method: III. DEVELOPMENT OF THE PROPOSED ANOMALY DETECTION MODEL",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION AND FUTURE WORKS"
+  ],
+  "chars_sent": 17505,
+  "truncated": false,
+  "input_tokens": 8297,
+  "output_tokens": 398,
+  "usage": {
+    "input_tokens": 8297,
+    "output_tokens": 398,
+    "estimated_cost_usd": 0.020574,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"An auto-encoder anomaly detector for fault detection in reciprocating compressors is implemented and runs on an STM32G431 DSP (6.91 kB memory, 51.68 µs compute). It was validated on real experimental compressor data covering demagnetization, no-oil and no-oil/refrigerant faults.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32G431RBT6 DSP (128 kB flash, 32 kB SRAM)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"reciprocating compressor (IPMSM-driven, commercial refrigerator)\",\"sensors\":\"three-phase shunt-resistor current sensing (no additional sensors); sensorless control\",\"signals\":\"motor current-derived torque, torque harmonics (2nd/3rd via heterodyning), estimated flux linkage, speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

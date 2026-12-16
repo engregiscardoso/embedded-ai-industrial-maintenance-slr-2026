@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET)",
+  "justification": "The paper’s central focus is autonomous machining, quality prediction, and process optimization. Predictive maintenance appears as a component of the system, but the reported evaluation provides no maintenance or anomaly-detection results.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NPU-based edge device (model not reported)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "5-axis CNC machining center",
+  "sensors": "vibration, temperature, spindle current; models not reported",
+  "signals": "vibration, temperature, spindle/servo current, CNC operational data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:40-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "332",
+  "title": "design of an on-device ai-based autonomous manufacturing system for machining processes",
+  "file": "Design_of_an_On-Device_AI-Based_Autonomous_Manufacturing_System_for_Machining_Processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. ON-DEVICE AI MODEL DESIGN",
+    "results: V. EXPERIMENTAL EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 9420,
+  "truncated": false,
+  "input_tokens": 2467,
+  "output_tokens": 559,
+  "usage": {
+    "input_tokens": 2467,
+    "output_tokens": 559,
+    "estimated_cost_usd": 0.000526,
+    "latency_s": 5.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NOT_MET)\",\"justification\":\"The paper’s central focus is autonomous machining, quality prediction, and process optimization. Predictive maintenance appears as a component of the system, but the reported evaluation provides no maintenance or anomaly-detection results.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NPU-based edge device (model not reported)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"5-axis CNC machining center\",\"sensors\":\"vibration, temperature, spindle current; models not reported\",\"signals\":\"vibration, temperature, spindle/servo current, CNC operational data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

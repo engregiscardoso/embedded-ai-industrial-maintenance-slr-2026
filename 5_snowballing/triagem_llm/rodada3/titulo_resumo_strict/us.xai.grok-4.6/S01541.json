@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1 (NR), C2 (NOT_MET), C4 (NOT_MET)",
+  "justification": "The work classifies power quality disturbances with a neural network implemented in Matlab; FPGA is used only as a data-acquisition system, not for inference. Industrial context is not stated, and the central topic is PQD classification rather than predictive/prescriptive maintenance, diagnosis, prognosis or equipment health monitoring.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (DAS only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "electrical (PQD)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T16:59:33-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1053,
+  "output_tokens": 3025,
+  "article_id": "S01541",
+  "doi": "10.1109/ropec.2015.7395079",
+  "title": "Automatic detection and classification of electrical disturbances by means of empirical mode decomposition method",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1 (NR), C2 (NOT_MET), C4 (NOT_MET)\",\n  \"justification\": \"The work classifies power quality disturbances with a neural network implemented in Matlab; FPGA is used only as a data-acquisition system, not for inference. Industrial context is not stated, and the central topic is PQD classification rather than predictive/prescriptive maintenance, diagnosis, prognosis or equipment health monitoring.\",\n  \"criteria_status\": {\"C1\": \"NR\", \"C2\": \"NOT_MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"FPGA (DAS only)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"NR\",\n  \"signals\": \"electrical (PQD)\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

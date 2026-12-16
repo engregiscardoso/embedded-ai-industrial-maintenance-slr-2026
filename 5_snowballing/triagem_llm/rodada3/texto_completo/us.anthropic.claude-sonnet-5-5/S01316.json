@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "MBNN is a neural network for motor bearing and gearbox fault diagnosis, and its inference was evaluated on a Raspberry Pi 3B+ and a Jetson Nano, which are resource-constrained edge devices. Validation used real public vibration datasets (CWRU and UConn). The T7920 server was used only for training.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3B+, NVIDIA Jetson Nano (also a laptop CPU/GPU)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearings and two-stage gearbox",
+  "sensors": "accelerometer (models not given)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01316",
+  "title": "mbnn: a multi-branch neural network capable of utilizing industrial sample unbalance for fast inference",
+  "file": "S01316 - mbnn a multi-branch neural network capable of utilizing industrial sample unbalance for fast inference.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. CATEGORY UNBALANCE QUANTIFICATION",
+    "results: V. EXPERIMENT AND RESULT",
+    "results: VI. ANALYSIS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 33288,
+  "truncated": false,
+  "input_tokens": 13289,
+  "output_tokens": 344,
+  "usage": {
+    "input_tokens": 13289,
+    "output_tokens": 344,
+    "estimated_cost_usd": 0.030018,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"MBNN is a neural network for motor bearing and gearbox fault diagnosis, and its inference was evaluated on a Raspberry Pi 3B+ and a Jetson Nano, which are resource-constrained edge devices. Validation used real public vibration datasets (CWRU and UConn). The T7920 server was used only for training.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3B+, NVIDIA Jetson Nano (also a laptop CPU/GPU)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"motor bearings and two-stage gearbox\",\"sensors\":\"accelerometer (models not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C2 (NR)",
+  "justification": "The study applies Random Forest Regression to predict electric motor temperature in industrial motor applications, so the AI is implemented (C3). The abstract does not state that maintenance, fault detection or health monitoring is the central focus, and it mentions no edge or embedded deployment. Real-time prediction is only named as a potential. Because C2 is NR, the decision rule requires exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electric motor",
+  "sensors": "NR",
+  "signals": "temperature, motor load, speed, ambient temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:21:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1710,
+  "output_tokens": 320,
+  "article_id": "S00726",
+  "doi": "10.1109/icicv64824.2025.11085997",
+  "title": "Evaluating the Performance of Random Forest Regression in Predicting Electric Motor Temperature",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C2 (NR)\",\"justification\":\"The study applies Random Forest Regression to predict electric motor temperature in industrial motor applications, so the AI is implemented (C3). The abstract does not state that maintenance, fault detection or health monitoring is the central focus, and it mentions no edge or embedded deployment. Real-time prediction is only named as a potential. Because C2 is NR, the decision rule requires exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electric motor\",\"sensors\":\"NR\",\"signals\":\"temperature, motor load, speed, ambient temperature\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

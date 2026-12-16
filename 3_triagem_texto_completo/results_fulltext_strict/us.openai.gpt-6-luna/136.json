@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates implemented machine-learning classifiers for industrial acoustic fault classification, explicitly linking the task to equipment health monitoring and predictive maintenance. It uses recordings from four manufacturing facilities and reports inference timing on edge devices and CPU-based industrial systems; the text also identifies the 2026 journal publication and describes its peer-review process.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Intel Xeon CPU; edge devices are evaluated, but specific models are NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Bearings, gearboxes, motors, and other industrial equipment",
+  "sensors": "Brüel & Kjær Type 4189 microphones; K-type thermocouples and Vaisala HMP60 humidity sensors are also reported",
+  "signals": "Acoustic/industrial noise",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:24-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "136",
+  "title": "multi-dimensional feature extraction and classification method for industrial noise integrating wavelet transform and machine learning",
+  "file": "Multi-Dimensional_Feature_Extraction_and_Classification_Method_for_Industrial_Noise_Integrating_Wavelet_Transform_and_Machine_Learning.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LIMITATIONS OF EXISTING METHODS AND IMPROVEMENT OPPORTUNITIES",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTAL DESIGN AND IMPLEMENTATION",
+    "method: VI. LIMITATIONS AND CONSIDERATIONS",
+    "results: V. RESULTS AND DISCUSSION"
+  ],
+  "chars_sent": 100714,
+  "truncated": false,
+  "input_tokens": 20042,
+  "output_tokens": 905,
+  "usage": {
+    "input_tokens": 20042,
+    "output_tokens": 905,
+    "estimated_cost_usd": 0.002457,
+    "latency_s": 8.1
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The study evaluates implemented machine-learning classifiers for industrial acoustic fault classification, explicitly linking the task to equipment health monitoring and predictive maintenance. It uses recordings from four manufacturing facilities and reports inference timing on edge devices and CPU-based industrial systems; the text also identifies the 2026 journal publication and describes its peer-review process.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Intel Xeon CPU; edge devices are evaluated, but specific models are NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"Bearings, gearboxes, motors, and other industrial equipment\",\n  \"sensors\": \"Brüel & Kjær Type 4189 microphones; K-type thermocouples and Vaisala HMP60 humidity sensors are also reported\",\n  \"signals\": \"Acoustic/industrial noise\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

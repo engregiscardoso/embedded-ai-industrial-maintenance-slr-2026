@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The title and abstract identify industrial-motor predictive maintenance and describe an implemented neural-network anomaly detector. It performs inference on an ESP32 using sensor data collected from a physical motor under controlled laboratory conditions; peer-review and publication date are not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM-32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "775 brushed DC motor",
+  "sensors": "GY-91 IMU; ACS712-20A Hall-effect current sensor; DS18B20 temperature sensor (auxiliary telemetry)",
+  "signals": "Y- and Z-axis acceleration (vibration); motor current; temperature telemetry",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:20:57-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1208,
+  "output_tokens": 524,
+  "article_id": "S01244",
+  "doi": "10.1109/icidea71740.2026.11818412",
+  "title": "End-to-End TinyML Predictive Maintenance System for Industrial Motors: Hardware, Signal Processing, and Edge-Deployed Deep Learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The title and abstract identify industrial-motor predictive maintenance and describe an implemented neural-network anomaly detector. It performs inference on an ESP32 using sensor data collected from a physical motor under controlled laboratory conditions; peer-review and publication date are not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 WROOM-32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"775 brushed DC motor\",\"sensors\":\"GY-91 IMU; ACS712-20A Hall-effect current sensor; DS18B20 temperature sensor (auxiliary telemetry)\",\"signals\":\"Y- and Z-axis acceleration (vibration); motor current; temperature telemetry\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

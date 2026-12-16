@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies random forest and LSTM for fault detection and failure prediction on sensor data from machines in an Industry 4.0 CPS, so C1-C3 are met. The abstract never says where inference runs; it mentions only the 'virtual subsystem' of the CPS and real-time monitoring, with no edge or embedded deployment. C4 is therefore NR, and the strict reading of C4 as the review's core makes this a weak include at best, so I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "manufacturing machines (process equipment) in CPS",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:21:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1845,
+  "output_tokens": 334,
+  "article_id": "1318",
+  "doi": "10.3233/ATDE190159",
+  "title": "apply machine learning to improve fault detection and classification in cyber physical system",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies random forest and LSTM for fault detection and failure prediction on sensor data from machines in an Industry 4.0 CPS, so C1-C3 are met. The abstract never says where inference runs; it mentions only the 'virtual subsystem' of the CPS and real-time monitoring, with no edge or embedded deployment. C4 is therefore NR, and the strict reading of C4 as the review's core makes this a weak include at best, so I exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"manufacturing machines (process equipment) in CPS\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

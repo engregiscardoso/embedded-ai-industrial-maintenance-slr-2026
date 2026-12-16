@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper addresses IIoT fault prediction and predictive maintenance with CNN-LSTM and Transformer-lite models trained federatedly. Inference runs on edge nodes, with pruning and quantization applied and per-node CPU, RAM and energy reported. Data are described as 'benchmarked IIoT datasets' with real or simulated clients, so real data is likely but not clearly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (generic edge nodes A-J, hardware not specified)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "Generic industrial machinery (robotic arms, CNC machines, cooling systems mentioned)",
+  "sensors": "Vibration, temperature, voltage, load sensors, PLCs (models NR)",
+  "signals": "Vibration, temperature, voltage, load time-series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "270",
+  "title": "federated edge-cloud hybrid deep learning architecture for privacy-preserving fault prediction in industrial iot systems",
+  "file": "Federated_Edge-Cloud_Hybrid_Deep_Learning_Architecture_for_Privacy-Preserving_Fault_Prediction_in_Industrial_IoT_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 26372,
+  "truncated": false,
+  "input_tokens": 11611,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 11611,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.027132,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper addresses IIoT fault prediction and predictive maintenance with CNN-LSTM and Transformer-lite models trained federatedly. Inference runs on edge nodes, with pruning and quantization applied and per-node CPU, RAM and energy reported. Data are described as 'benchmarked IIoT datasets' with real or simulated clients, so real data is likely but not clearly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (generic edge nodes A-J, hardware not specified)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Generic industrial machinery (robotic arms, CNC machines, cooling systems mentioned)\",\"sensors\":\"Vibration, temperature, voltage, load sensors, PLCs (models NR)\",\"signals\":\"Vibration, temperature, voltage, load time-series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

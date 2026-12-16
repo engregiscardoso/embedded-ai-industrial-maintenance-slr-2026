@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study is an industrial IIoT edge gateway for predictive maintenance. A CNN for RUL estimation runs on a ClearFog SBC with a Coral Edge TPU, so C1–C4 are met. The only validation data is NASA C-MAPSS, which the text explicitly describes as simulated (model-based simulation program) data, so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ClearFog Base SBC (Marvell Armada 388 dual-core Cortex-A9) with Google Coral USB Edge TPU",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "simulated turbofan engines (NASA C-MAPSS)",
+  "sensors": "NR (C-MAPSS simulated multivariate sensor channels; the gateway supports Modbus and TMESH sensor networks)",
+  "signals": "multivariate time-series sensor readings and operational settings",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:53:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1256",
+  "title": "tip4.0: industrial internet of things platform for predictive maintenance",
+  "file": "Tip40-Industrial-internet-of-things-platform-for-predictive-maintenance_2021_MDPI-AG.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Our Proposed TIP4.0",
+    "results: Performance Requirements",
+    "results: 4. Validation",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 48876,
+  "truncated": false,
+  "input_tokens": 18432,
+  "output_tokens": 414,
+  "usage": {
+    "input_tokens": 18432,
+    "output_tokens": 414,
+    "estimated_cost_usd": 0.041004,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study is an industrial IIoT edge gateway for predictive maintenance. A CNN for RUL estimation runs on a ClearFog SBC with a Coral Edge TPU, so C1–C4 are met. The only validation data is NASA C-MAPSS, which the text explicitly describes as simulated (model-based simulation program) data, so C5 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ClearFog Base SBC (Marvell Armada 388 dual-core Cortex-A9) with Google Coral USB Edge TPU\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"simulated turbofan engines (NASA C-MAPSS)\",\"sensors\":\"NR (C-MAPSS simulated multivariate sensor channels; the gateway supports Modbus and TMESH sensor networks)\",\"signals\":\"multivariate time-series sensor readings and operational settings\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

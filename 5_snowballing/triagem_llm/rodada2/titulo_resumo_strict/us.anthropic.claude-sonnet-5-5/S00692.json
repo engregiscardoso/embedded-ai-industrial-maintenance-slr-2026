@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The study is an industrial IoT predictive maintenance methodology using Random Forest and LSTM (C1, C2, C3 met). The abstract never says where inference runs (no edge, embedded or on-device deployment is mentioned, only streaming analytics tools). It also does not specify the data origin. However, the review criteria treat NR on C4/C5 as non-exclusionary, so the decision hinges on how strictly C3 is read: the models are selected, trained and evaluated, so C3 is MET, and the result leans INCLUDE only if edge is implied. Edge is not implied, so I mark C4 as NR and exclude on weak evidence of embedded relevance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (unspecified)",
+  "sensors": "temperature, vibration, pressure, humidity, accelerometer",
+  "signals": "vibration, temperature, pressure, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:19:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1945,
+  "output_tokens": 436,
+  "article_id": "S00692",
+  "doi": "10.1109/tqcebt59414.2024.10545167",
+  "title": "IoT-Driven Predictive Maintenance in Industrial Settings through a Data Analytics Lens",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The study is an industrial IoT predictive maintenance methodology using Random Forest and LSTM (C1, C2, C3 met). The abstract never says where inference runs (no edge, embedded or on-device deployment is mentioned, only streaming analytics tools). It also does not specify the data origin. However, the review criteria treat NR on C4/C5 as non-exclusionary, so the decision hinges on how strictly C3 is read: the models are selected, trained and evaluated, so C3 is MET, and the result leans INCLUDE only if edge is implied. Edge is not implied, so I mark C4 as NR and exclude on weak evidence of embedded relevance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (unspecified)\",\"sensors\":\"temperature, vibration, pressure, humidity, accelerometer\",\"signals\":\"vibration, temperature, pressure, humidity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

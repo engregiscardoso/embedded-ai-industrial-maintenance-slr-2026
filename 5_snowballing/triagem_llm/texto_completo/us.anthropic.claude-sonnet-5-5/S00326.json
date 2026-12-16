@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A 1-D depthwise separable CNN for rolling bearing fault diagnosis is quantized and implemented on a VC707 FPGA. It reports 96.12% accuracy on the real Paderborn University bearing current dataset, with 527-566 mW power at 50 MHz and 0.26 s response time. It is an industrial machinery context with fault diagnosis as the core focus, on constrained hardware, in a peer-reviewed journal (Sensors 2024).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "AMD Virtex-7 FPGA VC707 evaluation board",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (Paderborn University test rig)",
+  "sensors": "NR (PU dataset motor current; vibration also in the dataset)",
+  "signals": "motor current (1x1600 samples, down-sampled)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00326",
+  "title": "a one-dimensional depthwise separable convolutional neural network for bearing fault diagnosis implemented on fpga",
+  "file": "S00326 - a one-dimensional depthwise separable convolutional neural network for bearing fault diagnosis implemented on fpga.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. The Proposed DSC Model Architecture",
+    "method: 4. Hardware Implementation",
+    "results: 5. Experimental Results",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 39376,
+  "truncated": false,
+  "input_tokens": 16157,
+  "output_tokens": 404,
+  "usage": {
+    "input_tokens": 16157,
+    "output_tokens": 404,
+    "estimated_cost_usd": 0.036354,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A 1-D depthwise separable CNN for rolling bearing fault diagnosis is quantized and implemented on a VC707 FPGA. It reports 96.12% accuracy on the real Paderborn University bearing current dataset, with 527-566 mW power at 50 MHz and 0.26 s response time. It is an industrial machinery context with fault diagnosis as the core focus, on constrained hardware, in a peer-reviewed journal (Sensors 2024).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"AMD Virtex-7 FPGA VC707 evaluation board\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (Paderborn University test rig)\",\"sensors\":\"NR (PU dataset motor current; vibration also in the dataset)\",\"signals\":\"motor current (1x1600 samples, down-sampled)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

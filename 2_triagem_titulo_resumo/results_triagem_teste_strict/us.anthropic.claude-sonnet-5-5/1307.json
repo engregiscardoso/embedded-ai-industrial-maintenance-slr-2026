@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system diagnoses induction motor faults from vibration for predictive maintenance, using a backpropagation NN. The abstract indicates identification runs directly on an ATmega16 microcontroller, so C4 is met. Validation used a physical motor test (95% success), and the abstract does not clearly state the data source.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ATmega16 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "two accelerometers (accelerometer1 and accelerometer2)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:37:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1630,
+  "output_tokens": 304,
+  "article_id": "1307",
+  "doi": "10.1109/ICoSTA48221.2020.1570615779",
+  "title": "faults identification of induction motor based on vibration using backpropagation neural network",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system diagnoses induction motor faults from vibration for predictive maintenance, using a backpropagation NN. The abstract indicates identification runs directly on an ATmega16 microcontroller, so C4 is met. Validation used a physical motor test (95% success), and the abstract does not clearly state the data source.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ATmega16 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"two accelerometers (accelerometer1 and accelerometer2)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

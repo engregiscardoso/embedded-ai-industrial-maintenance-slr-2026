@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is an industrial tool-RUL prediction study (CNC milling, RF/LSTM, PHM 2010 real data), but all inference timing was run on a PC (Intel i5, 8 GB RAM) in MATLAB. Deployment on an edge device is listed only as future work, so no embedded or edge inference was implemented, which makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (PC with Intel Core i5-7300U used for timing only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC high-speed milling cutters (PHM 2010 dataset)",
+  "sensors": "Three-channel dynamometer (cutting force Fx, Fy, Fz); dataset also has accelerometers and AE sensor, not used",
+  "signals": "cutting force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:58:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1613",
+  "title": "Tool remaining useful life prediction using feature extraction and machine learning-based sensor fusion",
+  "file": "tool remaining useful life prediction using feature extraction and machine learning-based sensor fusion.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed methodology",
+    "method: 4. Implementation details",
+    "results: Results in Engineering 28 (2025) 107297",
+    "results: Results in Engineering 28 (2025) 107297",
+    "conclusion: 5. Conclusion and future works"
+  ],
+  "chars_sent": 62788,
+  "truncated": false,
+  "input_tokens": 24507,
+  "output_tokens": 381,
+  "usage": {
+    "input_tokens": 24507,
+    "output_tokens": 381,
+    "estimated_cost_usd": 0.052824,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is an industrial tool-RUL prediction study (CNC milling, RF/LSTM, PHM 2010 real data), but all inference timing was run on a PC (Intel i5, 8 GB RAM) in MATLAB. Deployment on an edge device is listed only as future work, so no embedded or edge inference was implemented, which makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (PC with Intel Core i5-7300U used for timing only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC high-speed milling cutters (PHM 2010 dataset)\",\"sensors\":\"Three-channel dynamometer (cutting force Fx, Fy, Fz); dataset also has accelerometers and AE sensor, not used\",\"signals\":\"cutting force\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

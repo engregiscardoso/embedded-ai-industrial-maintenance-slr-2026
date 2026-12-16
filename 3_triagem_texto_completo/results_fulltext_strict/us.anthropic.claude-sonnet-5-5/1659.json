@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements an SVM for bearing, misalignment and unbalance diagnosis on a public real lab-scale water pump vibration dataset. However, no embedded or edge device is used: prediction time is measured on an unspecified machine, and edge deployment is only described as a future step ('early stage for developing edge-computing capabilities'). Inference on edge hardware is therefore not shown, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "lab-scale water pump motors (normal, unbalance, misalignment, bearing faults)",
+  "sensors": "accelerometer (tri-axial, model NR; only x-axis used)",
+  "signals": "vibration (FFT-based statistical features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1659",
+  "title": "Feature Reduction of SVM-Based Classifier For Predictive Maintenance OF Rotating Machines",
+  "file": "feature reduction of svm-based classifier for predictive maintenance of rotating machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: VI. ACKNOWLEGEMENT",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 15800,
+  "truncated": false,
+  "input_tokens": 6850,
+  "output_tokens": 362,
+  "usage": {
+    "input_tokens": 6850,
+    "output_tokens": 362,
+    "estimated_cost_usd": 0.01732,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements an SVM for bearing, misalignment and unbalance diagnosis on a public real lab-scale water pump vibration dataset. However, no embedded or edge device is used: prediction time is measured on an unspecified machine, and edge deployment is only described as a future step ('early stage for developing edge-computing capabilities'). Inference on edge hardware is therefore not shown, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"lab-scale water pump motors (normal, unbalance, misalignment, bearing faults)\",\"sensors\":\"accelerometer (tri-axial, model NR; only x-axis used)\",\"signals\":\"vibration (FFT-based statistical features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

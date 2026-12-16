@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The models were trained and evaluated on Google Colaboratory using a cloud GPU, with no embedded or edge inference reported. Validation used the C-MAPSS dataset, which the text explicitly identifies as sensor readings from simulated aircraft gas turbine engines.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft gas turbine engine",
+  "sensors": "21 engine sensors; types and models NR",
+  "signals": "sensor readings; specific signal modalities NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:15:51-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1200",
+  "title": "a hybrid deep learning framework for intelligent predictive maintenance of cyber-physical systems",
+  "file": "a hybrid deep learning framework for intelligent predictive maintenance of cyber-physical systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 INTRODUCTION",
+    "method: 2 PROPOSED DATA-DRIVEN PROGNOSTIC MULTI-TASK FRAMEWORK",
+    "method: 3 EXPERIMENTAL STUDY",
+    "conclusion: 4 CONCLUSIONS"
+  ],
+  "chars_sent": 60156,
+  "truncated": false,
+  "input_tokens": 14473,
+  "output_tokens": 610,
+  "usage": {
+    "input_tokens": 14473,
+    "output_tokens": 610,
+    "estimated_cost_usd": 0.001752,
+    "latency_s": 5.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The models were trained and evaluated on Google Colaboratory using a cloud GPU, with no embedded or edge inference reported. Validation used the C-MAPSS dataset, which the text explicitly identifies as sensor readings from simulated aircraft gas turbine engines.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"aircraft gas turbine engine\",\"sensors\":\"21 engine sensors; types and models NR\",\"signals\":\"sensor readings; specific signal modalities NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

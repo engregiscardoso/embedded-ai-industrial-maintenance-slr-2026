@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work targets industrial PMSM condition monitoring and implements a KNN fault-diagnosis algorithm on a NUCLEO-H7A3ZI-Q microcontroller, with experimental validation on a 2.5 kW motor using measured stator currents. C6 venue/year is not stated in the abstract but is not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NUCLEO-H7A3ZI-Q (ARM Cortex-M)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "PMSM stator windings",
+  "sensors": "LEM LESR 6-NP current transducers",
+  "signals": "stator phase currents",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T16:28:12-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1166,
+  "output_tokens": 1096,
+  "article_id": "S01461",
+  "doi": "10.3390/electronics13152975",
+  "title": "Low-Cost Microcontroller-Based System for Condition Monitoring of Permanent-Magnet Synchronous Motor Stator Windings",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The work targets industrial PMSM condition monitoring and implements a KNN fault-diagnosis algorithm on a NUCLEO-H7A3ZI-Q microcontroller, with experimental validation on a 2.5 kW motor using measured stator currents. C6 venue/year is not stated in the abstract but is not a reason to exclude.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NUCLEO-H7A3ZI-Q (ARM Cortex-M)\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"PMSM stator windings\",\n  \"sensors\": \"LEM LESR 6-NP current transducers\",\n  \"signals\": \"stator phase currents\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

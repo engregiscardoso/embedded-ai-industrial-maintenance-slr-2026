@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (wood slicing machine, electromagnetic valve), focuses on fault diagnosis, and uses neural networks on vibration/sound spectra with real experiments. However, there is no indication of embedded or edge inference: it only mentions an online data processing system with real-time diagnosis, with no hardware stated. The abstract is also ambiguous on whether the work is a full peer-reviewed paper. Under a strict reading, the edge criterion is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "wood slicing machine, electromagnetic valve",
+  "sensors": "NR",
+  "signals": "vibration, sound (spectra)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:13:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1777,
+  "output_tokens": 699,
+  "article_id": "S00560",
+  "doi": "10.1109/ijcnn.2002.1005604",
+  "title": "Study of machine fault diagnosis system using neural networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (wood slicing machine, electromagnetic valve), focuses on fault diagnosis, and uses neural networks on vibration/sound spectra with real experiments. However, there is no indication of embedded or edge inference: it only mentions an online data processing system with real-time diagnosis, with no hardware stated. The abstract is also ambiguous on whether the work is a full peer-reviewed paper. Under a strict reading, the edge criterion is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wood slicing machine, electromagnetic valve\",\"sensors\":\"NR\",\"signals\":\"vibration, sound (spectra)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection to the rule: C4 is NR, and NR in C4 is not a reason to exclude. Because C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, the correct decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Industrial machines (wood slicing machine, electromagnetic valve) are diagnosed with neural networks on vibration/sound spectra, with real experiments and a real-time online system. C4 and C6 are not reported, but NR does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wood slicing machine, electromagnetic valve\",\"sensors\":\"NR\",\"signals\":\"vibration, sound (spectra)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

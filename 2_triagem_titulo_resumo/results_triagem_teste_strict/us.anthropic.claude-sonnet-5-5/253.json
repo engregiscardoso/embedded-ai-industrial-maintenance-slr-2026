@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study concerns EV charger fault diagnosis and prediction with a VAE-transformer, so maintenance and AI are central. However, the abstract does not report embedded or edge inference, and validation relies on OMNeT++ simulations (calibrated with real reliability data), not real equipment data. EV charging infrastructure is also only loosely industrial. Under strict assessment, C5 is NOT_MET because validation is simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "EV fast chargers (connectors, power modules, communication)",
+  "sensors": "NR",
+  "signals": "OCPP messages, charger telemetry, grid context",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:55:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1822,
+  "output_tokens": 343,
+  "article_id": "253",
+  "doi": "10.1109/ICSFT66733.2026.11507035",
+  "title": "generative ai-enabled ocpp intelligence: a predictive framework for autonomous ev charger diagnostics and self-healing networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study concerns EV charger fault diagnosis and prediction with a VAE-transformer, so maintenance and AI are central. However, the abstract does not report embedded or edge inference, and validation relies on OMNeT++ simulations (calibrated with real reliability data), not real equipment data. EV charging infrastructure is also only loosely industrial. Under strict assessment, C5 is NOT_MET because validation is simulated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"EV fast chargers (connectors, power modules, communication)\",\"sensors\":\"NR\",\"signals\":\"OCPP messages, charger telemetry, grid context\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

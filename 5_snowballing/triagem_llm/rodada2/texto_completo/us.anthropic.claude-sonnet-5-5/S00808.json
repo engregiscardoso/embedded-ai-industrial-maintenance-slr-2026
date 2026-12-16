@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study diagnoses stator short-circuit faults in induction motors on an experimental workbench (C1, C2). It uses an MLP ANN with mutual-information features, and the whole pipeline (acquisition, feature extraction, classification) is implemented and tested online on a TMS320F28379D DSP (C3, C4). Validation uses real experimental current data from two rewound motors, and the article is an IEEE Transactions paper (C5, C6).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "TI TMS320F28379D DSP (LAUNCHXL-F28379D kit)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motors (0.74 kW and 1.48 kW), stator winding short-circuit",
+  "sensors": "LEM LAH-25 NP Hall effect current sensors",
+  "signals": "stator line current (phases A and B)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00808",
+  "title": "an embedded system for stator short-circuit diagnosis in three-phase induction motors using information theory and artificial neural networks",
+  "file": "S00808 - an embedded system for stator short-circuit diagnosis in three-phase induction motors using information theory and artificial neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY FOR STATOR SHORT-CIRCUIT DIAGNOSIS IN TIMS",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 40096,
+  "truncated": false,
+  "input_tokens": 15096,
+  "output_tokens": 411,
+  "usage": {
+    "input_tokens": 15096,
+    "output_tokens": 411,
+    "estimated_cost_usd": 0.034302,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study diagnoses stator short-circuit faults in induction motors on an experimental workbench (C1, C2). It uses an MLP ANN with mutual-information features, and the whole pipeline (acquisition, feature extraction, classification) is implemented and tested online on a TMS320F28379D DSP (C3, C4). Validation uses real experimental current data from two rewound motors, and the article is an IEEE Transactions paper (C5, C6).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"TI TMS320F28379D DSP (LAUNCHXL-F28379D kit)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motors (0.74 kW and 1.48 kW), stator winding short-circuit\",\"sensors\":\"LEM LAH-25 NP Hall effect current sensors\",\"signals\":\"stator line current (phases A and B)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

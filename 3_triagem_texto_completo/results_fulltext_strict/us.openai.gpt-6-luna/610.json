@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study evaluates implemented Gaussian-process and semi-supervised methods for industrial equipment RUL prognostics using battery, bearing, and turbine-engine data. The text does not report an embedded or edge inference device, so C4 is NR rather than NOT_MET; no criterion is shown to be violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench; real public",
+  "monitored_equipment": "lithium-ion batteries, rolling bearings, turbofan engines",
+  "sensors": "Bearing velocity and torque sensors; vibration and temperature sensors; turbofan monitoring sensors (specific models NR); battery measurements (sensor details NR)",
+  "signals": "Battery charge/discharge and health-factor data; horizontal vibration; turbofan operating-condition and sensor time-series data, including turbine speed and exhaust temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:41-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "610",
+  "title": "application of online semi-supervised learning embedded with chaotic dynamics in equipment health prognostics",
+  "file": "Application_of_Online_Semi-Supervised_Learning_Embedded_With_Chaotic_Dynamics_in_Equipment_Health_Prognostics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. MYTHOLOGY",
+    "results: IV. VALIDATION AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 44300,
+  "truncated": false,
+  "input_tokens": 9608,
+  "output_tokens": 564,
+  "usage": {
+    "input_tokens": 9608,
+    "output_tokens": 564,
+    "estimated_cost_usd": 0.001243,
+    "latency_s": 5.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study evaluates implemented Gaussian-process and semi-supervised methods for industrial equipment RUL prognostics using battery, bearing, and turbine-engine data. The text does not report an embedded or edge inference device, so C4 is NR rather than NOT_MET; no criterion is shown to be violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench; real public\",\"monitored_equipment\":\"lithium-ion batteries, rolling bearings, turbofan engines\",\"sensors\":\"Bearing velocity and torque sensors; vibration and temperature sensors; turbofan monitoring sensors (specific models NR); battery measurements (sensor details NR)\",\"signals\":\"Battery charge/discharge and health-factor data; horizontal vibration; turbofan operating-condition and sensor time-series data, including turbine speed and exhaust temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

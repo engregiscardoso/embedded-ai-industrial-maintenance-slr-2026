@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The article explicitly states that the experimental evaluation uses a simulated infrared image dataset and models 400 run-to-failure processes; the conclusion likewise describes the results as being on simulated data. The industrial maintenance context and implemented deep-learning prognostics are clear, but validation exclusively uses simulated data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Spindle bearings in manufacturing machines (simulated)",
+  "sensors": "Infrared thermography (IRT) sensor/tool; model not specified",
+  "signals": "Simulated infrared thermographic image streams",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:08:38-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "977",
+  "title": "intelligent maintenance framework for reconfigurable manufacturing with deep-learning-based prognostics",
+  "file": "intelligent maintenance framework for reconfigurable manufacturing with deep-learning-based prognostics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DEEP-LEARNING-BASED PROGNOSTICS",
+    "method: II. IOT-ENABLED PROGNOSTICS AND OPPORTUNISTIC MAINTENANCE FRAMEWORK",
+    "method: IV. CONFIGURATION-DRIVEN FLEXIBLE OPPORTUNISTIC MAINTENANCE POLICY",
+    "method: V. NUMERICAL EXPERIMENTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 69986,
+  "truncated": false,
+  "input_tokens": 16176,
+  "output_tokens": 510,
+  "usage": {
+    "input_tokens": 16176,
+    "output_tokens": 510,
+    "estimated_cost_usd": 0.001873,
+    "latency_s": 4.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The article explicitly states that the experimental evaluation uses a simulated infrared image dataset and models 400 run-to-failure processes; the conclusion likewise describes the results as being on simulated data. The industrial maintenance context and implemented deep-learning prognostics are clear, but validation exclusively uses simulated data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Spindle bearings in manufacturing machines (simulated)\",\"sensors\":\"Infrared thermography (IRT) sensor/tool; model not specified\",\"signals\":\"Simulated infrared thermographic image streams\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

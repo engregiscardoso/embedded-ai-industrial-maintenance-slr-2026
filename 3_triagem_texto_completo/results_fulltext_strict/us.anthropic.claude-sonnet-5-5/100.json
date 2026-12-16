@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies QTE-Net to IIoT fault detection (bearing wear, misalignment, voltage spike) for predictive maintenance in smart factories. The model is trained, quantized to INT8 and deployed on Jetson Nano and Raspberry Pi 5, with latency and power measured. The dataset is described as 10 real faults from vibration, temperature, voltage and current sensors. Its provenance is vague, but the text does not say it is simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano, Raspberry Pi 5 (also Coral Edge TPU, Xavier NX, BeagleBone AI, etc. in the evaluation)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Generic industrial machinery (bearings, shafts, motors, heat sinks, encoders, steam leak)",
+  "sensors": "NR (vibration, temperature, voltage and current sensors; models not given)",
+  "signals": "vibration, temperature, voltage, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "100",
+  "title": "quantum-inspired temporal encoding network for ultra-low-latency fault detection in large-scale industrial iot deployments",
+  "file": "Quantum-Inspired_Temporal_Encoding_Network_for_UltraLow-Latency_Fault_Detection_in_Large-Scale_Industrial_IoT_Deployments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: 1. Normalize input using zi,t = xi,ti i",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 32925,
+  "truncated": false,
+  "input_tokens": 14855,
+  "output_tokens": 450,
+  "usage": {
+    "input_tokens": 14855,
+    "output_tokens": 450,
+    "estimated_cost_usd": 0.03421,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies QTE-Net to IIoT fault detection (bearing wear, misalignment, voltage spike) for predictive maintenance in smart factories. The model is trained, quantized to INT8 and deployed on Jetson Nano and Raspberry Pi 5, with latency and power measured. The dataset is described as 10 real faults from vibration, temperature, voltage and current sensors. Its provenance is vague, but the text does not say it is simulated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano, Raspberry Pi 5 (also Coral Edge TPU, Xavier NX, BeagleBone AI, etc. in the evaluation)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Generic industrial machinery (bearings, shafts, motors, heat sinks, encoders, steam leak)\",\"sensors\":\"NR (vibration, temperature, voltage and current sensors; models not given)\",\"signals\":\"vibration, temperature, voltage, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

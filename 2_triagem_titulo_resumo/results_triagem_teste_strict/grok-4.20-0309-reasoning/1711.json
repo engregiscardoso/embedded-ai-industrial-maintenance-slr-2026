@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "Abstract describes predictive maintenance as the central focus using implemented FL with DNN models on three physical AC motors in an IIoT/Industry 4.0 context. Local models run on Raspberry Pi edge devices (with sensors for temperature, vibration, current) while sharing weights with a cloud global model; results use real experimental bench data. C4 is MET due to local edge inference, C5 MET for physical equipment, and C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "edge",
+  "training_location": "edge, cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC motors",
+  "sensors": "temperature, vibration, current",
+  "signals": "temperature, vibration, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T23:00:47-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1308,
+  "output_tokens": 255,
+  "article_id": "1711",
+  "doi": "10.18280/jesa.580604",
+  "title": "A Centralized Federated Learning Algorithm Based Multi Classification Predictive Maintenance in Industrial Internet of Things System",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"Abstract describes predictive maintenance as the central focus using implemented FL with DNN models on three physical AC motors in an IIoT/Industry 4.0 context. Local models run on Raspberry Pi edge devices (with sensors for temperature, vibration, current) while sharing weights with a cloud global model; results use real experimental bench data. C4 is MET due to local edge inference, C5 MET for physical equipment, and C6 is NR.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge, cloud\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"AC motors\",\n  \"sensors\": \"temperature, vibration, current\",\n  \"signals\": \"temperature, vibration, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

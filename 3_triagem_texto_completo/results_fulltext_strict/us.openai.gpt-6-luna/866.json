@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates predictive maintenance and fault classification on physical electric motors, implements a Random Forest model, and reports inference deployment on a Raspberry Pi 4. It also reports external validation on the real CWRU bearing dataset; the supplied text identifies a 2025 conference but does not explicitly report peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench; real public",
+  "monitored_equipment": "AC induction motors, DC motors, BLDC motors, alternators; bearings",
+  "sensors": "ADXL355 triaxial MEMS accelerometer; ACS712 current sensor; omnidirectional microphone (model NR)",
+  "signals": "vibration, current, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:44-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "866",
+  "title": "ai-driven multimodal predictive maintenanceframework for industrial electric motors",
+  "file": "AI-Driven_Multimodal_Predictive_MaintenanceFramework_for_Industrial_Electric_Motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: VI. LIMITATIONS AND FUTURE DIRECTIONS",
+    "results: IV. EXPERIMENTAL SETUP AND RESULTS",
+    "results: V. DISCUSSION AND INDUSTRIAL IMPACT",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 17952,
+  "truncated": false,
+  "input_tokens": 4286,
+  "output_tokens": 681,
+  "usage": {
+    "input_tokens": 4286,
+    "output_tokens": 681,
+    "estimated_cost_usd": 0.000769,
+    "latency_s": 6.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates predictive maintenance and fault classification on physical electric motors, implements a Random Forest model, and reports inference deployment on a Raspberry Pi 4. It also reports external validation on the real CWRU bearing dataset; the supplied text identifies a 2025 conference but does not explicitly report peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench; real public\",\"monitored_equipment\":\"AC induction motors, DC motors, BLDC motors, alternators; bearings\",\"sensors\":\"ADXL355 triaxial MEMS accelerometer; ACS712 current sensor; omnidirectional microphone (model NR)\",\"signals\":\"vibration, current, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

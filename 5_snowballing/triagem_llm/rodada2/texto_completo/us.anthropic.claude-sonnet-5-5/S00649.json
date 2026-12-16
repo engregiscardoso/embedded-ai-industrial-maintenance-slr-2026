@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The paper proposes a lightweight CNN for bearing fault diagnosis and validates it on real public datasets (SEU gearbox, CWRU). However, nothing is deployed or run on embedded or edge hardware. Experiments use a workstation, and \"lightweight\" refers only to parameter count and model size. With no evidence of embedded or edge inference, C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings in gearbox/drivetrain test rigs (SEU DDS, CWRU motor)",
+  "sensors": "accelerometers (x, y, z axes; drive end and fan end)",
+  "signals": "vibration (STFT time-frequency images)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00649",
+  "title": "a lightweight bearing fault diagnosis method based on multi-channel depthwise separable convolutional neural network",
+  "file": "S00649 - a lightweight bearing fault diagnosis method based on multi-channel depthwise separable convolutional neural network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Diagnosis Process and Model Design",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 39939,
+  "truncated": false,
+  "input_tokens": 16415,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 16415,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.03654,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The paper proposes a lightweight CNN for bearing fault diagnosis and validates it on real public datasets (SEU gearbox, CWRU). However, nothing is deployed or run on embedded or edge hardware. Experiments use a workstation, and \\\"lightweight\\\" refers only to parameter count and model size. With no evidence of embedded or edge inference, C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings in gearbox/drivetrain test rigs (SEU DDS, CWRU motor)\",\"sensors\":\"accelerometers (x, y, z axes; drive end and fan end)\",\"signals\":\"vibration (STFT time-frequency images)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (rotating test rig) and focuses on fault detection with ML (SVM and other classifiers) on real vibration data. However, it does not mention embedded, edge or on-device inference; the experiments use MATLAB classifiers. Under the strict decision rule C4 is NR rather than NOT_MET, but the review's embedded/edge focus is not evidenced, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating test rig (shaft with central disc, ball bearings, timing belt)",
+  "sensors": "accelerometer (X and Y axes)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:43:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1898,
+  "output_tokens": 339,
+  "article_id": "1890",
+  "doi": "10.3390/sym15010086",
+  "title": "Machine Learning Techniques for Multi-Fault Analysis and Detection on a Rotating Test Rig Using Vibration Signal",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (rotating test rig) and focuses on fault detection with ML (SVM and other classifiers) on real vibration data. However, it does not mention embedded, edge or on-device inference; the experiments use MATLAB classifiers. Under the strict decision rule C4 is NR rather than NOT_MET, but the review's embedded/edge focus is not evidenced, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating test rig (shaft with central disc, ball bearings, timing belt)\",\"sensors\":\"accelerometer (X and Y axes)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

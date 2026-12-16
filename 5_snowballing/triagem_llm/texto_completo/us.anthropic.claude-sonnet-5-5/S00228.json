@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The experiments use a simulated 50 km virtual pipeline with synthetic fault scenarios, so validation relies exclusively on simulated data (C5 NOT_MET). Nothing in the text indicates that inference runs on embedded or edge hardware, and the keywords point to cloud computing (C4 NR).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "oil and gas pipeline (simulated 50 km)",
+  "sensors": "pressure, flow rate, temperature, vibration (no models given)",
+  "signals": "pressure, flow rate, temperature, vibration, stress/wall thickness residuals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00228",
+  "title": "digital twin-based real-time monitoring and intelligent maintenance system for oil and gas pipelines",
+  "file": "S00228 - Digital Twin-Based Real-Time Monitoring and Intelligent Maintenance System for Oil and Gas Pipelines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Methods",
+    "method: 3 Experiment",
+    "results: 4 Discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 33900,
+  "truncated": false,
+  "input_tokens": 13133,
+  "output_tokens": 335,
+  "usage": {
+    "input_tokens": 13133,
+    "output_tokens": 335,
+    "estimated_cost_usd": 0.029616,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The experiments use a simulated 50 km virtual pipeline with synthetic fault scenarios, so validation relies exclusively on simulated data (C5 NOT_MET). Nothing in the text indicates that inference runs on embedded or edge hardware, and the keywords point to cloud computing (C4 NR).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"oil and gas pipeline (simulated 50 km)\",\"sensors\":\"pressure, flow rate, temperature, vibration (no models given)\",\"signals\":\"pressure, flow rate, temperature, vibration, stress/wall thickness residuals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

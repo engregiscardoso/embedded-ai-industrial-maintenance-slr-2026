@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper proposes a lightweight CNN for rotating machinery fault diagnosis using vibration signals (C1, C2, C3 met). It never states deployment or inference on embedded or edge hardware; 'embedded' refers to attention modules, and only 'computational efficiency' is mentioned. The decision rule excludes this because the title/abstract do not show an edge/embedded component, even though C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rotating machinery (bearings/gears likely, not specified)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:19:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1857,
+  "output_tokens": 334,
+  "article_id": "S01596",
+  "doi": "10.3390/e26080675",
+  "title": "Intelligent Fault Diagnosis Method for Rotating Machinery Based on Recurrence Binary Plot and DSD-CNN",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper proposes a lightweight CNN for rotating machinery fault diagnosis using vibration signals (C1, C2, C3 met). It never states deployment or inference on embedded or edge hardware; 'embedded' refers to attention modules, and only 'computational efficiency' is mentioned. The decision rule excludes this because the title/abstract do not show an edge/embedded component, even though C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rotating machinery (bearings/gears likely, not specified)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study evaluates deep-learning anomaly detection on thermal-image sequences from an operational CSP plant’s solar receivers and reports deployment on unseen operational data, with insights used for maintenance planning. The text does not state that inference runs on embedded or edge hardware, so C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CSP thermal solar receiver",
+  "sensors": "Infrared cameras",
+  "signals": "Thermal images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:43:28-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1778",
+  "title": "Detecting Abnormal Operations in Concentrated Solar Power Plants from Irregular Sequences of Thermal Images",
+  "file": "detecting abnormal operations in concentrated solar power plants from irregular sequences of thermal images.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 A CASE STUDY ON DETECTING ANOMALOUS BEHAVIOURS IN CSP PLANTS",
+    "method: 4 A FORECASTING-BASED AD MODEL",
+    "method: 5 EXPERIMENTS",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 44796,
+  "truncated": false,
+  "input_tokens": 13520,
+  "output_tokens": 418,
+  "usage": {
+    "input_tokens": 13520,
+    "output_tokens": 418,
+    "estimated_cost_usd": 0.001561,
+    "latency_s": 4.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study evaluates deep-learning anomaly detection on thermal-image sequences from an operational CSP plant’s solar receivers and reports deployment on unseen operational data, with insights used for maintenance planning. The text does not state that inference runs on embedded or edge hardware, so C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CSP thermal solar receiver\",\"sensors\":\"Infrared cameras\",\"signals\":\"Thermal images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "On-device AI on an NPU edge device performs real-time equipment condition monitoring, quality prediction and process parameter optimization for machining, validated on a 5-axis machining testbed. Industrial context, maintenance (condition monitoring), AI implementation and edge inference are all indicated, although the maintenance focus is partly mixed with quality and process optimization.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NPU edge device (model not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "5-axis CNC machine tool",
+  "sensors": "NR (CNC and sensor data via OPC-UA/MTConnect)",
+  "signals": "CNC data and sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:58:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1739,
+  "output_tokens": 339,
+  "article_id": "332",
+  "doi": "10.1109/ICUFN69619.2026.11628785",
+  "title": "design of an on-device ai-based autonomous manufacturing system for machining processes",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"On-device AI on an NPU edge device performs real-time equipment condition monitoring, quality prediction and process parameter optimization for machining, validated on a 5-axis machining testbed. Industrial context, maintenance (condition monitoring), AI implementation and edge inference are all indicated, although the maintenance focus is partly mixed with quality and process optimization.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NPU edge device (model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"5-axis CNC machine tool\",\"sensors\":\"NR (CNC and sensor data via OPC-UA/MTConnect)\",\"signals\":\"CNC data and sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements LSTM-based federated models for SoH/RUL estimation on industrial assets (batteries, turbofan engines) with local training and on-device inference explicitly described for heterogeneous edge clients. Validation uses the real NASA battery experimental dataset (plus C-MAPSS), and it is a 2023 IEEE journal article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "Li-ion batteries, turbofan engines",
+  "sensors": "voltage, temperature (batteries); pressure, temperature and other C-MAPSS sensors (engines)",
+  "signals": "voltage, temperature, multi-sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:44:09-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "933",
+  "title": "a federated learning-based industrial health prognostics for heterogeneous edge devices using matched feature extraction",
+  "file": "A_Federated_Learning-Based_Industrial_Health_Prognostics_for_Heterogeneous_Edge_Devices_Using_Matched_Feature_Extraction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PRELIMINARY",
+    "method: III. FL-BASED INDUSTRIAL HEALTH PROGNOSTICS USING MATCHED FEATURE EXTRACTION",
+    "results: IV. EXPERIMENTS AND RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 67571,
+  "truncated": false,
+  "input_tokens": 15521,
+  "output_tokens": 2651,
+  "usage": {
+    "input_tokens": 15521,
+    "output_tokens": 2651,
+    "estimated_cost_usd": 0.051643,
+    "latency_s": 17.9
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements LSTM-based federated models for SoH/RUL estimation on industrial assets (batteries, turbofan engines) with local training and on-device inference explicitly described for heterogeneous edge clients. Validation uses the real NASA battery experimental dataset (plus C-MAPSS), and it is a 2023 IEEE journal article.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"Li-ion batteries, turbofan engines\",\n \"sensors\": \"voltage, temperature (batteries); pressure, temperature and other C-MAPSS sensors (engines)\",\n \"signals\": \"voltage, temperature, multi-sensor time series\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

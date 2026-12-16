@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a hybrid ARIMA-LSTM model for predictive maintenance on industrial robot force/torque data (a public dataset), so C1, C2, C3 and C5 are met. However, no edge, embedded or on-device deployment is described. The only reference is a remark that LSTM needs high computation, so C4 is not shown. Under a strict reading of the Edge AI scope, the paper does not demonstrate the embedded inference the review requires.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial robot (robot execution failure dataset lp1-lp5)",
+  "sensors": "force/torque sensors (Fx, Fy, Fz, Tx, Ty, Tz)",
+  "signals": "force and torque time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "483",
+  "title": "a modified predictive maintenance approach based on arima techniques and lstm architectures for iot industrial robots environments",
+  "file": "a modified predictive maintenance approach based on arima techniques and lstm architectures for iot industrial robots en.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LITERATURE REVIEW",
+    "conclusion: V. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 16373,
+  "truncated": false,
+  "input_tokens": 7702,
+  "output_tokens": 372,
+  "usage": {
+    "input_tokens": 7702,
+    "output_tokens": 372,
+    "estimated_cost_usd": 0.019124,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a hybrid ARIMA-LSTM model for predictive maintenance on industrial robot force/torque data (a public dataset), so C1, C2, C3 and C5 are met. However, no edge, embedded or on-device deployment is described. The only reference is a remark that LSTM needs high computation, so C4 is not shown. Under a strict reading of the Edge AI scope, the paper does not demonstrate the embedded inference the review requires.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial robot (robot execution failure dataset lp1-lp5)\",\"sensors\":\"force/torque sensors (Fx, Fy, Fz, Tx, Ty, Tz)\",\"signals\":\"force and torque time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

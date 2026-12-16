@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper deploys CNN, RNN and TCN bearing fault diagnosis models on an RK3588 edge device with NPU inference. These are evaluated on the public, real CWRU and MFPT vibration datasets. Maintenance focus is fault diagnosis for industrial equipment, and the context is industrial, though the data come from public test-bench datasets rather than a live plant.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "RK3588 edge device (8-core CPU, integrated NPU, 16 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU and MFPT datasets)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01164",
+  "title": "a cpu–npu heterogeneous edge fault diagnosis framework for industrial sensor data",
+  "file": "S01164 - a cpu–npu heterogeneous edge fault diagnosis framework for industrial sensor data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. CPUNPU Heterogeneous Edge Fault Diagnosis Framework",
+    "method: 4. Experimental Setup",
+    "results: 5. Results and Analysis",
+    "results: 6. Discussion",
+    "conclusion: 7. Conclusions"
+  ],
+  "chars_sent": 60117,
+  "truncated": false,
+  "input_tokens": 24105,
+  "output_tokens": 346,
+  "usage": {
+    "input_tokens": 24105,
+    "output_tokens": 346,
+    "estimated_cost_usd": 0.05167,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper deploys CNN, RNN and TCN bearing fault diagnosis models on an RK3588 edge device with NPU inference. These are evaluated on the public, real CWRU and MFPT vibration datasets. Maintenance focus is fault diagnosis for industrial equipment, and the context is industrial, though the data come from public test-bench datasets rather than a live plant.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"RK3588 edge device (8-core CPU, integrated NPU, 16 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU and MFPT datasets)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

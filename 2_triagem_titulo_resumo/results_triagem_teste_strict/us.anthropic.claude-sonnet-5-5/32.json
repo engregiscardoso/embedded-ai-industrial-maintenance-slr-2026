@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system monitors motors and fans with an MPU6050 for predictive maintenance in small and medium industries. An ML model classifies machine states in real time and is deployed on a Raspberry Pi for edge inference. The data appear to come from real machines, though the abstract does not say so explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "motors, ceiling fans",
+  "sensors": "MPU6050 accelerometer and gyroscope",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "32",
+  "doi": "10.1109/ICSCSS69635.2026.11645865",
+  "title": "smart vibe cube - a vibration analysis system"
+}

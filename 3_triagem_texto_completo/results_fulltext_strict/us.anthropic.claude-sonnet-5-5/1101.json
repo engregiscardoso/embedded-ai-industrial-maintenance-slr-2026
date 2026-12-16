@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The KESA-AD framework (GCGRU/LSTM-based GAN) is a fault detection and diagnosis method for process manufacturing. It was trained and evaluated on a workstation with an RTX 3080 GPU, and no edge or embedded deployment is described. Validation used only the simulated Tennessee Eastman Process data, so C5 is violated and C4 is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman chemical process (reactor, stripper, separator, condenser)",
+  "sensors": "Process sensors: temperature, pressure, flow, level, composition (52 variables including manipulated variables)",
+  "signals": "Process time series (temperature, pressure, flow, level, composition)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1101",
+  "title": "knowledge-enhanced spatiotemporal analysis for anomaly detection in process manufacturing",
+  "file": "knowledge-enhanced spatiotemporal analysis for anomaly detection in process manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methods",
+    "method: 4. Case study Tennessee Eastman process",
+    "results: Knowledge-Enhanced Spatiotemporal Analysis for Anomaly Detection in Process Manufacturing",
+    "results: 5. Results and discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 59569,
+  "truncated": false,
+  "input_tokens": 24888,
+  "output_tokens": 377,
+  "usage": {
+    "input_tokens": 24888,
+    "output_tokens": 377,
+    "estimated_cost_usd": 0.053546,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The KESA-AD framework (GCGRU/LSTM-based GAN) is a fault detection and diagnosis method for process manufacturing. It was trained and evaluated on a workstation with an RTX 3080 GPU, and no edge or embedded deployment is described. Validation used only the simulated Tennessee Eastman Process data, so C5 is violated and C4 is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman chemical process (reactor, stripper, separator, condenser)\",\"sensors\":\"Process sensors: temperature, pressure, flow, level, composition (52 variables including manipulated variables)\",\"signals\":\"Process time series (temperature, pressure, flow, level, composition)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

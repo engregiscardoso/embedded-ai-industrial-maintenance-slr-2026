@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive maintenance system for AC motors using a DNN on real bench data. However, the model is trained on a cloud server and all data is sent to the cloud. No edge or embedded inference is indicated, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "three AC motors",
+  "sensors": "vibration sensor, current sensor, contactless temperature sensor, ambient temperature sensor",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:17:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1962,
+  "output_tokens": 292,
+  "article_id": "S00275",
+  "doi": "10.18280/jesa.580218",
+  "title": "A Predictive Maintenance System Based on Industrial Internet of Things for Multimachine Multiclass Using Deep Neural Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive maintenance system for AC motors using a DNN on real bench data. However, the model is trained on a cloud server and all data is sent to the cloud. No edge or embedded inference is indicated, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three AC motors\",\"sensors\":\"vibration sensor, current sensor, contactless temperature sensor, ambient temperature sensor\",\"signals\":\"vibration, current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

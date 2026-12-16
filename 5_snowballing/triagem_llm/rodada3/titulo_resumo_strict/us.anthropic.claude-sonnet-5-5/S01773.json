@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Induction motors in industrial automation are monitored for stator inter-turn short circuit fault detection. Twenty AI models (CatBoost, XGBoost, etc.) are trained and deployed on a Raspberry Pi 4 and evaluated for accuracy, inference time, memory and energy. The abstract does not state whether the data are real or simulated, so C5 is NR, which does not justify exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor (stator inter-turn short circuit)",
+  "sensors": "NR (three-phase current measurement)",
+  "signals": "three-phase current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1891,
+  "output_tokens": 345,
+  "article_id": "S01773",
+  "doi": "10.1109/ecti-con68836.2026.11609162",
+  "title": "Benchmark-Guided Artificial Intelligence Deployment for Real-Time Edge Detection of Stator Inter-Turn Short Circuit Faults in Electric Motors",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Induction motors in industrial automation are monitored for stator inter-turn short circuit fault detection. Twenty AI models (CatBoost, XGBoost, etc.) are trained and deployed on a Raspberry Pi 4 and evaluated for accuracy, inference time, memory and energy. The abstract does not state whether the data are real or simulated, so C5 is NR, which does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor (stator inter-turn short circuit)\",\"sensors\":\"NR (three-phase current measurement)\",\"signals\":\"three-phase current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

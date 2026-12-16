@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The experiments use only the NASA C-MAPSS dataset, which the text describes as simulating turbofan-engine degradation; no validation with real equipment, industrial environments, or physical test benches is reported. C-MAPSS is therefore simulated-only validation, which violates C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "Turbofan engine",
+  "sensors": "21 sensor measurements; specific sensor models or physical types not reported",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:53-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "29",
+  "title": "starnet: stacked transfer-aware for robust remaining useful life prediction for c-mapss multi-regime engines",
+  "file": "starnet stacked transfer-aware for robust remaining useful life prediction for c-mapss multi-regime engines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: I. ABLATION STUDY",
+    "results: IV. EXPERIMENTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 56378,
+  "truncated": false,
+  "input_tokens": 12946,
+  "output_tokens": 933,
+  "usage": {
+    "input_tokens": 12946,
+    "output_tokens": 933,
+    "estimated_cost_usd": 0.001761,
+    "latency_s": 8.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The experiments use only the NASA C-MAPSS dataset, which the text describes as simulating turbofan-engine degradation; no validation with real equipment, industrial environments, or physical test benches is reported. C-MAPSS is therefore simulated-only validation, which violates C5.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Turbofan engine\",\"sensors\":\"21 sensor measurements; specific sensor models or physical types not reported\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

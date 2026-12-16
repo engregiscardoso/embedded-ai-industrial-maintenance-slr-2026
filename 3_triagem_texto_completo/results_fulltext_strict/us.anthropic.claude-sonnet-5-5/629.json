@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The framework targets predictive maintenance of motors, conveyors and pumps in a manufacturing plant, using LSTM, Random Forest and RL models. The text reports Raspberry Pi 4 edge nodes and an Azure IoT Edge deployment on the factory floor, and the data come from 12 months on 50 real motors. Edge inference is not explicitly separated from the Spark/Azure processing, but no criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 clusters (preprocessing); Azure IoT Edge (8 vCPUs, 32 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "motors, conveyors, pumps (50 motors in the dataset; 100 machines in deployment)",
+  "sensors": "industrial-grade accelerometers, thermocouples, vibration sensors (models NR)",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "629",
+  "title": "adaptive data processing framework for enhanced predictive maintenance in industrial iot ecosystems",
+  "file": "adaptive data processing framework for enhanced predictive maintenance in industrial iot ecosystems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED ARCHITECTURE",
+    "results: IV. IMPLEMENTATION AND RESULTS",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19557,
+  "truncated": false,
+  "input_tokens": 8894,
+  "output_tokens": 435,
+  "usage": {
+    "input_tokens": 8894,
+    "output_tokens": 435,
+    "estimated_cost_usd": 0.022138,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The framework targets predictive maintenance of motors, conveyors and pumps in a manufacturing plant, using LSTM, Random Forest and RL models. The text reports Raspberry Pi 4 edge nodes and an Azure IoT Edge deployment on the factory floor, and the data come from 12 months on 50 real motors. Edge inference is not explicitly separated from the Spark/Azure processing, but no criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 clusters (preprocessing); Azure IoT Edge (8 vCPUs, 32 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"motors, conveyors, pumps (50 motors in the dataset; 100 machines in deployment)\",\"sensors\":\"industrial-grade accelerometers, thermocouples, vibration sensors (models NR)\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

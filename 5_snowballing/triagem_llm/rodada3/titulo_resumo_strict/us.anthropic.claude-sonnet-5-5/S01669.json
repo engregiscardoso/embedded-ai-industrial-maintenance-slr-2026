@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) and C5 (NR) do not decide; C1/C2/C3 are met, but C4 is only weakly indicated",
+  "justification": "The paper proposes a lightweight federated domain generalization method for machine fault diagnosis in industrial IoT, so C1, C2 and C3 are met. However, the abstract never states that inference runs on embedded or edge hardware, only that it is lightweight and has 'potential for real-world applications with limited resources'. Under the rules this is C4 NR and does not by itself exclude, so the decision is INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:23:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1911,
+  "output_tokens": 660,
+  "article_id": "S01669",
+  "doi": "10.1109/jiot.2025.3590721",
+  "title": "Lightweight Federated Domain Generalization With Global–Local Contrastive Learning for Machine Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) and C5 (NR) do not decide; C1/C2/C3 are met, but C4 is only weakly indicated\",\"justification\":\"The paper proposes a lightweight federated domain generalization method for machine fault diagnosis in industrial IoT, so C1, C2 and C3 are met. However, the abstract never states that inference runs on embedded or edge hardware, only that it is lightweight and has 'potential for real-world applications with limited resources'. Under the rules this is C4 NR and does not by itself exclude, so the decision is INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so the final decision is INCLUDE:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Federated lightweight fault diagnosis model for industrial IoT machines, with experiments on three cases; C1, C2 and C3 are met. C4 (edge/limited-resource deployment) is only implied, and C5 and C6 are not reported, so none is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

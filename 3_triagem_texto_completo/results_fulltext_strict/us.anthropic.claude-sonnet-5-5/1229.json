@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "KSPMI is a Java desktop/server software that combines chronicle mining and ontology/SWRL reasoning on the SECOM semiconductor data set and synthetic data. No embedded or edge deployment is reported, and the authors say it cannot make real-time decisions. Edge inference is therefore not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation/server (desktop Java software); not edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "semiconductor manufacturing process (UCI SECOM)",
+  "sensors": "NR",
+  "signals": "process measurements (590 attributes), timestamped pass/fail events",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:53:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1229",
+  "title": "kspmi: a knowledge-based system for predictive maintenance in industry 4.0",
+  "file": "kspmi a knowledge-based system for predictive maintenance in industry 40.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Theoretical foundations",
+    "method: 4. Proposed approach",
+    "method: 5. KSPMI: the knowledge-based predictive maintenance system",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 63702,
+  "truncated": false,
+  "input_tokens": 27063,
+  "output_tokens": 320,
+  "usage": {
+    "input_tokens": 27063,
+    "output_tokens": 320,
+    "estimated_cost_usd": 0.057326,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"KSPMI is a Java desktop/server software that combines chronicle mining and ontology/SWRL reasoning on the SECOM semiconductor data set and synthetic data. No embedded or edge deployment is reported, and the authors say it cannot make real-time decisions. Edge inference is therefore not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation/server (desktop Java software); not edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"semiconductor manufacturing process (UCI SECOM)\",\"sensors\":\"NR\",\"signals\":\"process measurements (590 attributes), timestamped pass/fail events\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

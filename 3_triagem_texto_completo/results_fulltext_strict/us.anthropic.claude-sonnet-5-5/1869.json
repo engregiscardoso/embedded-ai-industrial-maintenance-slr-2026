@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C3",
+  "justification": "The study uses a PCA plus exponential degradation model with least squares regression for RUL and cost analysis on real brewery CO2 evaporator data. The only edge element is a local/edge data platform for interconnection, and the text does not say the model's inference runs on it. The model is statistical rather than clearly machine learning, and embedded or edge inference is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CO2 evaporator in a brewery",
+  "sensors": "NR (metering sensors for temperature and pressure)",
+  "signals": "outlet temperature of heated oil, outlet temperature of gasified CO2, outlet pressure of gasified CO2",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1869",
+  "title": "Cost -Oriented Predictive Maintenance using Exponential Degradation Modelling: Application on Manufacturing Industries",
+  "file": "cost -oriented predictive maintenance using exponential degradation modelling application on manufacturing industries.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. REMAINING USEFUL LIFE ESTIMATION",
+    "method: IV. CASE STUDY",
+    "results: III. COST ANALYSIS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 31362,
+  "truncated": false,
+  "input_tokens": 13468,
+  "output_tokens": 347,
+  "usage": {
+    "input_tokens": 13468,
+    "output_tokens": 347,
+    "estimated_cost_usd": 0.030406,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C3\",\"justification\":\"The study uses a PCA plus exponential degradation model with least squares regression for RUL and cost analysis on real brewery CO2 evaporator data. The only edge element is a local/edge data platform for interconnection, and the text does not say the model's inference runs on it. The model is statistical rather than clearly machine learning, and embedded or edge inference is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CO2 evaporator in a brewery\",\"sensors\":\"NR (metering sensors for temperature and pressure)\",\"signals\":\"outlet temperature of heated oil, outlet temperature of gasified CO2, outlet pressure of gasified CO2\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

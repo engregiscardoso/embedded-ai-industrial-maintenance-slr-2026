@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study detects faults in feedwater pumps of a steam power plant (industrial, predictive maintenance). A 1D CNN tuned with GOA was trained and deployed as TFLite on an ESP32 microcontroller, with 97% accuracy and about 9 ms latency measured on-device. The data come from real feedwater pump sensors at the Al-Sabiya plant, though the dataset origin is not described in detail.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller (TensorFlow Lite)",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "boiler feedwater pump (steam power plant)",
+  "sensors": "pressure, temperature, flow, running hours, alert signals (models NR)",
+  "signals": "pressure, temperature, flow, running hours, alert signals (time-series sensor readings)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01801",
+  "title": "a hybrid 1d cnn-goa approach for fault detection in feed water pumps: case study of al-sabiya steam power plant",
+  "file": "S01801 - a hybrid 1d cnn-goa approach for fault detection in feed water pumps case study of al-sabiya steam power plant.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSIONS"
+  ],
+  "chars_sent": 42142,
+  "truncated": false,
+  "input_tokens": 15700,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 15700,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.03533,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study detects faults in feedwater pumps of a steam power plant (industrial, predictive maintenance). A 1D CNN tuned with GOA was trained and deployed as TFLite on an ESP32 microcontroller, with 97% accuracy and about 9 ms latency measured on-device. The data come from real feedwater pump sensors at the Al-Sabiya plant, though the dataset origin is not described in detail.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 microcontroller (TensorFlow Lite)\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"boiler feedwater pump (steam power plant)\",\"sensors\":\"pressure, temperature, flow, running hours, alert signals (models NR)\",\"signals\":\"pressure, temperature, flow, running hours, alert signals (time-series sensor readings)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR),C5,C6",
+  "justification": "The study implements a machine-learning framework for tool-wear monitoring in CNC milling, validated on public milling data and additional machining experiments. The text reports workstation hardware for training but does not specify where inference runs; C4 is therefore NR, not a basis for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public; real bench",
+  "monitored_equipment": "CNC milling machine and cutting tool",
+  "sensors": "cutting-force, vibration, and acoustic-emission sensors; models NR",
+  "signals": "cutting force, vibration, acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:26:25-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1479",
+  "title": "Physics-informed data-driven framework for tool wear monitoring with limited samples: Mechanism-embedded learning",
+  "file": "physics-informed data-driven framework for tool wear monitoring with limited samples mechanism-embedded learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Physical-informed data-driven tool wear monitoring method",
+    "method: 4. Experimental setup and data processing",
+    "results: 5. Results and discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 77928,
+  "truncated": false,
+  "input_tokens": 16594,
+  "output_tokens": 767,
+  "usage": {
+    "input_tokens": 16594,
+    "output_tokens": 767,
+    "estimated_cost_usd": 0.002043,
+    "latency_s": 6.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (NR),C5,C6\",\"justification\":\"The study implements a machine-learning framework for tool-wear monitoring in CNC milling, validated on public milling data and additional machining experiments. The text reports workstation hardware for training but does not specify where inference runs; C4 is therefore NR, not a basis for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public; real bench\",\"monitored_equipment\":\"CNC milling machine and cutting tool\",\"sensors\":\"cutting-force, vibration, and acoustic-emission sensors; models NR\",\"signals\":\"cutting force, vibration, acoustic emission\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements Isolation Forest, 1D-CNN and Bi-LSTM models for predictive maintenance on industrial equipment (CNC machines, pumps, conveyors, robots) in factory/testbed settings. Inference is executed locally on modular RTUs (ARM Cortex-M7, TFLite-quantized models) within an Edge-Fog-Cloud architecture, with reported latency, F1-scores and MTTR/OEE results on real equipment data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ARM Cortex-M7 MCU (480 MHz, 1 MB Flash, 512 KB RAM; optional Edge TPU)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machines, industrial pumps, conveyor belts, assembly robots (also turbines/motors in training data)",
+  "sensors": "vibration sensors, temperature probes, current monitors, microphones; analog 4-20 mA / 0-10 V",
+  "signals": "vibration, temperature, current, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:48:22-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "552",
+  "title": "edge computing-enabled predictive maintenance system with multi-protocol rtu integration for industry 4.0 applications",
+  "file": "edge computing-enabled predictive maintenance system with multi-protocol rtu integration for industry 4.0 applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHOD",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 42623,
+  "truncated": false,
+  "input_tokens": 9104,
+  "output_tokens": 3587,
+  "usage": {
+    "input_tokens": 9104,
+    "output_tokens": 3587,
+    "estimated_cost_usd": 0.043703,
+    "latency_s": 29.1
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The paper implements Isolation Forest, 1D-CNN and Bi-LSTM models for predictive maintenance on industrial equipment (CNC machines, pumps, conveyors, robots) in factory/testbed settings. Inference is executed locally on modular RTUs (ARM Cortex-M7, TFLite-quantized models) within an Edge-Fog-Cloud architecture, with reported latency, F1-scores and MTTR/OEE results on real equipment data.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ARM Cortex-M7 MCU (480 MHz, 1 MB Flash, 512 KB RAM; optional Edge TPU)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"CNC machines, industrial pumps, conveyor belts, assembly robots (also turbines/motors in training data)\",\n \"sensors\": \"vibration sensors, temperature probes, current monitors, microphones; analog 4-20 mA / 0-10 V\",\n \"signals\": \"vibration, temperature, current, acoustic\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

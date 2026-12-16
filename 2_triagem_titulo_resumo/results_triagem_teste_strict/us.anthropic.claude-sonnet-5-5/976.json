@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The oil and gas use case (mooring line integrity monitoring of platforms) is industrial and focused on integrity monitoring and event detection, with ML prediction. However, the abstract describes on-premises/cloud computational architectures and does not state edge or embedded inference. The ML models are only generically mentioned. The C1-C3 evidence is weak: ML use is implied and maintenance is framed as integrity monitoring. Under strict review, the core is not clearly shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "mooring lines of oil platforms",
+  "sensors": "NR",
+  "signals": "platform motion data",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:24:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1793,
+  "output_tokens": 336,
+  "article_id": "976",
+  "doi": "10.1145/3652620.3688244",
+  "title": "a digital twin system for oil and gas industry: a use case on mooring lines integrity monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The oil and gas use case (mooring line integrity monitoring of platforms) is industrial and focused on integrity monitoring and event detection, with ML prediction. However, the abstract describes on-premises/cloud computational architectures and does not state edge or embedded inference. The ML models are only generically mentioned. The C1-C3 evidence is weak: ML use is implied and maintenance is framed as integrity monitoring. Under strict review, the core is not clearly shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"mooring lines of oil platforms\",\"sensors\":\"NR\",\"signals\":\"platform motion data\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

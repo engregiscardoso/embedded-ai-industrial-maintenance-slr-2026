@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 and C6 are NR",
+  "justification": "The study applies a trained neural network to diagnose bearing condition for predictive maintenance and evaluates it using measurements from a physical test bench. The text does not report where inference runs or explicitly establish peer review; these are NR, not evidence of non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "6205-Z bearing on a motor test bench",
+  "sensors": "Accelerometer; other sensor models NR",
+  "signals": "Acceleration, speed; vibration and temperature are also identified for monitoring",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:16:31-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1207",
+  "title": "development process to bearing fault diagnostic and prognostic for the predictive maintenance era",
+  "file": "Development-process-to-bearing-fault-diagnostic-and-prognostic-for-the-predictive-maintenance-era_2022_EDP-Sciences.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Predictive maintenance",
+    "method: 3 Case study",
+    "results: 4 Result and discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 13858,
+  "truncated": false,
+  "input_tokens": 3777,
+  "output_tokens": 479,
+  "usage": {
+    "input_tokens": 3777,
+    "output_tokens": 479,
+    "estimated_cost_usd": 0.000617,
+    "latency_s": 4.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 and C6 are NR\",\"justification\":\"The study applies a trained neural network to diagnose bearing condition for predictive maintenance and evaluates it using measurements from a physical test bench. The text does not report where inference runs or explicitly establish peer review; these are NR, not evidence of non-compliance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"6205-Z bearing on a motor test bench\",\"sensors\":\"Accelerometer; other sensor models NR\",\"signals\":\"Acceleration, speed; vibration and temperature are also identified for monitoring\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

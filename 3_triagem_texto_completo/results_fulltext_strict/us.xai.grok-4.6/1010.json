@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a federated one-layer neural network (FedHEONN) plus HE for RUL prediction of commercial lithium-ion cells, using a public real cycling dataset from a physical test bench; the setting is explicitly framed as IoT/edge devices (smart grids, vehicles) for battery health/prognosis across industries.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "lithium-ion battery (A123 APR18650M1A LFP/graphite cells)",
+  "sensors": "Arbin LBT potentiostat, temperature chamber",
+  "signals": "voltage, current, temperature, capacity, internal resistance",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:51:13-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1010",
+  "title": "rul prediction of lithium-ion batteries using a federated and homomorphically encrypted learning method",
+  "file": "rul prediction of lithium-ion batteries using a federated and homomorphically encrypted learning method.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 PROPOSED METHOD",
+    "results: 4 EXPERIMENTS AND RESULTS",
+    "conclusion: 5 CONCLUSIONS"
+  ],
+  "chars_sent": 23771,
+  "truncated": false,
+  "input_tokens": 6986,
+  "output_tokens": 4956,
+  "usage": {
+    "input_tokens": 6986,
+    "output_tokens": 4956,
+    "estimated_cost_usd": 0.048079,
+    "latency_s": 47.1
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements a federated one-layer neural network (FedHEONN) plus HE for RUL prediction of commercial lithium-ion cells, using a public real cycling dataset from a physical test bench; the setting is explicitly framed as IoT/edge devices (smart grids, vehicles) for battery health/prognosis across industries.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"lithium-ion battery (A123 APR18650M1A LFP/graphite cells)\",\n \"sensors\": \"Arbin LBT potentiostat, temperature chamber\",\n \"signals\": \"voltage, current, temperature, capacity, internal resistance\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

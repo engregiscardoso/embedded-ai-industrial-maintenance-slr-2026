@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A 1-D CNN for bearing fault diagnosis (industrial machine tools/motors) is implemented as an FPGA hardware accelerator (Virtex-7 VC707) that runs inference on-device without cloud transfer. It was validated on the real Paderborn University bearing dataset (motor current signals) and published as a peer-reviewed paper in Sensors 2023.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Virtex-7 VC707 FPGA evaluation board (custom RTL CNN accelerator, 100 MHz, 682 mW)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (Paderborn University test rig, motor-driven)",
+  "sensors": "current transducer (motor phase current); sampling 64 kHz",
+  "signals": "motor stator current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00135",
+  "title": "cnn hardware accelerator for real-time bearing fault diagnosis",
+  "file": "S00135 - cnn hardware accelerator for real-time bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Experimental Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 59927,
+  "truncated": false,
+  "input_tokens": 23278,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 23278,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.050496,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A 1-D CNN for bearing fault diagnosis (industrial machine tools/motors) is implemented as an FPGA hardware accelerator (Virtex-7 VC707) that runs inference on-device without cloud transfer. It was validated on the real Paderborn University bearing dataset (motor current signals) and published as a peer-reviewed paper in Sensors 2023.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Virtex-7 VC707 FPGA evaluation board (custom RTL CNN accelerator, 100 MHz, 682 mW)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (Paderborn University test rig, motor-driven)\",\"sensors\":\"current transducer (motor phase current); sampling 64 kHz\",\"signals\":\"motor stator current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

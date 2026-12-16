@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial CNC milling tool wear monitoring task (health monitoring) that implements physics-informed meta-learning and was validated with a real multi-condition wear experiment. The abstract only mentions 'real-time' monitoring and never states that inference runs on embedded or edge hardware. C4 is NR, which is not a reason to exclude by itself, but the mandatory C1-C3 are all MET, so the strict rule would give INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "indexable CNC milling inserts (tool wear)",
+  "sensors": "NR",
+  "signals": "time-frequency features from cutting process data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:25:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1941,
+  "output_tokens": 344,
+  "article_id": "S01728",
+  "doi": "10.1109/tase.2026.3676466",
+  "title": "DFS-TSPML: Distribution Feature Screening and Three-Stage Physical Information Meta-Learning for Multi-Condition Tool Wear Monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial CNC milling tool wear monitoring task (health monitoring) that implements physics-informed meta-learning and was validated with a real multi-condition wear experiment. The abstract only mentions 'real-time' monitoring and never states that inference runs on embedded or edge hardware. C4 is NR, which is not a reason to exclude by itself, but the mandatory C1-C3 are all MET, so the strict rule would give INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"indexable CNC milling inserts (tool wear)\",\"sensors\":\"NR\",\"signals\":\"time-frequency features from cutting process data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

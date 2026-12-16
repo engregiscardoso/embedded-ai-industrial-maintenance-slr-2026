@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C5",
+  "justification": "The work targets fault diagnosis of quadrotor helicopters (UAV/aerospace), not industry, manufacturing, IIoT or industrial equipment, so C1 fails. Validation is stated to use only SIL and HIL simulators that simulate faults, i.e. exclusively simulated data, so C5 fails.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "quadrotor helicopter (actuators and onboard sensors)",
+  "sensors": "NR (onboard flight sensors only; no extra sensors)",
+  "signals": "flight data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T16:40:01-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1184,
+  "output_tokens": 1937,
+  "article_id": "S01491",
+  "doi": "10.1109/tcyb.2025.3552364",
+  "title": "Effective Fault Diagnosis for a Quadrotor Helicopter: A Lightweight Transformer With Selective Patches and Channels Modules Method",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1,C5\",\n  \"justification\": \"The work targets fault diagnosis of quadrotor helicopters (UAV/aerospace), not industry, manufacturing, IIoT or industrial equipment, so C1 fails. Validation is stated to use only SIL and HIL simulators that simulate faults, i.e. exclusively simulated data, so C5 fails.\",\n  \"criteria_status\": {\"C1\": \"NOT_MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"quadrotor helicopter (actuators and onboard sensors)\",\n  \"sensors\": \"NR (onboard flight sensors only; no extra sensors)\",\n  \"signals\": \"flight data\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

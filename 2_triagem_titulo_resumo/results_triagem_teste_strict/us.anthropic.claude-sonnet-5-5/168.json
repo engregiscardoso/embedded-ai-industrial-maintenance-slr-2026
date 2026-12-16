@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system uses an edge-based ML model on a Raspberry Pi Pico W to detect faults (overcharge, overload, imbalance, thermal) in lead-acid batteries, with experimental validation and cloud predictive maintenance. The context is energy storage, UPS and industrial IoT. Battery health monitoring and fault detection are central, and inference runs at the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi Pico W with LTC3305 lead-acid balancer",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "lead-acid battery packs (energy storage/UPS)",
+  "sensors": "voltage, current, temperature sensing, balancer status (LTC3305)",
+  "signals": "voltage, current, temperature, balancer status",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:51:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1846,
+  "output_tokens": 371,
+  "article_id": "168",
+  "doi": "10.1109/NELeX69209.2026.11590249",
+  "title": "iot-enabled active battery balancing and edge ai for predictive monitoring systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system uses an edge-based ML model on a Raspberry Pi Pico W to detect faults (overcharge, overload, imbalance, thermal) in lead-acid batteries, with experimental validation and cloud predictive maintenance. The context is energy storage, UPS and industrial IoT. Battery health monitoring and fault detection are central, and inference runs at the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi Pico W with LTC3305 lead-acid balancer\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"lead-acid battery packs (energy storage/UPS)\",\"sensors\":\"voltage, current, temperature sensing, balancer status (LTC3305)\",\"signals\":\"voltage, current, temperature, balancer status\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

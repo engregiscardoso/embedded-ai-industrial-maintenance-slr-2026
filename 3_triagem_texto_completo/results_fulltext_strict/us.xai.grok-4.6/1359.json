@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The study's methods and results implement only classical acoustic signal processing (spectra, envelope analysis, kurtogram, characteristic frequencies BPFO/BPFI) on a motor test bench; CNN/supervised learning is claimed in the abstract and listed as a contribution but is not described, trained, or evaluated, and is deferred to future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "CompactRIO 9039 (Xilinx Kintex-7 FPGA 7K325T)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Dahlander induction motor bearings (BDE/BNDE)",
+  "sensors": "microphone array (three professional microphones); CompactRIO DAQ",
+  "signals": "acoustic emission / airborne sound",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:46:25-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1359",
+  "title": "Microphone Array-Driven Acoustic Emission Analysis for Advanced Bearing Fault Detection",
+  "file": "microphone array-driven acoustic emission analysis for advanced bearing fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: II. RELIABLE DATA FOR BEARIG FAULT DETECTION",
+    "method: III. CHARACTERISTIC FREQUENCIES OF THE VIBRATION SIGNALS",
+    "results: Microphone Array-Driven Acoustic Emission Analysis for Advanced Bearing Fault Detection",
+    "results: V. INDICATOR EVALUATION METHODS FOR FAULT DETECTION IN FREQUENCY DOMAIN",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19968,
+  "truncated": false,
+  "input_tokens": 5117,
+  "output_tokens": 3089,
+  "usage": {
+    "input_tokens": 5117,
+    "output_tokens": 3089,
+    "estimated_cost_usd": 0.031645,
+    "latency_s": 21.6
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C3\",\n \"justification\": \"The study's methods and results implement only classical acoustic signal processing (spectra, envelope analysis, kurtogram, characteristic frequencies BPFO/BPFI) on a motor test bench; CNN/supervised learning is claimed in the abstract and listed as a contribution but is not described, trained, or evaluated, and is deferred to future work.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"NOT_MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"CompactRIO 9039 (Xilinx Kintex-7 FPGA 7K325T)\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"Dahlander induction motor bearings (BDE/BNDE)\",\n \"sensors\": \"microphone array (three professional microphones); CompactRIO DAQ\",\n \"signals\": \"acoustic emission / airborne sound\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

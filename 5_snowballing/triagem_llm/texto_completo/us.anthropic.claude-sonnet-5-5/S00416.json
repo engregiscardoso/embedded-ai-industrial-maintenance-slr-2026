@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The Random Forest is trained offline and served through a Gradio web interface. The authors state that real-time operation on embedded or edge devices 'remains untested', and the Arduino Uno is used only for sensor acquisition, so C4 is not met. Validation relies primarily on a synthetic dataset, so C5 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno (sensor acquisition only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "single-phase and three-phase induction motors",
+  "sensors": "LM35 temperature sensor, ADXL345 accelerometer, voltage and current sensors",
+  "signals": "vibration, temperature, current, voltage, runtime",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00416",
+  "title": "ai driven predictive maintenance for single phase induction motor",
+  "file": "S00416 - ai driven predictive maintenance for single phase induction motor.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III HARDWARE DESCRIPTION",
+    "method: IV CASE STUDY AND PRACTICAL IMPLICATIONS",
+    "method: V LIMITATIONS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 20158,
+  "truncated": false,
+  "input_tokens": 8066,
+  "output_tokens": 351,
+  "usage": {
+    "input_tokens": 8066,
+    "output_tokens": 351,
+    "estimated_cost_usd": 0.019642,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The Random Forest is trained offline and served through a Gradio web interface. The authors state that real-time operation on embedded or edge devices 'remains untested', and the Arduino Uno is used only for sensor acquisition, so C4 is not met. Validation relies primarily on a synthetic dataset, so C5 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Uno (sensor acquisition only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"single-phase and three-phase induction motors\",\"sensors\":\"LM35 temperature sensor, ADXL345 accelerometer, voltage and current sensors\",\"signals\":\"vibration, temperature, current, voltage, runtime\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

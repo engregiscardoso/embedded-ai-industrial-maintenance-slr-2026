@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study classifies vibration faults in rotating machinery (SVM, NN, KNN) for predictive maintenance in a smart manufacturing context. However, the architecture is explicitly cloud-based (Siemens MindSphere, API, dashboard), with no sign of edge or embedded inference, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "rotating machinery (imbalance, mechanical looseness)",
+  "sensors": "NR",
+  "signals": "vibration (time-series and frequency domain)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:19:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1968,
+  "output_tokens": 308,
+  "article_id": "S00689",
+  "doi": "10.1177/09544054241260928",
+  "title": "Advancing architectural frameworks for vibration signature classification in rotating machinery",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study classifies vibration faults in rotating machinery (SVM, NN, KNN) for predictive maintenance in a smart manufacturing context. However, the architecture is explicitly cloud-based (Siemens MindSphere, API, dashboard), with no sign of edge or embedded inference, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rotating machinery (imbalance, mechanical looseness)\",\"sensors\":\"NR\",\"signals\":\"vibration (time-series and frequency domain)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

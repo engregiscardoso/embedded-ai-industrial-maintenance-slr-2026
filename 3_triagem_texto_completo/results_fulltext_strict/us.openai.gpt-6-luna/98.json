@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates deep-learning fault diagnosis for aircraft-engine gearboxes using vibration data collected from physical gearbox test benches. MobileNetV3-Small inference is deployed on ARM Cortex-A72 edge nodes, and the text identifies the work as a 2026 Measurement journal article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Quad-core ARM Cortex-A72 edge nodes (1.5 GHz, 8 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Aircraft-engine/accessory gearbox; helicopter planetary gearbox test platform",
+  "sensors": "Five accelerometers and a tachometer; models NR",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:08-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "98",
+  "title": "real-time aero-engine fault diagnosis using 5g edge computing and deep learning",
+  "file": "real-time aero-engine fault diagnosis using 5g edge computi.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Edge computing and its applications in fault diagnosis",
+    "method: 3. Two-dimensional convolutional neural network ( 2D-CNN ) for fault diagnosis",
+    "method: 4. Fault diagnosis model based on edge computing and deep learning",
+    "results: 5. Experiment setup and evaluation",
+    "results: 6. Discussion",
+    "conclusion: 7. Conclusion"
+  ],
+  "chars_sent": 80949,
+  "truncated": false,
+  "input_tokens": 16923,
+  "output_tokens": 641,
+  "usage": {
+    "input_tokens": 16923,
+    "output_tokens": 641,
+    "estimated_cost_usd": 0.002013,
+    "latency_s": 6.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates deep-learning fault diagnosis for aircraft-engine gearboxes using vibration data collected from physical gearbox test benches. MobileNetV3-Small inference is deployed on ARM Cortex-A72 edge nodes, and the text identifies the work as a 2026 Measurement journal article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Quad-core ARM Cortex-A72 edge nodes (1.5 GHz, 8 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Aircraft-engine/accessory gearbox; helicopter planetary gearbox test platform\",\"sensors\":\"Five accelerometers and a tachometer; models NR\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

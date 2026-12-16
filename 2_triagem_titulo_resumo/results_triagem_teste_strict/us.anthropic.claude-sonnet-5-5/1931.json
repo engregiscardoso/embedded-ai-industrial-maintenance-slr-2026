@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (I/P converter for pneumatic control valves) and focuses on health monitoring and fault classification using logistic regression trained on real-time data, so C1-C3 are met. The abstract does not state where inference runs. An IoT pressure transmitter is used only for data collection, with no edge or embedded deployment mentioned. The strict rule says to exclude only when a criterion is NOT_MET or when C1-C3 are NR. Here C4 is NR, so under the stated rule the paper would be INCLUDE, but the edge component is not evidenced, so this is a borderline case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "I to P converter (current-to-pressure converter) for pneumatic control valves",
+  "sensors": "IoT-enabled pressure transmitter",
+  "signals": "output pressure, control signal",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:45:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1755,
+  "output_tokens": 404,
+  "article_id": "1931",
+  "doi": "10.1109/ICECIE55199.2022.10000383",
+  "title": "Performance Monitoring of I to P converter using Data-Driven Model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (I/P converter for pneumatic control valves) and focuses on health monitoring and fault classification using logistic regression trained on real-time data, so C1-C3 are met. The abstract does not state where inference runs. An IoT pressure transmitter is used only for data collection, with no edge or embedded deployment mentioned. The strict rule says to exclude only when a criterion is NOT_MET or when C1-C3 are NR. Here C4 is NR, so under the stated rule the paper would be INCLUDE, but the edge component is not evidenced, so this is a borderline case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"I to P converter (current-to-pressure converter) for pneumatic control valves\",\"sensors\":\"IoT-enabled pressure transmitter\",\"signals\":\"output pressure, control signal\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

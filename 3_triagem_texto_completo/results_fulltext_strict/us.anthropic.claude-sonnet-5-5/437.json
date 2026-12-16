@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial CNC drilling of Inconel 718 with a CNN-LSTM for tool wear prediction (predictive maintenance) is implemented and evaluated on experimental machining data. The methodology says edge computing architectures process sensor data and make real-time predictions, which meets C4 under the lenient rule. However, the conclusion lists edge computing integration as future work, so the evidence is contradictory and weak.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "cutting tools (carbide, CBN, PCD drills) on a CNC machining center, drilling Inconel 718",
+  "sensors": "force sensors, accelerometers (vibration), acoustic emission sensors, IR thermal imaging (models NR)",
+  "signals": "cutting force, vibration, acoustic emission, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "437",
+  "title": "deep hybrid cnn–lstm framework for accurate tool wear prediction in machining inconel 718",
+  "file": "deep hybrid cnnlstm framework for accurate tool wear prediction in machining inconel 718.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATED WORKS",
+    "conclusion: IV. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 24500,
+  "truncated": false,
+  "input_tokens": 10392,
+  "output_tokens": 397,
+  "usage": {
+    "input_tokens": 10392,
+    "output_tokens": 397,
+    "estimated_cost_usd": 0.024754,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial CNC drilling of Inconel 718 with a CNN-LSTM for tool wear prediction (predictive maintenance) is implemented and evaluated on experimental machining data. The methodology says edge computing architectures process sensor data and make real-time predictions, which meets C4 under the lenient rule. However, the conclusion lists edge computing integration as future work, so the evidence is contradictory and weak.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"cutting tools (carbide, CBN, PCD drills) on a CNC machining center, drilling Inconel 718\",\"sensors\":\"force sensors, accelerometers (vibration), acoustic emission sensors, IR thermal imaging (models NR)\",\"signals\":\"cutting force, vibration, acoustic emission, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

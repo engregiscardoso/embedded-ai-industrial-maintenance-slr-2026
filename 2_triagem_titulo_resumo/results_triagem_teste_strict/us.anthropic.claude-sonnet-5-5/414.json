@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study addresses industrial motor fault detection and predictive maintenance with an implemented CNN-LSTM model on multi-sensor data. The ESP32 microcontrollers handle IoT acquisition and MQTT, but the abstract does not state that the CNN-LSTM runs on them. C4 is therefore NR, which does not exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller (data acquisition/IoT monitoring)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial motor",
+  "sensors": "temperature, vibration, RPM sensors",
+  "signals": "temperature, vibration, RPM time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:01:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1974,
+  "output_tokens": 339,
+  "article_id": "414",
+  "doi": "10.1109/GIEST66547.2025.11387085",
+  "title": "comprehensive industrial motor fault detection and predictive control: a hybrid deep learning and iot-based approach",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study addresses industrial motor fault detection and predictive maintenance with an implemented CNN-LSTM model on multi-sensor data. The ESP32 microcontrollers handle IoT acquisition and MQTT, but the abstract does not state that the CNN-LSTM runs on them. C4 is therefore NR, which does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller (data acquisition/IoT monitoring)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial motor\",\"sensors\":\"temperature, vibration, RPM sensors\",\"signals\":\"temperature, vibration, RPM time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1,C2,C3 met",
+  "justification": "The study applies a DNN to bearing health prediction in an Industry 4.0 5G setting, so C1-C3 are met. However, a 'prediction-as-a-service' model suggests server or cloud-based inference, and the abstract gives no evidence of edge or embedded deployment. Under the decision rule NR on C4 is not a reason to exclude, but the service-based architecture points to inference outside the device, so I lean toward exclusion. This is a borderline call.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "machine bearings",
+  "sensors": "NR",
+  "signals": "vibration time series converted to 3D grayscale images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:54:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1744,
+  "output_tokens": 352,
+  "article_id": "1998",
+  "doi": "10.1109/IISA52424.2021.9555538",
+  "title": "An AI-based Prediction-as-a-Service Model for Estimating Machine Bearing Health Status in Industry 4.0 5G Applications",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1,C2,C3 met\",\"justification\":\"The study applies a DNN to bearing health prediction in an Industry 4.0 5G setting, so C1-C3 are met. However, a 'prediction-as-a-service' model suggests server or cloud-based inference, and the abstract gives no evidence of edge or embedded deployment. Under the decision rule NR on C4 is not a reason to exclude, but the service-based architecture points to inference outside the device, so I lean toward exclusion. This is a borderline call.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"machine bearings\",\"sensors\":\"NR\",\"signals\":\"vibration time series converted to 3D grayscale images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

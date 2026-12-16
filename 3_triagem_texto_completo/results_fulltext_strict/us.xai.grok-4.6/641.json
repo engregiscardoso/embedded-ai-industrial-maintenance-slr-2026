@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a lightweight Transformer and LSTM classifier for industrial fault prediction and real-time detection under a federated cloud-edge architecture, with local inference and training on resource-constrained hardware. Validation uses a custom multi-month industrial sensor dataset from physical equipment (rotary machinery, pumps, motors, valves) plus real-world deployment tests.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B, Intel NUC",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "rotary machinery, pump system, motor, control valve",
+  "sensors": "temperature, vibration, current, voltage, pressure, flow",
+  "signals": "temperature, vibration, current, voltage, pressure, flow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:04:15-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "641",
+  "title": "fl-transformer: a privacy-preserving approach for predictive maintenance of distributed industrial equipment using multi-sensor edge intelligence",
+  "file": "FL-Transformer_A_Privacy-Preserving_Approach_for_Predictive_Maintenance_of_Distributed_Industrial_Equipment_Using_Multi-Sensor_Edge_Intelligence.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PREVIOUS STUDIES",
+    "results: IV. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 23466,
+  "truncated": false,
+  "input_tokens": 6221,
+  "output_tokens": 2279,
+  "usage": {
+    "input_tokens": 6221,
+    "output_tokens": 2279,
+    "estimated_cost_usd": 0.028728,
+    "latency_s": 24.0
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements a lightweight Transformer and LSTM classifier for industrial fault prediction and real-time detection under a federated cloud-edge architecture, with local inference and training on resource-constrained hardware. Validation uses a custom multi-month industrial sensor dataset from physical equipment (rotary machinery, pumps, motors, valves) plus real-world deployment tests.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi 4B, Intel NUC\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"rotary machinery, pump system, motor, control valve\",\n  \"sensors\": \"temperature, vibration, current, voltage, pressure, flow\",\n  \"signals\": \"temperature, vibration, current, voltage, pressure, flow\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

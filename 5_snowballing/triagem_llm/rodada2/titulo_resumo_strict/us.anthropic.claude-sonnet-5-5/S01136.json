@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study evaluates AI models for predictive maintenance of bearings on the NASA IMS dataset. It emulates resource-constrained (edge) and resource-rich configurations and measures latency, CPU and memory. The edge element is emulated, so C4 is only weakly supported, but it is not NOT_MET. Real public data is used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (emulated resource-constrained configuration)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:38:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1915,
+  "output_tokens": 296,
+  "article_id": "S01136",
+  "doi": "10.3390/su18136641",
+  "title": "A Resource-Aware Method for Evaluating AI Models in Data Streaming Systems for Predictive Maintenance",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study evaluates AI models for predictive maintenance of bearings on the NASA IMS dataset. It emulates resource-constrained (edge) and resource-rich configurations and measures latency, CPU and memory. The edge element is emulated, so C4 is only weakly supported, but it is not NOT_MET. Real public data is used.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (emulated resource-constrained configuration)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

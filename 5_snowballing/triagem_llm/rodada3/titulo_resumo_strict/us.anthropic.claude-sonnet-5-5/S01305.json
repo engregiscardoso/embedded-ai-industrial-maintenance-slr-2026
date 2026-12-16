@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a CNN to stator current for inter-turn fault diagnosis in an LSPMSM, so C1, C2 and C3 are met. Data come from an experimental 1 HP motor setup plus a verified model. The abstract does not say that inference runs on embedded or edge hardware; it mentions only online detection without extra hardware. Under the rule, NR on C4 is not grounds for exclusion by itself, but the abstract gives no edge/embedded evidence, and as a strict reviewer I judge the core embedded-AI focus absent.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "line start permanent magnet synchronous motor (LSPMSM), 1 HP",
+  "sensors": "NR",
+  "signals": "stator current (steady-state)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:06:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1854,
+  "output_tokens": 381,
+  "article_id": "S01305",
+  "doi": "10.1109/access.2020.2991137",
+  "title": "Convolutional Neural Network-Based Inter-Turn Fault Diagnosis in LSPMSMs",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a CNN to stator current for inter-turn fault diagnosis in an LSPMSM, so C1, C2 and C3 are met. Data come from an experimental 1 HP motor setup plus a verified model. The abstract does not say that inference runs on embedded or edge hardware; it mentions only online detection without extra hardware. Under the rule, NR on C4 is not grounds for exclusion by itself, but the abstract gives no edge/embedded evidence, and as a strict reviewer I judge the core embedded-AI focus absent.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"line start permanent magnet synchronous motor (LSPMSM), 1 HP\",\"sensors\":\"NR\",\"signals\":\"stator current (steady-state)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

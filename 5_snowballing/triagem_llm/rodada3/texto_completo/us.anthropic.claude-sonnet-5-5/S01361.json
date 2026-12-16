@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The data are generated entirely by a Simulink model of a PV system with simulated IGBT open-circuit faults. The edge-cloud platform (Jetson Xavier NX) only runs inference on these simulated signals, and the authors say real PV plants are future work. C5 is therefore NOT_MET, because validation used exclusively simulated data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX (edge node); HP ZBook laptop as cloud server",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "Three-phase PV inverter (IGBT open-circuit faults)",
+  "sensors": "NR (simulated three-phase current measurements)",
+  "signals": "Three-phase current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01361",
+  "title": "a compressed sensing and cnn‐based method for fault diagnosis of photovoltaic inverters in edge computing scenarios",
+  "file": "S01361 - a compressed sensing and cnn‐based method for fault diagnosis of photovoltaic inverters in edge computing scenarios.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 INTELLIGENT FAULT DETECTION AND DIAGNOSIS METHOD",
+    "method: 3 DATA SETS AND EDGE-CLOUD EXPERIMENT PLATFORM",
+    "results: Fault analysis",
+    "results: 4 EXPERIMENTS AND RESULTS",
+    "conclusion: 5 CONCLUSION"
+  ],
+  "chars_sent": 37171,
+  "truncated": false,
+  "input_tokens": 15811,
+  "output_tokens": 352,
+  "usage": {
+    "input_tokens": 15811,
+    "output_tokens": 352,
+    "estimated_cost_usd": 0.035142,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The data are generated entirely by a Simulink model of a PV system with simulated IGBT open-circuit faults. The edge-cloud platform (Jetson Xavier NX) only runs inference on these simulated signals, and the authors say real PV plants are future work. C5 is therefore NOT_MET, because validation used exclusively simulated data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX (edge node); HP ZBook laptop as cloud server\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Three-phase PV inverter (IGBT open-circuit faults)\",\"sensors\":\"NR (simulated three-phase current measurements)\",\"signals\":\"Three-phase current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

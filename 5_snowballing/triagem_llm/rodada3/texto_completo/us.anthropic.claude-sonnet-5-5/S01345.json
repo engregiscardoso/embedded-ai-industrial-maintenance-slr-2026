@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study covers conveyor belt damage detection in mining (C1, C2 MET) with a MobileNet-YOLOv4 model that was actually trained and tested (C3 MET). However, training and testing ran on a workstation (Xeon CPU, RTX2060S GPU, TensorFlow), and no embedded or edge device was used. 'Lightweight' is claimed only in terms of speed and parameter count. The edge/embedded deployment requirement is therefore not demonstrated, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (workstation with Xeon E5-2620V3 x2 and RTX 2060 Super GPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "mining belt conveyor belt",
+  "sensors": "camera (visual images)",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01345",
+  "title": "application of lightweight convolutional neural network for damage detection of conveyor belt",
+  "file": "S01345 - application of lightweight convolutional neural network for damage detection of conveyor belt.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Principles and Methodology",
+    "results: 3. Result and Discussion",
+    "conclusion: 4. Conclusions and Future Work"
+  ],
+  "chars_sent": 36272,
+  "truncated": false,
+  "input_tokens": 14724,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 14724,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.033358,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study covers conveyor belt damage detection in mining (C1, C2 MET) with a MobileNet-YOLOv4 model that was actually trained and tested (C3 MET). However, training and testing ran on a workstation (Xeon CPU, RTX2060S GPU, TensorFlow), and no embedded or edge device was used. 'Lightweight' is claimed only in terms of speed and parameter count. The edge/embedded deployment requirement is therefore not demonstrated, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (workstation with Xeon E5-2620V3 x2 and RTX 2060 Super GPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"mining belt conveyor belt\",\"sensors\":\"camera (visual images)\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The dataset is explicitly described as falsified/synthetic data (\"fake sensor data\"), so validation used only synthetic data (C5 NOT_MET). Edge deployment is only conceptual, with no hardware or on-device inference evaluated, and the authors concede real-time use on low-power systems may be hard.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "car engine",
+  "sensors": "temperature, RPM, fuel efficiency, tri-axial vibration, torque, power output (models NR)",
+  "signals": "temperature, RPM, vibration, torque, power, fuel efficiency",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1458",
+  "title": "Intelligent Engine Fault Detection Using LSTM and Edge Computing for Automotive Industry",
+  "file": "intelligent engine fault detection using lstm and edge computing for automotive industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODS AND MATERIALS",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 25534,
+  "truncated": false,
+  "input_tokens": 9763,
+  "output_tokens": 328,
+  "usage": {
+    "input_tokens": 9763,
+    "output_tokens": 328,
+    "estimated_cost_usd": 0.022806,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The dataset is explicitly described as falsified/synthetic data (\\\"fake sensor data\\\"), so validation used only synthetic data (C5 NOT_MET). Edge deployment is only conceptual, with no hardware or on-device inference evaluated, and the authors concede real-time use on low-power systems may be hard.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"car engine\",\"sensors\":\"temperature, RPM, fuel efficiency, tri-axial vibration, torque, power output (models NR)\",\"signals\":\"temperature, RPM, vibration, torque, power, fuel efficiency\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "TinySNN is an unsupervised spiking neural network implemented on a Cyclone V FPGA (6.36 mW dynamic power). It runs both training and inference on-device for bearing anomaly and fault detection, and was evaluated on the real NASA run-to-failure and induced bearing fault vibration datasets. Both datasets come from industrial-type test rigs, so C1 and C5 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Intel Cyclone V FPGA 5CEBA4F17I7",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings in rotating shaft test rigs (electric motor bearings)",
+  "sensors": "accelerometers (models not given)",
+  "signals": "vibration (raw, and FFT converted to spikes)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00892",
+  "title": "real-time anomaly detection using hardware-based unsupervised spiking neural network (tinysnn)",
+  "file": "S00892 - real-time anomaly detection using hardware-based unsupervised spiking neural network (tinysnn).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LEARNING ALGORITHMS",
+    "method: III. NETWORK DESIGN",
+    "method: V. TINYSNN IMPLEMENTATION AND TESTING",
+    "results: VI. PERFORMANCE METRICS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 27651,
+  "truncated": false,
+  "input_tokens": 11522,
+  "output_tokens": 376,
+  "usage": {
+    "input_tokens": 11522,
+    "output_tokens": 376,
+    "estimated_cost_usd": 0.026804,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"TinySNN is an unsupervised spiking neural network implemented on a Cyclone V FPGA (6.36 mW dynamic power). It runs both training and inference on-device for bearing anomaly and fault detection, and was evaluated on the real NASA run-to-failure and induced bearing fault vibration datasets. Both datasets come from industrial-type test rigs, so C1 and C5 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Intel Cyclone V FPGA 5CEBA4F17I7\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings in rotating shaft test rigs (electric motor bearings)\",\"sensors\":\"accelerometers (models not given)\",\"signals\":\"vibration (raw, and FFT converted to spikes)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

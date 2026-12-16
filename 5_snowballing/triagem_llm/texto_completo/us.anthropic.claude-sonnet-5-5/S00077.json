@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study classifies machine sounds (pump, valve, fan) from the MIMII dataset as normal or abnormal using supervised ML (RF, SVM, LR, AdaBoost, MLP) deployed on a fog server (an industrial controller unit or micro data center, tested on a 1.8 GHz Core i5 device). This addresses industrial fault detection with local edge/fog inference and real public data. The edge hardware is a fairly capable computer rather than a microcontroller, but it is still edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Fog server: 1.8 GHz Intel Core i5 device (ICU/MDC); Raspberry Pi (Cortex-A53) as end node for data collection",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "pump, valve, fan (MIMII dataset)",
+  "sensors": "microphone/audio sensors (MIMII recordings)",
+  "signals": "acoustic (LPC and MFCC features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00077",
+  "title": "fog-based intelligent machine malfunction monitoring system for industry 4.0",
+  "file": "S00077 - fog-based intelligent machine malfunction monitoring system for industry 4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 38677,
+  "truncated": false,
+  "input_tokens": 16072,
+  "output_tokens": 438,
+  "usage": {
+    "input_tokens": 16072,
+    "output_tokens": 438,
+    "estimated_cost_usd": 0.036524,
+    "latency_s": 6.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study classifies machine sounds (pump, valve, fan) from the MIMII dataset as normal or abnormal using supervised ML (RF, SVM, LR, AdaBoost, MLP) deployed on a fog server (an industrial controller unit or micro data center, tested on a 1.8 GHz Core i5 device). This addresses industrial fault detection with local edge/fog inference and real public data. The edge hardware is a fairly capable computer rather than a microcontroller, but it is still edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Fog server: 1.8 GHz Intel Core i5 device (ICU/MDC); Raspberry Pi (Cortex-A53) as end node for data collection\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"pump, valve, fan (MIMII dataset)\",\"sensors\":\"microphone/audio sensors (MIMII recordings)\",\"signals\":\"acoustic (LPC and MFCC features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

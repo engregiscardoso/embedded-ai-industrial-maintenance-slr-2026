@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The work performs IoT vibration condition monitoring with a statistical classification-based signal decomposition algorithm and time-frequency analysis, not implemented AI/ML models. The IoT2040 (and myRIO comparison) is used only for acquisition and streaming; analysis and threshold estimation run in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "IoT2040 Gateway; myRIO (local comparison)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC motor coupled to AC generator",
+  "sensors": "vibration sensors",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:12:41-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1170,
+  "output_tokens": 2292,
+  "article_id": "S01269",
+  "doi": "10.1109/jiot.2018.2835724",
+  "title": "IoT-Based Vibration Analytics of Electrical Machines",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C3,C4\",\n  \"justification\": \"The work performs IoT vibration condition monitoring with a statistical classification-based signal decomposition algorithm and time-frequency analysis, not implemented AI/ML models. The IoT2040 (and myRIO comparison) is used only for acquisition and streaming; analysis and threshold estimation run in the cloud.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"NOT_MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"IoT2040 Gateway; myRIO (local comparison)\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"DC motor coupled to AC generator\",\n  \"sensors\": \"vibration sensors\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

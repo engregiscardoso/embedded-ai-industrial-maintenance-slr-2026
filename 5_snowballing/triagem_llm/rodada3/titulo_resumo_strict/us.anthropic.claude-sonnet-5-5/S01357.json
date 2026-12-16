@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "Speed sensor fault diagnosis in induction motor drives using NARX-RVFL learning is industrial, fault-diagnosis focused, and implements ML. However, the abstract does not indicate that inference runs on embedded or edge hardware; it mentions only real-time tests. Under the rule, C4 NR alone is not a reason to exclude, so this is borderline. The abstract is also unclear on whether the data are real or simulated. Strict reading: the core C1-C3 are met, so INCLUDE would follow, but the drive-system context (C1) is only implicit.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor drive speed sensor",
+  "sensors": "speed sensor",
+  "signals": "speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:09:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1832,
+  "output_tokens": 690,
+  "article_id": "S01357",
+  "doi": "10.1109/tim.2021.3132053",
+  "title": "A Learning-Based Method for Speed Sensor Fault Diagnosis of Induction Motor Drive Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"Speed sensor fault diagnosis in induction motor drives using NARX-RVFL learning is industrial, fault-diagnosis focused, and implements ML. However, the abstract does not indicate that inference runs on embedded or edge hardware; it mentions only real-time tests. Under the rule, C4 NR alone is not a reason to exclude, so this is borderline. The abstract is also unclear on whether the data are real or simulated. Strict reading: the core C1-C3 are met, so INCLUDE would follow, but the drive-system context (C1) is only implicit.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor drive speed sensor\",\"sensors\":\"speed sensor\",\"signals\":\"speed\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection, applying the decision rule strictly: C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so the decision should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Speed sensor fault diagnosis in induction motor drives uses NARX-RVFL learning with residual evaluation, with offline and real-time tests. Edge/embedded deployment is not stated (NR), which is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor drive speed sensor\",\"sensors\":\"speed sensor\",\"signals\":\"speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

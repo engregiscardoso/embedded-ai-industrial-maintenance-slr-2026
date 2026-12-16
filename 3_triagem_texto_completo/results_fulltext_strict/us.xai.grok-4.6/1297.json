@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses Industry 4.0 CPS-based predictive maintenance with an implemented CNN for multi-class bearing fault diagnosis and classification, evaluated on the CWRU dataset. C4 is only discussed as a possible future placement (edge or cloud) without any actual on-device deployment or hardware details, which is NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:32:38-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1297",
+  "title": "a cyber-physical system approach for predictive maintenance",
+  "file": "a cyber-physical system approach for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CHARACTERISTICS AND CHALLENGES",
+    "method: III. PREDICTIVE MAINTENACE PROCESSES",
+    "method: IV. FAULT PREDICTION EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20610,
+  "truncated": false,
+  "input_tokens": 5563,
+  "output_tokens": 2990,
+  "usage": {
+    "input_tokens": 5563,
+    "output_tokens": 2990,
+    "estimated_cost_usd": 0.031973,
+    "latency_s": 24.0
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses Industry 4.0 CPS-based predictive maintenance with an implemented CNN for multi-class bearing fault diagnosis and classification, evaluated on the CWRU dataset. C4 is only discussed as a possible future placement (edge or cloud) without any actual on-device deployment or hardware details, which is NR and does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing\",\n  \"sensors\": \"accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses health-state estimation and degradation-pattern identification for pistons in an automotive aluminum die-casting process using implemented deep autoencoder clustering (DCNN + UMAP + k-means) on real factory time-series data, with explicit links to predictive maintenance. No criterion is shown to be violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "piston (die-casting injection machine)",
+  "sensors": "position, speed and pressure sensors (models NR)",
+  "signals": "position, speed, pressure time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:14:12-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1723",
+  "title": "Deep-Learning Clustering to Assess the Health State in a Die-Casting Process in the Automotive Industry",
+  "file": "deep-learning clustering to assess the health state in a die-casting process in the automotive industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CASE STUDY: THE ALUMINUM DIE-CASTING PROCESS IN AN AUTOMOTIVE FACTORY IN VALLADOLID, SPAIN",
+    "results: IV. PROPOSAL FOR ESTIMATING THE HEALTH STAGE OF THE PISTON AND RESULTS ON THE CASE STUDY",
+    "conclusion: V. DISCUSSION AND CONCLUSIONS"
+  ],
+  "chars_sent": 21615,
+  "truncated": false,
+  "input_tokens": 5732,
+  "output_tokens": 2337,
+  "usage": {
+    "input_tokens": 5732,
+    "output_tokens": 2337,
+    "estimated_cost_usd": 0.028035,
+    "latency_s": 26.1
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses health-state estimation and degradation-pattern identification for pistons in an automotive aluminum die-casting process using implemented deep autoencoder clustering (DCNN + UMAP + k-means) on real factory time-series data, with explicit links to predictive maintenance. No criterion is shown to be violated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"piston (die-casting injection machine)\",\n  \"sensors\": \"position, speed and pressure sensors (models NR)\",\n  \"signals\": \"position, speed, pressure time series\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

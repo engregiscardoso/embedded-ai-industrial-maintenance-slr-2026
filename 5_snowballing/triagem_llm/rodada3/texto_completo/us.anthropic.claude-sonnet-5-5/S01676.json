@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study addresses anomaly detection in a real loader gearbox (C1, C2, C3 met, C5 met). However, the text states the computational model is deployed on a cloud platform and the TBox only acquires and transmits data, so inference runs in the cloud, not on an embedded or edge device. Lightweight design is claimed but no embedded deployment is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (TBox used only for data acquisition and transmission)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "loader gearbox (planetary gears, straight gears, bearings)",
+  "sensors": "wideband MEMS accelerometer (0-24 kHz) and a speed sensor",
+  "signals": "vibration (CWT time-frequency images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01676",
+  "title": "contrastive learning-based dual autoencoder for anomaly detection in loader gearboxes",
+  "file": "S01676 - contrastive learning-based dual autoencoder for anomaly detection in loader gearboxes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. ACQUISITION SYSTEM FOR GEARBOX MONITORING",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 22613,
+  "truncated": false,
+  "input_tokens": 9351,
+  "output_tokens": 363,
+  "usage": {
+    "input_tokens": 9351,
+    "output_tokens": 363,
+    "estimated_cost_usd": 0.022332,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study addresses anomaly detection in a real loader gearbox (C1, C2, C3 met, C5 met). However, the text states the computational model is deployed on a cloud platform and the TBox only acquires and transmits data, so inference runs in the cloud, not on an embedded or edge device. Lightweight design is claimed but no embedded deployment is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (TBox used only for data acquisition and transmission)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"loader gearbox (planetary gears, straight gears, bearings)\",\"sensors\":\"wideband MEMS accelerometer (0-24 kHz) and a speed sensor\",\"signals\":\"vibration (CWT time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

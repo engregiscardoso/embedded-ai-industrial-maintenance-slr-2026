@@ -1,0 +1,261 @@
+﻿study_id,bib_key,spq9_challenges,spq9_answer
+20,wei2026tfgmamba,"Scarcity of data or fault samples; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","High-frequency raw signals with noise and excessive dimensionality (>60k points/sample) hinder convergence; need to define first prediction time (healthy vs degradation); bearings with catastrophic, highly non-stationary composite faults excluded; limited run-to-failure samples (leave-one-out CV); operating-condition variability."
+32,rajasekar2026smart,"Scarcity of data or fault samples; Labelling; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Need for labeled normal/faulty data (collected from the target machine); scarcity of fault data (unsupervised learning suggested for unknown faults); behaviour drift over time; noise affecting features.
+41,janani2026hybrid,"Scarcity of data or fault samples; Laboratory, induced, or single-source data; Labelling; Operating-condition variability, drift, and domain shift","Scarcity of labeled real failures (expensive and infrequent), addressed with simulated faults; non-stationary data due to environmental/operational variation and component tolerances."
+44,sanchez2026framework,"Scarcity of data or fault samples; Labelling; Class imbalance; Operating-condition variability, drift, and domain shift","Non-IID heterogeneous data across machines; uneven/intermittent machine usage leading to insufficient weekly data; class imbalance; labels derived from operating limits/manuals/expert knowledge (start-up periods labeled normal); concept/data drift from temporary operational changes degrading static models (weeks 31–32, 42–43)."
+57,qiao2026lightweight,"Scarcity of data or fault samples; Labelling; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Noisy RUL labels; limited run-to-failure bearings (train/test split by bearing); varying operating conditions.
+72,fahmy2026predictive,"Scarcity of data or fault samples; Labelling; Class imbalance; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Severe class imbalance (234 failures in ~15.7M rows); lack of labeled failure data (labels built from alarms, technician logs, customer outages, SLA violations); labelling bias of threshold-based labels; temporal leakage risk; concept drift with ageing/seasons; sensor calibration drift; volatile environmental variables."
+155,huang2026lmsconvnet,Scarcity of data or fault samples; Class imbalance,"Severe class imbalance (sludge and fiber >60%, others <7%) addressed by CycleGAN; scarce minority samples; size-distribution bias in data partitioning (multiscale interval partitioning)."
+157,zhezherya2026lightweight,"Class imbalance; Noise, missing values, and data quality",Class imbalance (3.3% and 6.6% failure rates); datasets lack high-frequency vibration and multimodal fusion; regression (RUL) not covered.
+239,venkateswarlu2025hybrid,"Labelling; Noise, missing values, and data quality","Noisy, high-dimensional and dynamic sensor data; labeling of windows as faulty/normal."
+309,hakam2026edge,"Laboratory, induced, or single-source data; Operating-condition variability, drift, and domain shift",Lack of public embedded vibration datasets (authors released one); lab-only data with limited operating variability.
+337,tran2026design,"Scarcity of data or fault samples; Laboratory, induced, or single-source data; Class imbalance","Class imbalance (stratified sampling, class-weighted loss); limited dataset from controlled stress tests; need for more diverse real-world failure signatures."
+345,wang2026cryoformer,"Scarcity of data or fault samples; Laboratory, induced, or single-source data; Noise, missing values, and data quality","Scarcity of cryopump fault data (requires disassembly and long tests, so faults artificially induced); noise; measurement uncertainty (±11.56% amplitude); risk of leakage between adjacent segments handled by chronological split."
+361,badour2026calibrated,"Labelling; Class imbalance; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Noisy labels (vision-based onset with human verification), class imbalance (~12% positives), leakage risk (job-level splits), missing data and sensor drift, distribution shift between printers/materials."
+363,shoba2026whispernet,"Scarcity of data or fault samples; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Noise and variable loads in real-world data; need for augmentation (Gaussian noise, time warping); generalization to unseen machines (motor-wise split); temporal leakage avoidance."
+411,kadechkar2025connected,"Operating-condition variability, drift, and domain shift",Overlapping signatures across operating modes; limited experimental data requiring additional collection; single-DT models overfit (<50% validation).
+455,chen2025design,"Operating-condition variability, drift, and domain shift",Heterogeneous data (images and time series); small training data handled by U-Net.
+552,kim2025edge,"Scarcity of data or fault samples; Labelling; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Lack of labeled failure data (unsupervised first stage); labels built from technician knowledge, repair records and statistics; outliers (IQR), missing values (interpolation/hold), unit heterogeneity, time synchronization (NTP)."
+567,martins2025edge,"Scarcity of data or fault samples; Labelling; Class imbalance; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift; Hardware-imposed data limits","Severe class imbalance (3.2% fault records in the full dataset) and scarce labeled fault data (motivating unsupervised AEs trained only on normal data); ambiguous intervals around failures (excluded via pre/post-failure buffers); redundant correlated variables. Divergence: the test set used for the detailed LSTM-AE report (Table 3) is ~52.5% anomalous (52,642 of 100,197), not 3.2%, so its precision/recall/F1 do not reflect the native imbalance."
+604,delafuente2025enhancing,"Labelling; Operating-condition variability, drift, and domain shift",Labels assigned from daily maintenance engineer diagnostic reports (not event-based); non-stationary operating conditions in mining.
+641,li2025fl,"Scarcity of data or fault samples; Labelling; Class imbalance; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift; Hardware-imposed data limits","Data imbalance (fault proportions 6–15%), heterogeneous sensors and sampling rates across equipment, label-flipping attacks; augmentation with Gaussian noise."
+866,senthilkumar2025ai,"Laboratory, induced, or single-source data; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Laboratory-induced faults vs non-linear natural fault evolution; noise/interference; outliers (Hampel filter); distribution shift (CWRU validation).
+692,barbadekar2025optimized,"Scarcity of data or fault samples; Laboratory, induced, or single-source data; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Limited dataset diversity (laboratory states only); controlled conditions; real-world noise and load variability.
+694,velasco2025interpretable,"Labelling; Class imbalance; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Missing/corrupted values from communication losses (imputation), noise, heterogeneity; imprecise time alignment of maintenance-log labels; class imbalance; Encoder faults underrepresented."
+696,Montes_S_nchez_2025,"Scarcity of data or fault samples; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Small dataset from few cassettes; need for varied operating conditions; environmental noise; long-term failure data unavailable.
+709,prakash2025hybrid,"Scarcity of data or fault samples; Class imbalance; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Class imbalance for rare failure types; noise; sensor drift; unseen operating regimes.
+746,vashishth2025device,"Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Industrial background noise; transferability to new datasets/environments requires tuning.
+747,martinezrau2025ondevice,"Scarcity of data or fault samples; Labelling; Class imbalance; Operating-condition variability, drift, and domain shift","Class imbalance (few abnormal cycles), time-consuming expert labeling, machine drift/wear and maintenance changing data distributions, seasonal temperature effects on oil viscosity."
+68,tran2026secure,"Laboratory, induced, or single-source data; Labelling",Labeled data obtained by inducing faults in lab; need to expand dataset with diverse real-world fault signatures.
+855,safiullin2025investigation,"Scarcity of data or fault samples; Labelling; Operating-condition variability, drift, and domain shift; Privacy and data sharing","Scarcity of labeled fault data, rare failures, concept drift (wear, regime changes, retrofits), non-IID data across sites, privacy constraints."
+894,chen2025uav,"Noise, missing values, and data quality; Privacy and data sharing",Small and vague defect features masked by complex backgrounds; multi-source data fusion; sensitive critical infrastructure data.
+898,keshavarz2025containerized,"Scarcity of data or fault samples; Labelling; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Lack of labeled data and degradation-stage data, limited historical data for new components, data drift, noise (tested with SNR 5–30 dB)."
+899,mayaluri2025computational,Scarcity of data or fault samples,Need for substantial historical and real-time datasets.
+958,artiushenko2024resource,"Labelling; Class imbalance; Operating-condition variability, drift, and domain shift","Highly imbalanced dataset (91.94% vs 8.06%), manual labeling via microscope wear measurement, high variance of tool life."
+972,Zhao_2024_I2MTC,"Operating-condition variability, drift, and domain shift; Hardware-imposed data limits",Short windows may miss fault signatures; generalization across environments.
+973,lazzaro2024edgepd,"Class imbalance; Operating-condition variability, drift, and domain shift",Small unbalanced dataset (210 observations); model drift and aging over time; data security during retraining.
+981,bonci2024echo,Labelling,"Null data when machine off, irrelevant fields, labeling difficulty, need for longer time series, product-dependent variation, system degradation over time."
+1015,dagostino2024optimizing,"Noise, missing values, and data quality","Training data lacking abrupt fluctuations (spikes), NaN/zero values and outliers removal."
+1144,Mian_2023,Not reported,Not reported.
+1162,Ringler_2023,"Scarcity of data or fault samples; Noise, missing values, and data quality",Difficulty obtaining separate fault data; possible signal nonlinearities.
+1176,Chen_2023_ISLPED,"Scarcity of data or fault samples; Noise, missing values, and data quality",No public self-powered sensor dataset; distorted signals; unknown anomalies detected via low confidence threshold.
+1214,puertosantana2022asymmetric,"Scarcity of data or fault samples; Class imbalance; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Scarce and expensive run-to-failure data, highly unbalanced data, multiple failure modes, noise, nonstationary degradation and concept drift."
+1216,Becker_2022,Scarcity of data or fault samples; Labelling; Privacy and data sharing,"Sparse anomaly data per machine, lack of labels (unsupervised), data privacy restrictions preventing sharing, few anomalies in industrial dataset."
+1219,Bertocco_2022,"Laboratory, induced, or single-source data; Operating-condition variability, drift, and domain shift",Similar spectral signatures among fault classes; lab data with artificially induced (EDM) faults; need for different operating conditions and geometries.
+1265,xu2021multi,"Class imbalance; Noise, missing values, and data quality",Experimental dataset with emulated (incipient) faults whose short-circuit current is electronically limited to the rated current (not fully representative of real faults); unbalanced classes (per-class normalized confusion matrices used); similar signatures among incipient fault classes (HI-1/LI-1 confusion); fault-phase bias when using a single current sensor in prior work; faults do not propagate across vibration axes.
+1316,akhtari2019intelligent,"Labelling; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Manual labeling of captured data; noise and complicated load situations in real environments.
+1332,burresi2019machine,"Scarcity of data or fault samples; Operating-condition variability, drift, and domain shift",Changes in environmental conditions altering normal behavior (drift); limited training data (~1 min per state); need for anomaly injection to validate.
+1342,panfilov2018building,"Labelling; Operating-condition variability, drift, and domain shift",Erroneous and incomplete data requiring cleansing/filtering at the edge; need for labeled cross-validation data to select threshold.
+1357,sui2026eclad,"Scarcity of data or fault samples; Labelling; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Massive multivariate heterogeneous sensor streams; noise requiring threshold and voting filters; lack of labeled anomalies (unsupervised training).
+1411,lee2026rt,"Class imbalance; Operating-condition variability, drift, and domain shift","Sensor drift and scale variations (handled by RevIN), extreme class imbalance (WADI 95:5)."
+1468,garay2026multimodal,"Scarcity of data or fault samples; Labelling; Operating-condition variability, drift, and domain shift","Impracticality of obtaining labeled fault data, limited dataset, single-session acquisitions, distribution shift after sensor remounting, unsafe to collect severe-fault data for long."
+1480,xu2026research,"Scarcity of data or fault samples; Laboratory, induced, or single-source data; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Small-sample industrial data (scarce fault samples; addressed with hybrid augmentation, 200 samples per class subset); environmental noise; limited operating conditions (no extreme speed/temperature/humidity); laboratory bench data only. Divergence: Sec. 4.4 lists 'single experimental object' (1.5T engine only), although Sec. 3.7/Table 4 report cross-engine validation on 2.0T diesel and 1.2T range-extender engines."
+1483,xu2026multimodal,"Scarcity of data or fault samples; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift; Privacy and data sharing","Up to 30% missing data, spike outliers, asynchronous sampling of modalities, sensor drift, rare failure samples, data release restrictions, bias toward one spindle class."
+1493,elboughardini2026effective,"Laboratory, induced, or single-source data; Labelling; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Label harmonization across datasets, data leakage from overlapping windows, variable speed domain shift, noise, laboratory-only data, concept drift from wear."
+1554,markovic2025hybrid,"Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Background noise of varying levels (trained only on noise-free data); short segments; strong unpredictable disturbances (stress test).
+1623,congzhong2025research,"Noise, missing values, and data quality","Fragmented multisource data, noise (wavelet denoising), reliance on manual records."
+1819,bengherbia2024design,Not reported,Not reported.
+1956,delasmorenas2022predictive,Not reported,Not reported.
+2000,chen2021embedded,Not reported,Not reported.
+S00002,camarenamartinez2014empirical,"Scarcity of data or fault samples; Operating-condition variability, drift, and domain shift",Startup transient is short and non-stationary; only 1024 samples available per test
+S00005,hou2012novel,Not reported,NA
+S00008,uhlmann2015condition,Not reported,NA
+S00026,park2018lired,Not reported,NA
+S00039,lu2019situ,"Noise, missing values, and data quality",Robustness to noise tested at several signal-to-noise ratios
+S00041,liang2019fog,"Noise, missing values, and data quality",Noise and long signal sequences reduce CNN accuracy and efficiency
+S00043,ke2019single,Other,More experiments needed to improve accuracy and stability
+S00050,markiewicz2019predictive,Hardware-imposed data limits,Dataset had to be tailored (downsampled) to fit the node's limits
+S00077,v2021fog,"Noise, missing values, and data quality",Background noise in industrial sound (tests down to 0 dB SNR)
+S00081,huang2021digital,"Noise, missing values, and data quality",Reliance on high-quality real-time data
+S00096,shi2021cloud,Privacy and data sharing,"Cloud models need large amounts of machine data, raising privacy concerns"
+S00099,mostafavi2021novel,Not reported,NA
+S00105,gultekin2022real,Not reported,NA
+S00126,antonini2023adaptable,Not reported,NA
+S00127,delasmorenas2023edge,"Laboratory, induced, or single-source data; Operating-condition variability, drift, and domain shift",Model trained on a public dataset had to transfer to a different machine
+S00133,an2023edge,Not reported,NA
+S00135,chung2023cnn,"Scarcity of data or fault samples; Operating-condition variability, drift, and domain shift",Generated (synthetic) samples did not generalize; only part of test images run on FPGA
+S00142,chen2023lopdm,Scarcity of data or fault samples; Hardware-imposed data limits,Small data number and very short windows
+S00147,wang2023structurally,"Scarcity of data or fault samples; Labelling; Noise, missing values, and data quality",Noisy signals; need for semi/self-supervised learning when labels are scarce
+S00157,liao2023bearingpga,"Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Generalization across machines and noisy conditions
+S00162,aung2024embedded,"Scarcity of data or fault samples; Laboratory, induced, or single-source data; Class imbalance",Only normal-operation data plus induced faults for one fan; balanced classes needed
+S00173,wang2024adaptive,"Operating-condition variability, drift, and domain shift; Hardware-imposed data limits",Sampling window must match sensor rate and network speed
+S00176,chen2024novel,"Noise, missing values, and data quality",Limited and noisy training images
+S00188,martinezrau2024tinyml,"Class imbalance; Operating-condition variability, drift, and domain shift",Seasonal variation; imbalanced multi-class states
+S00218,li2025msdf,"Scarcity of data or fault samples; Labelling; Operating-condition variability, drift, and domain shift",Few labelled samples; unsuitable historical datasets hurt transfer learning
+S00244,bolat2025decentralized,Not reported,NA
+S00259,gao2025edge,Scarcity of data or fault samples,Limited training data for the target machine
+S00264,jebari2025vision,Scarcity of data or fault samples; Class imbalance,Rare damage types required extra public images; class imbalance
+S00270,strantzalis2022operational,"Noise, missing values, and data quality",Background noise environments had to be included in the dataset
+S00273,dagostino2024scalable,Not reported,NA
+S00277,arciniegas2025iot,"Noise, missing values, and data quality",Noise in the data; removal of uninformative features
+S00295,ding2023edge,"Laboratory, induced, or single-source data; Noise, missing values, and data quality",Noise affects recognition; need for own data beyond CWRU
+S00299,mp2023nn,"Class imbalance; Operating-condition variability, drift, and domain shift; Hardware-imposed data limits",Imbalanced data (PU) and different sampling rates across datasets
+S00323,cong2024real,"Scarcity of data or fault samples; Operating-condition variability, drift, and domain shift",Limited coverage of real operating states
+S00326,liang2024one,"Laboratory, induced, or single-source data",Real-world scenarios differ from existing datasets
+S00333,li2025litediagnet,"Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Noisy signals and changing working conditions
+S00361,martinezrau2025device,Scarcity of data or fault samples; Labelling,Scarcity of labelled operating-mode data
+S00368,uselis2025signal,Other,Co-occurring faults complicate diagnosis; feature elimination by correlation alone is risky
+S00385,araujo2025evaluating,"Operating-condition variability, drift, and domain shift",Each application needs model fine-tuning
+S00402,linaresbarranco2025chiller,Scarcity of data or fault samples,"Small dataset (1,335 samples) needed spike-distribution techniques"
+S00440,aasa2026physics,Not reported,NA
+S00445,arivazhagi2026pidl,"Laboratory, induced, or single-source data; Operating-condition variability, drift, and domain shift",Only a laboratory benchmark; poor cross-load generalization
+S00450,oleslav2026edge,Not reported,NA
+S00480,hnatushenko2026real,Scarcity of data or fault samples,Very few positive (failure) windows
+S00496,alhusaini2025ai,"Noise, missing values, and data quality",Missing values needed imputation
+S00497,carvalho2026edge,Not reported,NA
+S00498,reyesmartinez2026edge,"Scarcity of data or fault samples; Laboratory, induced, or single-source data",Only one failure mode and small holdouts; weak separability at the incipient stage
+S00535,lin2026real,"Laboratory, induced, or single-source data",Independent post-deployment field samples needed for fair testing
+S00544,uselis2026reducing,Not reported,NA
+S00553,cabalyepez2012fpga,Not reported,NA
+S00563,garciaramirez2012smart,Not reported,NA
+S00612,pham2020deep,Not reported,NA
+S00620,abbasi2021outliernets,Scarcity of data or fault samples,Few public acoustic datasets
+S00639,antonini2022tiny,Not reported,NA
+S00642,ren2022lm,Class imbalance,Lack and imbalance of fault data; similar faults are easily confused
+S00644,antonini2022tinyml,Not reported,NA
+S00668,chen2023self,"Noise, missing values, and data quality; Hardware-imposed data limits",Distortion from very low sampling rates
+S00691,vondaniken2024tiny,Not reported,NA
+S00695,ren2024lightweight,"Noise, missing values, and data quality",Robustness to anomalous inputs
+S00730,ciobotaru2025explainable,"Operating-condition variability, drift, and domain shift","Only 1,000 observations; little operational variability"
+S00748,fu2022lightfd,"Scarcity of data or fault samples; Laboratory, induced, or single-source data",No public dataset of transformer faults
+S00751,huang2023ffkd,Not reported,NA
+S00757,kayan2025real,Not reported,NA
+S00763,neuzil2013distributed,Scarcity of data or fault samples,Faulty-state data unavailable (one-class training on healthy state)
+S00773,wei2018machine,Not reported,NA
+S00778,khan2019system,Not reported,NA
+S00780,zamudioramirez2020smart,Not reported,NA
+S00790,perminov2020fault,Not reported,NA
+S00794,mukherjee2021light,"Labelling; Operating-condition variability, drift, and domain shift",Generalization across datasets; unlabeled data (IMS)
+S00799,liu2021automatically,"Labelling; Noise, missing values, and data quality",Limited labelled health-condition data; noise
+S00802,zamudioramirez2021smart,Not reported,NA
+S00808,bazan2022embedded,Not reported,NA
+S00815,shim2022unsupervised,Scarcity of data or fault samples,Scarcity of abnormal data
+S00816,shan2022fast,Hardware-imposed data limits,Large data volumes at high sampling rates
+S00821,hou2022machine,Not reported,NA
+S00827,chen2022noise,Scarcity of data or fault samples; Class imbalance,Limited training samples and strong class imbalance
+S00829,li2023distributed,Not reported,NA
+S00831,failing2023tool,Not reported,NA
+S00847,xie2023online,Not reported,NA
+S00861,kozovsky2023implementation,Not reported,NA
+S00873,osorniorios2024fpga,Not reported,NA
+S00883,hu2024fast,"Operating-condition variability, drift, and domain shift",Variable working conditions shift data distributions
+S00892,mehrabi2024real,Not reported,NA
+S00897,huang2024edge,Not reported,NA
+S00901,lee2024frfconv,"Noise, missing values, and data quality",Noisy environments (tests at −4 to 4 dB SNR)
+S00902,han2024mkd,"Operating-condition variability, drift, and domain shift",Variable-speed conditions
+S00920,prasetio2024sound,"Noise, missing values, and data quality",Noise in recordings
+S00921,mascolini2024varade,Not reported,NA
+S00922,wang2024edge,"Scarcity of data or fault samples; Operating-condition variability, drift, and domain shift",Few target-domain samples
+S00931,Zhou_2024,Not reported,NA
+S00939,ma2024predictive,Not reported,NA
+S00948,li2025sdmc,Not reported,NA
+S00950,lu2025unknown,Labelling,Unknown faults lack labelled samples
+S00953,chen2024application,Not reported,NA
+S00958,jiao2025lightweight,Labelling,Labelling cost; sensor placement errors
+S00959,delasmorenas2025streamlined,"Operating-condition variability, drift, and domain shift",Speed and load variations
+S00964,walani2025edge,Not reported,NA
+S00968,lee2025hybrid,Scarcity of data or fault samples; Labelling,Scarcity of labelled faulty data
+S00970,zhu2025black,"Labelling; Class imbalance; Operating-condition variability, drift, and domain shift",No labels in the target domain; class imbalance
+S00991,bao2025adaptive,Not reported,NA
+S01002,zhu2025embedded,Not reported,NA
+S01008,luo2025multimodal,Scarcity of data or fault samples,Multimodal data alignment; edge data scarcity
+S01025,shukla2025intelligent,Scarcity of data or fault samples,"Small dataset (2,250 samples)"
+S01027,jumaa2025deep,"Laboratory, induced, or single-source data",Only CWRU benchmark used
+S01029,li2025physics,Not reported,NA
+S01035,ayadi2025leveraging,Scarcity of data or fault samples,Small in-house dataset (753 samples); 73.19% accuracy on unseen data
+S01036,huang2025mobikanvit,Not reported,NA
+S01051,ji2026explainable,Not reported,NA
+S01066,timmer2026low,Not reported,NA
+S01067,zhu2026efficient,"Noise, missing values, and data quality",Noise masking impact signals
+S01083,li2026segmn,"Laboratory, induced, or single-source data",Most models are only validated in software on public data
+S01101,zhu2026selfpowered,"Operating-condition variability, drift, and domain shift",Variable speed and load conditions
+S01102,dsa2025wireless,Not reported,NA
+S01103,han2026fedakd,Class imbalance,Device resource imbalance; non-IID data
+S01114,tan2026array,Not reported,NA
+S01117,zhan2026edge,Not reported,NA
+S01124,bao2026adaptive,"Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift","Non-stationary, noisy motor signals"
+S01129,matoscarvalho2026embedded,Scarcity of data or fault samples; Class imbalance,Imbalanced data (few abnormal motors)
+S01132,lu2026novel,Other,Leak signals with very similar spectra
+S01142,pryma2026deployment,"Laboratory, induced, or single-source data; Operating-condition variability, drift, and domain shift",Only CWRU benchmark; lacks real variability
+S01149,fei2026lightweight,Other,Graph topology often partially unknown
+S01150,wkoodtalang2026real,Scarcity of data or fault samples,Model trained only on normal operating data
+S01151,savu2026low,"Operating-condition variability, drift, and domain shift",Domain shift between recordings (as in MIMII DUE)
+S01152,zhu2026edge,"Operating-condition variability, drift, and domain shift",Domain shift between microphones and recording sites
+S01164,xu2026cpunpu,Not reported,NA
+S01165,zhou2026robust,"Labelling; Noise, missing values, and data quality",Low SNR conditions require noise-aware labels
+S01169,rokohl2026design,"Noise, missing values, and data quality",Air-cut segments had to be removed
+S01173,mascolini2026varade,"Noise, missing values, and data quality",Flaws in popular public anomaly datasets
+S01174,zhu2026energy,"Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Data quality issues; varying conditions
+S01176,knap2026edge,"Operating-condition variability, drift, and domain shift",Domain shift between drive-end and fan-end sensors
+S01177,sewioo2026assembly,Scarcity of data or fault samples,"New, unpublished dataset"
+S01189,yang2026kd,Labelling,Healthy samples dominate; new conditions arrive without labels
+S01211,fukuda2026proposal,"Laboratory, induced, or single-source data",Only benchmark data; real equipment data still needed
+S01216,shukla2026real,Class imbalance,Naturally imbalanced dataset
+S01217,silvajuarez2026fpga,"Scarcity of data or fault samples; Noise, missing values, and data quality",Only 192 records; leakage-aware validation needed
+S01218,zheng2026ewc,"Operating-condition variability, drift, and domain shift",Non-stationary streaming data
+S01220,wu2026physical,"Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Noise and blurred features at low speed
+S01221,smaali2026secure,"Laboratory, induced, or single-source data; Noise, missing values, and data quality",Leakage between overlapping windows inflates CWRU accuracies
+S01223,li2026directhf,"Operating-condition variability, drift, and domain shift",Distribution shifts across working conditions
+S01225,brigadoi2026tinyml,Not reported,NA
+S01231,aziz2026iot,"Laboratory, induced, or single-source data",Lab-scale data only
+S01242,andrianov2026resource,"Operating-condition variability, drift, and domain shift",Feature engineering choices and condition shifts
+S01247,hou2011induction,Not reported,NA
+S01290,bose2019adepos,Scarcity of data or fault samples,Insufficient failure data
+S01301,li2020edge,Scarcity of data or fault samples,Few samples of new defects (augmentation used)
+S01311,qiao2020tool,Not reported,NA
+S01316,wang2020mbnn,Class imbalance,Category imbalance in number and difficulty
+S01337,guerreirocarvalhocunha2021machine,Not reported,NA
+S01341,tan2021fpga,Not reported,NA
+S01356,wang2021fast,Not reported,NA
+S01387,loukatos2023device,Other,More training variants needed to improve accuracy
+S01388,shubita2023fault,Scarcity of data or fault samples,Small dataset (5-fold CV)
+S01390,lu2023physics,"Laboratory, induced, or single-source data; Noise, missing values, and data quality; Operating-condition variability, drift, and domain shift",Training data are clean lab data while field data are noisy and vary in speed
+S01392,ji2023iterative,Not reported,NA
+S01395,knap2023boosted,Not reported,NA
+S01398,he2023network,Not reported,NA
+S01407,fu2023edgecog,Not reported,NA
+S01418,lu2023compressed,"Noise, missing values, and data quality",Noise robustness tested
+S01422,wu2023hardware,Scarcity of data or fault samples,Limited samples and mixed faults not addressed
+S01430,liang2023multiplier,Not reported,NA
+S01431,hoyer2023hardware,"Laboratory, induced, or single-source data",Training data limited to specific conditions
+S01434,syu2023one,"Noise, missing values, and data quality",Industrial noise and disturbances
+S01443,rui2024signal,Not reported,NA
+S01461,pietrzak2024low,Scarcity of data or fault samples,Small balanced dataset
+S01488,kong2025online,Not reported,NA
+S01505,qian2025real,Not reported,NA
+S01522,fang2023lightweight,"Noise, missing values, and data quality",Environmental noise in field recordings
+S01524,yao2024online,Not reported,NA
+S01531,nguyen2025efficient,"Laboratory, induced, or single-source data",Many methods validated only on controlled datasets
+S01533,luo2026novel,"Laboratory, induced, or single-source data",Benchmarks ignore differences between device individuals and compound faults
+S01534,lu2026tinylsn,"Noise, missing values, and data quality",Platform noise and adjacent-valve similarity
+S01535,chen2026ltfanet,"Labelling; Noise, missing values, and data quality",Inconsistent severity labels across datasets
+S01536,cabalyepez2014realtime,Not reported,NA
+S01542,amezquitasanchez2016fractal,Scarcity of data or fault samples,Few real trials (20 per condition); training set enlarged with synthetic values drawn from the mean and standard deviation of real fractal dimension values
+S01546,contrerashernandez2019motor,Scarcity of data or fault samples,Few test runs for bearing faults
+S01550,pham2021efficient,Not reported,NA
+S01555,zhu2022improved,Other,Interpretability still lacking
+S01589,wu2024iot,"Noise, missing values, and data quality",Noise interference in end-side signals
+S01592,kim2024voltage,Not reported,NA
+S01610,zhu2024cloud,"Labelling; Operating-condition variability, drift, and domain shift",No labels in target domain
+S01623,shim2024fault,Hardware-imposed data limits,Large raw data volumes
+S01636,xiao2025fault,"Operating-condition variability, drift, and domain shift",Variable working conditions
+S01637,kim2024unsupervised,Scarcity of data or fault samples,Only normal data available for training
+S01643,kozovsky2024pmsm,Not reported,NA
+S01645,garciarodriguez2025detection,Not reported,NA
+S01646,kodric2025development,"Noise, missing values, and data quality",Noise requires smoothing (moving average)
+S01650,chen2025research,"Operating-condition variability, drift, and domain shift",Different magnitudes and distributions of vibration and temperature data
+S01654,ma2025real,Not reported,NA
+S01657,hu2025interpretable,Scarcity of data or fault samples,Few fault samples (60 vs 121 normal)
+S01682,wang2025sample,"Noise, missing values, and data quality",Noise in field signals
+S01711,lv2026real,"Laboratory, induced, or single-source data",Training data partly simulated; experimental data for validation
+S01714,kuang2025design,"Noise, missing values, and data quality",Depends on carefully calibrated sensors
+S01723,kothandaramaiah2026edge,Scarcity of data or fault samples,Small dataset (63 samples)
+S01737,zhou2026extended,Not reported,NA
+S01746,wu2026ldemf,"Scarcity of data or fault samples; Class imbalance; Noise, missing values, and data quality",Severe class imbalance from scarce fault data (addressed by diffusion synthesis)
+S01747,lin2026anomaly,"Noise, missing values, and data quality",Background noise and 50 Hz dominance in grid signals
+S01751,hu2026multilevel,"Noise, missing values, and data quality",Possible temporal dependence between samples
+S01754,knoll2026predicting,"Scarcity of data or fault samples; Operating-condition variability, drift, and domain shift",Small datasets; poor generalization to unseen faults
+S01768,jorge2026multi,"Scarcity of data or fault samples; Laboratory, induced, or single-source data",Few fault measurements; simulated data used to add diversity
+S01773,hadjirahim2026benchmark,"Laboratory, induced, or single-source data; Noise, missing values, and data quality","Validation limited to lab data with controlled faults; results still need confirming in diverse industrial conditions, other motor types and noisy environments"
+S01782,chillab2026efficient,Not reported,NA
+S01801,alhusaini2025hybrid,"Noise, missing values, and data quality",Data quality; missing data hurt reliability

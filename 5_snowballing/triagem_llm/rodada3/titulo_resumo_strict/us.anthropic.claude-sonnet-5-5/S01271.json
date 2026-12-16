@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The paper proposes fault detection and identification with a sliding mode differentiator and a dynamic neural network, which covers diagnosis and AI use. Validation is simulation only on a three-tank system, so real data is not used (C5 NOT_MET). Nothing indicates embedded or edge inference (C4 NR).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "three-tank system (actuators and sensors)",
+  "sensors": "NR",
+  "signals": "flat output measurements and derivatives, residuals",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1672,
+  "output_tokens": 302,
+  "article_id": "S01271",
+  "doi": "10.1109/aset.2018.8379843",
+  "title": "Dynamic neural network for detection and identification actuator and sensor faults",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The paper proposes fault detection and identification with a sliding mode differentiator and a dynamic neural network, which covers diagnosis and AI use. Validation is simulation only on a three-tank system, so real data is not used (C5 NOT_MET). Nothing indicates embedded or edge inference (C4 NR).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"three-tank system (actuators and sensors)\",\"sensors\":\"NR\",\"signals\":\"flat output measurements and derivatives, residuals\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

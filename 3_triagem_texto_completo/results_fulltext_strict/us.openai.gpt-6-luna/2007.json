@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR),C5,C6",
+  "justification": "The study evaluates implemented CNN and related models for condition monitoring and fault detection in a physical industrial microwave-drying process, using IR images from three drying processes. It reports no embedded or edge inference details, but C4 is NR rather than NOT_MET; the publication details identify an ACM conference paper from 2020.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Confined microwave drying chamber/oven and conveyor drying porous foams",
+  "sensors": "Infrared cameras (models NR)",
+  "signals": "Infrared images/video; temperature distribution",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:50:39-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "2007",
+  "title": "Condition Monitoring for Confined Industrial Process Based on Infrared Images by Using Deep Neural Network and Variants",
+  "file": "condition monitoring for confined industrial process based on infrared images by us.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 DEEP LEARNING FOR CONDITION MONITORING",
+    "results: 4 RESULTS",
+    "conclusion: 5 DISCUSSION AND CONCLUSION"
+  ],
+  "chars_sent": 21722,
+  "truncated": false,
+  "input_tokens": 5289,
+  "output_tokens": 864,
+  "usage": {
+    "input_tokens": 5289,
+    "output_tokens": 864,
+    "estimated_cost_usd": 0.000961,
+    "latency_s": 7.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (NR),C5,C6\",\"justification\":\"The study evaluates implemented CNN and related models for condition monitoring and fault detection in a physical industrial microwave-drying process, using IR images from three drying processes. It reports no embedded or edge inference details, but C4 is NR rather than NOT_MET; the publication details identify an ACM conference paper from 2020.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Confined microwave drying chamber/oven and conveyor drying porous foams\",\"sensors\":\"Infrared cameras (models NR)\",\"signals\":\"Infrared images/video; temperature distribution\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2,C4",
+  "justification": "The study addresses structural health monitoring of infrastructure with acceleration and gyroscope sensors, not industrial machines or manufacturing, so C1 is not clearly met. The abstract reports no edge or embedded inference; the hardware only acquires data and sends it to a web server, so C4 is NR. Anomaly detection in structures is not clearly equipment maintenance (C2 is weak), and C1 and C2 are not clearly established.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "structures (SHM, infrastructure)",
+  "sensors": "accelerometer, gyroscope",
+  "signals": "vibration, acceleration, angular rate",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:19:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1896,
+  "output_tokens": 350,
+  "article_id": "S00702",
+  "doi": "10.1109/iicaiet62352.2024.10730006",
+  "title": "AloT-Driven Machine Learning for Anomaly Detection in Structural Health Monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2,C4\",\"justification\":\"The study addresses structural health monitoring of infrastructure with acceleration and gyroscope sensors, not industrial machines or manufacturing, so C1 is not clearly met. The abstract reports no edge or embedded inference; the hardware only acquires data and sends it to a web server, so C4 is NR. Anomaly detection in structures is not clearly equipment maintenance (C2 is weak), and C1 and C2 are not clearly established.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"structures (SHM, infrastructure)\",\"sensors\":\"accelerometer, gyroscope\",\"signals\":\"vibration, acceleration, angular rate\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

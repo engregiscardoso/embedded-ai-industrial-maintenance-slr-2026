@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1, C2, C3",
+  "justification": "The study applies ML (unsupervised and supervised) to anomaly detection and failure prediction on railway propulsion control unit signals, which is a maintenance-focused application. However, the abstract does not say whether inference runs on embedded or edge hardware, and the data may come from a real-time simulator. On balance, the abstract does not clearly show the embedded/edge core of the review, though C4 NR alone would not exclude it. Railway propulsion is arguably industrial equipment, but the abstract does not make this clear enough to rate C1 as firmly MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "train propulsion control unit",
+  "sensors": "NR",
+  "signals": "propulsion control signal data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:07:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1743,
+  "output_tokens": 370,
+  "article_id": "S01326",
+  "doi": "10.1109/iecon43393.2020.9255026",
+  "title": "Data-driven Anomaly Detection for Railway Propulsion Control Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1, C2, C3\",\"justification\":\"The study applies ML (unsupervised and supervised) to anomaly detection and failure prediction on railway propulsion control unit signals, which is a maintenance-focused application. However, the abstract does not say whether inference runs on embedded or edge hardware, and the data may come from a real-time simulator. On balance, the abstract does not clearly show the embedded/edge core of the review, though C4 NR alone would not exclude it. Railway propulsion is arguably industrial equipment, but the abstract does not make this clear enough to rate C1 as firmly MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"train propulsion control unit\",\"sensors\":\"NR\",\"signals\":\"propulsion control signal data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

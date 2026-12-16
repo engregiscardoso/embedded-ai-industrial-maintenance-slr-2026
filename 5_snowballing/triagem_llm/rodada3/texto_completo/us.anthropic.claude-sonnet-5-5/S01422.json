@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work targets wind-turbine gearbox fault diagnosis. It uses NAS-designed CNN models, with inference latency measured on a Raspberry Pi 4B. Validation uses vibration data from a drivetrain diagnostics simulator test bench and from a real wind farm.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (Quad-core Cortex-A72, 1 GB)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "wind-turbine gearbox (planetary and fixed-axis gearbox)",
+  "sensors": "accelerometer (vibration, 25.6 kHz); model not given",
+  "signals": "vibration (order spectrum images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01422",
+  "title": "hardware-resource-constrained neural architecture search for edge-side fault diagnosis of wind-turbine gearboxes",
+  "file": "S01422 - hardware-resource-constrained neural architecture search for edge-side fault diagnosis of wind-turbine gearboxes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. EXPERIMENTAL VALIDATION AND ANALYSIS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 47007,
+  "truncated": false,
+  "input_tokens": 19043,
+  "output_tokens": 352,
+  "usage": {
+    "input_tokens": 19043,
+    "output_tokens": 352,
+    "estimated_cost_usd": 0.041606,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The work targets wind-turbine gearbox fault diagnosis. It uses NAS-designed CNN models, with inference latency measured on a Raspberry Pi 4B. Validation uses vibration data from a drivetrain diagnostics simulator test bench and from a real wind farm.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B (Quad-core Cortex-A72, 1 GB)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wind-turbine gearbox (planetary and fixed-axis gearbox)\",\"sensors\":\"accelerometer (vibration, 25.6 kHz); model not given\",\"signals\":\"vibration (order spectrum images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

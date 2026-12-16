@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A 2D-CNN diagnoses multiple open-circuit faults in a 3L-ANPC inverter driving an 11-kW PMSM on an experimental platform, and the model is deployed on a Jetson Xavier NX with TensorRT for real-time inference. The dataset mixes simulated data (20,700 samples) with real experimental data (2,300 samples), and the online tests were run on the physical bench. The paper is a peer-reviewed IEEE TIE journal article from 2025.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX (TensorRT-optimized)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "3L-ANPC inverter feeding an 11-kW PMSM drive (power switch modules)",
+  "sensors": "phase current sensors, neutral-point voltage sensor, rotor speed sensor; dq currents come from the control algorithm; oscilloscope used for sampling",
+  "signals": "phase currents (ia, ib, ic), dq currents (id, iq), neutral-point voltage difference (Uer), rotor speed (Np)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01654",
+  "title": "real-time diagnosis of multiple open-circuit faults in anpc inverters based on lightweight deployment of edge 2d-cnn",
+  "file": "S01654 - real-time diagnosis of multiple open-circuit faults in anpc inverters based on lightweight deployment of edge 2d-cnn.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. 3L-ANPC INVERTER AND FAULT LABELING",
+    "method: III. PROPOSED DIAGNOSTIC STRATEGY",
+    "method: IV. EXPERIMENTAL VALIDATIONS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 51234,
+  "truncated": false,
+  "input_tokens": 22011,
+  "output_tokens": 493,
+  "usage": {
+    "input_tokens": 22011,
+    "output_tokens": 493,
+    "estimated_cost_usd": 0.048952,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A 2D-CNN diagnoses multiple open-circuit faults in a 3L-ANPC inverter driving an 11-kW PMSM on an experimental platform, and the model is deployed on a Jetson Xavier NX with TensorRT for real-time inference. The dataset mixes simulated data (20,700 samples) with real experimental data (2,300 samples), and the online tests were run on the physical bench. The paper is a peer-reviewed IEEE TIE journal article from 2025.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX (TensorRT-optimized)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3L-ANPC inverter feeding an 11-kW PMSM drive (power switch modules)\",\"sensors\":\"phase current sensors, neutral-point voltage sensor, rotor speed sensor; dq currents come from the control algorithm; oscilloscope used for sampling\",\"signals\":\"phase currents (ia, ib, ic), dq currents (id, iq), neutral-point voltage difference (Uer), rotor speed (Np)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2, C4 (NR)",
+  "justification": "The study applies ML (CAE, PCA, classifiers) to real audio data from a structural testing facility, which meets C1, C3 and C5. However, it is anomaly detection in test operation rather than maintenance or equipment health monitoring, so C2 is not clearly met. No embedded or edge deployment is reported; only 'low latency' and 'real-time' are mentioned. The core criterion C2 is therefore not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "large-scale composite and metal structures under test (FastBlade facility)",
+  "sensors": "microphones",
+  "signals": "acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:19:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2049,
+  "output_tokens": 341,
+  "article_id": "S00329",
+  "doi": "10.1016/j.engappai.2024.109889",
+  "title": "An audio-based framework for anomaly detection in large-scale structural testing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2, C4 (NR)\",\"justification\":\"The study applies ML (CAE, PCA, classifiers) to real audio data from a structural testing facility, which meets C1, C3 and C5. However, it is anomaly detection in test operation rather than maintenance or equipment health monitoring, so C2 is not clearly met. No embedded or edge deployment is reported; only 'low latency' and 'real-time' are mentioned. The core criterion C2 is therefore not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"large-scale composite and metal structures under test (FastBlade facility)\",\"sensors\":\"microphones\",\"signals\":\"acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper applies an online Isolation Forest with incremental PDP explanations to fault detection and predictive maintenance on a real Jacquard loom, so C1-C3 are met. Edge computing is a keyword and the motivation mentions resource constraints, but the text does not say where inference runs or name any hardware, so C4 is NR. Real loom electrical data are used, which supports C5. Publication at ACM SAC '26 supports C6, although the length suggests a short paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Jacquard loom unit (weaving machine; motor/bearing degradation)",
+  "sensors": "NR (electrical measurements)",
+  "signals": "electrical: phase current, voltage, power, THD, reactive power, thermal stress",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1519",
+  "title": "Explainable Anomaly Detection for Industrial IoT Data Streams",
+  "file": "explainable anomaly detection for industrial iot data streams.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Anomaly detection",
+    "method: 3 Interactive learning",
+    "results: 4 Discussion"
+  ],
+  "chars_sent": 12412,
+  "truncated": false,
+  "input_tokens": 6038,
+  "output_tokens": 382,
+  "usage": {
+    "input_tokens": 6038,
+    "output_tokens": 382,
+    "estimated_cost_usd": 0.015896,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper applies an online Isolation Forest with incremental PDP explanations to fault detection and predictive maintenance on a real Jacquard loom, so C1-C3 are met. Edge computing is a keyword and the motivation mentions resource constraints, but the text does not say where inference runs or name any hardware, so C4 is NR. Real loom electrical data are used, which supports C5. Publication at ACM SAC '26 supports C6, although the length suggests a short paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Jacquard loom unit (weaving machine; motor/bearing degradation)\",\"sensors\":\"NR (electrical measurements)\",\"signals\":\"electrical: phase current, voltage, power, THD, reactive power, thermal stress\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The title and abstract describe a cloud-based architecture in which a microcontroller only acquires IMU data and forwards it via HTTP/MQTT to a remote diagnosis server/clients that run the CNN. Inference is therefore performed in the cloud, not on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "microcontroller (data client only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rotary machine",
+  "sensors": "IMU 6 DOF (3-axis accelerometer and 3-axis gyroscope)",
+  "signals": "vibration, time-frequency spectrograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:59:40-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1245,
+  "output_tokens": 1861,
+  "article_id": "S00835",
+  "doi": "10.3390/s23073755",
+  "title": "Cloud Based Fault Diagnosis by Convolutional Neural Network as Time–Frequency RGB Image Recognition of Industrial Machine Vibration with Internet of Things Connectivity",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The title and abstract describe a cloud-based architecture in which a microcontroller only acquires IMU data and forwards it via HTTP/MQTT to a remote diagnosis server/clients that run the CNN. Inference is therefore performed in the cloud, not on embedded or edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"microcontroller (data client only)\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"rotary machine\",\n  \"sensors\": \"IMU 6 DOF (3-axis accelerometer and 3-axis gyroscope)\",\n  \"signals\": \"vibration, time-frequency spectrograms\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

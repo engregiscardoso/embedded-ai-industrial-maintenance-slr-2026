@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Vibration data from a physical petrochemical process pilot facility were used to detect pump fixture faults, pipe leakage and pipe thinning with a GBM, which is a fault detection / equipment health monitoring task. The GBM was deployed on an STM32H743 MCU via X-CUBE-AI, with Flash and RAM usage measured. The data are real experimental-bench data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H743ZIT6 MCU (X-CUBE-AI deployment)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "centrifugal pump mounting and piping (leakage, thinning) in a petrochemical process simulation facility",
+  "sensors": "single-axis piezoelectric accelerometer AC965-3C (100 mV/g) with custom signal-conditioning circuit",
+  "signals": "vibration (time- and frequency-domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01051",
+  "title": "explainable gradient boosting model for on-device mechanical anomaly detection trained and validated using data from a petrochemical process simulation facility",
+  "file": "S01051 - explainable gradient boosting model for on-device mechanical anomaly detection trained and validated using data from a petrochemical process simulatio.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: Introduction",
+    "method: Materials and methods",
+    "method: Electrical circuit design",
+    "results: Results and discussion",
+    "conclusion: Conclusion"
+  ],
+  "chars_sent": 35974,
+  "truncated": false,
+  "input_tokens": 14329,
+  "output_tokens": 413,
+  "usage": {
+    "input_tokens": 14329,
+    "output_tokens": 413,
+    "estimated_cost_usd": 0.032788,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Vibration data from a physical petrochemical process pilot facility were used to detect pump fixture faults, pipe leakage and pipe thinning with a GBM, which is a fault detection / equipment health monitoring task. The GBM was deployed on an STM32H743 MCU via X-CUBE-AI, with Flash and RAM usage measured. The data are real experimental-bench data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H743ZIT6 MCU (X-CUBE-AI deployment)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"centrifugal pump mounting and piping (leakage, thinning) in a petrochemical process simulation facility\",\"sensors\":\"single-axis piezoelectric accelerometer AC965-3C (100 mV/g) with custom signal-conditioning circuit\",\"signals\":\"vibration (time- and frequency-domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

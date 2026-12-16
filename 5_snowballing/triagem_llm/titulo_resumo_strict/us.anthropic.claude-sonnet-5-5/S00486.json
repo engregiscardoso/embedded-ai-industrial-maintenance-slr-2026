@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study is on industrial predictive maintenance and trains ML models (C1, C2, C3 met). The only dataset is AI4I 2020, which is synthetic, and the sensor degradations are generated artificially, so validation is not on real data. The edge claim is only in the title and framing; the application is Python-based with no edge hardware reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic industrial machines (AI4I 2020 dataset)",
+  "sensors": "NR",
+  "signals": "process data (temperature, rotational speed, torque, tool wear), with artificially degraded inputs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:26:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2012,
+  "output_tokens": 325,
+  "article_id": "S00486",
+  "doi": "10.17683/ijomam/issue25/v1.12",
+  "title": "A RELIABILITY-AWARE EDGE AI APPLICATION FOR INDUSTRIAL MACHINE FAILURE PREDICTION UNDER DEGRADED SENSOR INPUTS",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study is on industrial predictive maintenance and trains ML models (C1, C2, C3 met). The only dataset is AI4I 2020, which is synthetic, and the sensor degradations are generated artificially, so validation is not on real data. The edge claim is only in the title and framing; the application is Python-based with no edge hardware reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic industrial machines (AI4I 2020 dataset)\",\"sensors\":\"NR\",\"signals\":\"process data (temperature, rotational speed, torque, tool wear), with artificially degraded inputs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

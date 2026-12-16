@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) not decisive; C2 borderline",
+  "justification": "The study is industrial (IIoT, MEMS vibration sensor) and uses a 1D-CNN to classify machinery status, then estimates cumulative fatigue. The central goal is machinery value estimation, not maintenance, so maintenance is only secondary and C2 is not clearly met. The abstract also does not state that inference runs on edge or embedded hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (unspecified)",
+  "sensors": "custom MEMS sensor for vibration and magnetic field",
+  "signals": "vibration, magnetic field",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:18:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1781,
+  "output_tokens": 340,
+  "article_id": "S00293",
+  "doi": "10.1109/jiot.2023.3246048",
+  "title": "Machinery Value Estimation Method Based on IIoT System Utilizing 1D-CNN Model for Low Sampling Rate Vibration Signals From MEMS",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) not decisive; C2 borderline\",\"justification\":\"The study is industrial (IIoT, MEMS vibration sensor) and uses a 1D-CNN to classify machinery status, then estimates cumulative fatigue. The central goal is machinery value estimation, not maintenance, so maintenance is only secondary and C2 is not clearly met. The abstract also does not state that inference runs on edge or embedded hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (unspecified)\",\"sensors\":\"custom MEMS sensor for vibration and magnetic field\",\"signals\":\"vibration, magnetic field\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

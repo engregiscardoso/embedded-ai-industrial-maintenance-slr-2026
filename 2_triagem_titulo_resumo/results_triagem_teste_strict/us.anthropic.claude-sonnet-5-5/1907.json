@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The abstract describes sensor data moved to the cloud, where the deep learning model runs to predict machine failure. Fog computing is mentioned only as a possible fix for latency, not as something implemented, so inference is cloud-based (C4 NOT_MET). The text is also a book chapter that describes a general approach, and it does not report real data validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machines (general)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:44:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1965,
+  "output_tokens": 285,
+  "article_id": "1907",
+  "doi": "10.1515/9783110791402-002",
+  "title": "Predictive maintenance of industrial machines using data collected through IoT sensors and analyzed by machine learning algorithms",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The abstract describes sensor data moved to the cloud, where the deep learning model runs to predict machine failure. Fog computing is mentioned only as a possible fix for latency, not as something implemented, so inference is cloud-based (C4 NOT_MET). The text is also a book chapter that describes a general approach, and it does not report real data validation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machines (general)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

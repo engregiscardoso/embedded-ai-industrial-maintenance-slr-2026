@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets sound-based anomaly detection for predictive maintenance in smart factories. It implements a lightweight AI model (Yoho-Dual-Path) designed for in-network (programmable network device) inference, with reported inference-time reductions. Real-data validation is not explicitly stated, so C5 is NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Programmable network devices (in-network), specific model NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Factory machines (multi-source machine sounds), unspecified",
+  "sensors": "Microphone (implied), model NR",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:46:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1795,
+  "output_tokens": 330,
+  "article_id": "1955",
+  "doi": "10.1109/MELECON53508.2022.9842904",
+  "title": "You Only Hear Once: Lightweight In-Network AI Design for Multi-object Anomaly Detection",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets sound-based anomaly detection for predictive maintenance in smart factories. It implements a lightweight AI model (Yoho-Dual-Path) designed for in-network (programmable network device) inference, with reported inference-time reductions. Real-data validation is not explicitly stated, so C5 is NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Programmable network devices (in-network), specific model NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Factory machines (multi-source machine sounds), unspecified\",\"sensors\":\"Microphone (implied), model NR\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

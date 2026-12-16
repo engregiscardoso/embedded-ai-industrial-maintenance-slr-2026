@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study deploys a lightweight GRU on a resource-constrained edge gateway for IIoT process monitoring. It predicts abnormal conditions before failures occur and detects process states with 96.6% accuracy, so maintenance-oriented anomaly detection is visible, though the control aspect is also prominent. The dataset is described as a multivariate industrial process dataset, with no indication that it is simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Resource-constrained edge gateway (model NR)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial process systems (generic)",
+  "sensors": "temperature, pressure, vibration, flow sensors (models NR)",
+  "signals": "temperature, pressure, vibration, flow telemetry",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:29:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2122,
+  "output_tokens": 363,
+  "article_id": "S00550",
+  "doi": "10.58346/jowua.2026.i3.078",
+  "title": "Intelligent Edge-Based Predictive Control Framework for Real-Time Monitoring of Industrial IoT Process Systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study deploys a lightweight GRU on a resource-constrained edge gateway for IIoT process monitoring. It predicts abnormal conditions before failures occur and detects process states with 96.6% accuracy, so maintenance-oriented anomaly detection is visible, though the control aspect is also prominent. The dataset is described as a multivariate industrial process dataset, with no indication that it is simulated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Resource-constrained edge gateway (model NR)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial process systems (generic)\",\"sensors\":\"temperature, pressure, vibration, flow sensors (models NR)\",\"signals\":\"temperature, pressure, vibration, flow telemetry\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

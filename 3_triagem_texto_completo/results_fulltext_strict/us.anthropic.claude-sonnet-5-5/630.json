@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an RUL prediction comparison of federated learning methods on C-MAPSS FD004 with LSTM. Training is simulated across 20 clients, and no edge or embedded hardware is used or evaluated. Edge deployment is only mentioned as a limitation (device overhead) and as future work (edge profiling), so there is no evidence that inference runs on embedded or edge devices.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (NASA C-MAPSS FD004)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series (21 sensors + 3 operational settings)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "630",
+  "title": "adaptive clustered personalized federated learning for non-iid remaining useful life prediction in edge-based industrial systems",
+  "file": "adaptive clustered personalized federated learning for non-iid remaining useful life prediction in edge-based industrial systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTAL SETUP AND RESULTS",
+    "results: V. DISCUSSION AND ANALYSIS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 21949,
+  "truncated": false,
+  "input_tokens": 9625,
+  "output_tokens": 336,
+  "usage": {
+    "input_tokens": 9625,
+    "output_tokens": 336,
+    "estimated_cost_usd": 0.02261,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an RUL prediction comparison of federated learning methods on C-MAPSS FD004 with LSTM. Training is simulated across 20 clients, and no edge or embedded hardware is used or evaluated. Edge deployment is only mentioned as a limitation (device overhead) and as future work (edge profiling), so there is no evidence that inference runs on embedded or edge devices.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (NASA C-MAPSS FD004)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series (21 sensors + 3 operational settings)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

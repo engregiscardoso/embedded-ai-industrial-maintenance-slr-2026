@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 and C6 are NR but are not exclusionary",
+  "justification": "The study applies an implemented XGBoost model to industrial predictive maintenance, evaluating fault prediction on real public datasets (NASA milling tool wear and C-MAPSS). The text does not report the hardware or inference location; edge computing is described only as future work, but this does not establish that inference is server-only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Milling tool; turbofan engine",
+  "sensors": "NR (measured parameters include air temperature, process temperature, torque, rotational speed, and tool wear)",
+  "signals": "Temperature, torque, rotational speed, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:30:45-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1651",
+  "title": "Blockchain-Enhanced AI Framework for Secure Industrial Predictive Maintenance",
+  "file": "blockchain-enhanced ai framework for secure industrial predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULT AND EVALUATION",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 20352,
+  "truncated": false,
+  "input_tokens": 4734,
+  "output_tokens": 776,
+  "usage": {
+    "input_tokens": 4734,
+    "output_tokens": 776,
+    "estimated_cost_usd": 0.000861,
+    "latency_s": 6.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 and C6 are NR but are not exclusionary\",\"justification\":\"The study applies an implemented XGBoost model to industrial predictive maintenance, evaluating fault prediction on real public datasets (NASA milling tool wear and C-MAPSS). The text does not report the hardware or inference location; edge computing is described only as future work, but this does not establish that inference is server-only.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Milling tool; turbofan engine\",\"sensors\":\"NR (measured parameters include air temperature, process temperature, torque, rotational speed, and tool wear)\",\"signals\":\"Temperature, torque, rotational speed, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

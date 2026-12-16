@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Arduino Uno is used only to acquire normal temperature-to-voltage signals; faults are then simulated and SVM classification is performed in MATLAB, so inference does not run on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "temperature-to-voltage converter (sensor)",
+  "sensors": "temperature-to-voltage converter",
+  "signals": "temperature, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:11:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1235,
+  "output_tokens": 3684,
+  "article_id": "S01262",
+  "doi": "10.1109/access.2017.2705644",
+  "title": "Sensor Fault Classification Based on Support Vector Machine and Statistical Time-Domain Features",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Arduino Uno is used only to acquire normal temperature-to-voltage signals; faults are then simulated and SVM classification is performed in MATLAB, so inference does not run on embedded or edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"temperature-to-voltage converter (sensor)\",\n  \"sensors\": \"temperature-to-voltage converter\",\n  \"signals\": \"temperature, voltage\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

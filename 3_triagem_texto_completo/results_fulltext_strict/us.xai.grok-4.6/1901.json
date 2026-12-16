@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Raspberry Pi 3b+ performs only sensing, local storage and upload to a database; the LSTM-autoencoder is trained and evaluated offline on extracted features, with on-device inference listed solely as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3b+",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electric motor reducer of packaging machine",
+  "sensors": "accelerometer CXL04GP3, DS18B20, DHT22, microphone",
+  "signals": "vibration, temperature, humidity, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:31:50-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1901",
+  "title": "Realizing Predictive Maintenance in Production Machinery Through Low-Cost IIoT Framework and Anomaly Detection: A Case Study in a Real-World Manufacturing Environment",
+  "file": "realizing predictive maintenance in production machinery through low-cost iiot framework and anomaly detection a case st.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTAL RESULTS AND EVALUATION",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 26743,
+  "truncated": false,
+  "input_tokens": 6265,
+  "output_tokens": 2698,
+  "usage": {
+    "input_tokens": 6265,
+    "output_tokens": 2698,
+    "estimated_cost_usd": 0.03159,
+    "latency_s": 18.5
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"Raspberry Pi 3b+ performs only sensing, local storage and upload to a database; the LSTM-autoencoder is trained and evaluated offline on extracted features, with on-device inference listed solely as future work.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"Raspberry Pi 3b+\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"electric motor reducer of packaging machine\",\n \"sensors\": \"accelerometer CXL04GP3, DS18B20, DHT22, microphone\",\n \"signals\": \"vibration, temperature, humidity, acoustic\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

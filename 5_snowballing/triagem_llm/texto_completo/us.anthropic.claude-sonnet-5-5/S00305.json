@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies PCA and a voting classifier to Scania truck air pressure system data for fault detection, which meets C1 to C3. However, it never states where inference runs, and no embedded, edge or on-device hardware is described. 'Real-time' is claimed but no deployment is evidenced, so the embedded/edge core of the review is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Scania truck air pressure system",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00305",
+  "title": "efficient data fusion framework for real-time monitoring of air pressure systems in scania trucks",
+  "file": "S00305 - Efficient Data Fusion Framework for Real-Time Monitoring of Air Pressure Systems in Scania Trucks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 17900,
+  "truncated": false,
+  "input_tokens": 8071,
+  "output_tokens": 287,
+  "usage": {
+    "input_tokens": 8071,
+    "output_tokens": 287,
+    "estimated_cost_usd": 0.019012,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies PCA and a voting classifier to Scania truck air pressure system data for fault detection, which meets C1 to C3. However, it never states where inference runs, and no embedded, edge or on-device hardware is described. 'Real-time' is claimed but no deployment is evidenced, so the embedded/edge core of the review is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Scania truck air pressure system\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about industrial fault diagnosis on real gearbox and ship transmission test rigs with a transformer model, so C1, C2, C3 and C5 are met. However, the paper states that the edge clients are software-emulated processes on a workstation with an RTX 2080 GPU. No inference or training on embedded or edge hardware is demonstrated, so C4 is not met even though the framework is described as cloud-edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (edge clients simulated on a workstation with an NVIDIA RTX 2080 GPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "two-stage marine reduction gearbox; ship transmission system (rotor, bearings)",
+  "sensors": "piezoelectric accelerometer 1A341E; DH5922D data acquisition",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01060",
+  "title": "parameter-efficient federated adaptive fine-tuning for fault diagnosis under heterogeneous measurement data",
+  "file": "S01060 - parameter-efficient federated adaptive fine-tuning for fault diagnosis under heterogeneous measurement data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENT STUDIES",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 48720,
+  "truncated": false,
+  "input_tokens": 19123,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 19123,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.042156,
+    "latency_s": 5.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about industrial fault diagnosis on real gearbox and ship transmission test rigs with a transformer model, so C1, C2, C3 and C5 are met. However, the paper states that the edge clients are software-emulated processes on a workstation with an RTX 2080 GPU. No inference or training on embedded or edge hardware is demonstrated, so C4 is not met even though the framework is described as cloud-edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (edge clients simulated on a workstation with an NVIDIA RTX 2080 GPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"two-stage marine reduction gearbox; ship transmission system (rotor, bearings)\",\"sensors\":\"piezoelectric accelerometer 1A341E; DH5922D data acquisition\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

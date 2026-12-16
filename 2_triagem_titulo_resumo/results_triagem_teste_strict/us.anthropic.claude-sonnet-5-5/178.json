@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The system is an IoT predictive maintenance setup for brushless AC motors (C1, C2 met). Sensor data is sent to a cloud platform where machine learning analyzes it, so inference runs in the cloud and not on an embedded or edge device (C4 NOT_MET). The abstract also does not describe the ML models or their implementation in any detail.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "brushless AC motor",
+  "sensors": "temperature, current, vibration sensors",
+  "signals": "temperature, current, vibration, derived voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:52:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1733,
+  "output_tokens": 312,
+  "article_id": "178",
+  "doi": "10.1109/ICCTWC68241.2026.11583051",
+  "title": "iot and cloud machine learning for predictive maintenance in factories",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The system is an IoT predictive maintenance setup for brushless AC motors (C1, C2 met). Sensor data is sent to a cloud platform where machine learning analyzes it, so inference runs in the cloud and not on an embedded or edge device (C4 NOT_MET). The abstract also does not describe the ML models or their implementation in any detail.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"brushless AC motor\",\"sensors\":\"temperature, current, vibration sensors\",\"signals\":\"temperature, current, vibration, derived voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

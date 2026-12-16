@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies implemented autoencoder and isolation-forest models to detect anomalies in time-series data collected from an industrial gear-cutting machine, making equipment fault detection central to the application. The models are deployed for inference on a resource-constrained edge cluster; the text does not report publication venue or peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Ubuntu edge-simulation machine with Intel Core i5-3210M CPU and 8 GB DDR3 RAM",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Gleason P800 hobbing machine used for gear cutting",
+  "sensors": "NR",
+  "signals": "multivariate time series; individual signal types NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:05-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "793",
+  "title": "multi-cluster mlops platform for industry 5.0",
+  "file": "Multi-Cluster_MLOps_Platform_for_Industry_5.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. INDUSTRY 5.0 SCENARIO",
+    "method: III. BONFIGLIOLI ANOMALY DETECTION USE CASE",
+    "method: IV. BONFIGLIOLI MLOPS PLATFORM",
+    "results: V. EXPERIMENTAL EVALUATION",
+    "conclusion: VII. CONCLUSIONS AND FUTURE WORK"
+  ],
+  "chars_sent": 28856,
+  "truncated": false,
+  "input_tokens": 6151,
+  "output_tokens": 729,
+  "usage": {
+    "input_tokens": 6151,
+    "output_tokens": 729,
+    "estimated_cost_usd": 0.00098,
+    "latency_s": 6.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies implemented autoencoder and isolation-forest models to detect anomalies in time-series data collected from an industrial gear-cutting machine, making equipment fault detection central to the application. The models are deployed for inference on a resource-constrained edge cluster; the text does not report publication venue or peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Ubuntu edge-simulation machine with Intel Core i5-3210M CPU and 8 GB DDR3 RAM\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Gleason P800 hobbing machine used for gear cutting\",\"sensors\":\"NR\",\"signals\":\"multivariate time series; individual signal types NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

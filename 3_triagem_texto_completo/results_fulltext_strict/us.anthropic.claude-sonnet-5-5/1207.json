@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: a bearing diagnosis MLP is applied on a water-filtration test bench. The text never says where inference runs and never mentions edge, embedded or microcontroller hardware, so C4 is not reported. Under the decision rule this alone does not exclude, but the paper gives no evidence of edge/embedded deployment, and the data processing is only described as a database and logging file. I therefore apply a strict exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing 6205-Z on a water filtration test bench (motor, pump, gear)",
+  "sensors": "accelerometer, speed measurement",
+  "signals": "vibration (acceleration), speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1207",
+  "title": "development process to bearing fault diagnostic and prognostic for the predictive maintenance era",
+  "file": "Development-process-to-bearing-fault-diagnostic-and-prognostic-for-the-predictive-maintenance-era_2022_EDP-Sciences.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Predictive maintenance",
+    "method: 3 Case study",
+    "results: 4 Result and discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 13858,
+  "truncated": false,
+  "input_tokens": 6005,
+  "output_tokens": 363,
+  "usage": {
+    "input_tokens": 6005,
+    "output_tokens": 363,
+    "estimated_cost_usd": 0.01564,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: a bearing diagnosis MLP is applied on a water-filtration test bench. The text never says where inference runs and never mentions edge, embedded or microcontroller hardware, so C4 is not reported. Under the decision rule this alone does not exclude, but the paper gives no evidence of edge/embedded deployment, and the data processing is only described as a database and logging file. I therefore apply a strict exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing 6205-Z on a water filtration test bench (motor, pump, gear)\",\"sensors\":\"accelerometer, speed measurement\",\"signals\":\"vibration (acceleration), speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

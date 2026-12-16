@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The study classifies power quality disturbances with EMD features and a neural network. It is not about maintenance of industrial equipment: it covers monitoring of electrical disturbances, and equipment impact is only the motivation. The neural network runs in Matlab, and the FPGA is used only for data acquisition, so there is no embedded inference.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA-based DAS (acquisition only)",
+  "inference_location": "workstation",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "electrical voltage signals (power quality disturbances)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:17:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1703,
+  "output_tokens": 316,
+  "article_id": "S01541",
+  "doi": "10.1109/ropec.2015.7395079",
+  "title": "Automatic detection and classification of electrical disturbances by means of empirical mode decomposition method",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The study classifies power quality disturbances with EMD features and a neural network. It is not about maintenance of industrial equipment: it covers monitoring of electrical disturbances, and equipment impact is only the motivation. The neural network runs in Matlab, and the FPGA is used only for data acquisition, so there is no embedded inference.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA-based DAS (acquisition only)\",\"inference_location\":\"workstation\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"electrical voltage signals (power quality disturbances)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study implements and evaluates AI models for tool-wear monitoring and temperature compensation on a CNC-machine edge system, with inference running locally on Neural Compute Sticks. Physical equipment and sensor data are used in the experiments, and the text identifies the paper as a 2025 IEEE publication.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Industrial PC with Intel Neural Compute Sticks (NCS)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC machine, cutting tool, ball screw, spindle, and bearings",
+  "sensors": "High-resolution camera; thermocouple sensors (models NR)",
+  "signals": "Tool images; temperature/time-series signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:03-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "455",
+  "title": "design and implementation of a flexible edge computing architecture for a multi-application industrial inspection system",
+  "file": "Design_and_Implementation_of_a_Flexible_Edge_Computing_Architecture_for_a_Multi-Application_Industrial_Inspection_System.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHOD",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 18813,
+  "truncated": false,
+  "input_tokens": 4320,
+  "output_tokens": 471,
+  "usage": {
+    "input_tokens": 4320,
+    "output_tokens": 471,
+    "estimated_cost_usd": 0.000668,
+    "latency_s": 4.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study implements and evaluates AI models for tool-wear monitoring and temperature compensation on a CNC-machine edge system, with inference running locally on Neural Compute Sticks. Physical equipment and sensor data are used in the experiments, and the text identifies the paper as a 2025 IEEE publication.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Industrial PC with Intel Neural Compute Sticks (NCS)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC machine, cutting tool, ball screw, spindle, and bearings\",\"sensors\":\"High-resolution camera; thermocouple sensors (models NR)\",\"signals\":\"Tool images; temperature/time-series signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

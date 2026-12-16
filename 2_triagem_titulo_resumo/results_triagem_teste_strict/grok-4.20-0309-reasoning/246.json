@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract describes collecting vibration and temperature data via ESP8266 microcontroller from CNC spindle and transmitting it to Firebase Realtime Database, where ML models (Random Forest, SVM, KNN, Gradient Boosting) analyze it for fault prediction with 93.2% accuracy and Telegram alerts. No mention of AI model inference occurring on the microcontroller or other constrained edge device; data upload to cloud database indicates inference runs in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP8266 microcontroller",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC machine",
+  "sensors": "MPU6050 (vibration), DHT11 (temperature)",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:26:34-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1199,
+  "output_tokens": 256,
+  "article_id": "246",
+  "doi": "10.1109/ICNTE66387.2026.11437451",
+  "title": "an iot-driven machine learning approach for predictive maintenance of cnc machines",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract describes collecting vibration and temperature data via ESP8266 microcontroller from CNC spindle and transmitting it to Firebase Realtime Database, where ML models (Random Forest, SVM, KNN, Gradient Boosting) analyze it for fault prediction with 93.2% accuracy and Telegram alerts. No mention of AI model inference occurring on the microcontroller or other constrained edge device; data upload to cloud database indicates inference runs in the cloud.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"ESP8266 microcontroller\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"CNC machine\",\n  \"sensors\": \"MPU6050 (vibration), DHT11 (temperature)\",\n  \"signals\": \"vibration, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

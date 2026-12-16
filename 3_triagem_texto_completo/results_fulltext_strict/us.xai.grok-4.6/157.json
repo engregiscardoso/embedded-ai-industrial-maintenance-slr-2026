@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements 1D-CNN, LSTM and Transformer models for industrial failure/quality classification, deploys them on Jetson Nano, Raspberry Pi 4 and STM32F746, and evaluates on the AI4I 2020 predictive-maintenance and SECOM manufacturing datasets. Predictive/fault classification is evaluated, not only mentioned as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano, Raspberry Pi 4, STM32F746 Discovery (ARM Cortex-M7)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "production machine (tool wear), semiconductor fabrication process",
+  "sensors": "temperature, rotational speed, torque, tool wear; 590 process sensors (SECOM)",
+  "signals": "temperature, rotational speed, torque, tool wear, process measurements",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:55-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "157",
+  "title": "lightweight edge-ai inference pipeline for multi-sensor industrial monitoring: architecture and empirical validation",
+  "file": "Lightweight_Edge-AI_Inference_Pipeline_for_Multi-Sensor_Industrial_Monitoring_Architecture_and_Empirical_Validation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROBLEM STATEMENTROBLEM STATEMENTSTATEMENTTATEMENT",
+    "results: VI. EXPERIMENTAL RESULTS",
+    "results: VII. DISCUSSION",
+    "conclusion: VIII. CONCLUSION"
+  ],
+  "chars_sent": 18041,
+  "truncated": false,
+  "input_tokens": 5309,
+  "output_tokens": 2637,
+  "usage": {
+    "input_tokens": 5309,
+    "output_tokens": 2637,
+    "estimated_cost_usd": 0.029084,
+    "latency_s": 20.7
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements 1D-CNN, LSTM and Transformer models for industrial failure/quality classification, deploys them on Jetson Nano, Raspberry Pi 4 and STM32F746, and evaluates on the AI4I 2020 predictive-maintenance and SECOM manufacturing datasets. Predictive/fault classification is evaluated, not only mentioned as future work.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NVIDIA Jetson Nano, Raspberry Pi 4, STM32F746 Discovery (ARM Cortex-M7)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"production machine (tool wear), semiconductor fabrication process\",\n \"sensors\": \"temperature, rotational speed, torque, tool wear; 590 process sensors (SECOM)\",\n \"signals\": \"temperature, rotational speed, torque, tool wear, process measurements\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

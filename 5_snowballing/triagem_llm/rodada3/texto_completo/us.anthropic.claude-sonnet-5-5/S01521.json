@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The lite CNN was trained and tested on a workstation (Intel i7, RTX 3080Ti GPU) using the CWRU bench dataset. It was never deployed or run on embedded or edge hardware. Low complexity is argued only through parameter and FLOP counts, and edge deployment is mentioned only as motivation and future work, so no edge inference is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU motor test rig)",
+  "sensors": "accelerometers (drive end, fan end, base) from the CWRU dataset; models not given",
+  "signals": "vibration (spectrograms via STFT)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01521",
+  "title": "lite and efficient deep learning model for bearing fault diagnosis using the cwru dataset",
+  "file": "S01521 - lite and efficient deep learning model for bearing fault diagnosis using the cwru dataset.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed Bearing Fault Diagnosis Model",
+    "results: 4. Experimental Results",
+    "conclusion: 5. Conclusions and Further Works"
+  ],
+  "chars_sent": 47381,
+  "truncated": false,
+  "input_tokens": 18362,
+  "output_tokens": 342,
+  "usage": {
+    "input_tokens": 18362,
+    "output_tokens": 342,
+    "estimated_cost_usd": 0.040144,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The lite CNN was trained and tested on a workstation (Intel i7, RTX 3080Ti GPU) using the CWRU bench dataset. It was never deployed or run on embedded or edge hardware. Low complexity is argued only through parameter and FLOP counts, and edge deployment is mentioned only as motivation and future work, so no edge inference is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU motor test rig)\",\"sensors\":\"accelerometers (drive end, fan end, base) from the CWRU dataset; models not given\",\"signals\":\"vibration (spectrograms via STFT)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

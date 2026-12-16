@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The work is an industrial ESP fault-detection study, with a Random Forest deployed on an ESP32 microcontroller (C1-C4 met). However, training and validation used only simulated data from an OpenModelica digital twin, and the abstract says so ('validating... on simulation data'), so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Electrical Submersible Pump (ESP)",
+  "sensors": "NR",
+  "signals": "electrical (motor) and hydraulic signals, simulated with Gaussian noise",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2147,
+  "output_tokens": 320,
+  "article_id": "S01158",
+  "doi": "10.2118/235027-ms",
+  "title": "Edge-Deployed Machine Learning Sensor (MLSensor) for Real-Time Anomaly Detection in Electrical Submersible",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The work is an industrial ESP fault-detection study, with a Random Forest deployed on an ESP32 microcontroller (C1-C4 met). However, training and validation used only simulated data from an OpenModelica digital twin, and the abstract says so ('validating... on simulation data'), so C5 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Electrical Submersible Pump (ESP)\",\"sensors\":\"NR\",\"signals\":\"electrical (motor) and hydraulic signals, simulated with Gaussian noise\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

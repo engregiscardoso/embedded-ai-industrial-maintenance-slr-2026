@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The PSoC controller only digitizes the MEMS signal and forwards it to a host computer running LabVIEW. FFT, feature extraction and ANN classification all run on that host, so the edge/embedded part is data acquisition only. The text states the system 'can be executed on standard computing devices'. C1, C2 and C3 are met, but C4 is not.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "PSoC controller (acquisition only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball bearings (6000 series: 6000, 6201, 6203, 6300)",
+  "sensors": "MEMS accelerometer (model not given)",
+  "signals": "vibration (impulse-excited), power spectrum",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "49",
+  "title": "smart bearing diagnosis system using mems accelerometer and neural network analysis",
+  "file": "smart bearing diagnosis system using mems accelerometer and neural network analysis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 2 Experimental Setup and Methodology",
+    "method: 5. System Advantages and Limitations",
+    "results: Smart Bearing Diagnosis System using MEMS Accelerometer and Neural Network Analysis",
+    "results: 3 RESULTS AND DISCUSSION",
+    "results: 4. Validation and Practical Applications",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 23815,
+  "truncated": false,
+  "input_tokens": 9498,
+  "output_tokens": 347,
+  "usage": {
+    "input_tokens": 9498,
+    "output_tokens": 347,
+    "estimated_cost_usd": 0.022466,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The PSoC controller only digitizes the MEMS signal and forwards it to a host computer running LabVIEW. FFT, feature extraction and ANN classification all run on that host, so the edge/embedded part is data acquisition only. The text states the system 'can be executed on standard computing devices'. C1, C2 and C3 are met, but C4 is not.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"PSoC controller (acquisition only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball bearings (6000 series: 6000, 6201, 6203, 6300)\",\"sensors\":\"MEMS accelerometer (model not given)\",\"signals\":\"vibration (impulse-excited), power spectrum\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

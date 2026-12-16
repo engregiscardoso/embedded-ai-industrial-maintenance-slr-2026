@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1 (NOT_MET)",
+  "justification": "The study evaluates overload detection in household blenders, not an industrial, manufacturing, IIoT, or industrial-equipment maintenance context. It implements a Decision Tree on an ESP32 using collected accelerometer data, but the non-industrial application fails C1.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 with MPU6050 sensor",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Household blender",
+  "sensors": "MPU6050 accelerometer",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T13:32:21-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1160,
+  "output_tokens": 531,
+  "article_id": "S00546",
+  "doi": "10.1109/icic71916.2026.11798763",
+  "title": "Cloud-to-Edge Constraint-Aware Feature Selection for TinyML-Based High-Viscosity Overload Detection in Household Blenders",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1 (NOT_MET)\",\n  \"justification\": \"The study evaluates overload detection in household blenders, not an industrial, manufacturing, IIoT, or industrial-equipment maintenance context. It implements a Decision Tree on an ESP32 using collected accelerometer data, but the non-industrial application fails C1.\",\n  \"criteria_status\": {\n    \"C1\": \"NOT_MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"ESP32 with MPU6050 sensor\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"Household blender\",\n  \"sensors\": \"MPU6050 accelerometer\",\n  \"signals\": \"Vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

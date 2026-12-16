@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2, C3",
+  "justification": "The work addresses IoT PPE-wear compliance in mines via FSR/Hall sensors and an ESP32-S3 hub, not predictive/prescriptive maintenance, diagnosis, prognosis or equipment health monitoring. No AI/ML model is stated; the reported classification uses binary sensor states and wake-cycle logic.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "PPE kit (helmet and related items)",
+  "sensors": "force-sensitive resistors, Hall-effect sensors",
+  "signals": "force, magnetic/binary wear state",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T15:58:28-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1106,
+  "output_tokens": 1998,
+  "article_id": "S00527",
+  "doi": "10.1109/icsit70359.2026.11765288",
+  "title": "IoT-Based Smart PPE Compliance and Usage Monitoring System for Hazardous Underground Environments",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C2, C3\",\n \"justification\": \"The work addresses IoT PPE-wear compliance in mines via FSR/Hall sensors and an ESP32-S3 hub, not predictive/prescriptive maintenance, diagnosis, prognosis or equipment health monitoring. No AI/ML model is stated; the reported classification uses binary sensor states and wake-cycle logic.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"NOT_MET\", \"C3\": \"NR\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ESP32-S3\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"PPE kit (helmet and related items)\",\n \"sensors\": \"force-sensitive resistors, Hall-effect sensors\",\n \"signals\": \"force, magnetic/binary wear state\",\n \"maintenance_type\": \"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Fault classification on real three-phase AC motor testbed data (vibration, current, temperature) with a DNN trained via ring-topology decentralized FL across Raspberry Pi edge nodes. Each Pi predicts locally from real-time sensor data, so edge inference is indicated. Training clients are described as 'simulated' partitions, but the data are real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase AC motors",
+  "sensors": "ADXL345 accelerometer, ACS712 current sensor with ADS1115 ADC, MLX90614 IR temperature sensor, SHT21 ambient temperature/humidity",
+  "signals": "vibration (3-axis), current, surface temperature, ambient temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:30:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00522",
+  "title": "decentralized federated learning for multi-class predictive maintenance in industrial iot systems",
+  "file": "S00522 - Decentralized Federated Learning for Multi-Class Predictive Maintenance in Industrial IoT Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 31056,
+  "truncated": false,
+  "input_tokens": 11714,
+  "output_tokens": 385,
+  "usage": {
+    "input_tokens": 11714,
+    "output_tokens": 385,
+    "estimated_cost_usd": 0.027278,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Fault classification on real three-phase AC motor testbed data (vibration, current, temperature) with a DNN trained via ring-topology decentralized FL across Raspberry Pi edge nodes. Each Pi predicts locally from real-time sensor data, so edge inference is indicated. Training clients are described as 'simulated' partitions, but the data are real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase AC motors\",\"sensors\":\"ADXL345 accelerometer, ACS712 current sensor with ADS1115 ADC, MLX90614 IR temperature sensor, SHT21 ambient temperature/humidity\",\"signals\":\"vibration (3-axis), current, surface temperature, ambient temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

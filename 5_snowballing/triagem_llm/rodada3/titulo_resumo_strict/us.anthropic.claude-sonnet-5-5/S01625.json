@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The deep learning diagnosis model (1D-ResNet) runs in the cloud. The edge end only performs data acquisition, EMD and feature extraction, which is the 'edge only for acquisition' case, so AI inference is not on edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotor-bearing system",
+  "sensors": "piezoelectric accelerometer, eddy current displacement sensor",
+  "signals": "vibration (acceleration), displacement",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:21:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1984,
+  "output_tokens": 288,
+  "article_id": "S01625",
+  "doi": "10.1109/jsen.2024.3513644",
+  "title": "Cloud–Edge Collaborative Intelligent Fault Diagnosis of Rotor-Bearing System: Methodology and Experiment",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The deep learning diagnosis model (1D-ResNet) runs in the cloud. The edge end only performs data acquisition, EMD and feature extraction, which is the 'edge only for acquisition' case, so AI inference is not on edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotor-bearing system\",\"sensors\":\"piezoelectric accelerometer, eddy current displacement sensor\",\"signals\":\"vibration (acceleration), displacement\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Fault detection of single-phase induction motors with ML (Random Forest 98.5%) on a Raspberry Pi 4 embedded platform, using real sensor data (vibration, current, temperature, voltage) from experimental fault conditions. Industrial machine health monitoring is central; the embedded platform indicates local inference, though this is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 with 2x ADS1115 ADC",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "single-phase induction motor",
+  "sensors": "ADXL335 triaxial accelerometer, SCT-013-030 current sensor, DS18B20 temperature sensor, AC voltage sensor",
+  "signals": "vibration, current, temperature, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:34:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1887,
+  "output_tokens": 377,
+  "article_id": "S01025",
+  "doi": "10.1007/s44163-025-00509-0",
+  "title": "Intelligent automated fault detection framework for single phase motors using real time monitoring and machine learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Fault detection of single-phase induction motors with ML (Random Forest 98.5%) on a Raspberry Pi 4 embedded platform, using real sensor data (vibration, current, temperature, voltage) from experimental fault conditions. Industrial machine health monitoring is central; the embedded platform indicates local inference, though this is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 with 2x ADS1115 ADC\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"single-phase induction motor\",\"sensors\":\"ADXL335 triaxial accelerometer, SCT-013-030 current sensor, DS18B20 temperature sensor, AC voltage sensor\",\"signals\":\"vibration, current, temperature, voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

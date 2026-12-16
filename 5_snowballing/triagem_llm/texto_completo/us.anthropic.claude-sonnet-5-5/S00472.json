@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial pump predictive-maintenance case with a PCA-based unsupervised model validated on real historian data (C1, C2, C3, C5 met). However, it was implemented in Python on a workstation and analysed retrospectively. Edge, cloud and digital-twin deployment is mentioned only as future work, and computational performance was not evaluated, so no embedded or edge inference is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "P-101 A/B slurry circulation pump in HDPE polymerisation process",
+  "sensors": "vibration (DE/NDE), flow, pressure, temperature, seal pot level, motor current (excluded); models NR",
+  "signals": "vibration, flow, pressure, temperature, level, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00472",
+  "title": "adaptive unsupervised anomaly detection with dynamic recalibration for scalable industrial asset reliability monitoring",
+  "file": "S00472 - Adaptive unsupervised anomaly detection with dynamic recalibration for scalable industrial asset reliability monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Industrial System and Data",
+    "method: 3. Proposed Adaptive Anomaly-Detection Framework",
+    "results: 4. Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 56930,
+  "truncated": false,
+  "input_tokens": 19986,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 19986,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.043752,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial pump predictive-maintenance case with a PCA-based unsupervised model validated on real historian data (C1, C2, C3, C5 met). However, it was implemented in Python on a workstation and analysed retrospectively. Edge, cloud and digital-twin deployment is mentioned only as future work, and computational performance was not evaluated, so no embedded or edge inference is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"P-101 A/B slurry circulation pump in HDPE polymerisation process\",\"sensors\":\"vibration (DE/NDE), flow, pressure, temperature, seal pot level, motor current (excluded); models NR\",\"signals\":\"vibration, flow, pressure, temperature, level, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

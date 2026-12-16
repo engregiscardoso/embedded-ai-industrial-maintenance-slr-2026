@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The work is an on-device autonomous machining system whose core goals are quality prediction (Ra/Rz, dimensional deviation) and closed-loop process-parameter optimization. Equipment condition monitoring and unsupervised anomaly detection are described only as support for predictive maintenance, and the experimental evaluation reports latency and quality-prediction accuracy, not maintenance, diagnosis, or health-monitoring performance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NPU-based edge device",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "5-axis CNC machining center",
+  "sensors": "vibration, temperature, spindle current",
+  "signals": "vibration, temperature, current/load, CNC operational data",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:19:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "332",
+  "title": "design of an on-device ai-based autonomous manufacturing system for machining processes",
+  "file": "Design_of_an_On-Device_AI-Based_Autonomous_Manufacturing_System_for_Machining_Processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. ON-DEVICE AI MODEL DESIGN",
+    "results: V. EXPERIMENTAL EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 9420,
+  "truncated": false,
+  "input_tokens": 2553,
+  "output_tokens": 3133,
+  "usage": {
+    "input_tokens": 2553,
+    "output_tokens": 3133,
+    "estimated_cost_usd": 0.026294,
+    "latency_s": 33.2
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C2\",\n \"justification\": \"The work is an on-device autonomous machining system whose core goals are quality prediction (Ra/Rz, dimensional deviation) and closed-loop process-parameter optimization. Equipment condition monitoring and unsupervised anomaly detection are described only as support for predictive maintenance, and the experimental evaluation reports latency and quality-prediction accuracy, not maintenance, diagnosis, or health-monitoring performance.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"NOT_MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NPU-based edge device\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"5-axis CNC machining center\",\n \"sensors\": \"vibration, temperature, spindle current\",\n \"signals\": \"vibration, temperature, current/load, CNC operational data\",\n \"maintenance_type\": \"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper applies federated learning to mechanical fault prediction on industrial machine data, with local training on edge devices and no raw data sharing. It is evaluated on the AI4I 2020 predictive maintenance dataset. The edge deployment is implied but hardware is not stated. The AI4I dataset is synthetic, but it is a public dataset modeled on real industrial data, and the abstract does not clearly say validation used only simulated data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "generic mechanical equipment/machines (AI4I 2020 dataset)",
+  "sensors": "NR",
+  "signals": "NR (tabular process data such as temperature, speed, torque, tool wear)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:29:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2011,
+  "output_tokens": 356,
+  "article_id": "S00548",
+  "doi": "10.37965/jdmd.2026.1716",
+  "title": "Risk-Aware and Fair Client Selection for Federated Machine Fault Detection in Edge-Enabled Mechanical Systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper applies federated learning to mechanical fault prediction on industrial machine data, with local training on edge devices and no raw data sharing. It is evaluated on the AI4I 2020 predictive maintenance dataset. The edge deployment is implied but hardware is not stated. The AI4I dataset is synthetic, but it is a public dataset modeled on real industrial data, and the abstract does not clearly say validation used only simulated data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"generic mechanical equipment/machines (AI4I 2020 dataset)\",\"sensors\":\"NR\",\"signals\":\"NR (tabular process data such as temperature, speed, torque, tool wear)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

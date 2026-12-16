@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (chiller failure detection), uses ML (LR and NN) and real data. However, training and detection run on cloud virtual machines acting as client servers. The Raspberry Pi devices only collect and preprocess sensor data. The conclusion explicitly defers moving the modules to client devices as future work, so edge/embedded inference is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 (data collection only); Alibaba Cloud VMs as client/central servers",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "water-cooled magnetic levitation chillers in air-conditioners",
+  "sensors": "NR (18 process parameters kept from 70 sensor channels, models not given)",
+  "signals": "temperature, pressure, coolant level, valve opening, compressor load/current/speed/voltage/power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00069",
+  "title": "blockchain-based federated learning for device failure detection in industrial iot",
+  "file": "S00069 - blockchain-based federated learning for device failure detection in industrial iot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. APPROACH",
+    "results: IV. IMPLEMENTATION AND EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 39088,
+  "truncated": false,
+  "input_tokens": 15056,
+  "output_tokens": 397,
+  "usage": {
+    "input_tokens": 15056,
+    "output_tokens": 397,
+    "estimated_cost_usd": 0.034082,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (chiller failure detection), uses ML (LR and NN) and real data. However, training and detection run on cloud virtual machines acting as client servers. The Raspberry Pi devices only collect and preprocess sensor data. The conclusion explicitly defers moving the modules to client devices as future work, so edge/embedded inference is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 (data collection only); Alibaba Cloud VMs as client/central servers\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"water-cooled magnetic levitation chillers in air-conditioners\",\"sensors\":\"NR (18 process parameters kept from 70 sensor channels, models not given)\",\"signals\":\"temperature, pressure, coolant level, valve opening, compressor load/current/speed/voltage/power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

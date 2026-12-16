@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates structural health monitoring and predictive anomaly detection in three operating manufacturing facilities, using implemented ML models and reporting maintenance and downtime improvements. Inference is performed locally on Intel NUC edge nodes, and validation metrics use field measurements from physical interventions; peer-review status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Intel NUC 11 Pro edge nodes (Intel Core i7-1165G7, 32 GB DDR4)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Manufacturing-facility structural elements, including frames, connections, and machine skids/supports",
+  "sensors": "Vishay CEA-06-125UW-350 strain gauges; Analog Devices ADXL354C triaxial MEMS accelerometers; Bosch BME680 environmental sensors",
+  "signals": "Strain, acceleration/vibration, temperature, humidity, barometric pressure, and ambient VOC concentrations",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:54-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "204",
+  "title": "integration of digital twin technology and industry 4.0 principles for real-time structural health monitoring in smart manufacturing facilities",
+  "file": "integration of digital twin technology and industry 4.0 principles for real-time structural health monitoring in smart manufacturing facilities.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Results and Discussions",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 62089,
+  "truncated": false,
+  "input_tokens": 12816,
+  "output_tokens": 689,
+  "usage": {
+    "input_tokens": 12816,
+    "output_tokens": 689,
+    "estimated_cost_usd": 0.001626,
+    "latency_s": 6.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates structural health monitoring and predictive anomaly detection in three operating manufacturing facilities, using implemented ML models and reporting maintenance and downtime improvements. Inference is performed locally on Intel NUC edge nodes, and validation metrics use field measurements from physical interventions; peer-review status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Intel NUC 11 Pro edge nodes (Intel Core i7-1165G7, 32 GB DDR4)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Manufacturing-facility structural elements, including frames, connections, and machine skids/supports\",\"sensors\":\"Vishay CEA-06-125UW-350 strain gauges; Analog Devices ADXL354C triaxial MEMS accelerometers; Bosch BME680 environmental sensors\",\"signals\":\"Strain, acceleration/vibration, temperature, humidity, barometric pressure, and ambient VOC concentrations\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

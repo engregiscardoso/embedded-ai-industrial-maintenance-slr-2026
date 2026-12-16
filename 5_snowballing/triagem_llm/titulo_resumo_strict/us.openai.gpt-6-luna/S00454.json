@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study addresses predictive maintenance and fault detection on an experimentally developed EV powertrain bench, and implements a trained ANN classifier. ESP32 is identified as part of the IoT system, but the abstract does not explicitly locate ANN inference; this is NR, not evidence of non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Scaled-down EV powertrain: BLDC motor, coupling, gearbox, bearings",
+  "sensors": "Vibration, acoustic and current sensors; models NR",
+  "signals": "Vibration, acoustic and current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T13:10:31-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1209,
+  "output_tokens": 580,
+  "article_id": "S00454",
+  "doi": "10.1016/j.hybadv.2026.100708",
+  "title": "A scalable IoT-integrated neural network approach for real-time fault detection in electric vehicle power trains",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study addresses predictive maintenance and fault detection on an experimentally developed EV powertrain bench, and implements a trained ANN classifier. ESP32 is identified as part of the IoT system, but the abstract does not explicitly locate ANN inference; this is NR, not evidence of non-compliance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Scaled-down EV powertrain: BLDC motor, coupling, gearbox, bearings\",\"sensors\":\"Vibration, acoustic and current sensors; models NR\",\"signals\":\"Vibration, acoustic and current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

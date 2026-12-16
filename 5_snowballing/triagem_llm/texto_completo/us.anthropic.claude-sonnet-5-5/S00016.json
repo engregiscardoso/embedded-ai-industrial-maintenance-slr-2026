@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial RUL prediction paper using a DBN-FNN on real vibration data from gear and bearing test rigs, so C1, C2, C3 and C5 are met. However, the text never mentions edge, embedded or on-device inference. The models are trained and run on a workstation with no constrained hardware, so the edge/embedded requirement is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "spiral bevel gear (NASA Glenn test rig) and hybrid ceramic ball bearing (lab run-to-failure rig)",
+  "sensors": "accelerometers (bearing housing); NI 4462 DAQ board; gear vibration and oil debris mass sensors",
+  "signals": "vibration (FFT features, RMS, condition indicators/health index)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:18:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00016",
+  "title": "using deep learning-based approach to predict remaining useful life of rotating components",
+  "file": "S00016 - using deep learning-based approach to predict remaining useful life of rotating components.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. CASE STUDIES",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 37616,
+  "truncated": false,
+  "input_tokens": 15296,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 15296,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.034462,
+    "latency_s": 5.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial RUL prediction paper using a DBN-FNN on real vibration data from gear and bearing test rigs, so C1, C2, C3 and C5 are met. However, the text never mentions edge, embedded or on-device inference. The models are trained and run on a workstation with no constrained hardware, so the edge/embedded requirement is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"spiral bevel gear (NASA Glenn test rig) and hybrid ceramic ball bearing (lab run-to-failure rig)\",\"sensors\":\"accelerometers (bearing housing); NI 4462 DAQ board; gear vibration and oil debris mass sensors\",\"signals\":\"vibration (FFT features, RMS, condition indicators/health index)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

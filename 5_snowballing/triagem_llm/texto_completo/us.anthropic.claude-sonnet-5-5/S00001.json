@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "TEDA is applied to the DAMADICS benchmark for fault detection on industrial actuators, and the algorithm is recursive and lightweight. However, no embedded or edge hardware is used or evaluated; the text only says it is suitable for real-time applications. The experiment runs offline on benchmark data files, so C4 is not demonstrated. Data are also partly simulated (artificial faults), though the benchmark is based on real industrial operation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Industrial actuator valves (sugar factory, DAMADICS benchmark)",
+  "sensors": "NR",
+  "signals": "Process variables (2 input variables per fault stream, from 32 variables at 1 Hz), including pressure and flow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:12:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00001",
+  "title": "online fault detection based on typicality and eccentricity data analytics",
+  "file": "S00001 - online fault detection based on typicality and eccentricity data analytics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. TEDA",
+    "method: III. CASE OF STUDY",
+    "results: IV. EXPERIMENTS AND RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 21113,
+  "truncated": false,
+  "input_tokens": 8997,
+  "output_tokens": 382,
+  "usage": {
+    "input_tokens": 8997,
+    "output_tokens": 382,
+    "estimated_cost_usd": 0.021814,
+    "latency_s": 4.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"TEDA is applied to the DAMADICS benchmark for fault detection on industrial actuators, and the algorithm is recursive and lightweight. However, no embedded or edge hardware is used or evaluated; the text only says it is suitable for real-time applications. The experiment runs offline on benchmark data files, so C4 is not demonstrated. Data are also partly simulated (artificial faults), though the benchmark is based on real industrial operation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Industrial actuator valves (sugar factory, DAMADICS benchmark)\",\"sensors\":\"NR\",\"signals\":\"Process variables (2 input variables per fault stream, from 32 variables at 1 Hz), including pressure and flow\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

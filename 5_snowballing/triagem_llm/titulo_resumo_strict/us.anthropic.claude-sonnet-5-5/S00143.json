@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a hybrid deep learning anomaly detection model to manufacturing equipment data to predict downtime. This meets C1, C2 and C3. The abstract mentions a real-time service framework but never says inference runs on edge or embedded hardware. C4 is therefore NR on its own, but the inclusion rule requires strong evidence of the review's core, so I mark it as exclude. Data origin and publication status are also not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "manufacturing equipment (unspecified)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:12:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1899,
+  "output_tokens": 646,
+  "article_id": "S00143",
+  "doi": "10.1109/access.2023.3308698",
+  "title": "Enhanced Anomaly Detection in Manufacturing Processes Through Hybrid Deep Learning Techniques",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a hybrid deep learning anomaly detection model to manufacturing equipment data to predict downtime. This meets C1, C2 and C3. The abstract mentions a real-time service framework but never says inference runs on edge or embedded hardware. C4 is therefore NR on its own, but the inclusion rule requires strong evidence of the review's core, so I mark it as exclude. Data origin and publication status are also not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"manufacturing equipment (unspecified)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the stated decision rule, NR in C4 is not a reason to exclude when C1, C2 and C3 are MET. The correct outcome is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Manufacturing equipment data is used for a hybrid deep learning anomaly detection model that predicts downtime, which meets C1, C2 and C3. C4, C5 and C6 are NR, and none is NOT_MET, so the rule gives INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"manufacturing equipment (unspecified)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

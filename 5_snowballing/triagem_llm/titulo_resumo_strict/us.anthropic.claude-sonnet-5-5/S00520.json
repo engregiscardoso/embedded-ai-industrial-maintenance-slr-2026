@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Edge AI prognostics (RUL estimation, drift/fault alarms) for turbofan engines using an ensemble of Random Forest and XGBoost, in an edge-deployable pipeline with a hardware-in-the-loop ADC interface to an edge AI device. It uses the real NASA C-MAPSS public dataset, although it is streamed via an HIL simulator. The specific edge hardware is not named.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge AI device (unspecified) with custom ADC board (4x ADS1115 over I2C)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engine (NASA C-MAPSS FD001)",
+  "sensors": "14 analog sensor channels via ADS1115 16-bit ADCs (e.g., Ps30 pressure, Nc core speed, T50 temperature)",
+  "signals": "pressure, speed, temperature (multi-sensor analog signals, 0-3.3 V)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:27:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2290,
+  "output_tokens": 437,
+  "article_id": "S00520",
+  "doi": "10.2118/235891-ms",
+  "title": "Real-Time Hardware-In-The-Loop Data Streaming with Dynamic Fault Injection for Edge AI-Based Prognostics Using Ensemble Machine Learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Edge AI prognostics (RUL estimation, drift/fault alarms) for turbofan engines using an ensemble of Random Forest and XGBoost, in an edge-deployable pipeline with a hardware-in-the-loop ADC interface to an edge AI device. It uses the real NASA C-MAPSS public dataset, although it is streamed via an HIL simulator. The specific edge hardware is not named.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge AI device (unspecified) with custom ADC board (4x ADS1115 over I2C)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engine (NASA C-MAPSS FD001)\",\"sensors\":\"14 analog sensor channels via ADS1115 16-bit ADCs (e.g., Ps30 pressure, Nc core speed, T50 temperature)\",\"signals\":\"pressure, speed, temperature (multi-sensor analog signals, 0-3.3 V)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

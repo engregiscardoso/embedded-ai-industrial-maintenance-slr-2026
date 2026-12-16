@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies transfer learning with CNNs for fault diagnosis of rotating components, using public bearing datasets and real CNC machine data. This meets the industrial, maintenance, AI and real-data criteria. However, 'online diagnosis' is not the same as embedded or edge inference, and the abstract names no edge, embedded or constrained hardware. C4 is therefore NR, which alone would not exclude, but the abstract gives no explicit evidence of local inference. Under the strict reading, this is a borderline case, and I lean toward INCLUDE only if NR is tolerated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings, rotating wheels on a CNC machine",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:18:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2010,
+  "output_tokens": 375,
+  "article_id": "S00284",
+  "doi": "10.47363/jmsmr/2022(3)140",
+  "title": "Using Transfer Learning to Reduce Preparing Time of Online Diagnosis with Limited Rotating-Component Data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies transfer learning with CNNs for fault diagnosis of rotating components, using public bearing datasets and real CNC machine data. This meets the industrial, maintenance, AI and real-data criteria. However, 'online diagnosis' is not the same as embedded or edge inference, and the abstract names no edge, embedded or constrained hardware. C4 is therefore NR, which alone would not exclude, but the abstract gives no explicit evidence of local inference. Under the strict reading, this is a borderline case, and I lean toward INCLUDE only if NR is tolerated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings, rotating wheels on a CNC machine\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

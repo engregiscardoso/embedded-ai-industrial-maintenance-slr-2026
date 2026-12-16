@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study detects incipient short-circuits in wind turbine generators to support predictive maintenance. It uses Fourier-MLP and other classifiers, embedded on Raspberry Pi 3, Jetson TX2 and Xavier. Real-data validation is not explicitly stated, so C5 is NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3, NVIDIA Jetson TX2, NVIDIA Xavier",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "wind turbine electrical generator (short-circuit faults)",
+  "sensors": "current sensors (three-sensor setting), axial flux sensor",
+  "signals": "current, axial magnetic flux",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:36:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1943,
+  "output_tokens": 359,
+  "article_id": "1265",
+  "doi": "10.1016/j.asoc.2020.107053",
+  "title": "multi-sensor edge computing architecture for identification of failures short-circuits in wind turbine generators",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study detects incipient short-circuits in wind turbine generators to support predictive maintenance. It uses Fourier-MLP and other classifiers, embedded on Raspberry Pi 3, Jetson TX2 and Xavier. Real-data validation is not explicitly stated, so C5 is NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3, NVIDIA Jetson TX2, NVIDIA Xavier\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"wind turbine electrical generator (short-circuit faults)\",\"sensors\":\"current sensors (three-sensor setting), axial flux sensor\",\"signals\":\"current, axial magnetic flux\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

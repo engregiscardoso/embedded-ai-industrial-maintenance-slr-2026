@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a lightweight Transformer (RT-AD) for industrial time-series anomaly detection and HVAC fault classification, framed and evaluated as predictive maintenance / fault detection. Inference is deployed and timed on Raspberry Pi and Jetson edge devices using real public industrial datasets plus real HVAC data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4, Raspberry Pi 5, Jetson Nano, Jetson Xavier NX, Jetson Xavier AGX, Jetson AGX Orin",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public | real industrial",
+  "monitored_equipment": "HVAC (fan motor, compressor, refrigerant), power transformers, servers, water treatment/distribution plants",
+  "sensors": "NR",
+  "signals": "multivariate time-series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:50:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1411",
+  "title": "RT-AD: Real-Time Anomaly Detection of Time-Series Data Based on Lightweight Periodic Transformers for Industrial Edge Devices",
+  "file": "RT-AD_Real-Time_Anomaly_Detection_of_Time-Series_Data_Based_on_Lightweight_Periodic_Transformers_for_Industrial_Edge_Devices.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED MODEL: RT-AD",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 21750,
+  "truncated": false,
+  "input_tokens": 6441,
+  "output_tokens": 2632,
+  "usage": {
+    "input_tokens": 6441,
+    "output_tokens": 2632,
+    "estimated_cost_usd": 0.031541,
+    "latency_s": 16.4
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements a lightweight Transformer (RT-AD) for industrial time-series anomaly detection and HVAC fault classification, framed and evaluated as predictive maintenance / fault detection. Inference is deployed and timed on Raspberry Pi and Jetson edge devices using real public industrial datasets plus real HVAC data.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Raspberry Pi 4, Raspberry Pi 5, Jetson Nano, Jetson Xavier NX, Jetson Xavier AGX, Jetson AGX Orin\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public | real industrial\",\n \"monitored_equipment\": \"HVAC (fan motor, compressor, refrigerant), power transformers, servers, water treatment/distribution plants\",\n \"sensors\": \"NR\",\n \"signals\": \"multivariate time-series\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses industrial predictive maintenance via fault detection on rolling bearings using a physical test-bench dataset and an implemented CNN classifier with MC dropout. C4 is unreported rather than violated, C5 uses real bench vibration data, and the work is an English IEEE conference paper from 2025.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings",
+  "sensors": "PCB PIEZOELECTRONICS triaxial and axial accelerometers (100 mV/g), Banner tachometer, temperature sensor",
+  "signals": "vibration (acceleration), signal envelope",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:48:35-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "554",
+  "title": "a novel benchmark for fault detection in rolling bearings using cnns and monte carlo dropout",
+  "file": "A_Novel_Benchmark_for_Fault_Detection_in_Rolling_Bearings_Using_CNNs_and_Monte_Carlo_Dropout.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROBLEM DESCRIPTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 21040,
+  "truncated": false,
+  "input_tokens": 4945,
+  "output_tokens": 1970,
+  "usage": {
+    "input_tokens": 4945,
+    "output_tokens": 1970,
+    "estimated_cost_usd": 0.023881,
+    "latency_s": 13.5
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses industrial predictive maintenance via fault detection on rolling bearings using a physical test-bench dataset and an implemented CNN classifier with MC dropout. C4 is unreported rather than violated, C5 uses real bench vibration data, and the work is an English IEEE conference paper from 2025.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"rolling bearings\",\n  \"sensors\": \"PCB PIEZOELECTRONICS triaxial and axial accelerometers (100 mV/g), Banner tachometer, temperature sensor\",\n  \"signals\": \"vibration (acceleration), signal envelope\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

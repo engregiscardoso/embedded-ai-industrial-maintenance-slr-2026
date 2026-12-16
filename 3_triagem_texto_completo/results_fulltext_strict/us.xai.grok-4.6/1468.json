@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements and evaluates a multimodal TinyML PdM architecture on a physical rotating-machine testbed, with on-device inference of autoencoders, CNNs and related models on Cortex-M4F, Syntiant NDP120 and OpenMV Cam H7+ using real vibration, acoustic and thermographic data. It is a full English peer-reviewed Sensors journal article (2026).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nicla Sense ME (nRF52832 Cortex-M4F), Arduino Nicla Voice (Syntiant NDP120), OpenMV Cam H7+ (STM32H743 + FLIR Lepton), Arduino Portenta H7",
+  "inference_location": "device | edge",
+  "training_location": "workstation | cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "bench grinder / rotating machine (motor)",
+  "sensors": "triaxial MEMS accelerometer (Bosch BHI260AP), MEMS microphone, FLIR Lepton 3.5 IR microbolometer",
+  "signals": "vibration, acoustic, thermography (IR images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:53:34-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1468",
+  "title": "A Multimodal TinyML-Based Predictive Maintenance Architecture for Industrial IoT in the 6G Era",
+  "file": "a multimodal tinyml-based predictive maintenance architecture for industrial iot in the 6g era.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. System Architecture and Key System Components",
+    "method: 4. Materials and Methods",
+    "results: 5. Results",
+    "results: 6. Discussion",
+    "conclusion: 7. Conclusions and Future Work"
+  ],
+  "chars_sent": 87476,
+  "truncated": false,
+  "input_tokens": 21417,
+  "output_tokens": 2406,
+  "usage": {
+    "input_tokens": 21417,
+    "output_tokens": 2406,
+    "estimated_cost_usd": 0.062997,
+    "latency_s": 18.4
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements and evaluates a multimodal TinyML PdM architecture on a physical rotating-machine testbed, with on-device inference of autoencoders, CNNs and related models on Cortex-M4F, Syntiant NDP120 and OpenMV Cam H7+ using real vibration, acoustic and thermographic data. It is a full English peer-reviewed Sensors journal article (2026).\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Arduino Nicla Sense ME (nRF52832 Cortex-M4F), Arduino Nicla Voice (Syntiant NDP120), OpenMV Cam H7+ (STM32H743 + FLIR Lepton), Arduino Portenta H7\",\n \"inference_location\": \"device | edge\",\n \"training_location\": \"workstation | cloud\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"bench grinder / rotating machine (motor)\",\n \"sensors\": \"triaxial MEMS accelerometer (Bosch BHI260AP), MEMS microphone, FLIR Lepton 3.5 IR microbolometer\",\n \"signals\": \"vibration, acoustic, thermography (IR images)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

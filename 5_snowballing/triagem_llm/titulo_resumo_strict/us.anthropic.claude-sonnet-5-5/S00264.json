@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies YOLOv7 and DeepLabV3+ to detect and segment damage on wind turbine blades for maintenance inspection (industrial energy infrastructure). The pipeline is stated to be optimized for edge computation on the UAV, with real-time analysis without cloud. The training data are real aerial images (a custom dataset of over 15,000 images).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (edge computing on UAV platform, device not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine blades",
+  "sensors": "UAV high-resolution camera",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:17:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2038,
+  "output_tokens": 321,
+  "article_id": "S00264",
+  "doi": "10.18280/jesa.581101",
+  "title": "A Vision-Based Deep Learning Framework for Autonomous Inspection and Damage Assessment of Wind Turbine Blades Using Unmanned Aerial Vehicles",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies YOLOv7 and DeepLabV3+ to detect and segment damage on wind turbine blades for maintenance inspection (industrial energy infrastructure). The pipeline is stated to be optimized for edge computation on the UAV, with real-time analysis without cloud. The training data are real aerial images (a custom dataset of over 15,000 images).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (edge computing on UAV platform, device not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbine blades\",\"sensors\":\"UAV high-resolution camera\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

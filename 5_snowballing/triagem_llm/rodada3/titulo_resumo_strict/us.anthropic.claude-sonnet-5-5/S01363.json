@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR), C4 (NR)",
+  "justification": "The study is an industrial centrifugal pump monitoring system with on-site testing, but the abstract never states that an AI/ML model is implemented. It mentions only 'automatic diagnosis' based on failure mechanisms with cloud-side collaboration. Because C3 is NR, the core of the review is not visible, and the cloud servers suggest inference may not run at the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Custom MEMS-based wireless/wired vibration-temperature sensors and a data collector (4G); no AI hardware specified",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "centrifugal pump",
+  "sensors": "MEMS vibration and temperature integrated sensors (wireless NB-IoT and wired)",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:09:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2124,
+  "output_tokens": 378,
+  "article_id": "S01363",
+  "doi": "10.3390/s22062106",
+  "title": "Monitoring and Predictive Maintenance of Centrifugal Pumps Based on Smart Sensors",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NR), C4 (NR)\",\"justification\":\"The study is an industrial centrifugal pump monitoring system with on-site testing, but the abstract never states that an AI/ML model is implemented. It mentions only 'automatic diagnosis' based on failure mechanisms with cloud-side collaboration. Because C3 is NR, the core of the review is not visible, and the cloud servers suggest inference may not run at the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Custom MEMS-based wireless/wired vibration-temperature sensors and a data collector (4G); no AI hardware specified\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"centrifugal pump\",\"sensors\":\"MEMS vibration and temperature integrated sensors (wireless NB-IoT and wired)\",\"signals\":\"vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

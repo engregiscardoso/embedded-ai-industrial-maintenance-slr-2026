@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study implements CNN-based bearing fault diagnosis (C2, C3) on vibration data from the CWRU rolling-bearing benchmark (industrial machinery, C1). The abstract calls the framework 'lightweight' but never mentions embedded or edge deployment, so C4 is NR. NR in C4 is not grounds for exclusion under the decision rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR (single vibration sensor)",
+  "signals": "vibration (1D converted to 2D time-frequency: STFT, CWT, HHT, S-transform)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:26:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2014,
+  "output_tokens": 336,
+  "article_id": "S01752",
+  "doi": "10.1088/2631-8695/ae79db",
+  "title": "Few-shot bearing fault diagnosis: a transfer learning framework via time–frequency information fusion",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study implements CNN-based bearing fault diagnosis (C2, C3) on vibration data from the CWRU rolling-bearing benchmark (industrial machinery, C1). The abstract calls the framework 'lightweight' but never mentions embedded or edge deployment, so C4 is NR. NR in C4 is not grounds for exclusion under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR (single vibration sensor)\",\"signals\":\"vibration (1D converted to 2D time-frequency: STFT, CWT, HHT, S-transform)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

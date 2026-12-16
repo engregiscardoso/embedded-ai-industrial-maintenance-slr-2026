@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The abstract describes implemented LSTM-AE anomaly detection for predictive maintenance of industrial aquaculture pumps and bearings, evaluated on the real IMS Bearing Dataset and industrial pump vibration data. Conversion to a compact TensorFlow Lite model and explicit edge-resource motivation satisfy the embedded/edge indication even though on-device runtime was not measured.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "IoT development kit (acquisition); TFLite model <70 KB, runtime not evaluated",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial | real public",
+  "monitored_equipment": "bearings, aquaculture pumps",
+  "sensors": "three-axis MEMS accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T23:25:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1177,
+  "output_tokens": 2072,
+  "article_id": "S01237",
+  "doi": "10.1109/controlo67943.2026.11772132",
+  "title": "Anomaly Detection on Vibration Bearing Data Using AutoEncoder",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The abstract describes implemented LSTM-AE anomaly detection for predictive maintenance of industrial aquaculture pumps and bearings, evaluated on the real IMS Bearing Dataset and industrial pump vibration data. Conversion to a compact TensorFlow Lite model and explicit edge-resource motivation satisfy the embedded/edge indication even though on-device runtime was not measured.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"IoT development kit (acquisition); TFLite model <70 KB, runtime not evaluated\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial | real public\",\n  \"monitored_equipment\": \"bearings, aquaculture pumps\",\n  \"sensors\": \"three-axis MEMS accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

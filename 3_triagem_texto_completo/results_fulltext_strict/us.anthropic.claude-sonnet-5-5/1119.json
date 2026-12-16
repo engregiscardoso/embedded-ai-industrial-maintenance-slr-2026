@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The Raspberry Pi only collects sensor data and sends it via MQTT to a cloud server. The ML models are built and uploaded to the cloud for real-time monitoring, so inference runs in the cloud and the edge device handles only data acquisition.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi (data acquisition/gateway only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC electric motor (with induced faults: unbalance mass, larger capacitor)",
+  "sensors": "3-axis accelerometer, ambient and object temperature sensor, current sensor (models not given)",
+  "signals": "vibration, temperature, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1119",
+  "title": "an iot and machine learning-based predictive maintenance system for electrical motors",
+  "file": "an iot and machine learning-based predictive maintenance system for electrical motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 4. PROPOSED SYSTEM DESIGN",
+    "results: 5. RESULTS AND DISCUSSION",
+    "conclusion: 6. CONCLUSIONS"
+  ],
+  "chars_sent": 12066,
+  "truncated": false,
+  "input_tokens": 5598,
+  "output_tokens": 331,
+  "usage": {
+    "input_tokens": 5598,
+    "output_tokens": 331,
+    "estimated_cost_usd": 0.014506,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The Raspberry Pi only collects sensor data and sends it via MQTT to a cloud server. The ML models are built and uploaded to the cloud for real-time monitoring, so inference runs in the cloud and the edge device handles only data acquisition.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi (data acquisition/gateway only)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC electric motor (with induced faults: unbalance mass, larger capacitor)\",\"sensors\":\"3-axis accelerometer, ambient and object temperature sensor, current sensor (models not given)\",\"signals\":\"vibration, temperature, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

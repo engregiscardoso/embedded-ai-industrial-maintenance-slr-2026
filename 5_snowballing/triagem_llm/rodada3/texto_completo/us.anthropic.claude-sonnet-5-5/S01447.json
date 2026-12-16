@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study meets C1, C2, C3 and C5: a few-shot SqueezeNet diagnoses induction motor faults from real thermal images. However, no inference or deployment on embedded or edge hardware is reported. Models were trained and tested on NVIDIA T4 GPUs, and the suitability for lightweight devices is only claimed as potential. Under the rule, NR in C4 does not by itself exclude, but the text shows the edge element is only prospective, which this strict review treats as not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only NVIDIA T4 GPU used for training and testing)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "3-phase induction motor (stator inter-turn faults, blocked rotor, cooling fan failure)",
+  "sensors": "Dali-Tech T4/T8 infrared thermal camera",
+  "signals": "thermal images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01447",
+  "title": "few-shot lightweight squeezenet architecture for induction motor fault diagnosis using limited thermal image dataset",
+  "file": "S01447 - few-shot lightweight squeezenet architecture for induction motor fault diagnosis using limited thermal image dataset.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. RESULTS",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 31389,
+  "truncated": false,
+  "input_tokens": 11836,
+  "output_tokens": 409,
+  "usage": {
+    "input_tokens": 11836,
+    "output_tokens": 409,
+    "estimated_cost_usd": 0.027762,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study meets C1, C2, C3 and C5: a few-shot SqueezeNet diagnoses induction motor faults from real thermal images. However, no inference or deployment on embedded or edge hardware is reported. Models were trained and tested on NVIDIA T4 GPUs, and the suitability for lightweight devices is only claimed as potential. Under the rule, NR in C4 does not by itself exclude, but the text shows the edge element is only prospective, which this strict review treats as not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only NVIDIA T4 GPU used for training and testing)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3-phase induction motor (stator inter-turn faults, blocked rotor, cooling fan failure)\",\"sensors\":\"Dali-Tech T4/T8 infrared thermal camera\",\"signals\":\"thermal images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

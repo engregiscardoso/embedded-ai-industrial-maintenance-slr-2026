@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements SVM (and other ML models) for real-time fault/anomaly detection and health monitoring of rotating machines on laboratory test benches (gear, bearing, induction motor), with the model deployed for inference on a Raspberry Pi 4B edge device using real vibration data; this satisfies industrial/IIoT maintenance context, actual AI use, edge inference, and real-data validation in a 2023 peer-reviewed English journal article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "gear, bearing, induction motor",
+  "sensors": "MPU6050 accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:05:45-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1144",
+  "title": "artificial intelligence of things based approach for anomaly detection in rotating machines",
+  "file": "artificial intelligence of things based approach for anomaly detection in rotating machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed methodology",
+    "method: 4. Hardware and data acquisition",
+    "method: 6. Managerial and social implication",
+    "results: 5. Results and discussion",
+    "conclusion: 7. Conclusion and future scope"
+  ],
+  "chars_sent": 41349,
+  "truncated": false,
+  "input_tokens": 10702,
+  "output_tokens": 1458,
+  "usage": {
+    "input_tokens": 10702,
+    "output_tokens": 1458,
+    "estimated_cost_usd": 0.033167,
+    "latency_s": 13.3
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements SVM (and other ML models) for real-time fault/anomaly detection and health monitoring of rotating machines on laboratory test benches (gear, bearing, induction motor), with the model deployed for inference on a Raspberry Pi 4B edge device using real vibration data; this satisfies industrial/IIoT maintenance context, actual AI use, edge inference, and real-data validation in a 2023 peer-reviewed English journal article.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Raspberry Pi 4B\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"gear, bearing, induction motor\",\n \"sensors\": \"MPU6050 accelerometer\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

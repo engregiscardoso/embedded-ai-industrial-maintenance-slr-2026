@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial application (nuclear plant loudspeakers) with AI-based fault detection (sound event detection, voiceprint similarity, ASR) and real plant validation. However, edge computing and predictive maintenance are only mentioned as exploratory extensions, and there is no indication that inference runs on embedded or edge hardware. The data collection network is distributed, but AI execution location is not stated, so C4 is not demonstrated. Under a strict reading, C2 is also borderline, since the focus is status monitoring and fault detection rather than predictive maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "plant-wide broadcast loudspeakers in a nuclear power plant",
+  "sensors": "NR (distributed acoustic collection nodes)",
+  "signals": "acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:07:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2080,
+  "output_tokens": 392,
+  "article_id": "559",
+  "doi": "10.1109/AIIM67611.2025.11233057",
+  "title": "research on the status monitoring method of nuclear power plant speakers based on internet of things and ai technology",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial application (nuclear plant loudspeakers) with AI-based fault detection (sound event detection, voiceprint similarity, ASR) and real plant validation. However, edge computing and predictive maintenance are only mentioned as exploratory extensions, and there is no indication that inference runs on embedded or edge hardware. The data collection network is distributed, but AI execution location is not stated, so C4 is not demonstrated. Under a strict reading, C2 is also borderline, since the focus is status monitoring and fault detection rather than predictive maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"plant-wide broadcast loudspeakers in a nuclear power plant\",\"sensors\":\"NR (distributed acoustic collection nodes)\",\"signals\":\"acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

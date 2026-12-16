@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The study applies LSTM/GRU RNNs to flight data recorder (FOQA) data for anomaly detection aimed at flight safety, not equipment maintenance or health monitoring. Edge deployment is only mentioned as a future suitability (flight deck implementation), not implemented or evaluated.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "aircraft (flight data recorder/FOQA data)",
+  "sensors": "NR",
+  "signals": "multivariate flight parameter time series",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1907,
+  "output_tokens": 303,
+  "article_id": "S01257",
+  "doi": "10.1109/icnsurv.2016.7486356",
+  "title": "Anomaly detection in aircraft data using Recurrent Neural Networks (RNN)",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The study applies LSTM/GRU RNNs to flight data recorder (FOQA) data for anomaly detection aimed at flight safety, not equipment maintenance or health monitoring. Edge deployment is only mentioned as a future suitability (flight deck implementation), not implemented or evaluated.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"aircraft (flight data recorder/FOQA data)\",\"sensors\":\"NR\",\"signals\":\"multivariate flight parameter time series\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

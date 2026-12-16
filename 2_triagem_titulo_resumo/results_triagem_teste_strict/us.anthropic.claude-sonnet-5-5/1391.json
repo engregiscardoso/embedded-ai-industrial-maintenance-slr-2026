@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial milling tool wear diagnosis and RUL estimation using a TCN, evaluated on the NASA Ames milling dataset (real public data). The abstract says the model is suitable for deployment on industrial edge devices, with low latency and memory, but no actual edge deployment is shown. C4 is treated as MET under the lenient rule, and nothing is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "milling machine cutting tool",
+  "sensors": "NR (electrical and vibration sensors; NASA Ames milling dataset)",
+  "signals": "vibration, electrical current, multimodal sensor signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:23:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2063,
+  "output_tokens": 343,
+  "article_id": "1391",
+  "doi": "10.3390/machines14020164",
+  "title": "Smart Predictive Maintenance: A TCN-Based System for Early Fault Detection in Industrial Machinery",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial milling tool wear diagnosis and RUL estimation using a TCN, evaluated on the NASA Ames milling dataset (real public data). The abstract says the model is suitable for deployment on industrial edge devices, with low latency and memory, but no actual edge deployment is shown. C4 is treated as MET under the lenient rule, and nothing is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"milling machine cutting tool\",\"sensors\":\"NR (electrical and vibration sensors; NASA Ames milling dataset)\",\"signals\":\"vibration, electrical current, multimodal sensor signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

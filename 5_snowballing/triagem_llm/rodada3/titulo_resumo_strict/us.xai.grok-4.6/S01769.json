@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work targets fault diagnosis of valves on marine oil and gas pipelines, which is an industrial maintenance application, and implements a deep model (SAFNet) with reported experiments. Lightweight/low-latency claims do not explicitly state on-device or edge inference, so C4 is NR rather than NOT_MET; validation uses laboratory leakage plus real platform noise, not exclusively synthetic data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "offshore pipeline valve",
+  "sensors": "acoustic emission (AE)",
+  "signals": "acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T18:51:01-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1318,
+  "output_tokens": 2867,
+  "article_id": "S01769",
+  "doi": "10.3390/s26144451",
+  "title": "Acoustic Emission-Based Offshore Pipeline Valve Leakage Detection Toward Enhanced Process Safety",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The work targets fault diagnosis of valves on marine oil and gas pipelines, which is an industrial maintenance application, and implements a deep model (SAFNet) with reported experiments. Lightweight/low-latency claims do not explicitly state on-device or edge inference, so C4 is NR rather than NOT_MET; validation uses laboratory leakage plus real platform noise, not exclusively synthetic data.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"offshore pipeline valve\",\n \"sensors\": \"acoustic emission (AE)\",\n \"signals\": \"acoustic emission\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

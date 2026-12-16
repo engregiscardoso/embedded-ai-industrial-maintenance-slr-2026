@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study covers vibration-based fault diagnosis (misalignment, imbalance, bearing failure) on rotating machinery with a tri-axial accelerometer, and a Naive Bayes model is used to predict the fault source. The abstract does not say where inference runs: a controller sends the data over Ethernet to a machine learning model, so C4 is NR. C5 and C6 are also not stated, and NR on C4, C5 or C6 is not grounds for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machinery (shaft, bearing, imbalanced mass)",
+  "sensors": "tri-axial accelerometer",
+  "signals": "vibration (dominant frequency and amplitude)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:24:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1836,
+  "output_tokens": 366,
+  "article_id": "1403",
+  "doi": "10.1109/IC3ET64989.2026.11467403",
+  "title": "Data-Driven Predictive Maintenance: Leveraging Machine Learning for Effective Machine Management",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study covers vibration-based fault diagnosis (misalignment, imbalance, bearing failure) on rotating machinery with a tri-axial accelerometer, and a Naive Bayes model is used to predict the fault source. The abstract does not say where inference runs: a controller sends the data over Ethernet to a machine learning model, so C4 is NR. C5 and C6 are also not stated, and NR on C4, C5 or C6 is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating machinery (shaft, bearing, imbalanced mass)\",\"sensors\":\"tri-axial accelerometer\",\"signals\":\"vibration (dominant frequency and amplitude)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements and evaluates multiple ML classifiers (SVM, KNN, ANN, XGBoost, Random Forest) for multi-class fault/anomaly detection (gas leak, temperature overshoot, tank-level) on real multi-sensor data collected from a physical experimental bench of an industrial tank/process system. Inference is explicitly performed and timed on constrained ARM Cortex-A72 edge hardware with no cloud dependence.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Quad-core ARM Cortex-A72 (8 GB RAM); MCU for sensing/logging",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial tank / process system",
+  "sensors": "ultrasonic, LM35 temperature, MQ135 gas",
+  "signals": "temperature, gas concentration, tank level",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:14:41-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "297",
+  "title": "edge-based multi-sensor machine learning framework for real-time industrial anomaly detection",
+  "file": "Edge-Based_Multi-Sensor_Machine_Learning_Framework_for_Real-Time_Industrial_Anomaly_Detection.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULT AND DISCUSSION"
+  ],
+  "chars_sent": 22146,
+  "truncated": false,
+  "input_tokens": 5289,
+  "output_tokens": 3147,
+  "usage": {
+    "input_tokens": 5289,
+    "output_tokens": 3147,
+    "estimated_cost_usd": 0.032406,
+    "latency_s": 39.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements and evaluates multiple ML classifiers (SVM, KNN, ANN, XGBoost, Random Forest) for multi-class fault/anomaly detection (gas leak, temperature overshoot, tank-level) on real multi-sensor data collected from a physical experimental bench of an industrial tank/process system. Inference is explicitly performed and timed on constrained ARM Cortex-A72 edge hardware with no cloud dependence.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Quad-core ARM Cortex-A72 (8 GB RAM); MCU for sensing/logging\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"industrial tank / process system\",\n  \"sensors\": \"ultrasonic, LM35 temperature, MQ135 gas\",\n  \"signals\": \"temperature, gas concentration, tank level\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

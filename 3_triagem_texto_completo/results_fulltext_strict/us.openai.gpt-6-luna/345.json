@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates an implemented AI fault-diagnosis model for semiconductor cryopumps using vibration data from a physical ECP200(N) test bench. It reports on-device edge inference experiments on an Orange Pi 5 and is identified as a 2026 IEEE Transactions on Instrumentation and Measurement article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Orange Pi 5, eight-core CPU, 7.739-GB RAM",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "ECP200(N) G–M cryocooler-based cryopump; sealing seat, frame bearing, first-stage piston ring, and second-stage displacer",
+  "sensors": "AC102-1A piezoelectric accelerometer; JYDAQ-8 IEPE DAQ module",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:01-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "345",
+  "title": "cryoformer-kannet: an end-to-end cloud–edge fault diagnosis framework for semiconductor cryopumps",
+  "file": "CryoFormer-KANNet An End-to-End Cloud–Edge.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "results: IV. EXPERIMENTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 83663,
+  "truncated": false,
+  "input_tokens": 17675,
+  "output_tokens": 585,
+  "usage": {
+    "input_tokens": 17675,
+    "output_tokens": 585,
+    "estimated_cost_usd": 0.00206,
+    "latency_s": 5.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates an implemented AI fault-diagnosis model for semiconductor cryopumps using vibration data from a physical ECP200(N) test bench. It reports on-device edge inference experiments on an Orange Pi 5 and is identified as a 2026 IEEE Transactions on Instrumentation and Measurement article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Orange Pi 5, eight-core CPU, 7.739-GB RAM\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ECP200(N) G–M cryocooler-based cryopump; sealing seat, frame bearing, first-stage piston ring, and second-stage displacer\",\"sensors\":\"AC102-1A piezoelectric accelerometer; JYDAQ-8 IEPE DAQ module\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

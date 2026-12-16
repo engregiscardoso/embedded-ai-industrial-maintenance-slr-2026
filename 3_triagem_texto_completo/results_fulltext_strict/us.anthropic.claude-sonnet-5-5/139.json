@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study targets predictive maintenance of mechanical equipment in intelligent manufacturing. It implements a Transformer-GNN fusion model and reports inference on a Jetson Nano edge device (15.2 ms). It uses a Kaggle dataset of 10,000 records, which appears to be the AI4I predictive maintenance dataset (real or semi-synthetic), and the text never states that it is simulated, so C5 is not marked NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (edge device); also benchmarked on RTX 3080 and Intel i7 CPU",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "generic mechanical equipment / machine tools (fault types: tool wear, heat dissipation, power failure, overstrain, random)",
+  "sensors": "NR",
+  "signals": "vibration, temperature, rotational speed, torque, tool wear, plus component topology graph",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "139",
+  "title": "mechanical predictive maintenance: a transformer-based temporal multimodal fusion mechanism",
+  "file": "mechanical predictive maintenance a transformer-based temporal multimodal fusion mechanism.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. EXPERIMENTS",
+    "method: III. METHODOLOGY",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 17601,
+  "truncated": false,
+  "input_tokens": 8498,
+  "output_tokens": 429,
+  "usage": {
+    "input_tokens": 8498,
+    "output_tokens": 429,
+    "estimated_cost_usd": 0.021286,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study targets predictive maintenance of mechanical equipment in intelligent manufacturing. It implements a Transformer-GNN fusion model and reports inference on a Jetson Nano edge device (15.2 ms). It uses a Kaggle dataset of 10,000 records, which appears to be the AI4I predictive maintenance dataset (real or semi-synthetic), and the text never states that it is simulated, so C5 is not marked NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (edge device); also benchmarked on RTX 3080 and Intel i7 CPU\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"generic mechanical equipment / machine tools (fault types: tool wear, heat dissipation, power failure, overstrain, random)\",\"sensors\":\"NR\",\"signals\":\"vibration, temperature, rotational speed, torque, tool wear, plus component topology graph\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

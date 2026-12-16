@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The framework is motivated by predictive maintenance, but the evaluated task is classifying conveyors as loaded or unloaded. No fault detection, diagnosis, prognosis or health monitoring is evaluated, so maintenance is not the central focus. Federated training does run on a Raspberry Pi with real conveyor data, so C3 to C5 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (0.6-1.2 GHz, 1 GB RAM) and Docker containers as local orchestrator hosts",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "airport baggage handling conveyors (motor, gearbox)",
+  "sensors": "NR (LPWAN-connected sensors for motor current, motor temperature, gearbox oil temperature, belt speed and belt centering)",
+  "signals": "electric current, speed, temperature, belt centering",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:53:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1236",
+  "title": "a federated learning framework for iot: application to industry 4.0",
+  "file": "A_Federated_Learning_Framework_for_IoT_Application_to_Industry_4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED ARCHITECTURE",
+    "method: V. PROOF OF CONCEPT",
+    "method: VI. EXPERIMENTS",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 36656,
+  "truncated": false,
+  "input_tokens": 14158,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 14158,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.032386,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The framework is motivated by predictive maintenance, but the evaluated task is classifying conveyors as loaded or unloaded. No fault detection, diagnosis, prognosis or health monitoring is evaluated, so maintenance is not the central focus. Federated training does run on a Raspberry Pi with real conveyor data, so C3 to C5 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi (0.6-1.2 GHz, 1 GB RAM) and Docker containers as local orchestrator hosts\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"airport baggage handling conveyors (motor, gearbox)\",\"sensors\":\"NR (LPWAN-connected sensors for motor current, motor temperature, gearbox oil temperature, belt speed and belt centering)\",\"signals\":\"electric current, speed, temperature, belt centering\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

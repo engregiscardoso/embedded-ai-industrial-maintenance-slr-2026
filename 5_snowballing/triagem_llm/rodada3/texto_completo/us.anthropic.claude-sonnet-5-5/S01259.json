@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper applies a GA-improved HMM to diagnose odometer (wheel sliding/locking) faults in a train location unit, using real line data, so C1, C2, C3 and C5 are met. It never states that inference runs on an embedded or edge device; evaluation appears to be offline (MATLAB-style). C4 is therefore not reported, though under the stated rules NR in C4 alone does not require exclusion. Exclusion is nevertheless chosen because no edge/embedded aspect is evident and the industrial context is railway rolling stock, which is borderline for C1.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "train odometer (ODO) / locomotive wheels",
+  "sensors": "wheel speed sensors (200 pulses/rev), GPS",
+  "signals": "odometer pulse-derived speed, GPS speed difference",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:27:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01259",
+  "title": "application of improved hmm model in train location unit",
+  "file": "S01259 - application of improved hmm model in train location unit.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 23840,
+  "truncated": false,
+  "input_tokens": 10245,
+  "output_tokens": 410,
+  "usage": {
+    "input_tokens": 10245,
+    "output_tokens": 410,
+    "estimated_cost_usd": 0.02459,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper applies a GA-improved HMM to diagnose odometer (wheel sliding/locking) faults in a train location unit, using real line data, so C1, C2, C3 and C5 are met. It never states that inference runs on an embedded or edge device; evaluation appears to be offline (MATLAB-style). C4 is therefore not reported, though under the stated rules NR in C4 alone does not require exclusion. Exclusion is nevertheless chosen because no edge/embedded aspect is evident and the industrial context is railway rolling stock, which is borderline for C1.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"train odometer (ODO) / locomotive wheels\",\"sensors\":\"wheel speed sensors (200 pulses/rev), GPS\",\"signals\":\"odometer pulse-derived speed, GPS speed difference\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

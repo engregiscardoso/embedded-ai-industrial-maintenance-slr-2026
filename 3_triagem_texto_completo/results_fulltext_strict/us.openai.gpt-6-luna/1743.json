@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 and C6 are NR, not exclusionary",
+  "justification": "The paper evaluates GCN-CatBoost rotor-fault diagnosis on a laboratory induction-motor setup and simulated data, with predictive maintenance identified as its application. Edge deployment is described as suitable or prospective, but no actual inference hardware or deployment is reported; publication details are also not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "22 kW squirrel-cage induction motor; rotor broken-bar and broken-end-ring faults",
+  "sensors": "Motor armature-current measurement; sensor model NR",
+  "signals": "Motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:42:56-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1743",
+  "title": "A Digital Twin Approach for Enhancing Early Detection of Rotor Faults in Induction Motor Using Graph Convolutional Network",
+  "file": "a digital twin approach for enhancing early detection of rotor faults in induction motor using graph convolutional netwo.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHODOLOGY",
+    "results: III. EXPERIMENTAL RESULTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 26405,
+  "truncated": false,
+  "input_tokens": 6499,
+  "output_tokens": 824,
+  "usage": {
+    "input_tokens": 6499,
+    "output_tokens": 824,
+    "estimated_cost_usd": 0.001062,
+    "latency_s": 7.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 and C6 are NR, not exclusionary\",\"justification\":\"The paper evaluates GCN-CatBoost rotor-fault diagnosis on a laboratory induction-motor setup and simulated data, with predictive maintenance identified as its application. Edge deployment is described as suitable or prospective, but no actual inference hardware or deployment is reported; publication details are also not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"22 kW squirrel-cage induction motor; rotor broken-bar and broken-end-ring faults\",\"sensors\":\"Motor armature-current measurement; sensor model NR\",\"signals\":\"Motor current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper proposes and trains a lightweight CNN with adaptive pruning for fault diagnosis of train bogie bearings (wheelset and traction motor) using vibration data from physical experimental platforms. The trained networks were deployed on a Raspberry Pi 4B and an STM32F469 MCU, with inference speed reported (about 0.5 s/sample on the MCU). Peer-review status is not stated in the text, but the paper appears in IEEE Trans. Instrum. Meas. in 2023.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B and STM32F469 MCU (via STM32Cube.AI)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "train wheelset bearings and traction motor bearings (bogie)",
+  "sensors": "accelerometers (models NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00749",
+  "title": "lightweight multiscale convolutional networks with adaptive pruning for intelligent fault diagnosis of train bogie bearings in edge computing scenarios",
+  "file": "S00749 - lightweight multiscale convolutional networks with adaptive pruning for intelligent fault diagnosis of train bogie bearings in edge computing scenario.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. PROPOSED LIGHTWEIGHT FAULT DIAGNOSIS NETWORK FOR TRAIN BOGIE BEARINGS",
+    "method: III. CASE STUDY I: FAULT DIAGNOSIS OF TRAIN WHEELSET BEARINGS",
+    "method: IV. CASE STUDY 2: FAULT DIAGNOSIS OF TRAIN MOTOR BEARINGS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 45318,
+  "truncated": false,
+  "input_tokens": 18361,
+  "output_tokens": 404,
+  "usage": {
+    "input_tokens": 18361,
+    "output_tokens": 404,
+    "estimated_cost_usd": 0.040762,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper proposes and trains a lightweight CNN with adaptive pruning for fault diagnosis of train bogie bearings (wheelset and traction motor) using vibration data from physical experimental platforms. The trained networks were deployed on a Raspberry Pi 4B and an STM32F469 MCU, with inference speed reported (about 0.5 s/sample on the MCU). Peer-review status is not stated in the text, but the paper appears in IEEE Trans. Instrum. Meas. in 2023.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B and STM32F469 MCU (via STM32Cube.AI)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"train wheelset bearings and traction motor bearings (bogie)\",\"sensors\":\"accelerometers (models NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

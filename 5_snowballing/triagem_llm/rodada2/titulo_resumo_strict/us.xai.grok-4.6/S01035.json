@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work implements a TinyML MLP for fault/anomaly detection and condition monitoring of DC motors on a custom physical test setup, with on-device inference on an ARM Cortex-M4F microcontroller, and explicitly frames the result as predictive maintenance for industrial use.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "32-bit ARM Cortex-M4F microcontroller (Arduino)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC electric motor (mechanical power transmission)",
+  "sensors": "3-axis IMU fusion sensor",
+  "signals": "acceleration, angular rate, orientation",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:07:19-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1137,
+  "output_tokens": 1364,
+  "article_id": "S01035",
+  "doi": "10.1051/epjconf/202534305014",
+  "title": "Leveraging Lightweight AI for Anomaly Detection in Mechanical Power Transmission At The Edge",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work implements a TinyML MLP for fault/anomaly detection and condition monitoring of DC motors on a custom physical test setup, with on-device inference on an ARM Cortex-M4F microcontroller, and explicitly frames the result as predictive maintenance for industrial use.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"32-bit ARM Cortex-M4F microcontroller (Arduino)\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"DC electric motor (mechanical power transmission)\",\n  \"sensors\": \"3-axis IMU fusion sensor\",\n  \"signals\": \"acceleration, angular rate, orientation\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it applies LSTM/GRU/TCN deep learning to IIoT predictive maintenance and reports real data (C-MAPSS and IIoT production lines). However, the abstract says nothing about edge, embedded or on-device inference, so C4 is NR. C4 NR is not by itself a reason to exclude, but the decision rule gives INCLUDE only when C1-C3 are MET and C4-C6 are not NOT_MET, and the core embedded/edge focus is not visible. The review is specifically about Embedded/Edge AI, so I judge strictly and exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "IIoT-enabled production lines, turbofan engines (C-MAPSS)",
+  "sensors": "vibration, temperature, pressure sensors (models NR)",
+  "signals": "vibration, temperature, pressure, operation cycles",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:14:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2161,
+  "output_tokens": 430,
+  "article_id": "742",
+  "doi": "10.1109/APCIT65661.2025.11411005",
+  "title": "improve deep learning for industrial iot predictive maintenance: mechanisms for time-series forecasting to prevent equipment failure",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it applies LSTM/GRU/TCN deep learning to IIoT predictive maintenance and reports real data (C-MAPSS and IIoT production lines). However, the abstract says nothing about edge, embedded or on-device inference, so C4 is NR. C4 NR is not by itself a reason to exclude, but the decision rule gives INCLUDE only when C1-C3 are MET and C4-C6 are not NOT_MET, and the core embedded/edge focus is not visible. The review is specifically about Embedded/Edge AI, so I judge strictly and exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"IIoT-enabled production lines, turbofan engines (C-MAPSS)\",\"sensors\":\"vibration, temperature, pressure sensors (models NR)\",\"signals\":\"vibration, temperature, pressure, operation cycles\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

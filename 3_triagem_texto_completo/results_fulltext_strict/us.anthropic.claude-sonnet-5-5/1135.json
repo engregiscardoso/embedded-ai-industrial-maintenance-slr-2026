@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The Raspberry Pi edge node only acquires vibration data and sends it via MQTT to a Web API and database. The CNNs were trained and tested in Matlab on a GPU workstation. Processing data on the edge is stated only as future work, so inference does not run on the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 (acquisition only, with KX122 MEMS accelerometer)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "SpectraQuest Machinery Fault Simulator (rotor and rolling bearings)",
+  "sensors": "KX122 3-axis MEMS accelerometer, tachometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1135",
+  "title": "identification of inability states of rotating machinery subsystems using industrial iot and convolutional neural network - initial research",
+  "file": "Identification-of-Inability-States-of-Rotating-Machinery-Subsystems-Using-Industrial-IoT-and-Convolutional-Neural-Network--Initial-Research_2023_University-North (1).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 IIOT SYSTEM DESIGN",
+    "method: 4 EXPERIMENTAL SETUP",
+    "results: 5 RESULTS AND DISCUSSION",
+    "conclusion: 6 CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 25248,
+  "truncated": false,
+  "input_tokens": 10698,
+  "output_tokens": 340,
+  "usage": {
+    "input_tokens": 10698,
+    "output_tokens": 340,
+    "estimated_cost_usd": 0.024796,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The Raspberry Pi edge node only acquires vibration data and sends it via MQTT to a Web API and database. The CNNs were trained and tested in Matlab on a GPU workstation. Processing data on the edge is stated only as future work, so inference does not run on the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 (acquisition only, with KX122 MEMS accelerometer)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"SpectraQuest Machinery Fault Simulator (rotor and rolling bearings)\",\"sensors\":\"KX122 3-axis MEMS accelerometer, tachometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

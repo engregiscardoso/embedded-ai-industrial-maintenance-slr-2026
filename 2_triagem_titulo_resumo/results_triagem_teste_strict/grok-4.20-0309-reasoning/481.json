@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract presents IoT sensing system with STM32 microcontroller and ESP8266 for real-time acquisition and cloud-based transmission of multimodal data from elevators, integrated with a hybrid LSTM-CNN for predictive fault classification (99.88% accuracy) on experimental scenarios including guide shoe wear. C1-C3 and C5 are MET with real equipment data and implemented AI for central predictive maintenance focus, but edge part is clearly limited to data acquisition/transmission while AI runs elsewhere (cloud).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 microcontroller, ESP8266",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "elevators",
+  "sensors": "triaxial accelerometers, gyroscopes, temperature, humidity, microwave radar",
+  "signals": "vibration, angular rate, temperature, humidity, radar",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:34:27-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1262,
+  "output_tokens": 279,
+  "article_id": "481",
+  "doi": "10.1109/JSEN.2025.3606488",
+  "title": "a multimodal iot sensing system with hybrid lstm–cnn model for predictive fault diagnosis in elevators",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract presents IoT sensing system with STM32 microcontroller and ESP8266 for real-time acquisition and cloud-based transmission of multimodal data from elevators, integrated with a hybrid LSTM-CNN for predictive fault classification (99.88% accuracy) on experimental scenarios including guide shoe wear. C1-C3 and C5 are MET with real equipment data and implemented AI for central predictive maintenance focus, but edge part is clearly limited to data acquisition/transmission while AI runs elsewhere (cloud).\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"STM32 microcontroller, ESP8266\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"elevators\",\n  \"sensors\": \"triaxial accelerometers, gyroscopes, temperature, humidity, microwave radar\",\n  \"signals\": \"vibration, angular rate, temperature, humidity, radar\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

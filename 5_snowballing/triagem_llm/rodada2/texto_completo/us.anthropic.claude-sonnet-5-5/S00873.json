@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper diagnoses induction motor faults (healthy, misalignment, unbalance, bearing, broken bar) on physical test benches. It uses SVM and KNN classifiers on features computed in an FPGA-microprocessor system (PYNQ Z2). Feature extraction (mean/std, FFT/STFT) clearly runs on the embedded board, but the classifiers were trained in MATLAB and their on-board execution is not explicitly shown, so C4 is only weakly supported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx PYNQ Z2 (Zynq FPGA + ARM microprocessor)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motors (WEG motor and a 1 HP IM2) with load, gearbox and bearing faults",
+  "sensors": "FLIR Lepton 3.5 infrared sensor with Raspberry Pi 4; current clamps with ADS7841 ADC DAS; Yokogawa oscilloscope",
+  "signals": "infrared thermograms (mean and standard deviation); motor current (FFT/STFT)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00873",
+  "title": "fpga-microprocessor based sensor for faults detection in induction motors using time-frequency and machine learning methods",
+  "file": "S00873 - fpga-microprocessor based sensor for faults detection in induction motors using time-frequency and machine learning methods.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results and Discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 57752,
+  "truncated": false,
+  "input_tokens": 21806,
+  "output_tokens": 494,
+  "usage": {
+    "input_tokens": 21806,
+    "output_tokens": 494,
+    "estimated_cost_usd": 0.048552,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper diagnoses induction motor faults (healthy, misalignment, unbalance, bearing, broken bar) on physical test benches. It uses SVM and KNN classifiers on features computed in an FPGA-microprocessor system (PYNQ Z2). Feature extraction (mean/std, FFT/STFT) clearly runs on the embedded board, but the classifiers were trained in MATLAB and their on-board execution is not explicitly shown, so C4 is only weakly supported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx PYNQ Z2 (Zynq FPGA + ARM microprocessor)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motors (WEG motor and a 1 HP IM2) with load, gearbox and bearing faults\",\"sensors\":\"FLIR Lepton 3.5 infrared sensor with Raspberry Pi 4; current clamps with ADS7841 ADC DAS; Yokogawa oscilloscope\",\"signals\":\"infrared thermograms (mean and standard deviation); motor current (FFT/STFT)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

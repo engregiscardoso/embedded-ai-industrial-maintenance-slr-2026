@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper describes an ESP32-based TinyML anomaly detection system for motors, with on-device DSP and neural-network inference. It uses real laboratory bench data (vibration and current from a 775 DC motor with rotor imbalance). Fault detection for predictive maintenance is the central focus, and the bench setup counts as an industrial context.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM-32 microcontroller (240 MHz, 520 KB SRAM)",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "775 brushed DC motor (rotor imbalance with electrical load variation)",
+  "sensors": "GY-91 IMU (Y and Z acceleration), ACS712-20A current sensor, DS18B20 temperature (auxiliary, not used in the model)",
+  "signals": "vibration, motor current, temperature (telemetry only)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:43:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2103,
+  "output_tokens": 409,
+  "article_id": "S01244",
+  "doi": "10.1109/icidea71740.2026.11818412",
+  "title": "End-to-End TinyML Predictive Maintenance System for Industrial Motors: Hardware, Signal Processing, and Edge-Deployed Deep Learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper describes an ESP32-based TinyML anomaly detection system for motors, with on-device DSP and neural-network inference. It uses real laboratory bench data (vibration and current from a 775 DC motor with rotor imbalance). Fault detection for predictive maintenance is the central focus, and the bench setup counts as an industrial context.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 WROOM-32 microcontroller (240 MHz, 520 KB SRAM)\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"775 brushed DC motor (rotor imbalance with electrical load variation)\",\"sensors\":\"GY-91 IMU (Y and Z acceleration), ACS712-20A current sensor, DS18B20 temperature (auxiliary, not used in the model)\",\"signals\":\"vibration, motor current, temperature (telemetry only)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

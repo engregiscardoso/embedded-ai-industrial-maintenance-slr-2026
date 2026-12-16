@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper targets CNC milling tool-wear prediction (TCM/predictive maintenance) and actually trains and evaluates a multi-branch CNN with attention on a public real machining dataset. Post-training quantization to TensorFlow Lite is applied specifically to enable inference on resource-constrained edge devices, with reported size and inference-time reductions.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "solid carbide end-mill cutter (5-axis CNC milling)",
+  "sensors": "dynamometer (force X/Y/Z), machine-controller torque/force",
+  "signals": "force, torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:31:48-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "11",
+  "title": "tool wear prediction using multi-domain features and quantised attention embedded cnn",
+  "file": "tool wear prediction using multi-domain features and quantised attention embedded cnn.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Proposed technique",
+    "method: 3. Feature engineering",
+    "results: 4. Experimental analysis",
+    "results: 5. Results and discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 64941,
+  "truncated": false,
+  "input_tokens": 14927,
+  "output_tokens": 4018,
+  "usage": {
+    "input_tokens": 14927,
+    "output_tokens": 4018,
+    "estimated_cost_usd": 0.059358,
+    "latency_s": 39.8
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper targets CNC milling tool-wear prediction (TCM/predictive maintenance) and actually trains and evaluates a multi-branch CNN with attention on a public real machining dataset. Post-training quantization to TensorFlow Lite is applied specifically to enable inference on resource-constrained edge devices, with reported size and inference-time reductions.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"solid carbide end-mill cutter (5-axis CNC milling)\",\n  \"sensors\": \"dynamometer (force X/Y/Z), machine-controller torque/force\",\n  \"signals\": \"force, torque\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

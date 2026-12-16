@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 and C5 not contradicted",
+  "justification": "The paper targets RUL prediction (prognosis) for industrial machines and implements LSTM models compressed via knowledge distillation (GAN-KD, LDT-KD). The compression is motivated by deployment on resource-limited edge devices, but the abstract does not say that inference was run on one. The datasets are not described as real or simulated, so C5 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (generic industrial machines)",
+  "sensors": "NR",
+  "signals": "multivariate sensory time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:15:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1960,
+  "output_tokens": 318,
+  "article_id": "S00614",
+  "doi": "10.1109/tie.2021.3057030",
+  "title": "KDnet-RUL: A Knowledge Distillation Framework to Compress Deep Neural Networks for Machine Remaining Useful Life Prediction",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 and C5 not contradicted\",\"justification\":\"The paper targets RUL prediction (prognosis) for industrial machines and implements LSTM models compressed via knowledge distillation (GAN-KD, LDT-KD). The compression is motivated by deployment on resource-limited edge devices, but the abstract does not say that inference was run on one. The datasets are not described as real or simulated, so C5 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (generic industrial machines)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensory time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The ChO-ISVM model was run on a Windows 11 PC (Intel i5, 16 GB RAM) in Python, with no embedded or edge deployment. The Kaggle dataset is described as one that 'mimics sensor signals', which points to synthetic data. IoT and computing-performance improvements are listed only as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation/PC (not edge)",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "internal combustion engines (automotive)",
+  "sensors": "NR",
+  "signals": "sensor readings, vibration, operational parameters",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01012",
+  "title": "advanced machine learning framework for automatic engine failure diagnosis in mechanical systems",
+  "file": "S01012 - advanced machine learning framework for automatic engine failure diagnosis in mechanical systems.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY"
+  ],
+  "chars_sent": 17212,
+  "truncated": false,
+  "input_tokens": 9783,
+  "output_tokens": 317,
+  "usage": {
+    "input_tokens": 9783,
+    "output_tokens": 317,
+    "estimated_cost_usd": 0.022736,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The ChO-ISVM model was run on a Windows 11 PC (Intel i5, 16 GB RAM) in Python, with no embedded or edge deployment. The Kaggle dataset is described as one that 'mimics sensor signals', which points to synthetic data. IoT and computing-performance improvements are listed only as future work.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation/PC (not edge)\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"internal combustion engines (automotive)\",\"sensors\":\"NR\",\"signals\":\"sensor readings, vibration, operational parameters\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

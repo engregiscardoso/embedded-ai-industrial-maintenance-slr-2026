@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract describes a CNN-LSTM model for predictive RUL estimation of CNC spindles using multimodal industrial data (vibration, temperature, current, speed, load, maintenance logs). The pruned 0.9 MB network is deployed on an NVIDIA Jetson Xavier NX edge gateway for inference (0.12 s latency), validated on real data from a 14-month case study with 12 machines (2.1B samples). All criteria are explicitly MET with edge inference on real industrial equipment for central predictive maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX edge gateway",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC spindle",
+  "sensors": "vibration, temperature, current, speed, load sensors",
+  "signals": "vibration, temperature, current, speed, load, textual maintenance records",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T22:05:55-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1345,
+  "output_tokens": 288,
+  "article_id": "1483",
+  "doi": "10.1109/ICPEGE67691.2026.11451566",
+  "title": "Multimodal Data-Driven Machine Learning for High-End Equipment Remaining-Useful-Life Prediction: An Industrial Engineering Practice",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The abstract describes a CNN-LSTM model for predictive RUL estimation of CNC spindles using multimodal industrial data (vibration, temperature, current, speed, load, maintenance logs). The pruned 0.9 MB network is deployed on an NVIDIA Jetson Xavier NX edge gateway for inference (0.12 s latency), validated on real data from a 14-month case study with 12 machines (2.1B samples). All criteria are explicitly MET with edge inference on real industrial equipment for central predictive maintenance.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NVIDIA Jetson Xavier NX edge gateway\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"CNC spindle\",\n  \"sensors\": \"vibration, temperature, current, speed, load sensors\",\n  \"signals\": \"vibration, temperature, current, speed, load, textual maintenance records\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

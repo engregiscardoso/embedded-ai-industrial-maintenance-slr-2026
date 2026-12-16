@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a GAN and a Cox model for anomaly detection and time-to-failure prediction on real wind farm data, so C1, C2, C3 and C5 are met. The abstract never mentions edge, embedded or on-device inference. Under the strict rule, this is NR for C4, but the abstract gives no sign of any constrained-hardware deployment, so it is excluded as outside the review's embedded/edge scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbines (North Sea wind farm, 50 turbines)",
+  "sensors": "NR",
+  "signals": "vibration, temperature, wind speed, wind direction, power output",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:20:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1982,
+  "output_tokens": 346,
+  "article_id": "S00352",
+  "doi": "10.71070/es.v4i1.21",
+  "title": "Health Monitoring and Predictive Maintenance of Wind Turbines Using Generative Artificial Intelligence",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a GAN and a Cox model for anomaly detection and time-to-failure prediction on real wind farm data, so C1, C2, C3 and C5 are met. The abstract never mentions edge, embedded or on-device inference. Under the strict rule, this is NR for C4, but the abstract gives no sign of any constrained-hardware deployment, so it is excluded as outside the review's embedded/edge scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbines (North Sea wind farm, 50 turbines)\",\"sensors\":\"NR\",\"signals\":\"vibration, temperature, wind speed, wind direction, power output\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

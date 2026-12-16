@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper diagnoses faults in electric drives (Hall sensor offset and scale errors, open switch faults) with an NN classifier. It runs in real time on a TMS320F28379S DSP, which is embedded hardware. Data origin is not stated explicitly, so C5 is NR, and this does not lead to exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "TMS320F28379S DSP",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electric drive system (current Hall sensors, power switches/inverter)",
+  "sensors": "current Hall sensors",
+  "signals": "current/electrical drive signals (downsampled by average pooling, fused)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:21:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1827,
+  "output_tokens": 332,
+  "article_id": "S01623",
+  "doi": "10.1109/jestpe.2024.3515659",
+  "title": "Fault Diagnosis for Electric Drives Using Averagely Pooled and Downsampled Data Fusion on Embedded Systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper diagnoses faults in electric drives (Hall sensor offset and scale errors, open switch faults) with an NN classifier. It runs in real time on a TMS320F28379S DSP, which is embedded hardware. Data origin is not stated explicitly, so C5 is NR, and this does not lead to exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"TMS320F28379S DSP\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electric drive system (current Hall sensors, power switches/inverter)\",\"sensors\":\"current Hall sensors\",\"signals\":\"current/electrical drive signals (downsampled by average pooling, fused)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

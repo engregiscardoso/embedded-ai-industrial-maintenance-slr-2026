@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The system detects acoustic anomaly events (explosion, fire, glass breaking) in industrial processes, which is safety/event detection rather than equipment maintenance, diagnosis or health monitoring. The abstract also gives no explicit embedded or edge deployment (C4 NR).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial manufacturing processes (not specific equipment)",
+  "sensors": "single-channel microphone",
+  "signals": "acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:06:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1930,
+  "output_tokens": 288,
+  "article_id": "S01304",
+  "doi": "10.1111/exsy.12564",
+  "title": "Real time detection of acoustic anomalies in industrial processes using sequential autoencoders",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The system detects acoustic anomaly events (explosion, fire, glass breaking) in industrial processes, which is safety/event detection rather than equipment maintenance, diagnosis or health monitoring. The abstract also gives no explicit embedded or edge deployment (C4 NR).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial manufacturing processes (not specific equipment)\",\"sensors\":\"single-channel microphone\",\"signals\":\"acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

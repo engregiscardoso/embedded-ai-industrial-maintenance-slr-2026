@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper implements a lightweight CNN for rolling bearing fault diagnosis in industrial systems and validates it on real datasets (high-speed train bogie and Paderborn). The model is designed for resource-constrained edge devices, but the abstract does not report actual deployment on hardware, so C4 is only weakly supported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (high-speed train bogies, Paderborn test rig)",
+  "sensors": "NR",
+  "signals": "vibration (converted to Gramian angular difference field images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1963,
+  "output_tokens": 317,
+  "article_id": "S01789",
+  "doi": "10.1088/1361-6501/aea4d1",
+  "title": "A lightweight convolutional neural network method for bearing fault diagnosis based on dynamic weighting and variable-scale feature extraction",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper implements a lightweight CNN for rolling bearing fault diagnosis in industrial systems and validates it on real datasets (high-speed train bogie and Paderborn). The model is designed for resource-constrained edge devices, but the abstract does not report actual deployment on hardware, so C4 is only weakly supported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (high-speed train bogies, Paderborn test rig)\",\"sensors\":\"NR\",\"signals\":\"vibration (converted to Gramian angular difference field images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

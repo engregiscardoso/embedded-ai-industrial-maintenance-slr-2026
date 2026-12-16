@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The industrial motor monitoring, ML (DBSCAN with PCA) and real field data all fit, but inference does not run on the device. The sensor node only acquires and transmits data over NB-IoT/WiFi to a proprietary server, where the web application integrates the online clustering algorithm. The edge part is acquisition only, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Self-sustaining sensor node (Simotop Smart Predictive System) used for acquisition and transmission only; no on-device inference reported",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Three-phase industrial electric motors (11 kW, 55 kW, 160 kW)",
+  "sensors": "IIS3DWB vibrometer, SPH6611LR5H MEMS microphone, 2x DRV5055 Hall effect magnetometers",
+  "signals": "vibration, acoustic, magnetic field",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "908",
+  "title": "unsupervised predictive maintenance on industrial electric motors based on self-sustainable iot wireless sensor nodes",
+  "file": "Unsupervised_Predictive_Maintenance_on_Industrial_Electric_Motors_Based_on_Self-Sustainable_IoT_Wireless_Sensor_Nodes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. CASE STUDY",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 24339,
+  "truncated": false,
+  "input_tokens": 10051,
+  "output_tokens": 424,
+  "usage": {
+    "input_tokens": 10051,
+    "output_tokens": 424,
+    "estimated_cost_usd": 0.024342,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The industrial motor monitoring, ML (DBSCAN with PCA) and real field data all fit, but inference does not run on the device. The sensor node only acquires and transmits data over NB-IoT/WiFi to a proprietary server, where the web application integrates the online clustering algorithm. The edge part is acquisition only, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Self-sustaining sensor node (Simotop Smart Predictive System) used for acquisition and transmission only; no on-device inference reported\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Three-phase industrial electric motors (11 kW, 55 kW, 160 kW)\",\"sensors\":\"IIS3DWB vibrometer, SPH6611LR5H MEMS microphone, 2x DRV5055 Hall effect magnetometers\",\"signals\":\"vibration, acoustic, magnetic field\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study addresses anomaly classification for cleanroom equipment (fumehood, lithography unit, vacuum pump) with a continual-learning ML model, which fits C1 and C3. However, the abstract never says that inference runs on an embedded or edge device, and it frames the work as a digital twin with online/real-time streams. Anomaly classification is partly a fault-detection task, but the maintenance focus is also not explicit. C2 is therefore weak (NR), and under the strict rule this leads to exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Fumehood, lithography unit, vacuum pump in cleanrooms",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:28:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2282,
+  "output_tokens": 363,
+  "article_id": "S00887",
+  "doi": "10.3390/fi16070239",
+  "title": "TWIN-ADAPT: Continuous Learning for Digital Twin-Enabled Online Anomaly Classification in IoT-Driven Smart Labs",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study addresses anomaly classification for cleanroom equipment (fumehood, lithography unit, vacuum pump) with a continual-learning ML model, which fits C1 and C3. However, the abstract never says that inference runs on an embedded or edge device, and it frames the work as a digital twin with online/real-time streams. Anomaly classification is partly a fault-detection task, but the maintenance focus is also not explicit. C2 is therefore weak (NR), and under the strict rule this leads to exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Fumehood, lithography unit, vacuum pump in cleanrooms\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

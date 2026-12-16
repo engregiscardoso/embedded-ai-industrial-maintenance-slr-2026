@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study concerns centrifugal pump fault diagnosis for predictive maintenance, using ML classifiers on real public data (NLN-EMP) degraded by a sensor model. However, all ML models (scikit-learn/XGBoost) ran on a workstation in Python, and no inference was deployed on an embedded or edge device. The ESP32-S3 was used only to record sensor noise for validating the sensor model. The edge aspect is conceptual, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 used only for acquiring ADXL345 noise data; no AI inference on embedded hardware",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "centrifugal pump units (NLN-EMP dataset, Motor-4 and Motor-2)",
+  "sensors": "Wilcoxon 786B-10 piezoelectric accelerometer (reference); ADXL345 and ADXL357 MEMS virtual profiles; physical ADXL345 for noise validation",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00487",
+  "title": "a parametric sensor digital twin framework for virtual benchmarking of mems accelerometers in edge-iiot pump diagnostics",
+  "file": "S00487 - a parametric sensor digital twin framework for virtual benchmarking of mems accelerometers in edge-iiot pump diagnostics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 54795,
+  "truncated": false,
+  "input_tokens": 21921,
+  "output_tokens": 464,
+  "usage": {
+    "input_tokens": 21921,
+    "output_tokens": 464,
+    "estimated_cost_usd": 0.048482,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study concerns centrifugal pump fault diagnosis for predictive maintenance, using ML classifiers on real public data (NLN-EMP) degraded by a sensor model. However, all ML models (scikit-learn/XGBoost) ran on a workstation in Python, and no inference was deployed on an embedded or edge device. The ESP32-S3 was used only to record sensor noise for validating the sensor model. The edge aspect is conceptual, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 used only for acquiring ADXL345 noise data; no AI inference on embedded hardware\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"centrifugal pump units (NLN-EMP dataset, Motor-4 and Motor-2)\",\"sensors\":\"Wilcoxon 786B-10 piezoelectric accelerometer (reference); ADXL345 and ADXL357 MEMS virtual profiles; physical ADXL345 for noise validation\",\"signals\":\"vibration (acceleration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

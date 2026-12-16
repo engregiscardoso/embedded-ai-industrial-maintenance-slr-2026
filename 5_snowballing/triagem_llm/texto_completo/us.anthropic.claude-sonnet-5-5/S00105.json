@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a LeNet-5 CNN with STFT for fault diagnosis and condition monitoring of an industrial ATV. Inference runs on an NVIDIA Jetson TX2 edge unit mounted on the vehicle, and the data are real sound and vibration signals from the ATV in a lab model factory. It is a peer-reviewed Sensors 2022 paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson TX2",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Autonomous transfer vehicle (ATV) with two DC drive motors",
+  "sensors": "Microphones and IMU/vibration sensors on both motors (also temperature, humidity, velocity sensors; models not given)",
+  "signals": "Sound and vibration (STFT spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00105",
+  "title": "real-time fault detection and condition monitoring for industrial autonomous transfer vehicles utilizing edge artificial intelligence",
+  "file": "S00105 - real-time fault detection and condition monitoring for industrial autonomous transfer vehicles utilizing edge artificial intelligence.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed Method",
+    "method: 4. Experiments",
+    "results: 5. Results and Discussions",
+    "conclusion: 6. Conclusions and Future Work"
+  ],
+  "chars_sent": 43270,
+  "truncated": false,
+  "input_tokens": 15476,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 15476,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.034882,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper implements a LeNet-5 CNN with STFT for fault diagnosis and condition monitoring of an industrial ATV. Inference runs on an NVIDIA Jetson TX2 edge unit mounted on the vehicle, and the data are real sound and vibration signals from the ATV in a lab model factory. It is a peer-reviewed Sensors 2022 paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson TX2\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Autonomous transfer vehicle (ATV) with two DC drive motors\",\"sensors\":\"Microphones and IMU/vibration sensors on both motors (also temperature, humidity, velocity sensors; models not given)\",\"signals\":\"Sound and vibration (STFT spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

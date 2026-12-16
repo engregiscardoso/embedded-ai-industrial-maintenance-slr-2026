@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an IIoT predictive maintenance work using Random Forest, GBM, One-Class SVM and Isolation Forest, so C1-C3 are met. However, the data pipeline is cloud-based (cloud storage and data intake) and the abstract shows no embedded or edge inference, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "temperature, pressure",
+  "signals": "temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:23:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1942,
+  "output_tokens": 287,
+  "article_id": "S00410",
+  "doi": "10.15662/ijfist.2026.0901014",
+  "title": "Analysis and Expending Data Clouds to Real-Time IIoT: Dimensionality Reduction, Anomaly Detection, and Predictive Maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an IIoT predictive maintenance work using Random Forest, GBM, One-Class SVM and Isolation Forest, so C1-C3 are met. However, the data pipeline is cloud-based (cloud storage and data intake) and the abstract shows no embedded or edge inference, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"temperature, pressure\",\"signals\":\"temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

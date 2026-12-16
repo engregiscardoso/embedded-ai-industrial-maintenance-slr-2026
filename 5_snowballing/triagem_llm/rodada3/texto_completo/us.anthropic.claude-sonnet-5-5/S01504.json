@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a PMSM interturn short-circuit diagnosis using a lightweight transformer, trained and tested on real test-bench data. However, inference and FFT ran on a GPU workstation/server, with data sent over UART. Edge deployment is only stated as a design goal and future work, so the C4 requirement for local embedded or edge inference is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (TMS320F28377 used only for control and data acquisition)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "PMSM (22-pole 24-slot prototype) with interturn short circuit",
+  "sensors": "NR (dq-axis currents and rotor position from the motor controller)",
+  "signals": "dq-axis currents, rotor position, FFT harmonics",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01504",
+  "title": "time-frequency domain lightweight dual-branch mscformer for pmsm itsc fault diagnosis",
+  "file": "S01504 - time-frequency domain lightweight dual-branch mscformer for pmsm itsc fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: II. ANALYSIS AND MODELING OF ITSC OPERATION",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 48027,
+  "truncated": false,
+  "input_tokens": 19819,
+  "output_tokens": 367,
+  "usage": {
+    "input_tokens": 19819,
+    "output_tokens": 367,
+    "estimated_cost_usd": 0.043308,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a PMSM interturn short-circuit diagnosis using a lightweight transformer, trained and tested on real test-bench data. However, inference and FFT ran on a GPU workstation/server, with data sent over UART. Edge deployment is only stated as a design goal and future work, so the C4 requirement for local embedded or edge inference is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (TMS320F28377 used only for control and data acquisition)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"PMSM (22-pole 24-slot prototype) with interturn short circuit\",\"sensors\":\"NR (dq-axis currents and rotor position from the motor controller)\",\"signals\":\"dq-axis currents, rotor position, FFT harmonics\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

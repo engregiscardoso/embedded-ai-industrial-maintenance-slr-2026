@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight transformer for rotating machinery fault diagnosis, tested on real bench datasets. The conclusion states the model has not yet been deployed on edge devices, and experiments ran on a laptop CPU/GPU. Edge deployment is only future work, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only a PC with Intel i5-1035G1 and NVIDIA MX350 GPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "planetary gearbox, spur gear, bearings",
+  "sensors": "accelerometers (PCB352C04, PCB333B32)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00251",
+  "title": "tcac-transformer: a fast convolutional transformer with temporal-channel attention for efficient industrial fault diagnosis",
+  "file": "S00251 - tcac-transformer a fast convolutional transformer with temporal-channel attention for efficient industrial fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed approach",
+    "method: 4. Experiments",
+    "results: 5. Results and discussions",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 57931,
+  "truncated": false,
+  "input_tokens": 22749,
+  "output_tokens": 341,
+  "usage": {
+    "input_tokens": 22749,
+    "output_tokens": 341,
+    "estimated_cost_usd": 0.048908,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight transformer for rotating machinery fault diagnosis, tested on real bench datasets. The conclusion states the model has not yet been deployed on edge devices, and experiments ran on a laptop CPU/GPU. Edge deployment is only future work, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only a PC with Intel i5-1035G1 and NVIDIA MX350 GPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"planetary gearbox, spur gear, bearings\",\"sensors\":\"accelerometers (PCB352C04, PCB333B32)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

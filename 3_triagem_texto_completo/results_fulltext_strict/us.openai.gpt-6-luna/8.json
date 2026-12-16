@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study implements and evaluates a transformer-based bearing fault detection model using vibration data from physical bearing test benches and real bearing datasets. The text reports PC-based model development and inference latency, but does not explicitly state that inference runs on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "PC (Windows 11, Intel Core i7, NVIDIA GeForce RTX 3080; used for data conditioning and model development)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Bearings on electric motors",
+  "sensors": "Accelerometers (model NR)",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:28:23-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "8",
+  "title": "transformer with multi-head attention mechanism for bearing fault detection",
+  "file": "transformer with multi-head attention mechanism for bearing fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Transformer with a multi-head attention mechanism",
+    "method: 3. The proposed methodology",
+    "method: 4. Application on bearing dataset",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 51669,
+  "truncated": false,
+  "input_tokens": 11665,
+  "output_tokens": 715,
+  "usage": {
+    "input_tokens": 11665,
+    "output_tokens": 715,
+    "estimated_cost_usd": 0.001524,
+    "latency_s": 7.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study implements and evaluates a transformer-based bearing fault detection model using vibration data from physical bearing test benches and real bearing datasets. The text reports PC-based model development and inference latency, but does not explicitly state that inference runs on embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"PC (Windows 11, Intel Core i7, NVIDIA GeForce RTX 3080; used for data conditioning and model development)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Bearings on electric motors\",\"sensors\":\"Accelerometers (model NR)\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

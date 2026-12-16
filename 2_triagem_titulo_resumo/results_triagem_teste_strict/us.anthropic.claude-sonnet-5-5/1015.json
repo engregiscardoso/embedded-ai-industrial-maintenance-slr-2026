@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper describes an IIoT/fog-computing infrastructure in which an LSTM predicts machine temperature behavior to anticipate faults on industrial closure machines, with deployment targeted at an embedded system and a local fog hub. Fault anticipation counts as predictive maintenance. Real-data validation and peer-review status are not stated, so C5 and C6 are NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Fog-computing concentrator (local hub); specific device NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial machines (AROL closure systems)",
+  "sensors": "NR (temperature)",
+  "signals": "temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:25:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1680,
+  "output_tokens": 343,
+  "article_id": "1015",
+  "doi": "10.1109/ETFA61755.2024.10711142",
+  "title": "optimizing lstm-based temperature prediction algorithm for embedded system deployment",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper describes an IIoT/fog-computing infrastructure in which an LSTM predicts machine temperature behavior to anticipate faults on industrial closure machines, with deployment targeted at an embedded system and a local fog hub. Fault anticipation counts as predictive maintenance. Real-data validation and peer-review status are not stated, so C5 and C6 are NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Fog-computing concentrator (local hub); specific device NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial machines (AROL closure systems)\",\"sensors\":\"NR (temperature)\",\"signals\":\"temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

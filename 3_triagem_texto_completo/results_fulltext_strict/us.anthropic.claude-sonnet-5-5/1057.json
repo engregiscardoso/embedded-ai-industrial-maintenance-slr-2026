@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The framework targets RUL prediction (PdM) with CNN-LSTM models split across gateway and edge levels. However, the whole system was only simulated on four virtual machines on a single laptop, with no deployment on real embedded or constrained hardware. The N-CMAPSS dataset is explicitly described as synthetic, simulated run-to-failure data, so validation used exclusively simulated data (C5 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (virtual machines on an Intel i9-12900H laptop; Arduino/Raspberry Pi only mentioned as typical gateways)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines (N-CMAPSS DS02)",
+  "sensors": "NR (simulated measured signals and virtual sensors)",
+  "signals": "fuel flow, fan/core speeds, temperatures, pressures, operating conditions (simulated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1057",
+  "title": "an innovative decentralized and distributed deep learning framework for predictive maintenance in the industrial internet of things",
+  "file": "An_Innovative_Decentralized_and_Distributed_Deep_Learning_Framework_for_Predictive_Maintenance_in_the_Industrial_Internet_of_Things.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. PROPOSED FRAMEWORK",
+    "method: V. MATHEMATICAL MODEL",
+    "method: VI. IMPLEMENTATION",
+    "results: VII. RESULTS ANALYSIS",
+    "conclusion: VIII. CONCLUSION"
+  ],
+  "chars_sent": 58755,
+  "truncated": false,
+  "input_tokens": 21217,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 21217,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.046684,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The framework targets RUL prediction (PdM) with CNN-LSTM models split across gateway and edge levels. However, the whole system was only simulated on four virtual machines on a single laptop, with no deployment on real embedded or constrained hardware. The N-CMAPSS dataset is explicitly described as synthetic, simulated run-to-failure data, so validation used exclusively simulated data (C5 NOT_MET).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (virtual machines on an Intel i9-12900H laptop; Arduino/Raspberry Pi only mentioned as typical gateways)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engines (N-CMAPSS DS02)\",\"sensors\":\"NR (simulated measured signals and virtual sensors)\",\"signals\":\"fuel flow, fan/core speeds, temperatures, pressures, operating conditions (simulated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

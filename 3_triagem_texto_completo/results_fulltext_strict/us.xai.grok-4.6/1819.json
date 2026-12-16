@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements an IIoT edge system (Pynq-Z2 FPGA + Intel NCS2) that runs MFCC preprocessing and a trained CNN for real-time bearing fault diagnosis and health monitoring on vibration data. Validation uses the real CWRU experimental-bench dataset plus an IIoT testbed that performs local inference before sending results to the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Pynq-Z2 (Zynq-7020 FPGA) + Intel NCS2",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (SKF 6205), electric motor, rotating machinery",
+  "sensors": "accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:22:41-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1819",
+  "title": "Design and Hardware Implementation of an Intelligent Industrial IoT Edge Device for Bearing Monitoring and Fault Diagnosis",
+  "file": "design and hardware implementation of an intelligent industrial iot edge device for bearing monitoring and fault diagnos.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 The MFCC for 2D Features Representation",
+    "method: 4 Modelling and Testing of the Proposed CNN",
+    "method: 5 Hardware Design and Implementation",
+    "results: 6 Experimental Test and Validation",
+    "conclusion: 7 Conclusion"
+  ],
+  "chars_sent": 43995,
+  "truncated": false,
+  "input_tokens": 10187,
+  "output_tokens": 2613,
+  "usage": {
+    "input_tokens": 10187,
+    "output_tokens": 2613,
+    "estimated_cost_usd": 0.039657,
+    "latency_s": 17.0
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements an IIoT edge system (Pynq-Z2 FPGA + Intel NCS2) that runs MFCC preprocessing and a trained CNN for real-time bearing fault diagnosis and health monitoring on vibration data. Validation uses the real CWRU experimental-bench dataset plus an IIoT testbed that performs local inference before sending results to the cloud.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Pynq-Z2 (Zynq-7020 FPGA) + Intel NCS2\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearings (SKF 6205), electric motor, rotating machinery\",\n  \"sensors\": \"accelerometers\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

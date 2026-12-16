@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study builds an edge node that runs data acquisition, feature extraction and ANN wear-state classification for axial piston pumps. The ANN is trained on a host computer and its parameters are embedded into the node. Wear fault data were collected from experiments with induced wear states, and an online experiment was run, so C1-C4 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (edge node, model not specified)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "axial piston pump",
+  "sensors": "NR",
+  "signals": "NR (likely vibration/pressure, not stated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:34:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1830,
+  "output_tokens": 308,
+  "article_id": "S01034",
+  "doi": "10.3901/jme.2024.04.189",
+  "title": "Wear State Identification Method for Axial Piston Pumps Based on Edge Computing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study builds an edge node that runs data acquisition, feature extraction and ANN wear-state classification for axial piston pumps. The ANN is trained on a host computer and its parameters are embedded into the node. Wear fault data were collected from experiments with induced wear states, and an online experiment was run, so C1-C4 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (edge node, model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"axial piston pump\",\"sensors\":\"NR\",\"signals\":\"NR (likely vibration/pressure, not stated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

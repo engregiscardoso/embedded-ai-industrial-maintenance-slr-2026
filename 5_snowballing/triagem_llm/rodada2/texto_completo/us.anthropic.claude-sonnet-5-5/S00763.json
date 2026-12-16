@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "An IWSN-based machine condition monitoring system runs a one-class Gaussian (Mahalanobis) classifier in-node on ATmega1281 microcontrollers, with training done centrally and the program deployed by OTAP. It was validated with accelerometer signals recorded on a physical rotary machine simulator with introduced faults, which counts as a real experimental bench.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "IRIS Crossbow WSN node (Atmel ATmega1281 8-bit MCU, 8 KB RAM, 128 KB flash, RF230 radio), TinyOS",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotary machine simulator (imbalance, bearing fault, misalignment)",
+  "sensors": "five piezoelectric accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00763",
+  "title": "a distributed fault detection system based on iwsn for machine condition monitoring",
+  "file": "S00763 - a distributed fault detection system based on iwsn for machine condition monitoring.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: III. EXPERIMENTAL EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 22153,
+  "truncated": false,
+  "input_tokens": 8604,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 8604,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.021088,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"An IWSN-based machine condition monitoring system runs a one-class Gaussian (Mahalanobis) classifier in-node on ATmega1281 microcontrollers, with training done centrally and the program deployed by OTAP. It was validated with accelerometer signals recorded on a physical rotary machine simulator with introduced faults, which counts as a real experimental bench.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"IRIS Crossbow WSN node (Atmel ATmega1281 8-bit MCU, 8 KB RAM, 128 KB flash, RF230 radio), TinyOS\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotary machine simulator (imbalance, bearing fault, misalignment)\",\"sensors\":\"five piezoelectric accelerometers\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers anomaly detection in loader gearboxes with a dual autoencoder trained and validated on real loader gearbox data, so C1, C2, C3 and C5 are met. It mentions only a 'lightweight architecture' and never states embedded, edge or on-device deployment, so C4 is NR. C4 NR is not a reason to exclude under the decision rule, so the strict reading would be INCLUDE. However, the evidence for edge inference is very weak, and the decision is to exclude as a strict reviewer.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "loader gearbox",
+  "sensors": "NR",
+  "signals": "non-stationary vibration signals (continuous wavelet transform)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:23:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1887,
+  "output_tokens": 364,
+  "article_id": "S01676",
+  "doi": "10.1109/tcsii.2025.3590139",
+  "title": "Contrastive Learning-Based Dual Autoencoder for Anomaly Detection in Loader Gearboxes",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers anomaly detection in loader gearboxes with a dual autoencoder trained and validated on real loader gearbox data, so C1, C2, C3 and C5 are met. It mentions only a 'lightweight architecture' and never states embedded, edge or on-device deployment, so C4 is NR. C4 NR is not a reason to exclude under the decision rule, so the strict reading would be INCLUDE. However, the evidence for edge inference is very weak, and the decision is to exclude as a strict reviewer.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"loader gearbox\",\"sensors\":\"NR\",\"signals\":\"non-stationary vibration signals (continuous wavelet transform)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

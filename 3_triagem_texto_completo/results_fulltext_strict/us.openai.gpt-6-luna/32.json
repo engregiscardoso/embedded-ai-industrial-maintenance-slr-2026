@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study implements Random Forest vibration fault classification for machine condition monitoring and predictive maintenance, evaluated on a physical rotating DC motor with controlled imbalance. The model is deployed on a Raspberry Pi 4B for edge-based processing; the text identifies a 2026 IEEE conference publication but does not explicitly report peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4B",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Rotating DC motor",
+  "sensors": "MPU6050 accelerometer/gyroscope",
+  "signals": "Vibration and acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:05-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "32",
+  "title": "smart vibe cube - a vibration analysis system",
+  "file": "Smart_Vibe_Cube_-_A_Vibration_Analysis_System.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "results: Smart Vibe Cube - A Vibration Analysis System",
+    "results: 4 Results and Discussion",
+    "conclusion: 5 Conclusion and Future Scope"
+  ],
+  "chars_sent": 21111,
+  "truncated": false,
+  "input_tokens": 5093,
+  "output_tokens": 399,
+  "usage": {
+    "input_tokens": 5093,
+    "output_tokens": 399,
+    "estimated_cost_usd": 0.000709,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study implements Random Forest vibration fault classification for machine condition monitoring and predictive maintenance, evaluated on a physical rotating DC motor with controlled imbalance. The model is deployed on a Raspberry Pi 4B for edge-based processing; the text identifies a 2026 IEEE conference publication but does not explicitly report peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4B\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Rotating DC motor\",\"sensors\":\"MPU6050 accelerometer/gyroscope\",\"signals\":\"Vibration and acceleration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

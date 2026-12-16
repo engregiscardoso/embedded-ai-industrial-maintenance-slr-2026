@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers gearbox fault diagnosis from vibration signal images with an ML model that reached 96% accuracy, so C1, C2 and C3 are met. \"Edge detection\" here is an image-processing technique, not edge computing, and nothing indicates embedded or edge deployment. C4 is therefore NR, which alone would not exclude. However, the abstract does not say the data came from physical equipment, so C5 is NR as well. The decision is a strict reading of the evidence for the review's embedded/edge focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "gearbox",
+  "sensors": "NR",
+  "signals": "vibration (as images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:29:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1666,
+  "output_tokens": 345,
+  "article_id": "S00923",
+  "doi": "10.3390/engproc2024079036",
+  "title": "Gearbox Fault Diagnosis Using Industrial Machine Learning Techniques",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers gearbox fault diagnosis from vibration signal images with an ML model that reached 96% accuracy, so C1, C2 and C3 are met. \\\"Edge detection\\\" here is an image-processing technique, not edge computing, and nothing indicates embedded or edge deployment. C4 is therefore NR, which alone would not exclude. However, the abstract does not say the data came from physical equipment, so C5 is NR as well. The decision is a strict reading of the evidence for the review's embedded/edge focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"NR\",\"signals\":\"vibration (as images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

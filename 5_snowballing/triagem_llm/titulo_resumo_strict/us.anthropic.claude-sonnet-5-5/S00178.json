@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5, C4",
+  "justification": "The study validates only on synthetic voltage signals generated with PSCAD/EMTDC on the IEEE 9-bus system, so C5 is NOT_MET. No embedded or edge hardware is mentioned, and the 'real-time' claim refers to a 1.67 ms segment, so C4 is NR. The focus is power quality disturbance and fault detection in a power system, not equipment maintenance in the industrial sense.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "electric power system (IEEE 9-bus simulation)",
+  "sensors": "NR",
+  "signals": "voltage",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:13:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1929,
+  "output_tokens": 331,
+  "article_id": "S00178",
+  "doi": "10.1016/j.ijepes.2024.110069",
+  "title": "Development of a real-time fault detection method for electric power system via transformer-based deep learning model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5, C4\",\"justification\":\"The study validates only on synthetic voltage signals generated with PSCAD/EMTDC on the IEEE 9-bus system, so C5 is NOT_MET. No embedded or edge hardware is mentioned, and the 'real-time' claim refers to a 1.67 ms segment, so C4 is NR. The focus is power quality disturbance and fault detection in a power system, not equipment maintenance in the industrial sense.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"electric power system (IEEE 9-bus simulation)\",\"sensors\":\"NR\",\"signals\":\"voltage\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

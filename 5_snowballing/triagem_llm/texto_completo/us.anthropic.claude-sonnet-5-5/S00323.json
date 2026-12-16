@@ -1,0 +1,49 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study deploys a CNN-DNN model on an ESP32-S3 microcontroller (TinyML) for fault detection and classification of fan states, with a 43 KB model and 70 ms on-device inference. The data come from physical laboratory fan models fitted with an accelerometer and a current sensor, so it is a physical test bench that targets industrial fan maintenance. The fans are small 5V DC fans that simulate industrial ones, but this is acceptable under the bench criterion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller (384 KB ROM, 320 KB SRAM, 4 MB Flash)",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC electric fans (small lab models simulating industrial fans)",
+  "sensors": "ADXL345 accelerometer, INA3221 current/voltage sensor",
+  "signals": "vibration (3-axis acceleration) and current consumption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00323",
+  "title": "real-time fan anomaly detection using embedded machine learning",
+  "file": "S00323 - real-time fan anomaly detection using embedded machine learning.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "conclusion: IV. CONCLUSIONS"
+  ],
+  "chars_sent": 22951,
+  "truncated": false,
+  "input_tokens": 9577,
+  "output_tokens": 429,
+  "usage": {
+    "input_tokens": 9577,
+    "output_tokens": 429,
+    "estimated_cost_usd": 0.023444,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study deploys a CNN-DNN model on an ESP32-S3 microcontroller (TinyML) for fault detection and classification of fan states, with a 43 KB model and 70 ms on-device inference. The data come from physical laboratory fan models fitted with an accelerometer and a current sensor, so it is a physical test bench that targets industrial fan maintenance. The fans are small 5V DC fans that simulate industrial ones, but this is acceptable under the bench criterion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 microcontroller (384 KB ROM, 320 KB SRAM, 4 MB Flash)\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DC electric fans (small lab models simulating industrial fans)\",\"sensors\":\"ADXL345 accelerometer, INA3221 current/voltage sensor\",\"signals\":\"vibration (3-axis acceleration) and current consumption\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

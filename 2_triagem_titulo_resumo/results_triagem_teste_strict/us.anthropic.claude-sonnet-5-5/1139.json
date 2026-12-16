@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers FBG sensors for structural health monitoring of oil tanks and uses a random forest to estimate liquid level, so C1 and C3 are met. Maintenance (C2) is only partly met, because predictive maintenance is mentioned as a feasibility outcome rather than evaluated, and the main outputs are strain monitoring and level estimation. The abstract gives no edge or embedded inference (C4 NR). Because C2 is weak, the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "oil tank (side wall and polycarbonate display)",
+  "sensors": "fiber Bragg gratings (two arrays of five FBGs) embedded in nitrile rubber",
+  "signals": "strain / wavelength shift",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:31:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1984,
+  "output_tokens": 380,
+  "article_id": "1139",
+  "doi": "10.1109/JSEN.2023.3261985",
+  "title": "optical fiber sensors systems in oil tanks: toward structural health monitoring and liquid-level estimation",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers FBG sensors for structural health monitoring of oil tanks and uses a random forest to estimate liquid level, so C1 and C3 are met. Maintenance (C2) is only partly met, because predictive maintenance is mentioned as a feasibility outcome rather than evaluated, and the main outputs are strain monitoring and level estimation. The abstract gives no edge or embedded inference (C4 NR). Because C2 is weak, the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"oil tank (side wall and polycarbonate display)\",\"sensors\":\"fiber Bragg gratings (two arrays of five FBGs) embedded in nitrile rubber\",\"signals\":\"strain / wavelength shift\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

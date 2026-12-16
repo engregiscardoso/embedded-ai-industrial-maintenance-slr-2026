@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study implements MLP models for industrial gear-hobbing tool-condition monitoring using real microphone recordings. However, the STM32H7 is used only to digitize and record data; the text explicitly states that feature extraction and inference were benchmarked in a PC-based environment and that embedded inference requires separate validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H7 microcontroller used for signal acquisition and recording only",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Gear-hobbing cutting tool on a Cugir FD-400 hobbing machine",
+  "sensors": "Boya MM-1 electret microphone",
+  "signals": "Airborne acoustic/cutting sound",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:24:11-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1364",
+  "title": "Airborne Acoustic Signal Processing and Deep Ensemble Learning for Tool Condition Monitoring in Gear Hobbing",
+  "file": "airborne acoustic signal processing and deep ensemble learning for tool condition monitoring in gear hobbing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED AIRBORNE ACOUSTIC TOOL CONDITION MONITORING FRAMEWORK",
+    "method: III. EXPERIMENTAL SETUP",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 54936,
+  "truncated": false,
+  "input_tokens": 11878,
+  "output_tokens": 728,
+  "usage": {
+    "input_tokens": 11878,
+    "output_tokens": 728,
+    "estimated_cost_usd": 0.001552,
+    "latency_s": 6.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study implements MLP models for industrial gear-hobbing tool-condition monitoring using real microphone recordings. However, the STM32H7 is used only to digitize and record data; the text explicitly states that feature extraction and inference were benchmarked in a PC-based environment and that embedded inference requires separate validation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H7 microcontroller used for signal acquisition and recording only\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Gear-hobbing cutting tool on a Cugir FD-400 hobbing machine\",\"sensors\":\"Boya MM-1 electret microphone\",\"signals\":\"Airborne acoustic/cutting sound\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

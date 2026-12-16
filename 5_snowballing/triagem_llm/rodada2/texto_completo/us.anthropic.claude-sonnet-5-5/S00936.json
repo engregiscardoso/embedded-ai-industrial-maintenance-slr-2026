@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a DNCDE model to vibration data from power transformers to forecast remaining service life, so C1, C2 and C3 are met. Training and experiments ran on a workstation with a GPU. No embedded or edge deployment is described, and only running time is reported. The text does not show where inference runs (C4 is NR), so there is no evidence of the embedded/edge focus the review requires.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "power transformer (220 kV in service, 10 kV dry-type test transformer)",
+  "sensors": "IEPE piezoelectric accelerometer CJ-YD500/N, PXI-4461 acquisition; six vibration sensors on the 220 kV transformer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00936",
+  "title": "neural-controlled differential equation with decomposition for online forecasting of power transformer remaining service life",
+  "file": "S00936 - neural-controlled differential equation with decomposition for online forecasting of power transformer remaining service life.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. The proposed method",
+    "results: 4. Experiments and discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 35525,
+  "truncated": false,
+  "input_tokens": 14690,
+  "output_tokens": 374,
+  "usage": {
+    "input_tokens": 14690,
+    "output_tokens": 374,
+    "estimated_cost_usd": 0.03312,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a DNCDE model to vibration data from power transformers to forecast remaining service life, so C1, C2 and C3 are met. Training and experiments ran on a workstation with a GPU. No embedded or edge deployment is described, and only running time is reported. The text does not show where inference runs (C4 is NR), so there is no evidence of the embedded/edge focus the review requires.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"power transformer (220 kV in service, 10 kV dry-type test transformer)\",\"sensors\":\"IEPE piezoelectric accelerometer CJ-YD500/N, PXI-4461 acquisition; six vibration sensors on the 220 kV transformer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

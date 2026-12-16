@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements a physics-guided TCN-Transformer for CNC tool-wear prediction on a real industrial machining dataset, which is a core predictive-maintenance task in manufacturing. C4 is only indicated as a design motivation (lightweight model for edge devices) without reported on-device inference, so it remains NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC cutting tool",
+  "sensors": "cutting force, vibration, spindle current, power",
+  "signals": "force, vibration, current, power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:48:55-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1399",
+  "title": "Bayesian Optimization Driven Data-physics Hybrid Digital Twin Self-evolution Modeling Method for Tool Wear Prediction",
+  "file": "bayesian optimization driven data-physics hybrid digital twin self-evolution modeling method for tool wear prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROBLEM FORMULATION",
+    "method: IV. PROPOSED METHOD",
+    "method: V. CASE STUDY",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 61946,
+  "truncated": false,
+  "input_tokens": 13481,
+  "output_tokens": 3630,
+  "usage": {
+    "input_tokens": 13481,
+    "output_tokens": 3630,
+    "estimated_cost_usd": 0.053616,
+    "latency_s": 24.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements a physics-guided TCN-Transformer for CNC tool-wear prediction on a real industrial machining dataset, which is a core predictive-maintenance task in manufacturing. C4 is only indicated as a design motivation (lightweight model for edge devices) without reported on-device inference, so it remains NR and does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"CNC cutting tool\",\n  \"sensors\": \"cutting force, vibration, spindle current, power\",\n  \"signals\": \"force, vibration, current, power\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

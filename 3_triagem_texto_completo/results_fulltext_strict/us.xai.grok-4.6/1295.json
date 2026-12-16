@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper is an industrial case study of condition monitoring and fault classification on a physical HVAC/R pump/motor test bench, with multiple ML classifiers actually trained and evaluated to output either fault types or maintenance actions. C4 is only discussed as a potential benefit for IoT nodes/microcontrollers (experiments run in Python/scikit-learn) and C6 details are absent, neither of which triggers exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "HVAC/R humidifying unit (high-pressure pump, inverter-driven induction motor)",
+  "sensors": "inlet/outlet water pressure sensors, inverter angular speed (NI-USB 6211, Modbus)",
+  "signals": "pressure, rotational speed",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:32:14-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1295",
+  "title": "fault classification driven by maintenance management for smart maintenance applications",
+  "file": "fault classification driven by maintenance management for smart maintenance applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. THE MAINTENANCE PROBLEM",
+    "method: IV. FAULT CLASSIFICATION",
+    "method: V. A CASE-STUDY",
+    "results: VI. RESULTS",
+    "conclusion: CONCLUSIONS"
+  ],
+  "chars_sent": 30908,
+  "truncated": false,
+  "input_tokens": 8411,
+  "output_tokens": 4698,
+  "usage": {
+    "input_tokens": 8411,
+    "output_tokens": 4698,
+    "estimated_cost_usd": 0.049511,
+    "latency_s": 38.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper is an industrial case study of condition monitoring and fault classification on a physical HVAC/R pump/motor test bench, with multiple ML classifiers actually trained and evaluated to output either fault types or maintenance actions. C4 is only discussed as a potential benefit for IoT nodes/microcontrollers (experiments run in Python/scikit-learn) and C6 details are absent, neither of which triggers exclusion.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"HVAC/R humidifying unit (high-pressure pump, inverter-driven induction motor)\",\n \"sensors\": \"inlet/outlet water pressure sensors, inverter angular speed (NI-USB 6211, Modbus)\",\n \"signals\": \"pressure, rotational speed\",\n \"maintenance_type\": \"BOTH\"}"
+}

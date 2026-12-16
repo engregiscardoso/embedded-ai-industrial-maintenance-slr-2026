@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial and focused on maintenance, and it implements an ANN (MLP) for bearing fault diagnosis on a real test bench (C1, C2, C3, C5 met). However, it never says where inference runs or on what hardware. Data are centralized on a PC or the cloud, with no embedded, edge or on-device deployment described. Under the decision rule, C4 is not evidenced, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball bearing 6205-Z on a water filtration/pump test bench (3-phase motor, 1.8 kW)",
+  "sensors": "accelerometer, speed measurement (models not given)",
+  "signals": "vibration (acceleration) and speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1275",
+  "title": "method of implementing maintenance 4.0 in industry-a case study of an industrial system",
+  "file": "method of implementing maintenance 40 in industry-a case study of an industrial system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHODOLOGY",
+    "method: 3. PROJECT ARCHITECTURE",
+    "method: 4. CASE STUDY",
+    "results: 5. RESULT AND INTERPRETATION",
+    "conclusion: 6. CONCLUSIONS"
+  ],
+  "chars_sent": 29904,
+  "truncated": false,
+  "input_tokens": 12495,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 12495,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.02867,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial and focused on maintenance, and it implements an ANN (MLP) for bearing fault diagnosis on a real test bench (C1, C2, C3, C5 met). However, it never says where inference runs or on what hardware. Data are centralized on a PC or the cloud, with no embedded, edge or on-device deployment described. Under the decision rule, C4 is not evidenced, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball bearing 6205-Z on a water filtration/pump test bench (3-phase motor, 1.8 kW)\",\"sensors\":\"accelerometer, speed measurement (models not given)\",\"signals\":\"vibration (acceleration) and speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

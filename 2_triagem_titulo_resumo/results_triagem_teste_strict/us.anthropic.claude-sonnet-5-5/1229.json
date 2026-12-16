@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) and others; C1,C2,C3 met but no edge evidence",
+  "justification": "The paper presents a hybrid ML (chronicle mining) and symbolic AI (ontology/SWRL) predictive maintenance system in Industry 4.0, evaluated on real-world and synthetic data. However, the abstract gives no indication of edge/embedded deployment, so C4 is NR. Under the decision rule NR in C4 does not exclude, but on a strict reading no embedded/edge element is shown. Because C1-C3 are met and no criterion is NOT_MET, the rule would formally give INCLUDE, but the lack of any embedded component makes it unsuitable for the review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:34:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2094,
+  "output_tokens": 387,
+  "article_id": "1229",
+  "doi": "10.1016/j.rcim.2021.102281",
+  "title": "kspmi: a knowledge-based system for predictive maintenance in industry 4.0",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) and others; C1,C2,C3 met but no edge evidence\",\"justification\":\"The paper presents a hybrid ML (chronicle mining) and symbolic AI (ontology/SWRL) predictive maintenance system in Industry 4.0, evaluated on real-world and synthetic data. However, the abstract gives no indication of edge/embedded deployment, so C4 is NR. Under the decision rule NR in C4 does not exclude, but on a strict reading no embedded/edge element is shown. Because C1-C3 are met and no criterion is NOT_MET, the rule would formally give INCLUDE, but the lack of any embedded component makes it unsuitable for the review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study classifies faults in a simulated 500 kV substation (ETAP) using CatBoost, SVM and Logistic Regression, so C1-C3 are broadly met. There is no indication of embedded or edge deployment (C4 NR). The dataset is ETAP-simulated, although it mentions 18 months of real-time data as simulation inputs. Because no embedded/edge inference is reported and the validation data are essentially simulated, it does not fit the review's core scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "500 kV substation (lines, circuit breakers, power system)",
+  "sensors": "NR",
+  "signals": "load flow and short-circuit data (simulated electrical quantities)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:30:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2115,
+  "output_tokens": 367,
+  "article_id": "S00940",
+  "doi": "10.1038/s41598-025-90055-7",
+  "title": "Advanced AI-driven techniques for fault and transient analysis in high-voltage power systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study classifies faults in a simulated 500 kV substation (ETAP) using CatBoost, SVM and Logistic Regression, so C1-C3 are broadly met. There is no indication of embedded or edge deployment (C4 NR). The dataset is ETAP-simulated, although it mentions 18 months of real-time data as simulation inputs. Because no embedded/edge inference is reported and the validation data are essentially simulated, it does not fit the review's core scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"500 kV substation (lines, circuit breakers, power system)\",\"sensors\":\"NR\",\"signals\":\"load flow and short-circuit data (simulated electrical quantities)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

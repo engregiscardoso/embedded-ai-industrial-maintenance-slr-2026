@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study meets C1-C3: it diagnoses industrial robot reducer faults with random forest and ensemble models on motor current signatures. However, it describes a cloud-enabled DT framework, so inference appears to run in the cloud, with no edge or embedded deployment. \"Embedded within the DT framework\" does not mean embedded hardware, which makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial robot harmonic reducer (flexspline)",
+  "sensors": "motor current sensing",
+  "signals": "motor current signature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:26:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2104,
+  "output_tokens": 317,
+  "article_id": "1461",
+  "doi": "10.1007/s00170-026-18775-2",
+  "title": "Digital twin-assisted intelligent fault diagnostics of industrial robots",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study meets C1-C3: it diagnoses industrial robot reducer faults with random forest and ensemble models on motor current signatures. However, it describes a cloud-enabled DT framework, so inference appears to run in the cloud, with no edge or embedded deployment. \\\"Embedded within the DT framework\\\" does not mean embedded hardware, which makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial robot harmonic reducer (flexspline)\",\"sensors\":\"motor current sensing\",\"signals\":\"motor current signature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements an incremental fault diagnosis model (inverted transformer with pruning) for low-speed bearings, which fits maintenance, AI and an industrial context. The abstract never mentions edge, embedded or on-device inference, and the pruning is aimed at the model structure and memory balance, not stated deployment on constrained hardware. Validation on two low-speed machinery cases is probably real data, but this is not stated. The C4 gap alone would not force exclusion, but the strict reading of the abstract leaves the embedded focus unsupported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "low-speed bearings / machinery",
+  "sensors": "NR (multiple sensors)",
+  "signals": "NR (multi-sensor signals)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:24:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1877,
+  "output_tokens": 373,
+  "article_id": "S01695",
+  "doi": "10.1109/iceiom65271.2025.11239646",
+  "title": "Towards Low-speed Machinery Incremental Fault Diagnosis based on Inverted Transformer with Learnable Pruning Mechanism",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements an incremental fault diagnosis model (inverted transformer with pruning) for low-speed bearings, which fits maintenance, AI and an industrial context. The abstract never mentions edge, embedded or on-device inference, and the pruning is aimed at the model structure and memory balance, not stated deployment on constrained hardware. Validation on two low-speed machinery cases is probably real data, but this is not stated. The C4 gap alone would not force exclusion, but the strict reading of the abstract leaves the embedded focus unsupported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"low-speed bearings / machinery\",\"sensors\":\"NR (multiple sensors)\",\"signals\":\"NR (multi-sensor signals)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

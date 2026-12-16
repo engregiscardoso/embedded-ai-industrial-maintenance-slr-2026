@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a Trans-LSTM model for aero-engine RUL prediction and predictive maintenance planning. It is a maintenance-focused application in an aviation/industrial setting. The abstract does not mention edge, embedded or on-device inference. It states only 'real time' monitoring, so C4 is NR. The data type is not stated either, although RUL benchmarks of this kind are typically simulated (e.g., C-MAPSS), so C5 is also NR. Under the decision rule, the missing evidence of edge deployment means the study does not meet the review's core embedded/edge AI scope, so it is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "aircraft engine (aero-engine)",
+  "sensors": "NR",
+  "signals": "engine condition monitoring data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:22:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2047,
+  "output_tokens": 388,
+  "article_id": "S00380",
+  "doi": "10.1038/s41598-025-19957-w",
+  "title": "Predictive maintenance programs for aircraft engines based on remaining useful life prediction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a Trans-LSTM model for aero-engine RUL prediction and predictive maintenance planning. It is a maintenance-focused application in an aviation/industrial setting. The abstract does not mention edge, embedded or on-device inference. It states only 'real time' monitoring, so C4 is NR. The data type is not stated either, although RUL benchmarks of this kind are typically simulated (e.g., C-MAPSS), so C5 is also NR. Under the decision rule, the missing evidence of edge deployment means the study does not meet the review's core embedded/edge AI scope, so it is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"aircraft engine (aero-engine)\",\"sensors\":\"NR\",\"signals\":\"engine condition monitoring data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

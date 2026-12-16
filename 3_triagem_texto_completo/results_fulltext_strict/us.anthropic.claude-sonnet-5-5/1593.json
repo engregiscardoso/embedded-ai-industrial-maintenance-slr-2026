@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The framework is an IIoT anomaly detection and data quality system using Isolation Forest, evaluated on NASA C-MAPSS and UCI hydraulic datasets. The experiments ran on an Ubuntu server with a Xeon CPU and Tesla T4 GPU, with no embedded or edge hardware used for inference. Edge nodes appear only conceptually in the architecture, and the maintenance focus is secondary to data quality management. Because inference ran on a server, C4 is NOT_MET. C2 is also weak, since evaluation is generic anomaly detection.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (experiments on a Xeon E5-2686 v4 server with a Tesla T4 GPU)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (NASA C-MAPSS, a simulated degradation dataset) and hydraulic systems (UCI)",
+  "sensors": "NR (dataset sensors: temperature, pressure, vibration, flow, cooling power)",
+  "signals": "temperature, pressure, volumetric flow, cooling power, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:58:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1593",
+  "title": "Application of IoT and blockchain technology in the integration of innovation and industrial chains in high-tech manufacturing",
+  "file": "application of iot and blockchain technology in the integration of innovation and industrial chains in high-tech manufac.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "method: 4. Experiment",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 64653,
+  "truncated": false,
+  "input_tokens": 24802,
+  "output_tokens": 482,
+  "usage": {
+    "input_tokens": 24802,
+    "output_tokens": 482,
+    "estimated_cost_usd": 0.054424,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The framework is an IIoT anomaly detection and data quality system using Isolation Forest, evaluated on NASA C-MAPSS and UCI hydraulic datasets. The experiments ran on an Ubuntu server with a Xeon CPU and Tesla T4 GPU, with no embedded or edge hardware used for inference. Edge nodes appear only conceptually in the architecture, and the maintenance focus is secondary to data quality management. Because inference ran on a server, C4 is NOT_MET. C2 is also weak, since evaluation is generic anomaly detection.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (experiments on a Xeon E5-2686 v4 server with a Tesla T4 GPU)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (NASA C-MAPSS, a simulated degradation dataset) and hydraulic systems (UCI)\",\"sensors\":\"NR (dataset sensors: temperature, pressure, vibration, flow, cooling power)\",\"signals\":\"temperature, pressure, volumetric flow, cooling power, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

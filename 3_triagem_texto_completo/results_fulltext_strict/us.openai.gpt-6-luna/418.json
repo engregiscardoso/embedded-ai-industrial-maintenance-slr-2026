@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study implements deep-learning fault diagnosis for manufacturing equipment maintenance and reports industrial production-line validation. However, the reported inference testing uses TensorRT on a deep-learning server with two RTX 3090 GPUs; no embedded or edge inference is reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Deep-learning server with two NVIDIA RTX 3090 GPUs, AMD Ryzen 9 5950X CPU, and 128 GB RAM",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Bearings, gears, and rotor faults; specific equipment models NR",
+  "sensors": "147 sensor features; sensor types and models NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:34-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "418",
+  "title": "data analysis algorithm design and implementation based on deep learning",
+  "file": "data analysis algorithm design and implementation based on deep learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Deep Learning Data Preprocessing Methods 2.1 Data Cleaning and Transformation",
+    "results: Data Analysis Algorithm Design and Implementation Based on Deep Learning",
+    "results: 3 Deep Learning Data Analysis Algorithm Design",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 24449,
+  "truncated": false,
+  "input_tokens": 6523,
+  "output_tokens": 1135,
+  "usage": {
+    "input_tokens": 6523,
+    "output_tokens": 1135,
+    "estimated_cost_usd": 0.00122,
+    "latency_s": 9.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study implements deep-learning fault diagnosis for manufacturing equipment maintenance and reports industrial production-line validation. However, the reported inference testing uses TensorRT on a deep-learning server with two RTX 3090 GPUs; no embedded or edge inference is reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Deep-learning server with two NVIDIA RTX 3090 GPUs, AMD Ryzen 9 5950X CPU, and 128 GB RAM\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Bearings, gears, and rotor faults; specific equipment models NR\",\"sensors\":\"147 sensor features; sensor types and models NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

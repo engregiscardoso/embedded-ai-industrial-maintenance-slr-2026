@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies traditional and deep unsupervised learning to real die-casting machine data to assess degradation for maintenance, so C1, C2, C3 and C5 are met. However, the abstract never mentions edge, embedded or on-device inference, so C4 is NR. Strictly, no edge/embedded AI is evident, though the decision rule alone would not exclude on C4 NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "aluminum die-casting injection machine (piston head)",
+  "sensors": "NR (controller measurements, 2000 per cycle)",
+  "signals": "time series of physical process variables from the controller",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:36:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1791,
+  "output_tokens": 336,
+  "article_id": "1723",
+  "doi": "10.1109/SysTol66549.2025.11267336",
+  "title": "Deep-Learning Clustering to Assess the Health State in a Die-Casting Process in the Automotive Industry",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies traditional and deep unsupervised learning to real die-casting machine data to assess degradation for maintenance, so C1, C2, C3 and C5 are met. However, the abstract never mentions edge, embedded or on-device inference, so C4 is NR. Strictly, no edge/embedded AI is evident, though the decision rule alone would not exclude on C4 NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"aluminum die-casting injection machine (piston head)\",\"sensors\":\"NR (controller measurements, 2000 per cycle)\",\"signals\":\"time series of physical process variables from the controller\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

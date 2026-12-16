@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper evaluates CNN-LSTM and RF-LSTM offline on a public industrial water pump dataset. The edge claims are only suitability statements ('suitable for edge devices', 'excellent candidate'). The conclusion says the Docker/Kubernetes edge/cloud deployment and latency or resource measurements are future work, so no edge or embedded inference was implemented or tested. The core criteria C1-C3 are met, but C4 is effectively not demonstrated, and the strict reading is to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial water pump",
+  "sensors": "51 sensors, including motor housing vibration, motor current and pump oil return temperature (models NR)",
+  "signals": "vibration, current, temperature, pressure (multivariate time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "721",
+  "title": "optimizing predictive maintenance based on digital twins using artificial intelligence tools",
+  "file": "Optimizing_Predictive_Maintenance_Based_on_Digital_Twins_Using_Artificial_Intelligence_Tools.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "results: IV. EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20974,
+  "truncated": false,
+  "input_tokens": 8698,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 8698,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.021306,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper evaluates CNN-LSTM and RF-LSTM offline on a public industrial water pump dataset. The edge claims are only suitability statements ('suitable for edge devices', 'excellent candidate'). The conclusion says the Docker/Kubernetes edge/cloud deployment and latency or resource measurements are future work, so no edge or embedded inference was implemented or tested. The core criteria C1-C3 are met, but C4 is effectively not demonstrated, and the strict reading is to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial water pump\",\"sensors\":\"51 sensors, including motor housing vibration, motor current and pump oil return temperature (models NR)\",\"signals\":\"vibration, current, temperature, pressure (multivariate time series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (a PMSM durability test bench), centred on fault detection, and implements autoencoders on real bench data. However, the model runs as a Python/TensorFlow application on a standard Intel i5 laptop-class PC with a repository-based workflow. No embedded, edge or on-device deployment is described, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Intel Core i5-12500H PC, 16 GB RAM, Windows 11)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Automotive permanent magnet synchronous motors (PMSM) on a back-to-back durability test bench",
+  "sensors": "Mono-axial accelerometer on each motor (model NR), sampled at 50 kHz",
+  "signals": "Vibration (acceleration), processed by order tracking into mechanical orders, bearing orders and 10-1500 Hz amplitude",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00353",
+  "title": "artificial intelligence for fault detection of automotive electric motors",
+  "file": "S00353 - artificial intelligence for fault detection of automotive electric motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Artificial Intelligence Methods",
+    "method: 3. Fault Detection Method",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 58637,
+  "truncated": false,
+  "input_tokens": 22738,
+  "output_tokens": 416,
+  "usage": {
+    "input_tokens": 22738,
+    "output_tokens": 416,
+    "estimated_cost_usd": 0.049636,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (a PMSM durability test bench), centred on fault detection, and implements autoencoders on real bench data. However, the model runs as a Python/TensorFlow application on a standard Intel i5 laptop-class PC with a repository-based workflow. No embedded, edge or on-device deployment is described, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Intel Core i5-12500H PC, 16 GB RAM, Windows 11)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Automotive permanent magnet synchronous motors (PMSM) on a back-to-back durability test bench\",\"sensors\":\"Mono-axial accelerometer on each motor (model NR), sampled at 50 kHz\",\"signals\":\"Vibration (acceleration), processed by order tracking into mechanical orders, bearing orders and 10-1500 Hz amplitude\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

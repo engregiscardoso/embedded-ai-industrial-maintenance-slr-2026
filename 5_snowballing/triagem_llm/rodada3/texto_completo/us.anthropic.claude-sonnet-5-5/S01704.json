@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper trains a lightweight pruned CNN (DSMCN) for fault diagnosis of train transmission systems and traction motors, using data from a 1:2-scale bogie rig and a motor test platform. The model was deployed and benchmarked on a Jetson Orin Nano Super (TensorRT) and a Raspberry Pi 4B (TFLite), with 2.2 ms latency on the Jetson. Maintenance focus, AI implementation, edge inference and real bench data are all shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin Nano Super and Raspberry Pi 4B",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Train transmission system (axle box bearings, gearbox bearings and gears) and traction motor (bearing, rotor and electrical faults)",
+  "sensors": "24-channel multisource sensors on the bogie rig (models NR); motor rig with triaxial vibration, three-phase stator current, speed and acoustic emission sensors (models NR)",
+  "signals": "vibration, current, rotational speed, acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01704",
+  "title": "dynamic sparse multiscale convolutional network: a new lightweight framework with joint pruning optimization for edge fault diagnosis of train transmission systems",
+  "file": "S01704 - dynamic sparse multiscale convolutional network a new lightweight framework with joint pruning optimization for edge fault diagnosis of train transmis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED LIGHTWEIGHT MULTISCALE FAULT DIAGNOSIS NETWORK",
+    "method: IV. CASE STUDY 1: FAULT DIAGNOSIS OF TRAIN TRANSMISSION SYSTEM",
+    "method: V. CASE STUDY 2: FAULT DIAGNOSIS OF TRAIN MOTOR",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 36216,
+  "truncated": false,
+  "input_tokens": 13745,
+  "output_tokens": 487,
+  "usage": {
+    "input_tokens": 13745,
+    "output_tokens": 487,
+    "estimated_cost_usd": 0.03236,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper trains a lightweight pruned CNN (DSMCN) for fault diagnosis of train transmission systems and traction motors, using data from a 1:2-scale bogie rig and a motor test platform. The model was deployed and benchmarked on a Jetson Orin Nano Super (TensorRT) and a Raspberry Pi 4B (TFLite), with 2.2 ms latency on the Jetson. Maintenance focus, AI implementation, edge inference and real bench data are all shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Orin Nano Super and Raspberry Pi 4B\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Train transmission system (axle box bearings, gearbox bearings and gears) and traction motor (bearing, rotor and electrical faults)\",\"sensors\":\"24-channel multisource sensors on the bogie rig (models NR); motor rig with triaxial vibration, three-phase stator current, speed and acoustic emission sensors (models NR)\",\"signals\":\"vibration, current, rotational speed, acoustic emission\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper meets C1-C3: industrial robots in smart manufacturing, predictive maintenance, and an implemented CNN-LSTM. However, the architecture states that data is processed on cloud computing and analysis systems, and the model is run in Python/TensorFlow on a workstation. No edge or embedded inference is described, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial robots (motors, actuators, bearings, joints)",
+  "sensors": "temperature, vibration, force, acoustic sensors (models NR)",
+  "signals": "temperature, vibration, force, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01061",
+  "title": "ai driven predictive maintenance framework for multi-sensor industrial robots in smart manufacturing",
+  "file": "S01061 - ai driven predictive maintenance framework for multi-sensor industrial robots in smart manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: INTRODUCTION",
+    "method: METHODOLOGY",
+    "results: RESULTS AND DISCUSSION",
+    "conclusion: CONCLUSION"
+  ],
+  "chars_sent": 23941,
+  "truncated": false,
+  "input_tokens": 9998,
+  "output_tokens": 335,
+  "usage": {
+    "input_tokens": 9998,
+    "output_tokens": 335,
+    "estimated_cost_usd": 0.023346,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper meets C1-C3: industrial robots in smart manufacturing, predictive maintenance, and an implemented CNN-LSTM. However, the architecture states that data is processed on cloud computing and analysis systems, and the model is run in Python/TensorFlow on a workstation. No edge or embedded inference is described, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial robots (motors, actuators, bearings, joints)\",\"sensors\":\"temperature, vibration, force, acoustic sensors (models NR)\",\"signals\":\"temperature, vibration, force, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

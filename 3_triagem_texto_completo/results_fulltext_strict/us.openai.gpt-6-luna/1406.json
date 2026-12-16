@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET); C4 (NR)",
+  "justification": "The study implements unsupervised representation learning and evaluates it on industrial gearbox fault-diagnosis tasks, with condition monitoring and predictive maintenance as its stated application. It reports training on A100 GPUs and low-latency inference, but does not identify embedded or edge hardware for inference; C4 is therefore NR, which does not exclude the study under the stated rules.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (training used 4 NVIDIA A100 GPUs; no embedded inference device reported)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Gearboxes; bearings",
+  "sensors": "Accelerometers; tachometer",
+  "signals": "Vibration; rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:25:10-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1406",
+  "title": "Expert- and Reconstruction-Calibrated Contrastive Learning for Resource-Constrained Sensor Time-Series Representation in IoT",
+  "file": "expert- and reconstruction-calibrated contrastive learning for resource-constrained sensor time-series representation in.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 49143,
+  "truncated": false,
+  "input_tokens": 13030,
+  "output_tokens": 1274,
+  "usage": {
+    "input_tokens": 13030,
+    "output_tokens": 1274,
+    "estimated_cost_usd": 0.00194,
+    "latency_s": 11.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET); C4 (NR)\",\"justification\":\"The study implements unsupervised representation learning and evaluates it on industrial gearbox fault-diagnosis tasks, with condition monitoring and predictive maintenance as its stated application. It reports training on A100 GPUs and low-latency inference, but does not identify embedded or edge hardware for inference; C4 is therefore NR, which does not exclude the study under the stated rules.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (training used 4 NVIDIA A100 GPUs; no embedded inference device reported)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Gearboxes; bearings\",\"sensors\":\"Accelerometers; tachometer\",\"signals\":\"Vibration; rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

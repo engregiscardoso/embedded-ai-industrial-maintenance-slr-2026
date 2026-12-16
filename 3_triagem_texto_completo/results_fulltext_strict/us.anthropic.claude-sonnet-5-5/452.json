@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The system targets substation maintenance (fault warning with CNN-BiLSTM, RUL) using the real SoCal 28-Bus dataset. However, the edge gateway only performs Kalman filtering and compression. The CNN-BiLSTM inference is not shown to run on edge hardware, and testing was on an 8-core CPU/32GB simulation platform, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (edge gateway for filtering/compression only; tests on 8-core CPU, 32GB simulation platform)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "substation equipment (28-bus distribution network, power equipment)",
+  "sensors": "PMU/WMU, IEC 61850-9-2 sampling devices",
+  "signals": "voltage, current, frequency, power, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "452",
+  "title": "design of intelligent operation and maintenance management system for substation integrating digital twin and bim",
+  "file": "Design_of_Intelligent_Operation_and_Maintenance_Management_System_for_Substation_Integrating_Digital_Twin_and_BIM.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. TECHNICAL OVERVIEW",
+    "results: IV. SYSTEM TESTING AND RESULT ANALYSIS"
+  ],
+  "chars_sent": 26954,
+  "truncated": false,
+  "input_tokens": 11095,
+  "output_tokens": 385,
+  "usage": {
+    "input_tokens": 11095,
+    "output_tokens": 385,
+    "estimated_cost_usd": 0.02604,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The system targets substation maintenance (fault warning with CNN-BiLSTM, RUL) using the real SoCal 28-Bus dataset. However, the edge gateway only performs Kalman filtering and compression. The CNN-BiLSTM inference is not shown to run on edge hardware, and testing was on an 8-core CPU/32GB simulation platform, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (edge gateway for filtering/compression only; tests on 8-core CPU, 32GB simulation platform)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"substation equipment (28-bus distribution network, power equipment)\",\"sensors\":\"PMU/WMU, IEC 61850-9-2 sampling devices\",\"signals\":\"voltage, current, frequency, power, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

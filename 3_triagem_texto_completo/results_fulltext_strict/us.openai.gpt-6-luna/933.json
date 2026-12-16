@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study implements LSTM-based federated models for battery state-of-health and turbofan remaining-useful-life prognostics, evaluated against baselines. Local training and online inference are described at edge clients; validation includes experimentally aged battery data, and the article is published in IEEE Transactions on Automation Science and Engineering in 2024.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench (battery); simulated (turbofan)",
+  "monitored_equipment": "Li-ion batteries; turbofan engines",
+  "sensors": "Battery voltage and temperature; turbofan engine sensors (specific retained sensor models not reported)",
+  "signals": "Voltage, temperature, and turbofan sensor measurements including pressure and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:07:25-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "933",
+  "title": "a federated learning-based industrial health prognostics for heterogeneous edge devices using matched feature extraction",
+  "file": "A_Federated_Learning-Based_Industrial_Health_Prognostics_for_Heterogeneous_Edge_Devices_Using_Matched_Feature_Extraction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PRELIMINARY",
+    "method: III. FL-BASED INDUSTRIAL HEALTH PROGNOSTICS USING MATCHED FEATURE EXTRACTION",
+    "results: IV. EXPERIMENTS AND RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 67571,
+  "truncated": false,
+  "input_tokens": 15640,
+  "output_tokens": 604,
+  "usage": {
+    "input_tokens": 15640,
+    "output_tokens": 604,
+    "estimated_cost_usd": 0.001866,
+    "latency_s": 5.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study implements LSTM-based federated models for battery state-of-health and turbofan remaining-useful-life prognostics, evaluated against baselines. Local training and online inference are described at edge clients; validation includes experimentally aged battery data, and the article is published in IEEE Transactions on Automation Science and Engineering in 2024.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench (battery); simulated (turbofan)\",\"monitored_equipment\":\"Li-ion batteries; turbofan engines\",\"sensors\":\"Battery voltage and temperature; turbofan engine sensors (specific retained sensor models not reported)\",\"signals\":\"Voltage, temperature, and turbofan sensor measurements including pressure and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a cross-modal attention CNN-LSTM for RUL prediction of industrial CNC spindles as the core contribution, deploys the pruned 0.9 MB model for inference on an NVIDIA Jetson Xavier NX edge gateway, and validates it on 14 months of real factory data from 12 machines.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC spindle",
+  "sensors": "vibration (3 ch, 10 kHz), temperature (4 ch, 1 Hz), current (3 ch, 10 kHz), process parameters (speed, load)",
+  "signals": "vibration, temperature, current, process parameters, textual O&M logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:54:45-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1483",
+  "title": "Multimodal Data-Driven Machine Learning for High-End Equipment Remaining-Useful-Life Prediction: An Industrial Engineering Practice",
+  "file": "multimodal data-driven machine learning for high-end equipment remaining-useful-life prediction an industrial engineerin.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. EXPERIMENT",
+    "method: I. Economic Impact (factory audit)",
+    "results: IV. DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 16395,
+  "truncated": false,
+  "input_tokens": 4543,
+  "output_tokens": 2376,
+  "usage": {
+    "input_tokens": 4543,
+    "output_tokens": 2376,
+    "estimated_cost_usd": 0.025676,
+    "latency_s": 17.1
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements a cross-modal attention CNN-LSTM for RUL prediction of industrial CNC spindles as the core contribution, deploys the pruned 0.9 MB model for inference on an NVIDIA Jetson Xavier NX edge gateway, and validates it on 14 months of real factory data from 12 machines.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NVIDIA Jetson Xavier NX\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"CNC spindle\",\n \"sensors\": \"vibration (3 ch, 10 kHz), temperature (4 ch, 1 Hz), current (3 ch, 10 kHz), process parameters (speed, load)\",\n \"signals\": \"vibration, temperature, current, process parameters, textual O&M logs\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

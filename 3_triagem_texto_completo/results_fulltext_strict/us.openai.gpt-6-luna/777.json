@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (MET); C5,C6 (NR)",
+  "justification": "The study centers on predictive maintenance through implemented and evaluated RUL prediction for smart manufacturing, using NanoRULNet on C-MAPSS. It explicitly describes the model as intended for edge deployment, although reported inference timing was measured on an NVIDIA RTX A2000 GPU; the text does not specify the dataset’s real-versus-simulated origin or publication venue and date.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA RTX A2000 GPU used for experiments; no embedded hardware reported",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "Engines (C-MAPSS)",
+  "sensors": "Sensors including T24, T30, and P30; sensor models NR",
+  "signals": "Multivariate sensor time-series; specific signal modalities NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:30-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "777",
+  "title": "nanorulnet: an efficient and interpretable deep learning framework for remaining useful life prediction in smart manufacturing",
+  "file": "NanoRULNet_An_Efficient_and_Interpretable_Deep_Learning_Framework_for_Remaining_Useful_Life_Prediction_in_Smart_Manufacturing.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS",
+    "results: V. DISCUSSION"
+  ],
+  "chars_sent": 19734,
+  "truncated": false,
+  "input_tokens": 5284,
+  "output_tokens": 1355,
+  "usage": {
+    "input_tokens": 5284,
+    "output_tokens": 1355,
+    "estimated_cost_usd": 0.001206,
+    "latency_s": 11.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (MET); C5,C6 (NR)\",\"justification\":\"The study centers on predictive maintenance through implemented and evaluated RUL prediction for smart manufacturing, using NanoRULNet on C-MAPSS. It explicitly describes the model as intended for edge deployment, although reported inference timing was measured on an NVIDIA RTX A2000 GPU; the text does not specify the dataset’s real-versus-simulated origin or publication venue and date.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA RTX A2000 GPU used for experiments; no embedded hardware reported\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Engines (C-MAPSS)\",\"sensors\":\"Sensors including T24, T30, and P30; sensor models NR\",\"signals\":\"Multivariate sensor time-series; specific signal modalities NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

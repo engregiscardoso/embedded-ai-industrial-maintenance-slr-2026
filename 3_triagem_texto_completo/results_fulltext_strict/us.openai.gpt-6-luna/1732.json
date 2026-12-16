@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5 (C6 NR)",
+  "justification": "The study implements and evaluates lightweight neural models for CNC tool anomaly detection using real vibration data collected from CNC machines in an industrial workshop. It explicitly targets inference on resource-constrained edge devices, although the reported experiments were conducted on an NVIDIA A100 and no actual edge hardware deployment is described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine tools and cutting tools",
+  "sensors": "Three-axis accelerometer; model not reported",
+  "signals": "Vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:42:14-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1732",
+  "title": "Research on CNC Tool Anomaly Detection with Knowledge-Distillation-Based Lightweight LSTM– Transformer",
+  "file": "research on cnc tool anomaly detection with knowledge-distillation-based lightweight lstm transformer.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VI. DISCUSSION"
+  ],
+  "chars_sent": 43465,
+  "truncated": false,
+  "input_tokens": 10571,
+  "output_tokens": 1298,
+  "usage": {
+    "input_tokens": 10571,
+    "output_tokens": 1298,
+    "estimated_cost_usd": 0.001706,
+    "latency_s": 11.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5 (C6 NR)\",\"justification\":\"The study implements and evaluates lightweight neural models for CNC tool anomaly detection using real vibration data collected from CNC machines in an industrial workshop. It explicitly targets inference on resource-constrained edge devices, although the reported experiments were conducted on an NVIDIA A100 and no actual edge hardware deployment is described.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine tools and cutting tools\",\"sensors\":\"Three-axis accelerometer; model not reported\",\"signals\":\"Vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

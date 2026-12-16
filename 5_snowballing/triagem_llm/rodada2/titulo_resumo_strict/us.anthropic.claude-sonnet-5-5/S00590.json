@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C5",
+  "justification": "The study targets fault detection and isolation on an FPGA-based LSTM (edge inference), but the application is aircraft power systems, not an industrial or manufacturing context. Validation used only simulated models (PSCAD/EMTDC Boeing 787 and Simscape Airbus E-Fan), so no real data were used.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (model not specified)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "More Electric Aircraft power electric system",
+  "sensors": "NR",
+  "signals": "electrical time series from simulated power system",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:14:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1846,
+  "output_tokens": 312,
+  "article_id": "S00590",
+  "doi": "10.1109/access.2019.2950918",
+  "title": "Real-Time FPGA-Based Hardware Neural Network for Fault Detection and Isolation in More Electric Aircraft",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C5\",\"justification\":\"The study targets fault detection and isolation on an FPGA-based LSTM (edge inference), but the application is aircraft power systems, not an industrial or manufacturing context. Validation used only simulated models (PSCAD/EMTDC Boeing 787 and Simscape Airbus E-Fan), so no real data were used.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA (model not specified)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"More Electric Aircraft power electric system\",\"sensors\":\"NR\",\"signals\":\"electrical time series from simulated power system\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

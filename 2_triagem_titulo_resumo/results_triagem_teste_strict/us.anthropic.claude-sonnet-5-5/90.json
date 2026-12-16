@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies a CNN-LSTM deep learning model to tool wear state identification and machining accuracy prediction in metal cutting, so C1 and C3 are met and tool wear monitoring supports C2. However, the abstract never mentions edge, embedded or on-device inference; it only reports model accuracy. Under the strict decision rule this is a weak fit, because predictive maintenance appears only as a potential application and the embedded component is absent.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "cutting tool (metal cutting/machining)",
+  "sensors": "NR",
+  "signals": "cutting force, temperature, tool images (micro-geometry)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:28:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "90",
+  "doi": "10.1007/s10791-026-10134-9",
+  "title": "a spatio-temporal feature fusion network based on deep learning for collaborative prediction of tool wear and machining precision"
+}

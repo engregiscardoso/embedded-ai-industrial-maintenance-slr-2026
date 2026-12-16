@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is an industrial milling tool-life (RUL) study with a neural network trained on real spindle power data, so C1, C2, C3 and C5 are met. However, inference and training run in MATLAB on an Intel i7 workstation (0.5 s). That hardware is not embedded or edge, and the 'real-time' claim is only a suggestion. This makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Intel i7 PC with MATLAB)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "End mill cutting inserts on an Okuma Millac 44V vertical machining center (tool wear)",
+  "sensors": "Universal Power Cell spindle power sensor with National Instruments cDAQ",
+  "signals": "Spindle power (RMS power, Prms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:27:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01256",
+  "title": "tool life predictions in milling using spindle power with the neural network technique",
+  "file": "S01256 - tool life predictions in milling using spindle power with the neural network technique.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: 1380 and",
+    "results: Results comparison"
+  ],
+  "chars_sent": 48081,
+  "truncated": false,
+  "input_tokens": 23229,
+  "output_tokens": 381,
+  "usage": {
+    "input_tokens": 23229,
+    "output_tokens": 381,
+    "estimated_cost_usd": 0.050268,
+    "latency_s": 4.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is an industrial milling tool-life (RUL) study with a neural network trained on real spindle power data, so C1, C2, C3 and C5 are met. However, inference and training run in MATLAB on an Intel i7 workstation (0.5 s). That hardware is not embedded or edge, and the 'real-time' claim is only a suggestion. This makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Intel i7 PC with MATLAB)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"End mill cutting inserts on an Okuma Millac 44V vertical machining center (tool wear)\",\"sensors\":\"Universal Power Cell spindle power sensor with National Instruments cDAQ\",\"signals\":\"Spindle power (RMS power, Prms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study builds a lightweight neural network that predicts wire breakage in WEDM, an industrial machining process, and frames it as predictive maintenance. The model is designed for edge deployment (<100 kb, <1 ms latency), though the abstract does not say it was run on edge hardware. Data origin is not explicitly stated, so C5 is NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Wire electrical discharge machine (WEDM), wire breakage",
+  "sensors": "NR",
+  "signals": "gap voltage, feed rate, water resistance",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:04:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1905,
+  "output_tokens": 329,
+  "article_id": "485",
+  "doi": "10.1142/S0219686727500089",
+  "title": "a machine learning approach for predicting wire breakage in wedm with edge deployment considerations",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study builds a lightweight neural network that predicts wire breakage in WEDM, an industrial machining process, and frames it as predictive maintenance. The model is designed for edge deployment (<100 kb, <1 ms latency), though the abstract does not say it was run on edge hardware. Data origin is not explicitly stated, so C5 is NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Wire electrical discharge machine (WEDM), wire breakage\",\"sensors\":\"NR\",\"signals\":\"gap voltage, feed rate, water resistance\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

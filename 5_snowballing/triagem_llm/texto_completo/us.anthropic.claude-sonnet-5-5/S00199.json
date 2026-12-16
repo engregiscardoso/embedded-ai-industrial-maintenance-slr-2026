@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Tool wear prediction on a real machining setup (spindle load, torque, microphone) using ML models (XGBoost, RF, Ensemble, etc.), with models deployed and run for inference on an NPU board on the user side, and retraining on a server. Tool wear monitoring is condition monitoring/predictive maintenance; the data are real experimental measurements.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NPU board (model not specified)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "machine tool cutting tool (tool wear in machining workpieces)",
+  "sensors": "spindle load sensor, torque sensor, microphone (cutting sound); camera for ground-truth wear",
+  "signals": "spindle load, torque, acoustic (time and frequency domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00199",
+  "title": "towards an effective tool wear monitoring system with an ai model management platform",
+  "file": "S00199 - towards an effective tool wear monitoring system with an ai model management platform.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 19003,
+  "truncated": false,
+  "input_tokens": 7866,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 7866,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.019442,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Tool wear prediction on a real machining setup (spindle load, torque, microphone) using ML models (XGBoost, RF, Ensemble, etc.), with models deployed and run for inference on an NPU board on the user side, and retraining on a server. Tool wear monitoring is condition monitoring/predictive maintenance; the data are real experimental measurements.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NPU board (model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"machine tool cutting tool (tool wear in machining workpieces)\",\"sensors\":\"spindle load sensor, torque sensor, microphone (cutting sound); camera for ground-truth wear\",\"signals\":\"spindle load, torque, acoustic (time and frequency domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

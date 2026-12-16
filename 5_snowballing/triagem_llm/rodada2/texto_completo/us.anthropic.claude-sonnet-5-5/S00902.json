@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper trains a lightweight CNN (MKD-SFasterNet) for bearing and gear fault diagnosis on vibration data from two physical test rigs (SQ and DDS). It deploys the model on a LubanCat2 (RK3568) and a Raspberry Pi 4B, with 4 ms inference. The work is an IEEE Sensors Journal paper, so the industrial context, the diagnosis focus, the implemented ML, the edge inference and the real bench data are all shown. Gaussian noise was added to the data, but the signals are real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "LubanCat2 (Rockchip RK3568 with 1 TOPS NPU) and Raspberry Pi 4B (BCM2711, 4 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings and gears on a servo motor test rig (SQ) and a drivetrain dynamics simulator (DDS) with a parallel gearbox and planetary gear",
+  "sensors": "accelerometer (models not given), sampled at 25.6 kHz",
+  "signals": "vibration (converted to wavelet packet time-frequency images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00902",
+  "title": "mkd-sfasternet: a lightweight edge computing architecture for mechanical fault diagnosis",
+  "file": "S00902 - mkd-sfasternet a lightweight edge computing architecture for mechanical fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "results: IV. EXPERIMENTAL VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 42505,
+  "truncated": false,
+  "input_tokens": 17795,
+  "output_tokens": 508,
+  "usage": {
+    "input_tokens": 17795,
+    "output_tokens": 508,
+    "estimated_cost_usd": 0.04067,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper trains a lightweight CNN (MKD-SFasterNet) for bearing and gear fault diagnosis on vibration data from two physical test rigs (SQ and DDS). It deploys the model on a LubanCat2 (RK3568) and a Raspberry Pi 4B, with 4 ms inference. The work is an IEEE Sensors Journal paper, so the industrial context, the diagnosis focus, the implemented ML, the edge inference and the real bench data are all shown. Gaussian noise was added to the data, but the signals are real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"LubanCat2 (Rockchip RK3568 with 1 TOPS NPU) and Raspberry Pi 4B (BCM2711, 4 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings and gears on a servo motor test rig (SQ) and a drivetrain dynamics simulator (DDS) with a parallel gearbox and planetary gear\",\"sensors\":\"accelerometer (models not given), sampled at 25.6 kHz\",\"signals\":\"vibration (converted to wavelet packet time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

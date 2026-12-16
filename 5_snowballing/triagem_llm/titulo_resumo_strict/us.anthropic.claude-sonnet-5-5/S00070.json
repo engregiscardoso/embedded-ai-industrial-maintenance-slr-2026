@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it uses an industrial bearing test bench with real data and trains ML classifiers (SVM, LDA, RF, DT, kNN) for fault detection. However, the abstract does not say where the models run. It describes only wireless data transfer to an Android app, with no edge, embedded or on-device inference. Under the rule, NR on C4 is not an exclusion reason, so this is a borderline case. The ML models appear to be evaluated offline, and the 'low-cost' setup is not shown to host the AI. I therefore lean towards exclusion under strict review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "6203 bearing on a universal motor shaft",
+  "sensors": "NR (sound level, current, rotational speed, temperature and vibration sensors)",
+  "signals": "vibration, sound, current, rotational speed, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:09:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2281,
+  "output_tokens": 417,
+  "article_id": "S00070",
+  "doi": "10.1016/j.cie.2020.106948",
+  "title": "The experimental application of popular machine learning algorithms on predictive maintenance and the design of IIoT based condition monitoring system",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it uses an industrial bearing test bench with real data and trains ML classifiers (SVM, LDA, RF, DT, kNN) for fault detection. However, the abstract does not say where the models run. It describes only wireless data transfer to an Android app, with no edge, embedded or on-device inference. Under the rule, NR on C4 is not an exclusion reason, so this is a borderline case. The ML models appear to be evaluated offline, and the 'low-cost' setup is not shown to host the AI. I therefore lean towards exclusion under strict review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"6203 bearing on a universal motor shaft\",\"sensors\":\"NR (sound level, current, rotational speed, temperature and vibration sensors)\",\"signals\":\"vibration, sound, current, rotational speed, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

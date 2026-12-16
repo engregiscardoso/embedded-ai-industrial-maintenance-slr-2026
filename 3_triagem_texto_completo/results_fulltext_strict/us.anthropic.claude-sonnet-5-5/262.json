@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NR), C4 (NR)",
+  "justification": "The paper is industrial and focused on predictive maintenance, and it claims to use ML/DL models (CNN, LSTM, autoencoders). It never names a dataset, test bench or real equipment. The result tables read as generic comparisons, and edge/TinyML latency values are given without any specified hardware or deployment. C3, C4 and C5 are therefore not demonstrated with evidence. It is excluded because this is a strict review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (generic motors, bearings, shafts, valves)",
+  "sensors": "NR (generic smart sensors)",
+  "signals": "vibration, current, temperature, audio, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "262",
+  "title": "application of ai to identify industrial internet of things (iiot) abnormalities: combining intelligent sensors for predictive industrial inspection",
+  "file": "Application_of_AI_to_Identify_Industrial_Internet_of_Things_IIoT_Abnormalities_Combining_Intelligent_Sensors_for_Predictive_Industrial_Inspection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EXISTING ARCHITECTURE",
+    "method: IV. EXECUTION OF THE MODEL",
+    "results: III. PROBLEM ANALYSIS",
+    "conclusion: VI. CONCLUSION WITH FUTURE POSSIBILITY"
+  ],
+  "chars_sent": 22277,
+  "truncated": false,
+  "input_tokens": 8897,
+  "output_tokens": 356,
+  "usage": {
+    "input_tokens": 8897,
+    "output_tokens": 356,
+    "estimated_cost_usd": 0.021354,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NR), C4 (NR)\",\"justification\":\"The paper is industrial and focused on predictive maintenance, and it claims to use ML/DL models (CNN, LSTM, autoencoders). It never names a dataset, test bench or real equipment. The result tables read as generic comparisons, and edge/TinyML latency values are given without any specified hardware or deployment. C3, C4 and C5 are therefore not demonstrated with evidence. It is excluded because this is a strict review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (generic motors, bearings, shafts, valves)\",\"sensors\":\"NR (generic smart sensors)\",\"signals\":\"vibration, current, temperature, audio, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

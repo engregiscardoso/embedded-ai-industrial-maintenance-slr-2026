@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A TensorFlow Lite fault-detection model runs on a XIAO nRF52840 Sense microcontroller mounted on the Festo MPS-PA conveyor, a physical experimental bench. It classifies idle, delay and stuck states from IMU and microphone data with DWT features, reaching 94% accuracy. Fault detection counts as maintenance, and the data are real bench measurements. Peer-review status is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Seeed Studio XIAO nRF52840 Sense (microcontroller with IMU and PDM microphone, 200 mAh LiPo battery)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Conveyor belt of the Festo MPS-PA Bottling Learning System (bottle obstruction/fall at the 90-degree junction)",
+  "sensors": "Onboard 6-axis IMU (LSM6DS3) and PDM microphone of the XIAO nRF52840 Sense",
+  "signals": "Vibration (acceleration, angular velocity) and audio",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01666",
+  "title": "embedded machine learning for fault detection in conveyor systems using multi-sensor data and discrete wavelet transform",
+  "file": "S01666 - embedded machine learning for fault detection in conveyor systems using multi-sensor data and discrete wavelet transform.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHODOLOGY",
+    "method: 3. MODEL DEVELOPMENT",
+    "results: 4. EVALUATION",
+    "results: 5. DISCUSSION AND FUTURE DIRECTIONS"
+  ],
+  "chars_sent": 20606,
+  "truncated": false,
+  "input_tokens": 8570,
+  "output_tokens": 469,
+  "usage": {
+    "input_tokens": 8570,
+    "output_tokens": 469,
+    "estimated_cost_usd": 0.02183,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A TensorFlow Lite fault-detection model runs on a XIAO nRF52840 Sense microcontroller mounted on the Festo MPS-PA conveyor, a physical experimental bench. It classifies idle, delay and stuck states from IMU and microphone data with DWT features, reaching 94% accuracy. Fault detection counts as maintenance, and the data are real bench measurements. Peer-review status is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Seeed Studio XIAO nRF52840 Sense (microcontroller with IMU and PDM microphone, 200 mAh LiPo battery)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Conveyor belt of the Festo MPS-PA Bottling Learning System (bottle obstruction/fall at the 90-degree junction)\",\"sensors\":\"Onboard 6-axis IMU (LSM6DS3) and PDM microphone of the XIAO nRF52840 Sense\",\"signals\":\"Vibration (acceleration, angular velocity) and audio\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in a defense/military equipment context with predictive maintenance as its focus, and it implements an M-GRU model. However, it does not state that inference runs on edge or embedded hardware. The framework is an IoT and Digital Twin design with a latency of 50.33 s, which is more consistent with a server or cloud setup. C4 is NR and the data origin is unclear, so it is not a clear match.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "military vehicles and defense equipment",
+  "sensors": "NR (IoT multi-modal sensors)",
+  "signals": "multi-modal operational data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:27:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2141,
+  "output_tokens": 326,
+  "article_id": "1489",
+  "doi": "10.1016/j.measurement.2026.121436",
+  "title": "Intelligent defense industry-based predictive maintenance framework: Digital Twin perspective",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in a defense/military equipment context with predictive maintenance as its focus, and it implements an M-GRU model. However, it does not state that inference runs on edge or embedded hardware. The framework is an IoT and Digital Twin design with a latency of 50.33 s, which is more consistent with a server or cloud setup. C4 is NR and the data origin is unclear, so it is not a clear match.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"military vehicles and defense equipment\",\"sensors\":\"NR (IoT multi-modal sensors)\",\"signals\":\"multi-modal operational data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

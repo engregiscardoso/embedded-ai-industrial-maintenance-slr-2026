@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies anomaly detection (k-NN/LOF, regression, SOM, PCA) to real industrial and agricultural data, and its focus is anomaly and fault detection. However, all analysis runs in a central back-end (Hadoop cluster/central infrastructure). The embedded units on the harvesters only acquire, pre-process and transmit data, so inference is not on an embedded or edge device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Embedded data units on harvesters (acquisition only); no AI inference hardware",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "distillation columns, combine harvesters, sorting plant, demo plant",
+  "sensors": "NR",
+  "signals": "temperatures, pressures, flow rates, pump speed, CAN bus machine data, GPS, process data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00566",
+  "title": "big data analysis of manufacturing processes",
+  "file": "S00566 - big data analysis of manufacturing processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Application Cases",
+    "method: 4. Data Acquisition",
+    "method: 5. Algorithms",
+    "results: Big Data Analysis of Manufacturing Processes",
+    "results: Big Data Analysis of Manufacturing Processes",
+    "conclusion: 6. Conclusion and outlook"
+  ],
+  "chars_sent": 27202,
+  "truncated": false,
+  "input_tokens": 10865,
+  "output_tokens": 379,
+  "usage": {
+    "input_tokens": 10865,
+    "output_tokens": 379,
+    "estimated_cost_usd": 0.02552,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies anomaly detection (k-NN/LOF, regression, SOM, PCA) to real industrial and agricultural data, and its focus is anomaly and fault detection. However, all analysis runs in a central back-end (Hadoop cluster/central infrastructure). The embedded units on the harvesters only acquire, pre-process and transmit data, so inference is not on an embedded or edge device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Embedded data units on harvesters (acquisition only); no AI inference hardware\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"distillation columns, combine harvesters, sorting plant, demo plant\",\"sensors\":\"NR\",\"signals\":\"temperatures, pressures, flow rates, pump speed, CAN bus machine data, GPS, process data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

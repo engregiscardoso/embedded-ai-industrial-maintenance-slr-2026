@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work targets IIoT manufacturing environments and implements Isolation Forest (plus supporting ML) for real-time anomaly/fault detection evaluated on engine-degradation and hydraulic condition-monitoring datasets, treating predictive maintenance as the application. Edge nodes are described as performing initial anomaly detection (hybrid inference) and the second dataset is real recorded bench data, so C4/C5 are not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engine, hydraulic system",
+  "sensors": "temperature, pressure, vibration, fuel flow, volumetric flow, cooling power",
+  "signals": "temperature, pressure, vibration, flow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:03:56-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1593",
+  "title": "Application of IoT and blockchain technology in the integration of innovation and industrial chains in high-tech manufacturing",
+  "file": "application of iot and blockchain technology in the integration of innovation and industrial chains in high-tech manufac.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "method: 4. Experiment",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 64653,
+  "truncated": false,
+  "input_tokens": 14378,
+  "output_tokens": 4280,
+  "usage": {
+    "input_tokens": 14378,
+    "output_tokens": 4280,
+    "estimated_cost_usd": 0.05988,
+    "latency_s": 30.9
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The work targets IIoT manufacturing environments and implements Isolation Forest (plus supporting ML) for real-time anomaly/fault detection evaluated on engine-degradation and hydraulic condition-monitoring datasets, treating predictive maintenance as the application. Edge nodes are described as performing initial anomaly detection (hybrid inference) and the second dataset is real recorded bench data, so C4/C5 are not violated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"turbofan engine, hydraulic system\",\n \"sensors\": \"temperature, pressure, vibration, fuel flow, volumetric flow, cooling power\",\n \"signals\": \"temperature, pressure, vibration, flow\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

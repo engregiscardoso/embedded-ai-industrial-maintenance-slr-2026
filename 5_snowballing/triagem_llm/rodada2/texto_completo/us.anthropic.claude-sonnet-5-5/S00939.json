@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The system runs a lightweight TDNN on an STM32F429 microcontroller for motor bearing fault diagnosis (CWRU dataset) and machine tool state classification on a physical test bench, within an industrial IoT/Zigbee setup. Inference is on-device and the data are real, so no criterion is violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F429 (ARM Cortex-M4, 180 MHz, 2 MB flash) with Zigbee module",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "motor bearings (CWRU), precision machine tool test bench",
+  "sensors": "vibration analog sensor, temperature, humidity, smoke, pyroelectric sensors (RS485 bus)",
+  "signals": "vibration, temperature, humidity, smoke, human presence",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00939",
+  "title": "predictive maintenance based on embedded ai and wireless monitoring of working environment",
+  "file": "S00939 - predictive maintenance based on embedded ai and wireless monitoring of working environment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM DESIGN",
+    "method: V. APPLICATION TESTING",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 14102,
+  "truncated": false,
+  "input_tokens": 6460,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 6460,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.01679,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The system runs a lightweight TDNN on an STM32F429 microcontroller for motor bearing fault diagnosis (CWRU dataset) and machine tool state classification on a physical test bench, within an industrial IoT/Zigbee setup. Inference is on-device and the data are real, so no criterion is violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F429 (ARM Cortex-M4, 180 MHz, 2 MB flash) with Zigbee module\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motor bearings (CWRU), precision machine tool test bench\",\"sensors\":\"vibration analog sensor, temperature, humidity, smoke, pyroelectric sensors (RS485 bus)\",\"signals\":\"vibration, temperature, humidity, smoke, human presence\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

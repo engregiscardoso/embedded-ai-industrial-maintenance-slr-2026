@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study trains a federated MLP on the AI4I 2020 dataset, which the text says was created by simulating industrial equipment. The five \"factories\" are simulated by partitioning that dataset, so validation uses only simulated data (C5 NOT_MET). Clients are Python simulations on a workstation with no embedded or edge hardware or on-device inference reported, so C4 is not shown. Edge deployment and communication cost are not evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic machines (AI4I 2020 synthetic milling-type machine data)",
+  "sensors": "NR",
+  "signals": "air temperature, process temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:28:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "22",
+  "title": "a federated learning framework for data-sovereign predictive maintenance in distributed smart manufacturing",
+  "file": "a federated learning framework for data-sovereign predictive maintenance in distributed smart manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 42969,
+  "truncated": false,
+  "input_tokens": 14856,
+  "output_tokens": 362,
+  "usage": {
+    "input_tokens": 14856,
+    "output_tokens": 362,
+    "estimated_cost_usd": 0.033332,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study trains a federated MLP on the AI4I 2020 dataset, which the text says was created by simulating industrial equipment. The five \\\"factories\\\" are simulated by partitioning that dataset, so validation uses only simulated data (C5 NOT_MET). Clients are Python simulations on a workstation with no embedded or edge hardware or on-device inference reported, so C4 is not shown. Edge deployment and communication cost are not evaluated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic machines (AI4I 2020 synthetic milling-type machine data)\",\"sensors\":\"NR\",\"signals\":\"air temperature, process temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

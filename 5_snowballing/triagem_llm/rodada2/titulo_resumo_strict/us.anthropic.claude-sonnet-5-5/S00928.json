@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight fuzzy-CNN for motor bearing fault diagnosis on the real public UOO dataset. The abstract only calls the model 'light-weight' and never mentions edge, embedded or on-device inference, so C4 is not demonstrated. C4 is NR, which on its own is not an exclusion reason, but the model's lightness is stated only as an efficiency claim, so I judge it too weak to count as embedded deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearing",
+  "sensors": "NR",
+  "signals": "vibration, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:29:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1902,
+  "output_tokens": 326,
+  "article_id": "S00928",
+  "doi": "10.1080/10589759.2024.2441978",
+  "title": "A light-weight factorized convolutions based dual-input fuzzy-CNN for efficient motor bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight fuzzy-CNN for motor bearing fault diagnosis on the real public UOO dataset. The abstract only calls the model 'light-weight' and never mentions edge, embedded or on-device inference, so C4 is not demonstrated. C4 is NR, which on its own is not an exclusion reason, but the model's lightness is stated only as an efficiency claim, so I judge it too weak to count as embedded deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"motor bearing\",\"sensors\":\"NR\",\"signals\":\"vibration, rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

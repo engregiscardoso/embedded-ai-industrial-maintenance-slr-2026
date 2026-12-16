@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The paper evaluates implemented neural-network classifiers for failure detection on industrial predictive-maintenance data and reports inference deployment and measurements on embedded edge hardware. It identifies a 2026 IEEE conference publication, but does not explicitly report peer review, so C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano, Raspberry Pi 4 Model B, STM32F746 Discovery Board (ARM Cortex-M7)",
+  "inference_location": "device/edge",
+  "training_location": "workstation (NVIDIA RTX 3080 GPU)",
+  "data_origin": "real public",
+  "monitored_equipment": "Industrial production cycles and semiconductor manufacturing processes; specific equipment NR",
+  "sensors": "Temperature, rotational speed, torque, tool wear; SECOM sensor types NR",
+  "signals": "Temperature, rotational speed, torque, tool-wear and other sensor features; specific SECOM signals NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:01-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "157",
+  "title": "lightweight edge-ai inference pipeline for multi-sensor industrial monitoring: architecture and empirical validation",
+  "file": "Lightweight_Edge-AI_Inference_Pipeline_for_Multi-Sensor_Industrial_Monitoring_Architecture_and_Empirical_Validation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROBLEM STATEMENTROBLEM STATEMENTSTATEMENTTATEMENT",
+    "results: VI. EXPERIMENTAL RESULTS",
+    "results: VII. DISCUSSION",
+    "conclusion: VIII. CONCLUSION"
+  ],
+  "chars_sent": 18041,
+  "truncated": false,
+  "input_tokens": 5675,
+  "output_tokens": 1121,
+  "usage": {
+    "input_tokens": 5675,
+    "output_tokens": 1121,
+    "estimated_cost_usd": 0.001128,
+    "latency_s": 9.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The paper evaluates implemented neural-network classifiers for failure detection on industrial predictive-maintenance data and reports inference deployment and measurements on embedded edge hardware. It identifies a 2026 IEEE conference publication, but does not explicitly report peer review, so C6 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Nano, Raspberry Pi 4 Model B, STM32F746 Discovery Board (ARM Cortex-M7)\",\"inference_location\":\"device/edge\",\"training_location\":\"workstation (NVIDIA RTX 3080 GPU)\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Industrial production cycles and semiconductor manufacturing processes; specific equipment NR\",\"sensors\":\"Temperature, rotational speed, torque, tool wear; SECOM sensor types NR\",\"signals\":\"Temperature, rotational speed, torque, tool-wear and other sensor features; specific SECOM signals NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

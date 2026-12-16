@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets industrial induction-motor rotor fault detection and predictive maintenance as its core contribution, implements and evaluates a GCN-CatBoost model, and validates it on a physical 22 kW laboratory motor bench (plus simulations). The text repeatedly frames the pipeline as suitable for industrial edge/IoT/embedded platforms (explicitly citing Raspberry Pi 4 B and computational limits for such hardware) without stating that inference occurs only in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "squirrel-cage induction motor (rotor bars and end rings)",
+  "sensors": "current sensor",
+  "signals": "stator/armature current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:16:36-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1743",
+  "title": "A Digital Twin Approach for Enhancing Early Detection of Rotor Faults in Induction Motor Using Graph Convolutional Network",
+  "file": "a digital twin approach for enhancing early detection of rotor faults in induction motor using graph convolutional netwo.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHODOLOGY",
+    "results: III. EXPERIMENTAL RESULTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 26405,
+  "truncated": false,
+  "input_tokens": 6456,
+  "output_tokens": 4825,
+  "usage": {
+    "input_tokens": 6456,
+    "output_tokens": 4825,
+    "estimated_cost_usd": 0.046048,
+    "latency_s": 33.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper targets industrial induction-motor rotor fault detection and predictive maintenance as its core contribution, implements and evaluates a GCN-CatBoost model, and validates it on a physical 22 kW laboratory motor bench (plus simulations). The text repeatedly frames the pipeline as suitable for industrial edge/IoT/embedded platforms (explicitly citing Raspberry Pi 4 B and computational limits for such hardware) without stating that inference occurs only in the cloud.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"squirrel-cage induction motor (rotor bars and end rings)\",\n  \"sensors\": \"current sensor\",\n  \"signals\": \"stator/armature current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

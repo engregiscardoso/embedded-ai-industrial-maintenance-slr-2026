@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5 (NR)",
+  "justification": "The study proposes a fuzzy neural network fault diagnosis method for permanent magnet synchronous generators, so C1, C2 and C3 are met. However, the abstract reports no embedded or edge deployment, and validation is done by MATLAB/Simulink simulation, which suggests simulated data. The decision rule requires all of C1-C3 to be MET and none of C4-C6 NOT_MET; the simulation-only validation points to a C5 failure, and C4 is not shown at all.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "permanent magnet synchronous generator",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:25:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1993,
+  "output_tokens": 352,
+  "article_id": "S00833",
+  "doi": "10.3934/mbe.2023392",
+  "title": "A fuzzy neural network-based automatic fault diagnosis method for permanent magnet synchronous generators",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5 (NR)\",\"justification\":\"The study proposes a fuzzy neural network fault diagnosis method for permanent magnet synchronous generators, so C1, C2 and C3 are met. However, the abstract reports no embedded or edge deployment, and validation is done by MATLAB/Simulink simulation, which suggests simulated data. The decision rule requires all of C1-C3 to be MET and none of C4-C6 NOT_MET; the simulation-only validation points to a C5 failure, and C4 is not shown at all.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"permanent magnet synchronous generator\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

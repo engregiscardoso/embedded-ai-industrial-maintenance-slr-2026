@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 and C6 NR",
+  "justification": "The study evaluates CNN-LSTM models for tool-wear state prediction and machining-accuracy monitoring in CNC milling, using data from publicly available datasets collected on physical machining equipment. The reported computing setup is a Xeon/RTX workstation, while edge deployment is described as future work; the text does not establish that inference is performed on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR; model computation is reported on an Intel Xeon W9-3495X and NVIDIA RTX 6000 Ada system",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC milling cutting tool",
+  "sensors": "Kistler 9265B dynamometer, Kistler 8702B50 triaxial accelerometer, Kistler 8152B121 thermocouple; Iberian dataset also uses an acoustic-emission sensor; optical microscope for tool-wear measurements",
+  "signals": "cutting force, vibration, temperature, acoustic emission, tool-condition images/wear measurements",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:50-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "90",
+  "title": "a spatio-temporal feature fusion network based on deep learning for collaborative prediction of tool wear and machining precision",
+  "file": "a spatio-temporal feature fusion network based on deep learning for collaborative prediction of tool wear and machining .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Spatio-temporal feature fusion network",
+    "results: 4 Simulation results and analysis",
+    "results: A.7 Cross-validation implementation",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 49137,
+  "truncated": false,
+  "input_tokens": 11828,
+  "output_tokens": 1756,
+  "usage": {
+    "input_tokens": 11828,
+    "output_tokens": 1756,
+    "estimated_cost_usd": 0.002061,
+    "latency_s": 14.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 and C6 NR\",\"justification\":\"The study evaluates CNN-LSTM models for tool-wear state prediction and machining-accuracy monitoring in CNC milling, using data from publicly available datasets collected on physical machining equipment. The reported computing setup is a Xeon/RTX workstation, while edge deployment is described as future work; the text does not establish that inference is performed on embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR; model computation is reported on an Intel Xeon W9-3495X and NVIDIA RTX 6000 Ada system\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC milling cutting tool\",\"sensors\":\"Kistler 9265B dynamometer, Kistler 8702B50 triaxial accelerometer, Kistler 8152B121 thermocouple; Iberian dataset also uses an acoustic-emission sensor; optical microscope for tool-wear measurements\",\"signals\":\"cutting force, vibration, temperature, acoustic emission, tool-condition images/wear measurements\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET)",
+  "justification": "The implemented and evaluated task is rotational-speed inference from acoustic data on a test bench, not fault detection, prognosis, or equipment-health monitoring. Predictive maintenance is described as a broader goal and future work, so it is not the central evaluated focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Finder Opta PLC (ST STM32H747XI dual-core ARM Cortex-M)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Rotating shaft supported by radial ball bearings, driven by an asynchronous electric motor",
+  "sensors": "Electret microphone (ARCELI GY-MAX4466); inductive proximity sensor (model NR)",
+  "signals": "Acoustic signal; magnetic pulse signal used for rotational-speed labels",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:30:38-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1649",
+  "title": "Integrating Machine Learning for Predictive Maintenance on Resource-Constrained PLCs: A Feasibility Study",
+  "file": "Integrating-Machine-Learning-for-Predictive-Maintenance-on-ResourceConstrained-PLCs-A-Feasibility-Study_2025_Multidisciplinary-Digital-Publishing-Institute-MDPI.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Experiment Setup",
+    "method: 3. Methods and Case Study",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 29121,
+  "truncated": false,
+  "input_tokens": 6657,
+  "output_tokens": 397,
+  "usage": {
+    "input_tokens": 6657,
+    "output_tokens": 397,
+    "estimated_cost_usd": 0.000864,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NOT_MET)\",\"justification\":\"The implemented and evaluated task is rotational-speed inference from acoustic data on a test bench, not fault detection, prognosis, or equipment-health monitoring. Predictive maintenance is described as a broader goal and future work, so it is not the central evaluated focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Finder Opta PLC (ST STM32H747XI dual-core ARM Cortex-M)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Rotating shaft supported by radial ball bearings, driven by an asynchronous electric motor\",\"sensors\":\"Electret microphone (ARCELI GY-MAX4466); inductive proximity sensor (model NR)\",\"signals\":\"Acoustic signal; magnetic pulse signal used for rotational-speed labels\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

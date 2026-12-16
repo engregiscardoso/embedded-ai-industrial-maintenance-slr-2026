@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper addresses predictive fault analytics and autonomous fault mitigation for manufacturing equipment using an implemented hybrid TCN plus edge-optimized gradient boosting model evaluated on claimed industrial multi-sensor streams from rotating machinery, with inference explicitly run on ARM Cortex-A72 edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ARM Cortex-A72, 4GB RAM",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "rotating machinery (CNC spindle/bearing, motors)",
+  "sensors": "vibration, acoustic, thermal, pressure, electrical",
+  "signals": "vibration, acoustic, temperature, pressure, electrical",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:12:09-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "289",
+  "title": "edge–iot fabric for zero-downtime predictive fault analytics in sustainable and resilient manufacturing systems",
+  "file": "EdgeIoT_Fabric_for_Zero-Downtime_Predictive_Fault_Analytics_in_Sustainable_and_Resilient_Manufacturing_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. EVALUATION METHODOLOGY",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 21124,
+  "truncated": false,
+  "input_tokens": 5068,
+  "output_tokens": 3051,
+  "usage": {
+    "input_tokens": 5068,
+    "output_tokens": 3051,
+    "estimated_cost_usd": 0.031286,
+    "latency_s": 26.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper addresses predictive fault analytics and autonomous fault mitigation for manufacturing equipment using an implemented hybrid TCN plus edge-optimized gradient boosting model evaluated on claimed industrial multi-sensor streams from rotating machinery, with inference explicitly run on ARM Cortex-A72 edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"ARM Cortex-A72, 4GB RAM\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"rotating machinery (CNC spindle/bearing, motors)\",\n  \"sensors\": \"vibration, acoustic, thermal, pressure, electrical\",\n  \"signals\": \"vibration, acoustic, temperature, pressure, electrical\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

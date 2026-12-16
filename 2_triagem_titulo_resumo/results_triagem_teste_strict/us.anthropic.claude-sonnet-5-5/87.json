@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR)",
+  "justification": "The study is in an industrial setting (coking/metallurgy) and addresses equipment monitoring and fault detection with cloud-edge collaboration. However, the edge performs lightweight time- and frequency-domain feature extraction, which is not AI/ML. The ML elements (threshold self-learning, data-driven model training) are cloud-side and only vaguely described, and no AI model is shown running at the edge. C3 is therefore not clearly met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial equipment in coking/metallurgy enterprise (unspecified)",
+  "sensors": "NR (vibration sensors implied)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:28:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "87",
+  "doi": "10.3390/vibration9010002",
+  "title": "research on edge feature extraction methods for device monitoring based on cloud–edge collaboration"
+}

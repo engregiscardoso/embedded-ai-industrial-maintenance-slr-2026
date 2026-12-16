@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about industrial fault diagnosis using federated learning, and AI is implemented and tested on the TE and CWRU datasets. The abstract mentions only 'cloud-edge collaboration' as a general scenario. It does not state that inference runs on embedded or edge hardware, so the edge/embedded aspect is not evidenced. I judge C4 as NR, but the focus is on federated model heterogeneity rather than embedded deployment, so the fit with the review is weak. Strictly by the decision rule, NR on C4 is not an exclusion reason, so this call leans on the lack of any embedded evidence.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Tennessee Eastman process, bearings (CWRU)",
+  "sensors": "NR",
+  "signals": "process variables, vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:19:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2027,
+  "output_tokens": 395,
+  "article_id": "S01595",
+  "doi": "10.1016/j.neunet.2024.106618",
+  "title": "Towards consensual representation: Model-agnostic knowledge extraction for dual heterogeneous federated fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about industrial fault diagnosis using federated learning, and AI is implemented and tested on the TE and CWRU datasets. The abstract mentions only 'cloud-edge collaboration' as a general scenario. It does not state that inference runs on embedded or edge hardware, so the edge/embedded aspect is not evidenced. I judge C4 as NR, but the focus is on federated model heterogeneity rather than embedded deployment, so the fit with the review is weak. Strictly by the decision rule, NR on C4 is not an exclusion reason, so this call leans on the lack of any embedded evidence.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Tennessee Eastman process, bearings (CWRU)\",\"sensors\":\"NR\",\"signals\":\"process variables, vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

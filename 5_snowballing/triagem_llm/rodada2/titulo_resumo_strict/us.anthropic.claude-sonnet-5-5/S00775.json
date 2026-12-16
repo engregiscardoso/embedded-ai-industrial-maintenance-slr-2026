@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper applies a lightweight residual CNN to bearing fault diagnosis on the CWRU and IMS datasets, which meets C1, C2, C3 and C5. The abstract only calls the model \"small, light, and fast\". It does not mention deployment or inference on an embedded or edge device, so C4 is not shown. The rules say NR on C4 alone is not a reason to exclude, but the lightweight design could be read as only implied suitability for constrained hardware. I judged it strictly and excluded it for lack of any embedded or edge evidence.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1848,
+  "output_tokens": 360,
+  "article_id": "S00775",
+  "doi": "10.1109/access.2019.2912072",
+  "title": "Lightweight Deep Residual CNN for Fault Diagnosis of Rotating Machinery Based on Depthwise Separable Convolutions",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper applies a lightweight residual CNN to bearing fault diagnosis on the CWRU and IMS datasets, which meets C1, C2, C3 and C5. The abstract only calls the model \\\"small, light, and fast\\\". It does not mention deployment or inference on an embedded or edge device, so C4 is not shown. The rules say NR on C4 alone is not a reason to exclude, but the lightweight design could be read as only implied suitability for constrained hardware. I judged it strictly and excluded it for lack of any embedded or edge evidence.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

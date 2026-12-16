@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study targets predictive detection of mechanical jamming in rotary valves with a 1D-CNN+GRU, which is an industrial and maintenance-related setting. However, the data are generated entirely by DEM simulation and a MATLAB surrogate model, so validation is simulated only (C5 NOT_MET). Embedded or edge deployment is not mentioned.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "rotary dosing valve (fertilizer handling)",
+  "sensors": "NR (simulated stator current)",
+  "signals": "stator current, rotor shaft torque (simulated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1866,
+  "output_tokens": 327,
+  "article_id": "S01227",
+  "doi": "10.1109/intercon71992.2026.11768165",
+  "title": "Preliminary Computational Validation of a Predictive and Autocorrective System for Mechanical Jamming in Rotary Valves using 1D-CNN and GRU",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study targets predictive detection of mechanical jamming in rotary valves with a 1D-CNN+GRU, which is an industrial and maintenance-related setting. However, the data are generated entirely by DEM simulation and a MATLAB surrogate model, so validation is simulated only (C5 NOT_MET). Embedded or edge deployment is not mentioned.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"rotary dosing valve (fertilizer handling)\",\"sensors\":\"NR (simulated stator current)\",\"signals\":\"stator current, rotor shaft torque (simulated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

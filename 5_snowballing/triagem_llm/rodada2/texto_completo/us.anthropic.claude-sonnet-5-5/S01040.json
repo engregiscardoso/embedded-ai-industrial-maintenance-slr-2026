@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The paper studies causal structure learning on alarm event sequences from communication networks, with only a passing mention of industrial maintenance, so C1 is not clearly an industrial equipment context. All experiments ran on four NVIDIA RTX A6000 GPUs, and no embedded or edge deployment is reported, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "communication network devices (Huawei IMOC alarm data)",
+  "sensors": "NR",
+  "signals": "alarm event sequences (timestamp, type, node)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01040",
+  "title": "anhp: adaptive neural hawkes processes for causal structure learning on event sequences",
+  "file": "S01040 - anhp adaptive neural hawkes processes for causal structure learning on event sequences.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PRELIMINARY",
+    "method: IV. ADAPTIVE NEURAL HAWKES PROCESSES",
+    "method: V. EXPERIMENTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 51886,
+  "truncated": false,
+  "input_tokens": 21218,
+  "output_tokens": 321,
+  "usage": {
+    "input_tokens": 21218,
+    "output_tokens": 321,
+    "estimated_cost_usd": 0.045646,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4\",\"justification\":\"The paper studies causal structure learning on alarm event sequences from communication networks, with only a passing mention of industrial maintenance, so C1 is not clearly an industrial equipment context. All experiments ran on four NVIDIA RTX A6000 GPUs, and no embedded or edge deployment is reported, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"communication network devices (Huawei IMOC alarm data)\",\"sensors\":\"NR\",\"signals\":\"alarm event sequences (timestamp, type, node)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

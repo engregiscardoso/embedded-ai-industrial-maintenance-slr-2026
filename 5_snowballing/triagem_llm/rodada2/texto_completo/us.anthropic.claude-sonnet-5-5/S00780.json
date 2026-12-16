@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A smart-sensor built on a Raspberry Pi 3 runs STFT, LDA and an FFNN on-site to diagnose broken rotor bars and misalignment in induction motors. It was validated on a laboratory induction motor test bench with real signals (110 tests per condition), and the paper is peer-reviewed (Sensors 2020).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 (ARM Cortex-A53) SBC with TI MSP432P401R microcontroller for data acquisition",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (WEG, 0.74 kW, 2-pole) with broken rotor bars and misalignment",
+  "sensors": "triaxial stray flux sensor of three Allegro A1325 Hall-effect sensors",
+  "signals": "stray flux (axial, radial and combined) during startup transient",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00780",
+  "title": "smart-sensor for the automatic detection of electromechanical faults in induction motors based on the transient stray flux analysis",
+  "file": "S00780 - smart-sensor for the automatic detection of electromechanical faults in induction motors based on the transient stray flux analysis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 44198,
+  "truncated": false,
+  "input_tokens": 16665,
+  "output_tokens": 414,
+  "usage": {
+    "input_tokens": 16665,
+    "output_tokens": 414,
+    "estimated_cost_usd": 0.03747,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A smart-sensor built on a Raspberry Pi 3 runs STFT, LDA and an FFNN on-site to diagnose broken rotor bars and misalignment in induction motors. It was validated on a laboratory induction motor test bench with real signals (110 tests per condition), and the paper is peer-reviewed (Sensors 2020).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 (ARM Cortex-A53) SBC with TI MSP432P401R microcontroller for data acquisition\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (WEG, 0.74 kW, 2-pole) with broken rotor bars and misalignment\",\"sensors\":\"triaxial stray flux sensor of three Allegro A1325 Hall-effect sensors\",\"signals\":\"stray flux (axial, radial and combined) during startup transient\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

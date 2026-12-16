@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper builds light CNNs with NAS and pruning for bearing fault diagnosis and RUL prediction on real CWRU and PRONOSTIA data. However, no model is deployed on embedded or edge hardware: training ran on a cloud GPU, and embedded implementation and inference testing are listed as future work. The embedded aspect is only a stated potential, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU and PRONOSTIA test benches)",
+  "sensors": "accelerometers (CWRU drive end, 12 kHz), PRONOSTIA acceleration and temperature; models not given",
+  "signals": "vibration (acceleration), with features extracted for RUL",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00129",
+  "title": "light convolutional neural network by neural architecture search and model pruning for bearing fault diagnosis and remaining useful life prediction",
+  "file": "S00129 - Light convolutional neural network by neural architecture search and model pruning for bearing fault diagnosis and remaining useful life pred.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: Principle of cell-based NAS and model pruning",
+    "method: Model pruning for proposed cell-based CNNs",
+    "conclusion: Conclusion"
+  ],
+  "chars_sent": 60750,
+  "truncated": false,
+  "input_tokens": 23333,
+  "output_tokens": 376,
+  "usage": {
+    "input_tokens": 23333,
+    "output_tokens": 376,
+    "estimated_cost_usd": 0.050426,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper builds light CNNs with NAS and pruning for bearing fault diagnosis and RUL prediction on real CWRU and PRONOSTIA data. However, no model is deployed on embedded or edge hardware: training ran on a cloud GPU, and embedded implementation and inference testing are listed as future work. The embedded aspect is only a stated potential, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU and PRONOSTIA test benches)\",\"sensors\":\"accelerometers (CWRU drive end, 12 kHz), PRONOSTIA acceleration and temperature; models not given\",\"signals\":\"vibration (acceleration), with features extracted for RUL\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

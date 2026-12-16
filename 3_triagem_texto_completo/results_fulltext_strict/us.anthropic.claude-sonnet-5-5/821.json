@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The Random Forest model was trained and run in Google Colab/Jupyter on data exported from Excel, and the architecture sends data to InfluxDB in the cloud. The PLC only does local range-based alarms, so no ML inference runs on an embedded or edge device. In addition, the 'failure' label is simply resin level below 15%, which weakens C2/C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Siemens S7-1200 PLC (only alarm logic, not ML inference)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Level sensors in polypropylene resin silos (Siemens SITRANS LR560 radar vs BinMaster plumb-bob)",
+  "sensors": "Siemens SITRANS LR560 radar level sensor (78-79 GHz FMCW)",
+  "signals": "resin level (% capacity) time series, sampled every 5 min",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "821",
+  "title": "intelligent optimization of resin level in industrial silos using radar sensors and random forest algorithms, [optimización inteligente del nivel de resina en silos industriales mediante sensores de radar y algoritmos random forest]",
+  "file": "intelligent optimization of resin level in industrial silos using radar sensors and random forest algorithms optimizacio.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCCION",
+    "method: II. METODOLOGIA",
+    "method: 1. Alcance del modelo predictivo",
+    "method: IV. DISCUSIONES Y CONCLUSIONES",
+    "results: III. RESULTADOS"
+  ],
+  "chars_sent": 29952,
+  "truncated": false,
+  "input_tokens": 13625,
+  "output_tokens": 406,
+  "usage": {
+    "input_tokens": 13625,
+    "output_tokens": 406,
+    "estimated_cost_usd": 0.03131,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The Random Forest model was trained and run in Google Colab/Jupyter on data exported from Excel, and the architecture sends data to InfluxDB in the cloud. The PLC only does local range-based alarms, so no ML inference runs on an embedded or edge device. In addition, the 'failure' label is simply resin level below 15%, which weakens C2/C5.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Siemens S7-1200 PLC (only alarm logic, not ML inference)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Level sensors in polypropylene resin silos (Siemens SITRANS LR560 radar vs BinMaster plumb-bob)\",\"sensors\":\"Siemens SITRANS LR560 radar level sensor (78-79 GHz FMCW)\",\"signals\":\"resin level (% capacity) time series, sampled every 5 min\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

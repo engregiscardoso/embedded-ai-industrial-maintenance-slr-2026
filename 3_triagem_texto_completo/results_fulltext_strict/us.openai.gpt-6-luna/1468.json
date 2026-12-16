@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates predictive-maintenance fault detection on a physical rotating-machine testbed using implemented ML models and real measurements. Modality inference runs on embedded sensor hardware, and the text identifies the work as a 2026 Sensors journal article accepted and published within the specified period.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nicla Sense ME (nRF52832 Cortex-M4F) for vibration; Nicla Voice (Syntiant NDP120) for acoustic; OpenMV Cam H7+ with FLIR Lepton for thermography; Arduino Portenta H7 gateway",
+  "inference_location": "device",
+  "training_location": "cloud (acoustic model via Edge Impulse); NR for other models",
+  "data_origin": "real bench",
+  "monitored_equipment": "Dowen Pagio AB150P bench grinder / rotating motor with induced static unbalance",
+  "sensors": "Bosch BHI260AP triaxial MEMS accelerometer; Nicla Voice onboard MEMS microphone; FLIR Lepton 3.5 infrared microbolometer",
+  "signals": "triaxial vibration/acceleration, acoustic audio, thermographic images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:26:18-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1468",
+  "title": "A Multimodal TinyML-Based Predictive Maintenance Architecture for Industrial IoT in the 6G Era",
+  "file": "a multimodal tinyml-based predictive maintenance architecture for industrial iot in the 6g era.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. System Architecture and Key System Components",
+    "method: 4. Materials and Methods",
+    "results: 5. Results",
+    "results: 6. Discussion",
+    "conclusion: 7. Conclusions and Future Work"
+  ],
+  "chars_sent": 87476,
+  "truncated": false,
+  "input_tokens": 21300,
+  "output_tokens": 893,
+  "usage": {
+    "input_tokens": 21300,
+    "output_tokens": 893,
+    "estimated_cost_usd": 0.002576,
+    "latency_s": 8.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates predictive-maintenance fault detection on a physical rotating-machine testbed using implemented ML models and real measurements. Modality inference runs on embedded sensor hardware, and the text identifies the work as a 2026 Sensors journal article accepted and published within the specified period.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Nicla Sense ME (nRF52832 Cortex-M4F) for vibration; Nicla Voice (Syntiant NDP120) for acoustic; OpenMV Cam H7+ with FLIR Lepton for thermography; Arduino Portenta H7 gateway\",\"inference_location\":\"device\",\"training_location\":\"cloud (acoustic model via Edge Impulse); NR for other models\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Dowen Pagio AB150P bench grinder / rotating motor with induced static unbalance\",\"sensors\":\"Bosch BHI260AP triaxial MEMS accelerometer; Nicla Voice onboard MEMS microphone; FLIR Lepton 3.5 infrared microbolometer\",\"signals\":\"triaxial vibration/acceleration, acoustic audio, thermographic images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

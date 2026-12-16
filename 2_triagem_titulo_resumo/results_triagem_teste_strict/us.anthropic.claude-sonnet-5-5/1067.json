@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper addresses predictive maintenance in manufacturing with IoT and ML. However, sensor data are transmitted to the cloud for analysis, so inference runs in the cloud and not on edge or embedded hardware, which fails C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "manufacturing equipment (generic)",
+  "sensors": "motion sensors (unspecified)",
+  "signals": "motion/vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:28:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1870,
+  "output_tokens": 270,
+  "article_id": "1067",
+  "doi": "10.1109/ICIPCN63822.2024.00141",
+  "title": "predictive maintenance and real time monitoring using iot and cloud computing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper addresses predictive maintenance in manufacturing with IoT and ML. However, sensor data are transmitted to the cloud for analysis, so inference runs in the cloud and not on edge or embedded hardware, which fails C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"manufacturing equipment (generic)\",\"sensors\":\"motion sensors (unspecified)\",\"signals\":\"motion/vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

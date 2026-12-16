@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Fault diagnosis is the central task and a trained CNN is used, but the title identifies the system as cloud based and the abstract describes the microcontroller sending data to remote diagnosis clients/server. It does not indicate that CNN inference runs on the microcontroller or another edge device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Microcontroller used as an HTTP/MQTT client for data transmission",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Rotary machine",
+  "sensors": "Six-degree-of-freedom IMU: three-axis accelerometer and three-axis gyroscope",
+  "signals": "Mechanical vibration; accelerometer and gyroscope time-series transformed into frequency data or spectrograms",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:06-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1206,
+  "output_tokens": 527,
+  "article_id": "S00835",
+  "doi": "10.3390/s23073755",
+  "title": "Cloud Based Fault Diagnosis by Convolutional Neural Network as Time–Frequency RGB Image Recognition of Industrial Machine Vibration with Internet of Things Connectivity",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"Fault diagnosis is the central task and a trained CNN is used, but the title identifies the system as cloud based and the abstract describes the microcontroller sending data to remote diagnosis clients/server. It does not indicate that CNN inference runs on the microcontroller or another edge device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Microcontroller used as an HTTP/MQTT client for data transmission\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Rotary machine\",\"sensors\":\"Six-degree-of-freedom IMU: three-axis accelerometer and three-axis gyroscope\",\"signals\":\"Mechanical vibration; accelerometer and gyroscope time-series transformed into frequency data or spectrograms\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract describes ESP32 used solely to initialize sensors and send data to the cloud, where an AI model then examines it for failure prediction, confirming inference runs in the cloud rather than on embedded/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "carding machine",
+  "sensors": "temperature, vibration, gas, infrared",
+  "signals": "temperature, vibration, gas, infrared",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T19:24:48-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1168,
+  "output_tokens": 209,
+  "article_id": "202",
+  "doi": "10.1109/CCIC68129.2026.11485903",
+  "title": "ai-iot based predictive failure detection system for industrial carding machine using web application",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract describes ESP32 used solely to initialize sensors and send data to the cloud, where an AI model then examines it for failure prediction, confirming inference runs in the cloud rather than on embedded/edge hardware.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"ESP32\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"carding machine\",\n  \"sensors\": \"temperature, vibration, gas, infrared\",\n  \"signals\": \"temperature, vibration, gas, infrared\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

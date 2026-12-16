@@ -1,0 +1,47 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study performs fault diagnosis of train on-board BTM equipment using NN, RST+NN and SVM on real fault records. All models were run as MATLAB/libsvm simulations on a workstation. No embedded or edge deployment is described, so C4 is not met. The text does not state that inference runs only on a server or in the cloud, but the work is clearly offline simulation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Balise Transmission Module (BTM) unit of train on-board control equipment",
+  "sensors": "NR",
+  "signals": "binary fault statement codes (18 fault statements) from logged fault records",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01268",
+  "title": "fault diagnosis method of the on-board equipment of train control system based on rough set theory",
+  "file": "S01268 - fault diagnosis method of the on-board equipment of train control system based on rough set theory.pdf",
+  "sections_status": "full_text",
+  "sections_used": [
+    "full_text"
+  ],
+  "chars_sent": 27135,
+  "truncated": false,
+  "input_tokens": 12795,
+  "output_tokens": 337,
+  "usage": {
+    "input_tokens": 12795,
+    "output_tokens": 337,
+    "estimated_cost_usd": 0.02896,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study performs fault diagnosis of train on-board BTM equipment using NN, RST+NN and SVM on real fault records. All models were run as MATLAB/libsvm simulations on a workstation. No embedded or edge deployment is described, so C4 is not met. The text does not state that inference runs only on a server or in the cloud, but the work is clearly offline simulation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Balise Transmission Module (BTM) unit of train on-board control equipment\",\"sensors\":\"NR\",\"signals\":\"binary fault statement codes (18 fault statements) from logged fault records\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

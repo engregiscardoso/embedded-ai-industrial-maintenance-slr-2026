@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial CNC drilling case with HMM and polynomial regression for health-state estimation and RUL, so C1-C3 and C5 are met. It reports no embedded or edge deployment; data were acquired on a LabVIEW workstation and the analysis was offline, so C4 is not demonstrated. The paper is scoped to a CBM/PdM framework and never evaluates edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "drill bits (cutting tools) on HAAS VF-1 CNC machining center",
+  "sensors": "Kistler 9257B piezo-dynamometer; NI PCI-MIO-16XE-10 DAQ card",
+  "signals": "thrust force and torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:18:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00023",
+  "title": "an hmm and polynomial regression based approach for remaining useful life and health state estimation of cutting tools",
+  "file": "S00023 - an hmm and polynomial regression based approach for remaining useful life and health state estimation of cutting tools.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed framework",
+    "method: 4. Case study: diagnostics and prognostics in a drilling process",
+    "conclusion: 5. Conclusions and future research"
+  ],
+  "chars_sent": 28565,
+  "truncated": false,
+  "input_tokens": 11489,
+  "output_tokens": 377,
+  "usage": {
+    "input_tokens": 11489,
+    "output_tokens": 377,
+    "estimated_cost_usd": 0.026748,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial CNC drilling case with HMM and polynomial regression for health-state estimation and RUL, so C1-C3 and C5 are met. It reports no embedded or edge deployment; data were acquired on a LabVIEW workstation and the analysis was offline, so C4 is not demonstrated. The paper is scoped to a CBM/PdM framework and never evaluates edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"drill bits (cutting tools) on HAAS VF-1 CNC machining center\",\"sensors\":\"Kistler 9257B piezo-dynamometer; NI PCI-MIO-16XE-10 DAQ card\",\"signals\":\"thrust force and torque\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

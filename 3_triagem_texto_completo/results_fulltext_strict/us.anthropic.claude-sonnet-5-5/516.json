@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets industrial IoT predictive maintenance and anomaly detection using LSTM-RUL, Autoencoder and Isolation Forest. It reports inference on an edge deployment (Jetson-class, INT8 quantized) with latency and energy measurements. Datasets named in the results (turbofan RUL, bearing fault, pump leak/clog) suggest real or public data, but the text does not state their origin explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jetson-class edge device (INT8 quantized variant)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "turbofan engines, bearings, pumps (generic industrial machinery)",
+  "sensors": "temperature, vibration, pressure, current/energy sensors (models NR)",
+  "signals": "vibration, temperature, pressure, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "516",
+  "title": "scalable iot framework for predictive maintenance and anomaly detection",
+  "file": "scalable iot framework for predictive maintenance and anomaly detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 16496,
+  "truncated": false,
+  "input_tokens": 7689,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 7689,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.019238,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets industrial IoT predictive maintenance and anomaly detection using LSTM-RUL, Autoencoder and Isolation Forest. It reports inference on an edge deployment (Jetson-class, INT8 quantized) with latency and energy measurements. Datasets named in the results (turbofan RUL, bearing fault, pump leak/clog) suggest real or public data, but the text does not state their origin explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Jetson-class edge device (INT8 quantized variant)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"turbofan engines, bearings, pumps (generic industrial machinery)\",\"sensors\":\"temperature, vibration, pressure, current/energy sensors (models NR)\",\"signals\":\"vibration, temperature, pressure, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

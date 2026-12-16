@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4, C6",
+  "justification": "The microcontroller only acquires and stores the sensor data. The data are then sent to a ThingSpeak cloud server, where preprocessing and the ML models (linear regression, ANN) run, so inference is not embedded or at the edge. The source is an Apple Academic Press publication, probably a book chapter rather than a peer-reviewed journal or conference paper, but this is not stated in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Unspecified microcontroller (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial slitting machine (steel roll industry)",
+  "sensors": "vibration, current, optical, force sensors",
+  "signals": "vibration, current, optical, force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:15:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1839,
+  "output_tokens": 353,
+  "article_id": "767",
+  "doi": "10.1201/9781003610717-25",
+  "title": "innovative iot system and machine learning approach for predictive maintenance identification in industrial machines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4, C6\",\"justification\":\"The microcontroller only acquires and stores the sensor data. The data are then sent to a ThingSpeak cloud server, where preprocessing and the ML models (linear regression, ANN) run, so inference is not embedded or at the edge. The source is an Apple Academic Press publication, probably a book chapter rather than a peer-reviewed journal or conference paper, but this is not stated in the abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Unspecified microcontroller (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial slitting machine (steel roll industry)\",\"sensors\":\"vibration, current, optical, force sensors\",\"signals\":\"vibration, current, optical, force\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

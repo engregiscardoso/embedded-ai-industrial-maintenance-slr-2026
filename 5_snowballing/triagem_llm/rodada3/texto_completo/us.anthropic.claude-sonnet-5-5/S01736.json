@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "Bearing fault diagnosis on a physical test rig and a public real dataset, using implemented CNN and LightGBM models. The distilled LightGBM student is aimed at edge deployment, with 21 ms inference and 4.2 MB size. Inference was timed on an Intel i7 CPU to simulate edge devices, with no actual embedded hardware, but the text states edge deployment and the CPU-only, resource-constrained setting, so C4 is judged MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Intel Core i7-12700 CPU (single thread) used to simulate an industrial edge device",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing on a motor-driven test rig",
+  "sensors": "accelerometer on bearing housing; free-field microphone (models NR)",
+  "signals": "vibration and acoustic (MFCC)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01736",
+  "title": "rolling bearing acoustic-vibration fusion fault diagnosis based on heterogeneous modal perception and knowledge distillation",
+  "file": "S01736 - rolling bearing acoustic-vibration fusion fault diagnosis based on heterogeneous modal perception and knowledge distillation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Related Work",
+    "results: 3. Experimental Verification and Analysis",
+    "conclusion: 4. Conclusions",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 84443,
+  "truncated": false,
+  "input_tokens": 32736,
+  "output_tokens": 409,
+  "usage": {
+    "input_tokens": 32736,
+    "output_tokens": 409,
+    "estimated_cost_usd": 0.069562,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"Bearing fault diagnosis on a physical test rig and a public real dataset, using implemented CNN and LightGBM models. The distilled LightGBM student is aimed at edge deployment, with 21 ms inference and 4.2 MB size. Inference was timed on an Intel i7 CPU to simulate edge devices, with no actual embedded hardware, but the text states edge deployment and the CPU-only, resource-constrained setting, so C4 is judged MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Intel Core i7-12700 CPU (single thread) used to simulate an industrial edge device\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing on a motor-driven test rig\",\"sensors\":\"accelerometer on bearing housing; free-field microphone (models NR)\",\"signals\":\"vibration and acoustic (MFCC)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The paper states that C-MAPSS consists of simulated engine degradation time-series and that all experiments are performed by simulating a collaborative scenario with Pysyft virtual workers, so validation used exclusively simulated data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft turbofan engine",
+  "sensors": "21 sensors plus 3 operating settings (sensors 1,5,6,10,16,18,19 discarded)",
+  "signals": "time-series sensor measurements, operating settings, degradation trajectories",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:40:03-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1996",
+  "title": "Privacy-Aware Resource Sharing in Cross-Device Federated Model Training for Collaborative Predictive Maintenance",
+  "file": "privacy-aware resource sharing in cross-device federated model training for collaborative predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. SplitPred: PROPOSED ARCHITECTURE",
+    "method: VII. FUTURE SCOPE",
+    "results: V. PERFORMANCE EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 44703,
+  "truncated": false,
+  "input_tokens": 10515,
+  "output_tokens": 3094,
+  "usage": {
+    "input_tokens": 10515,
+    "output_tokens": 3094,
+    "estimated_cost_usd": 0.043553,
+    "latency_s": 21.4
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The paper states that C-MAPSS consists of simulated engine degradation time-series and that all experiments are performed by simulating a collaborative scenario with Pysyft virtual workers, so validation used exclusively simulated data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"aircraft turbofan engine\",\n  \"sensors\": \"21 sensors plus 3 operating settings (sensors 1,5,6,10,16,18,19 discarded)\",\n  \"signals\": \"time-series sensor measurements, operating settings, degradation trajectories\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The application is precision agriculture (plant leaf health classification), not industrial maintenance or equipment health monitoring. AI is implemented on edge hardware (Raspberry Pi Zero 2 W, STM32H743ZI), but the focus is not maintenance, so C1 and C2 are not met.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi Zero 2 W; STM32H743ZI microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR (plant leaves, not equipment)",
+  "sensors": "NR",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2092,
+  "output_tokens": 313,
+  "article_id": "S01778",
+  "doi": "10.3390/s26165029",
+  "title": "A TinyMLOps Pipeline for Coarse-Grained Plant Disease Classification in Precision Agriculture",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The application is precision agriculture (plant leaf health classification), not industrial maintenance or equipment health monitoring. AI is implemented on edge hardware (Raspberry Pi Zero 2 W, STM32H743ZI), but the focus is not maintenance, so C1 and C2 are not met.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi Zero 2 W; STM32H743ZI microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR (plant leaves, not equipment)\",\"sensors\":\"NR\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

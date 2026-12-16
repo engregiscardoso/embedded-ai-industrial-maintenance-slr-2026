@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C2",
+  "justification": "The paper is on digital radiographic NDT of industrial pipelines with a gradient-boosted tree classifier, but it does not state that inference runs on embedded or edge hardware. The text mentions only a generic 'real-time processing unit'. Maintenance is mostly framed as inspection and defect detection, and predictive maintenance is described as future potential. Defects were artificial, so validation was on an experimental bench.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "thermal insulation pressure pipelines (carbon steel and stainless steel)",
+  "sensors": "flat-panel digital X-ray detector (2048x2048), 200 kV X-ray generator",
+  "signals": "radiographic images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "491",
+  "title": "digital radiographic online testing research and application on thermal insulation pressure pipeline",
+  "file": "digital radiographic online testing research and application on thermal insulation pressure pipeline.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. FUNDAMENTALS OF DRT",
+    "method: III. SYSTEM DEVELOPMENT FOR DRT",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20734,
+  "truncated": false,
+  "input_tokens": 8433,
+  "output_tokens": 365,
+  "usage": {
+    "input_tokens": 8433,
+    "output_tokens": 365,
+    "estimated_cost_usd": 0.020516,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C2\",\"justification\":\"The paper is on digital radiographic NDT of industrial pipelines with a gradient-boosted tree classifier, but it does not state that inference runs on embedded or edge hardware. The text mentions only a generic 'real-time processing unit'. Maintenance is mostly framed as inspection and defect detection, and predictive maintenance is described as future potential. Defects were artificial, so validation was on an experimental bench.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"thermal insulation pressure pipelines (carbon steel and stainless steel)\",\"sensors\":\"flat-panel digital X-ray detector (2048x2048), 200 kV X-ray generator\",\"signals\":\"radiographic images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

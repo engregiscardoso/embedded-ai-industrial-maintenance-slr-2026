@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies XGBoost, MLP and Isolation Forest to an IoT production telemetry dataset for predictive maintenance classification and anomaly detection, so C1-C3 are met. However, nothing in the abstract indicates embedded or edge inference. It mentions only distributed stream analytics, which is not evidence of deployment on constrained hardware. Edge/embedded deployment is the core of this review, so the paper is excluded despite C4 being NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "telemetry (14 features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:28:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "95",
+  "doi": "10.1109/RMKMATE69073.2026.11518669",
+  "title": "real-time telemetry modernization using distributed stream analytics for global product monitoring systems"
+}

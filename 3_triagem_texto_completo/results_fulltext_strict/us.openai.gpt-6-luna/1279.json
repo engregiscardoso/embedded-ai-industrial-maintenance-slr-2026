@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study evaluates implemented machine-learning models for predicting maintenance requirements using data from manufacturing machines in a real industrial setting. The text does not report where inference runs or identify embedded/edge hardware, so C4 is NR; this does not require exclusion under the stated decision rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Manufacturing machines (specific machine types NR)",
+  "sensors": "NR",
+  "signals": "Machine status indications and production variables, including shift, material, quantity, production time, maintenance time and setup",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:19:26-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1279",
+  "title": "semi-double-loop machine learning based cps approach for predictive maintenance in manufacturing system based on machine status indications",
+  "file": "semi-double-loop machine learning based cps approach for predictive maintenance in manufacturing system based on machine.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Double-loop learning based Intelligent-CPS architecture for predictive maintenance",
+    "method: 3. Experimentation settings",
+    "results: 4. Experimental results",
+    "conclusion: 5. Conclusions and future work"
+  ],
+  "chars_sent": 18456,
+  "truncated": false,
+  "input_tokens": 5118,
+  "output_tokens": 454,
+  "usage": {
+    "input_tokens": 5118,
+    "output_tokens": 454,
+    "estimated_cost_usd": 0.000739,
+    "latency_s": 4.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study evaluates implemented machine-learning models for predicting maintenance requirements using data from manufacturing machines in a real industrial setting. The text does not report where inference runs or identify embedded/edge hardware, so C4 is NR; this does not require exclusion under the stated decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Manufacturing machines (specific machine types NR)\",\"sensors\":\"NR\",\"signals\":\"Machine status indications and production variables, including shift, material, quantity, production time, maintenance time and setup\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

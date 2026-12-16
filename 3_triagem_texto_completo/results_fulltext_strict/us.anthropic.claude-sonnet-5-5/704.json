@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper presents a predictive maintenance device for industrial electric motors. A quantized CNN (TensorFlow Lite for Microcontrollers) runs on a 32-bit microcontroller to classify five motor health states, and it was tested on an experimental setup with real sensor data. The Results section mentions \"software-based simulation of motor health states\", but the data is mainly hardware-sampled, so C5 is not a clear violation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "32-bit microcontroller (model not specified) with Wi-Fi module, TensorFlow Lite for Microcontrollers",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor with belt drive (belt failure, misalignment, imbalance/bearing deterioration)",
+  "sensors": "6-axis IMU (accelerometer and gyroscope), MEMS microphone (models not given)",
+  "signals": "vibration, inertial, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "704",
+  "title": "an edge-ai and iot based predictive maintenance device for electric motors via multi-modal sensor fusion",
+  "file": "An_Edge-AI_and_IoT_Based_Predictive_Maintenance_Device_for_Electric_Motors_via_Multi-Modal_Sensor_Fusion.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 24427,
+  "truncated": false,
+  "input_tokens": 9136,
+  "output_tokens": 424,
+  "usage": {
+    "input_tokens": 9136,
+    "output_tokens": 424,
+    "estimated_cost_usd": 0.022512,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper presents a predictive maintenance device for industrial electric motors. A quantized CNN (TensorFlow Lite for Microcontrollers) runs on a 32-bit microcontroller to classify five motor health states, and it was tested on an experimental setup with real sensor data. The Results section mentions \\\"software-based simulation of motor health states\\\", but the data is mainly hardware-sampled, so C5 is not a clear violation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"32-bit microcontroller (model not specified) with Wi-Fi module, TensorFlow Lite for Microcontrollers\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric motor with belt drive (belt failure, misalignment, imbalance/bearing deterioration)\",\"sensors\":\"6-axis IMU (accelerometer and gyroscope), MEMS microphone (models not given)\",\"signals\":\"vibration, inertial, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

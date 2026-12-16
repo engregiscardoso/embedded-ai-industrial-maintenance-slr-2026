@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The paper applies a bilingual RAG diagnostic interface to smart vehicle and industrial maintenance, and the AI pipeline is implemented (C1-C3 are met). However, nothing indicates edge or embedded inference (C4 NR), and the evaluation uses a constructed text corpus and 200 expert queries rather than data from physical equipment. Because the central maintenance work is diagnostic text retrieval, not edge-deployed equipment monitoring, it falls outside the review's core scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "smart vehicles and industrial mechatronic systems (generic)",
+  "sensors": "NR",
+  "signals": "alphanumeric fault codes, text queries, telemetry (not processed directly)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T14:54:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1992,
+  "output_tokens": 377,
+  "article_id": "242",
+  "doi": "10.1109/ICRAI70912.2026.11551944",
+  "title": "hunarmandai: a bilingual intelligent diagnostic interface for smart vehicles and industrial mechatronic systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The paper applies a bilingual RAG diagnostic interface to smart vehicle and industrial maintenance, and the AI pipeline is implemented (C1-C3 are met). However, nothing indicates edge or embedded inference (C4 NR), and the evaluation uses a constructed text corpus and 200 expert queries rather than data from physical equipment. Because the central maintenance work is diagnostic text retrieval, not edge-deployed equipment monitoring, it falls outside the review's core scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"smart vehicles and industrial mechatronic systems (generic)\",\"sensors\":\"NR\",\"signals\":\"alphanumeric fault codes, text queries, telemetry (not processed directly)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The work implements multimodal CNNs for bearing fault diagnosis on CWRU/PU bench data, but training and inference are run on a workstation (Ryzen 7 + RTX 4070; inference on that CPU). Edge/embedded deployment is only listed as future work (quantization/pruning), so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling-element bearing (motor test bench)",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:58-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "51",
+  "title": "signal processing-guided multimodal encoder for intelligent bearing fault diagnosis",
+  "file": "signal processing-guided multimodal encoder for intelligent bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DATASETS AND EXPERIMENTAL SETUP",
+    "method: IV. METHODOLOGY",
+    "results: V. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: VI. CONCLUSIONS AND FUTURE DIRECTIONS"
+  ],
+  "chars_sent": 31169,
+  "truncated": false,
+  "input_tokens": 7247,
+  "output_tokens": 4220,
+  "usage": {
+    "input_tokens": 7247,
+    "output_tokens": 4220,
+    "estimated_cost_usd": 0.043795,
+    "latency_s": 29.5
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The work implements multimodal CNNs for bearing fault diagnosis on CWRU/PU bench data, but training and inference are run on a workstation (Ryzen 7 + RTX 4070; inference on that CPU). Edge/embedded deployment is only listed as future work (quantization/pruning), so C4 is not met.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"rolling-element bearing (motor test bench)\",\n \"sensors\": \"accelerometer\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

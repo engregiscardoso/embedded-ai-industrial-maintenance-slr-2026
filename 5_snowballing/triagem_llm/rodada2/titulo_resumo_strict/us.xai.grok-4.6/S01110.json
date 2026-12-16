@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract centres on implemented ML (MHFCF-HSKD, S2CGNet, knowledge distillation) for gear fault diagnosis, validated on the self-built NEUG and public SEU gearbox datasets, which satisfies industrial context and maintenance focus. Lightweight design is motivated by equipment compute limits, but no explicit cloud-only inference is stated, so C4/C6 remain NR and do not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench | real public",
+  "monitored_equipment": "gear / gearbox",
+  "sensors": "NR",
+  "signals": "1D multi-sensor signals (converted to 2D RGB images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:35:13-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1160,
+  "output_tokens": 2521,
+  "article_id": "S01110",
+  "doi": "10.1080/10589759.2026.2671364",
+  "title": "MHFCF-HSKD: noise-resistant lightweight fault diagnosis based on multi-modal heterogeneous feature collaborative fusion and hierarchical structured knowledge distillation",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The abstract centres on implemented ML (MHFCF-HSKD, S2CGNet, knowledge distillation) for gear fault diagnosis, validated on the self-built NEUG and public SEU gearbox datasets, which satisfies industrial context and maintenance focus. Lightweight design is motivated by equipment compute limits, but no explicit cloud-only inference is stated, so C4/C6 remain NR and do not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench | real public\",\n  \"monitored_equipment\": \"gear / gearbox\",\n  \"sensors\": \"NR\",\n  \"signals\": \"1D multi-sensor signals (converted to 2D RGB images)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

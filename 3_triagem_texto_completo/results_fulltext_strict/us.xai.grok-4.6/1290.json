@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper targets IIoT vibration monitoring for PHM/predictive maintenance of railway axleboxes, implements and evaluates multiple autoencoder models for signal compression, places the encoder inference on the sensing/edge device, and validates reconstruction quality plus diagnostic utility on real axlebox vibration recordings from metro stock.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "railway axlebox/axle bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:30:40-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1290",
+  "title": "pushing distributed vibration analysis to the edge with a low-resolution companding autoencoder: industrial iot for phm",
+  "file": "Pushing-distributed-vibration-analysis-to-the-edge-with-a-lowresolution-companding-autoencoder-Industrial-IoT-for-PHM_2020_Prognostics-and-Health-Management-Society.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHOD",
+    "results: 3. RESULTS",
+    "results: 4. DISCUSSION",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 33150,
+  "truncated": false,
+  "input_tokens": 8010,
+  "output_tokens": 3633,
+  "usage": {
+    "input_tokens": 8010,
+    "output_tokens": 3633,
+    "estimated_cost_usd": 0.0416,
+    "latency_s": 24.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper targets IIoT vibration monitoring for PHM/predictive maintenance of railway axleboxes, implements and evaluates multiple autoencoder models for signal compression, places the encoder inference on the sensing/edge device, and validates reconstruction quality plus diagnostic utility on real axlebox vibration recordings from metro stock.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"railway axlebox/axle bearing\",\n \"sensors\": \"accelerometer\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

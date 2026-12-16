@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation uses exclusively the Tennessee Eastman process simulation (NIST C++ implementation) with synthetically injected FDIA, DoS and replay attacks; the paper itself states the TE dataset is a simulated process and defers real plant data to future work. C1–C3 and C4/C6 are satisfied (IIoT CBM/fault diagnosis with implemented attention/DAE/MLP models designed for edge-gateway inference; accepted IEEE IoT Journal paper).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "edge gateway (intended; experiments on workstation)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "chemical process plant (Tennessee Eastman)",
+  "sensors": "52 process sensors (XMEAS 1–41 and manipulated variables)",
+  "signals": "process measurements (flow, temperature, pressure, etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:12:33-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "291",
+  "title": "edgeatten: multi-stage attention for iiot anomaly detection, correction, and diagnosis",
+  "file": "EdgeAtten_Multi-Stage_Attention_for_IIoT_Anomaly_Detection_Correction_and_Diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED SOLUTION",
+    "method: IV. DESIGN OF EXPERIMENT",
+    "results: II. PRELIMINARY ANALYSIS",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 110751,
+  "truncated": false,
+  "input_tokens": 27673,
+  "output_tokens": 2876,
+  "usage": {
+    "input_tokens": 27673,
+    "output_tokens": 2876,
+    "estimated_cost_usd": 0.079862,
+    "latency_s": 24.2
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"Validation uses exclusively the Tennessee Eastman process simulation (NIST C++ implementation) with synthetically injected FDIA, DoS and replay attacks; the paper itself states the TE dataset is a simulated process and defers real plant data to future work. C1–C3 and C4/C6 are satisfied (IIoT CBM/fault diagnosis with implemented attention/DAE/MLP models designed for edge-gateway inference; accepted IEEE IoT Journal paper).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"edge gateway (intended; experiments on workstation)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"chemical process plant (Tennessee Eastman)\",\n  \"sensors\": \"52 process sensors (XMEAS 1–41 and manipulated variables)\",\n  \"signals\": \"process measurements (flow, temperature, pressure, etc.)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

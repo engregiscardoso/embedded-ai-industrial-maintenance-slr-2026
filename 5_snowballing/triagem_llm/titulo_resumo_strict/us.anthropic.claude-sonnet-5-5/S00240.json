@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The paper concerns an SNN-based watchdog for hardware fault detection in a RISC-V processor's control flow. It does not address industrial machine maintenance or equipment health monitoring, so C1 and C2 are not met. The SNN runs on an FPGA, but the target is processor reliability, not industrial maintenance.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA with RISC-V processor",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "RISC-V microprocessor (execute stage control flow)",
+  "sensors": "NR",
+  "signals": "processor control flow",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:16:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1778,
+  "output_tokens": 312,
+  "article_id": "S00240",
+  "doi": "10.1109/iscas56072.2025.11044018",
+  "title": "Smart Watchdog Mechanism for Fault Detection in RISC-V",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The paper concerns an SNN-based watchdog for hardware fault detection in a RISC-V processor's control flow. It does not address industrial machine maintenance or equipment health monitoring, so C1 and C2 are not met. The SNN runs on an FPGA, but the target is processor reliability, not industrial maintenance.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA with RISC-V processor\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"RISC-V microprocessor (execute stage control flow)\",\"sensors\":\"NR\",\"signals\":\"processor control flow\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study classifies sensor faults with an SVM on features from a temperature-to-voltage converter signal, with faults injected in simulation. The Arduino is used only for data acquisition, and the SVM runs in MATLAB, so there is no embedded or edge inference (C4 NOT_MET). Faults are simulated into normal data, and industrial relevance is only mentioned as a replicated scenario. Equipment maintenance is not the focus, since the target is sensor fault diagnosis.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno (data acquisition only)",
+  "inference_location": "workstation (MATLAB)",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "temperature sensor (temperature-to-voltage converter)",
+  "sensors": "temperature-to-voltage converter",
+  "signals": "voltage (temperature)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1993,
+  "output_tokens": 395,
+  "article_id": "S01262",
+  "doi": "10.1109/access.2017.2705644",
+  "title": "Sensor Fault Classification Based on Support Vector Machine and Statistical Time-Domain Features",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study classifies sensor faults with an SVM on features from a temperature-to-voltage converter signal, with faults injected in simulation. The Arduino is used only for data acquisition, and the SVM runs in MATLAB, so there is no embedded or edge inference (C4 NOT_MET). Faults are simulated into normal data, and industrial relevance is only mentioned as a replicated scenario. Equipment maintenance is not the focus, since the target is sensor fault diagnosis.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno (data acquisition only)\",\"inference_location\":\"workstation (MATLAB)\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"temperature sensor (temperature-to-voltage converter)\",\"sensors\":\"temperature-to-voltage converter\",\"signals\":\"voltage (temperature)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

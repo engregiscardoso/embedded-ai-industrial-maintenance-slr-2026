@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper presents a neural-network diagnosis system for rolling bearings (fault detection and localization), tested on an ad-hoc shaker bench with emulated signals and on the real CWRU data. The 41 kB network is designed for microcontrollers (STM32F4) and edge processing, but deployment is not demonstrated. C4 is therefore MET only on the basis of the stated design intent, and the evidence is weak.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (STM32F4 microcontroller or FPGA suggested as target, not implemented)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (6205-2RS SKF emulated; CWRU motor bearings)",
+  "sensors": "Bruel & Kjaer 4326 piezoelectric accelerometer; Analog Devices ADXL1005 MEMS accelerometers; rotation speed measurement",
+  "signals": "vibration (converted to gray-scale feature images) and rotation speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:43:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00665",
+  "title": "a low complexity rolling bearing diagnosis technique based on machine learning and smart preprocessing",
+  "file": "S00665 - a low complexity rolling bearing diagnosis technique based on machine learning and smart preprocessing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Failure Detection: Approach and Neural Network Aided Failure Classification",
+    "method: 4. Datasets",
+    "results: 5. Experimental Results",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 47409,
+  "truncated": false,
+  "input_tokens": 17833,
+  "output_tokens": 444,
+  "usage": {
+    "input_tokens": 17833,
+    "output_tokens": 444,
+    "estimated_cost_usd": 0.040106,
+    "latency_s": 4.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper presents a neural-network diagnosis system for rolling bearings (fault detection and localization), tested on an ad-hoc shaker bench with emulated signals and on the real CWRU data. The 41 kB network is designed for microcontrollers (STM32F4) and edge processing, but deployment is not demonstrated. C4 is therefore MET only on the basis of the stated design intent, and the evidence is weak.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (STM32F4 microcontroller or FPGA suggested as target, not implemented)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (6205-2RS SKF emulated; CWRU motor bearings)\",\"sensors\":\"Bruel & Kjaer 4326 piezoelectric accelerometer; Analog Devices ADXL1005 MEMS accelerometers; rotation speed measurement\",\"signals\":\"vibration (converted to gray-scale feature images) and rotation speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies a 1D CNN optimized with GOA to fault detection in feed water pumps at a steam power plant (industrial, predictive maintenance). The model is trained on Google Colab and deployed on an ESP32 microcontroller with TFLite, with 9 ms inference. Data origin is not explicitly stated, though it is a case study on a real plant, so C5 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "feed water pump (steam power plant)",
+  "sensors": "NR",
+  "signals": "time-series sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1965,
+  "output_tokens": 320,
+  "article_id": "S01801",
+  "doi": "",
+  "title": "A Hybrid 1D CNN-GOA Approach for Fault Detection in Feed water Pumps: Case Study of Al-Sabiya Steam Power Plant",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies a 1D CNN optimized with GOA to fault detection in feed water pumps at a steam power plant (industrial, predictive maintenance). The model is trained on Google Colab and deployed on an ESP32 microcontroller with TFLite, with 9 ms inference. Data origin is not explicitly stated, though it is a case study on a real plant, so C5 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"feed water pump (steam power plant)\",\"sensors\":\"NR\",\"signals\":\"time-series sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

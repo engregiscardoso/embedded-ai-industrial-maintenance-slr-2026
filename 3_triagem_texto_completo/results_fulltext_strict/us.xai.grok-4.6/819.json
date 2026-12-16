@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C5",
+  "justification": "The work addresses vehicle/IoV health prediction in the automotive domain, not manufacturing, IIoT or industrial machines/equipment. Validation uses an explicitly described toy/simulated proxy dataset that does not originate from real vehicular or industrial measurements.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 Model B (edge), Raspberry Pi 4 Model B (fog)",
+  "inference_location": "edge",
+  "training_location": "edge | cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "vehicle engine",
+  "sensors": "temperature, accelerometer, GPS (architecture); air/process temperature, rotational speed, torque, tool wear (dataset)",
+  "signals": "temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:30:12-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "819",
+  "title": "intelligent predictive maintenance: multivariate ml model optimization in an edge-fog-cloud environment",
+  "file": "intelligent predictive maintenance multivariate ml model optimization in an edge-fog-cloud environment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Proposed Edge-Fog-Cloud architecture",
+    "method: 4 Proposed prediction framework",
+    "results: 5 Experimental analysis",
+    "results: 6 Results and discussion",
+    "conclusion: 7 Conclusion"
+  ],
+  "chars_sent": 61246,
+  "truncated": false,
+  "input_tokens": 15390,
+  "output_tokens": 4445,
+  "usage": {
+    "input_tokens": 15390,
+    "output_tokens": 4445,
+    "estimated_cost_usd": 0.063195,
+    "latency_s": 29.9
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1,C5\",\n  \"justification\": \"The work addresses vehicle/IoV health prediction in the automotive domain, not manufacturing, IIoT or industrial machines/equipment. Validation uses an explicitly described toy/simulated proxy dataset that does not originate from real vehicular or industrial measurements.\",\n  \"criteria_status\": {\"C1\": \"NOT_MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi 3 Model B (edge), Raspberry Pi 4 Model B (fog)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge | cloud\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"vehicle engine\",\n  \"sensors\": \"temperature, accelerometer, GPS (architecture); air/process temperature, rotational speed, torque, tool wear (dataset)\",\n  \"signals\": \"temperature, rotational speed, torque, tool wear\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

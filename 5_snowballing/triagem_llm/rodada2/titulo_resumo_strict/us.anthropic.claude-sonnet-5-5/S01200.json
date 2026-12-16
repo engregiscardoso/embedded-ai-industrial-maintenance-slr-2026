@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper detects faults (misalignment, overcurrent, overheating) in EV motors using FFT vibration features and a lightweight ML classifier running on an ESP32-S3 (edge). Real sensors (MPU6050, INA219, DS18B20) and experimental results indicate a physical test setup. The industrial context is EV motors, which is acceptable as motor equipment on an experimental bench.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric vehicle motor",
+  "sensors": "MPU6050 accelerometer, INA219 current sensor, DS18B20 temperature, infrared speed sensor",
+  "signals": "vibration (FFT), current, temperature, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1771,
+  "output_tokens": 364,
+  "article_id": "S01200",
+  "doi": "10.2991/978-94-6239-789-7_11",
+  "title": "AI-Based Fault Detection in Electric Vehicle Motors Using FFT-Based Vibration Analysis and Edge AI",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper detects faults (misalignment, overcurrent, overheating) in EV motors using FFT vibration features and a lightweight ML classifier running on an ESP32-S3 (edge). Real sensors (MPU6050, INA219, DS18B20) and experimental results indicate a physical test setup. The industrial context is EV motors, which is acceptable as motor equipment on an experimental bench.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric vehicle motor\",\"sensors\":\"MPU6050 accelerometer, INA219 current sensor, DS18B20 temperature, infrared speed sensor\",\"signals\":\"vibration (FFT), current, temperature, speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

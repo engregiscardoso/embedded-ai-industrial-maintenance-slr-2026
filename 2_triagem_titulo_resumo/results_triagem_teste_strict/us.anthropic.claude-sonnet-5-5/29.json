@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements a deep learning RUL model for predictive maintenance on C-MAPSS engine data. It never mentions edge, embedded or on-device inference, only generic 'deployment suitability'. C4 is NR, and the C-MAPSS dataset is simulated, which suggests C5 is NOT_MET, so the study is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft turbofan engines (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:25:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "29",
+  "doi": "10.1109/ACCESS.2026.3663754",
+  "title": "starnet: stacked transfer-aware for robust remaining useful life prediction for c-mapss multi-regime engines"
+}

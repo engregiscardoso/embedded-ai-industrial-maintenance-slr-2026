@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The k-means analysis runs on a central cloud platform. Edge computing is mentioned only as future work, so C4 is NOT_MET. Real-data validation is also doubtful, because the data appear to be a small illustrative table.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "generic industrial equipment (lubrication systems)",
+  "sensors": "temperature, vibration, pressure, flow, proximity sensors (models not given)",
+  "signals": "temperature, vibration, pressure, flow rate, proximity, lubrication effectiveness",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1546",
+  "title": "Enhancing Industrial Equipment Longevity with IoT-Enabled Smart Lubrication Systems Using k-Means Clustering",
+  "file": "enhancing industrial equipment longevity with iot-enabled smart lubrication systems using k-means clustering.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED SYSTEM",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 16129,
+  "truncated": false,
+  "input_tokens": 6675,
+  "output_tokens": 309,
+  "usage": {
+    "input_tokens": 6675,
+    "output_tokens": 309,
+    "estimated_cost_usd": 0.01644,
+    "latency_s": 2.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The k-means analysis runs on a central cloud platform. Edge computing is mentioned only as future work, so C4 is NOT_MET. Real-data validation is also doubtful, because the data appear to be a small illustrative table.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic industrial equipment (lubrication systems)\",\"sensors\":\"temperature, vibration, pressure, flow, proximity sensors (models not given)\",\"signals\":\"temperature, vibration, pressure, flow rate, proximity, lubrication effectiveness\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

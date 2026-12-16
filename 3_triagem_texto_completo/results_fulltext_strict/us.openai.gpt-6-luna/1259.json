@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR (not exclusionary)",
+  "justification": "The study evaluates predictive maintenance for manufacturing machines in an SME using real IIoT sensor-monitored maintenance records and implemented Logistic Regression and K-Means. The text does not report where inference runs or identify embedded/edge hardware, so C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Hydraulic and pneumatic pressing machines in a sensors and switch production system",
+  "sensors": "IIoT sensors; sensor types not reported",
+  "signals": "Failure-rate values and machine behavior; specific physical signal types not reported",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:18:27-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1259",
+  "title": "sme 4.0: machine learning framework for real-time machine health monitoring system",
+  "file": "sme 40 machine learning framework for real-time machine health monitoring system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Method of smart maintenance system",
+    "results: 4. Result and Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 21239,
+  "truncated": false,
+  "input_tokens": 5355,
+  "output_tokens": 646,
+  "usage": {
+    "input_tokens": 5355,
+    "output_tokens": 646,
+    "estimated_cost_usd": 0.000859,
+    "latency_s": 5.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR (not exclusionary)\",\"justification\":\"The study evaluates predictive maintenance for manufacturing machines in an SME using real IIoT sensor-monitored maintenance records and implemented Logistic Regression and K-Means. The text does not report where inference runs or identify embedded/edge hardware, so C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Hydraulic and pneumatic pressing machines in a sensors and switch production system\",\"sensors\":\"IIoT sensors; sensor types not reported\",\"signals\":\"Failure-rate values and machine behavior; specific physical signal types not reported\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

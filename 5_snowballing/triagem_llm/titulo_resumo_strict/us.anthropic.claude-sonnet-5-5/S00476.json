@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The framework is for IIoT predictive maintenance and uses a lightweight Conditional Autoencoder with transfer learning. However, inference runs in a cloud-assisted/remote processing framework, with sensor data streamed via Kafka, because of edge device computational limitations. Inference is therefore not on edge or embedded hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "small-scale prototype machines (unspecified)",
+  "sensors": "NR",
+  "signals": "streaming sensor data (unspecified)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:25:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1971,
+  "output_tokens": 303,
+  "article_id": "S00476",
+  "doi": "10.22214/ijraset.2026.84759",
+  "title": "Adaptive Transfer Learning Based Anomaly Detection for Industrial IoT System",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The framework is for IIoT predictive maintenance and uses a lightweight Conditional Autoencoder with transfer learning. However, inference runs in a cloud-assisted/remote processing framework, with sensor data streamed via Kafka, because of edge device computational limitations. Inference is therefore not on edge or embedded hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"small-scale prototype machines (unspecified)\",\"sensors\":\"NR\",\"signals\":\"streaming sensor data (unspecified)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

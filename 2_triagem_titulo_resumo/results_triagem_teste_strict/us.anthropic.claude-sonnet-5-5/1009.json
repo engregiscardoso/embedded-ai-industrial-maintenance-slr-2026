@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET), C3 (NR)",
+  "justification": "The industrial context (geothermal and energy facilities) and the monitoring/failure-prediction focus are visible. However, the robots only collect data and send it wirelessly to a central monitoring system, where the random forest runs, so inference is not edge or embedded. The abstract also gives no evidence that the model was implemented or validated with real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "geothermal plants and energy infrastructure",
+  "sensors": "temperature, pressure, vibration sensors and cameras on robots",
+  "signals": "temperature, pressure, vibration, images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:25:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1820,
+  "output_tokens": 334,
+  "article_id": "1009",
+  "doi": "10.1109/ICCSP60870.2024.10544040",
+  "title": "robotic solutions for geothermal and energy sector monitoring with iot random forest algorithm",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET), C3 (NR)\",\"justification\":\"The industrial context (geothermal and energy facilities) and the monitoring/failure-prediction focus are visible. However, the robots only collect data and send it wirelessly to a central monitoring system, where the random forest runs, so inference is not edge or embedded. The abstract also gives no evidence that the model was implemented or validated with real data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"geothermal plants and energy infrastructure\",\"sensors\":\"temperature, pressure, vibration sensors and cameras on robots\",\"signals\":\"temperature, pressure, vibration, images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

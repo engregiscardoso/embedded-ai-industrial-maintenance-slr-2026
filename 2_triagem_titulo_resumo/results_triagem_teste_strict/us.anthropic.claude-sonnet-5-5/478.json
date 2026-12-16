@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5, C4",
+  "justification": "The study simulates sensor streams from cement plant machinery via OPC-UA, so validation relies on simulated data. The abstract does not say the ML models run on embedded or edge hardware; the pipeline of Telegraf, InfluxDB and ML models is described as a generic one. Simulated-only data is NOT_MET for C5, which triggers exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "cement plant machinery",
+  "sensors": "NR (simulated multiparameter sensors)",
+  "signals": "multiparameter sensor streams",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:04:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1747,
+  "output_tokens": 315,
+  "article_id": "478",
+  "doi": "10.1109/GCWCN66157.2025.11448509",
+  "title": "simulating industrial iot sensor data streams using opc-ua for real-time analytics in cement plant digital twins",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5, C4\",\"justification\":\"The study simulates sensor streams from cement plant machinery via OPC-UA, so validation relies on simulated data. The abstract does not say the ML models run on embedded or edge hardware; the pipeline of Telegraf, InfluxDB and ML models is described as a generic one. Simulated-only data is NOT_MET for C5, which triggers exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"cement plant machinery\",\"sensors\":\"NR (simulated multiparameter sensors)\",\"signals\":\"multiparameter sensor streams\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

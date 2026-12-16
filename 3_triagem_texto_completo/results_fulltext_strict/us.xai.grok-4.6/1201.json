@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work targets fault prediction and root-cause classification for a chemical-plant CPS (IIoT/Industry 4.0) and fully implements and evaluates the CURNet deep model on plant sensory traces. C4 is only NR (evaluation ran on a local high-end PC, never stated as constrained edge/embedded hardware) and therefore does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "local computer (Intel i7-8700 + dual GTX 1080Ti)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "chemical-plant process units",
+  "sensors": "40 fixed wireless sensors (temperature, flow, pressure, level)",
+  "signals": "temperature, flow rate, pressure, level",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:15:17-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1201",
+  "title": "deep learning-based fault prediction in wireless sensor network embedded cyber-physical systems for industrial processes",
+  "file": "Deep_Learning-Based_Fault_Prediction_in_Wireless_Sensor_Network_Embedded_Cyber-Physical_Systems_for_Industrial_Processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CASE STUDY",
+    "method: III. MODIFIED LSTM UNIT WITH MULTI-LOOKBACK INPUTS",
+    "method: IV. THE PROPOSED CURNET",
+    "results: V. PERFORMANCE EVALUATIONS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 54336,
+  "truncated": false,
+  "input_tokens": 14126,
+  "output_tokens": 4496,
+  "usage": {
+    "input_tokens": 14126,
+    "output_tokens": 4496,
+    "estimated_cost_usd": 0.060751,
+    "latency_s": 30.5
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work targets fault prediction and root-cause classification for a chemical-plant CPS (IIoT/Industry 4.0) and fully implements and evaluates the CURNet deep model on plant sensory traces. C4 is only NR (evaluation ran on a local high-end PC, never stated as constrained edge/embedded hardware) and therefore does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"local computer (Intel i7-8700 + dual GTX 1080Ti)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"chemical-plant process units\",\n  \"sensors\": \"40 fixed wireless sensors (temperature, flow, pressure, level)\",\n  \"signals\": \"temperature, flow rate, pressure, level\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study applies a FastText classifier to real industrial fault logs from IIoT equipment and reports that deployment cut downtime and maintenance reaction time, so C1, C2 and C3 are met. Edge or embedded inference is not stated (only low latency and resource efficiency), so C4 is NR, which does not exclude the paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "over 2,000 industrial equipment units (automated production systems)",
+  "sensors": "NR",
+  "signals": "fault log text records",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:38:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1918,
+  "output_tokens": 300,
+  "article_id": "S01120",
+  "doi": "10.64972/jiic.2025v3.223p10s:127-140",
+  "title": "FastText-Based Framework for Real-Time Fault Log Classification in Industrial IoT: Model, Engineering, and Validation",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study applies a FastText classifier to real industrial fault logs from IIoT equipment and reports that deployment cut downtime and maintenance reaction time, so C1, C2 and C3 are met. Edge or embedded inference is not stated (only low latency and resource efficiency), so C4 is NR, which does not exclude the paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"over 2,000 industrial equipment units (automated production systems)\",\"sensors\":\"NR\",\"signals\":\"fault log text records\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

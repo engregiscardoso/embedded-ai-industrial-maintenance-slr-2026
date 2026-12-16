@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study concerns end-mill tool condition monitoring and remaining useful life prediction in milling, and it implements machine-learning regression models for tool wear and RUL. The abstract reports Arduino-based data acquisition but does not state where model inference occurs; this is NR, not evidence of non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino microcontroller used in the data acquisition system; model deployment on it is not reported",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "End-mill milling tool",
+  "sensors": "MPU6050 accelerometer",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:43:07-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1206,
+  "output_tokens": 724,
+  "article_id": "716",
+  "doi": "10.1016/j.measurement.2025.118153",
+  "title": "prediction of remaining useful life of milling tool using a low-cost data acquisition system",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The study concerns end-mill tool condition monitoring and remaining useful life prediction in milling, and it implements machine-learning regression models for tool wear and RUL. The abstract reports Arduino-based data acquisition but does not state where model inference occurs; this is NR, not evidence of non-compliance.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Arduino microcontroller used in the data acquisition system; model deployment on it is not reported\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"End-mill milling tool\",\n  \"sensors\": \"MPU6050 accelerometer\",\n  \"signals\": \"Vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

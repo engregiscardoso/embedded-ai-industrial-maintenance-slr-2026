@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "Acoustic fault diagnosis of power transformers (industrial power equipment) using a BiLSTM and lightweight CNN, deployed and run on a Raspberry Pi 4B with a 0.9 s online diagnosis time. Data were collected from a real 110 kV transformer in four workshops, and the paper is a peer-reviewed Sensors 2022 article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (Cortex-A72 1.5 GHz, 8 GB)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "110 kV three-phase dry-type power transformer",
+  "sensors": "Non-contact acoustic sensor HYCG-001 (20 Hz-20 kHz)",
+  "signals": "acoustic (sound), converted to spectrograms and MFCC features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00748",
+  "title": "lightfd: real-time fault diagnosis with edge intelligence for power transformers",
+  "file": "S00748 - lightfd real-time fault diagnosis with edge intelligence for power transformers.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. System Overview",
+    "method: 4. Proposed Fault Diagnosis Method",
+    "results: 5. Experiments and Performance Evaluation",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 51646,
+  "truncated": false,
+  "input_tokens": 19744,
+  "output_tokens": 398,
+  "usage": {
+    "input_tokens": 19744,
+    "output_tokens": 398,
+    "estimated_cost_usd": 0.043468,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"Acoustic fault diagnosis of power transformers (industrial power equipment) using a BiLSTM and lightweight CNN, deployed and run on a Raspberry Pi 4B with a 0.9 s online diagnosis time. Data were collected from a real 110 kV transformer in four workshops, and the paper is a peer-reviewed Sensors 2022 article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B (Cortex-A72 1.5 GHz, 8 GB)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"110 kV three-phase dry-type power transformer\",\"sensors\":\"Non-contact acoustic sensor HYCG-001 (20 Hz-20 kHz)\",\"signals\":\"acoustic (sound), converted to spectrograms and MFCC features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

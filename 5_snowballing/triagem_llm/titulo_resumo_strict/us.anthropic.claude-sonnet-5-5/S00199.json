@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study builds a tool wear prediction system for machining, using ML models (ensemble learning) on sensor-fusion features, which is equipment health monitoring and falls under predictive maintenance. It deploys on an NPU board with Docker for real-time analysis, which indicates edge inference. Data origin is not explicit, so C5 is NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NPU board (model not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "machine tool (cutting tool wear)",
+  "sensors": "NR (sensor fusion)",
+  "signals": "NR (multi-sensor signals)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:14:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1835,
+  "output_tokens": 330,
+  "article_id": "S00199",
+  "doi": "10.1109/indin58382.2024.10774399",
+  "title": "Towards an Effective Tool Wear Monitoring System with an AI Model Management Platform",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study builds a tool wear prediction system for machining, using ML models (ensemble learning) on sensor-fusion features, which is equipment health monitoring and falls under predictive maintenance. It deploys on an NPU board with Docker for real-time analysis, which indicates edge inference. Data origin is not explicit, so C5 is NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NPU board (model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"machine tool (cutting tool wear)\",\"sensors\":\"NR (sensor fusion)\",\"signals\":\"NR (multi-sensor signals)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

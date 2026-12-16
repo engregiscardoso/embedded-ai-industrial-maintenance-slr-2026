@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study uses a synthetic IIoT dataset of 500,000 machine records, so validation is not on real data (C5 NOT_MET). It reports tests in Python and gives no embedded or edge deployment (C4 NR). Maintenance is only one of several optimization goals, alongside scheduling and efficiency.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "industrial machines (generic)",
+  "sensors": "NR",
+  "signals": "temperature, vibration, power usage, coolant amount, hydraulic pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:28:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2079,
+  "output_tokens": 305,
+  "article_id": "S00540",
+  "doi": "10.1007/s43926-026-00527-z",
+  "title": "Intelligent optimization and efficiency improvement model for enterprise operation processes based on deep learning and the Internet of Things",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study uses a synthetic IIoT dataset of 500,000 machine records, so validation is not on real data (C5 NOT_MET). It reports tests in Python and gives no embedded or edge deployment (C4 NR). Maintenance is only one of several optimization goals, alongside scheduling and efficiency.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"industrial machines (generic)\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, power usage, coolant amount, hydraulic pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

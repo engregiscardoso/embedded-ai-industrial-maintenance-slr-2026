@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (C4 NR)",
+  "justification": "Real cement-plant EVS fan data (vibration, power, speed, pressure, temperature) is used to implement online and offline ML models for predictive maintenance and early anomaly detection. The abstract claims suitability for edge deployment, but no edge hardware is used or described and real-time deployment is left as future work, so C4 is NR rather than NOT_MET. NR on C4 and C6 does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "EVS fan system in a cement plant (fan and motor)",
+  "sensors": "Vibration sensors (P1 fan side, P2 motor side), pressure, temperature; power and speed measurements. Models NR.",
+  "signals": "vibration, power consumption, speed, pressure, temperature, raw meal flow rate",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "736",
+  "title": "online learning for sustainable predictive maintenance in dynamic industrial environments: a case study in cement manufacturing",
+  "file": "online learning for sustainable predictive maintenance in dynamic industrial environments a case study in cement manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "method: 5 Theoretical and practical implications",
+    "results: 4 Results and analysis",
+    "conclusion: 6 Conclusion and perspectives"
+  ],
+  "chars_sent": 25834,
+  "truncated": false,
+  "input_tokens": 10353,
+  "output_tokens": 400,
+  "usage": {
+    "input_tokens": 10353,
+    "output_tokens": 400,
+    "estimated_cost_usd": 0.024706,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (C4 NR)\",\"justification\":\"Real cement-plant EVS fan data (vibration, power, speed, pressure, temperature) is used to implement online and offline ML models for predictive maintenance and early anomaly detection. The abstract claims suitability for edge deployment, but no edge hardware is used or described and real-time deployment is left as future work, so C4 is NR rather than NOT_MET. NR on C4 and C6 does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"EVS fan system in a cement plant (fan and motor)\",\"sensors\":\"Vibration sensors (P1 fan side, P2 motor side), pressure, temperature; power and speed measurements. Models NR.\",\"signals\":\"vibration, power consumption, speed, pressure, temperature, raw meal flow rate\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

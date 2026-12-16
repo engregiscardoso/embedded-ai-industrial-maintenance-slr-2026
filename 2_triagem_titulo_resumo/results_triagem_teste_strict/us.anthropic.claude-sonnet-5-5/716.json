@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (C4 NR)",
+  "justification": "The study covers milling tool condition monitoring and RUL prediction in manufacturing (predictive maintenance). It trains regression models (CatBoost etc.) on real vibration data from an Arduino/MPU6050 DAQ. The abstract does not say whether inference runs on the microcontroller; the Arduino appears to be used only for data acquisition, so C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino microcontroller (DAQ only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "end mill tool (milling machine)",
+  "sensors": "MPU6050 accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:13:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2050,
+  "output_tokens": 343,
+  "article_id": "716",
+  "doi": "10.1016/j.measurement.2025.118153",
+  "title": "prediction of remaining useful life of milling tool using a low-cost data acquisition system",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (C4 NR)\",\"justification\":\"The study covers milling tool condition monitoring and RUL prediction in manufacturing (predictive maintenance). It trains regression models (CatBoost etc.) on real vibration data from an Arduino/MPU6050 DAQ. The abstract does not say whether inference runs on the microcontroller; the Arduino appears to be used only for data acquisition, so C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino microcontroller (DAQ only)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"end mill tool (milling machine)\",\"sensors\":\"MPU6050 accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

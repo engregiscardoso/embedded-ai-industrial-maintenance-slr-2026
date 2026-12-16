@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "WhisperNet is a TinyML 1D-CNN with temporal attention, quantized for Arm Cortex-M MCUs, for real-time anomaly detection and predictive maintenance of industrial machinery from vibration signals. It is evaluated on the CWRU bearing dataset, which holds real bench data. The inference time, power and memory figures indicate on-device inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arm Cortex-M microcontroller (specific model NR)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU)",
+  "sensors": "NR (accelerometer data from the CWRU dataset)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:59:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1776,
+  "output_tokens": 338,
+  "article_id": "363",
+  "doi": "10.1109/ICCSP68173.2026.11539405",
+  "title": "whispernet: an on-device tinyml architecture for real-time anomaly detection in industrial machinery",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"WhisperNet is a TinyML 1D-CNN with temporal attention, quantized for Arm Cortex-M MCUs, for real-time anomaly detection and predictive maintenance of industrial machinery from vibration signals. It is evaluated on the CWRU bearing dataset, which holds real bench data. The inference time, power and memory figures indicate on-device inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arm Cortex-M microcontroller (specific model NR)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU)\",\"sensors\":\"NR (accelerometer data from the CWRU dataset)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

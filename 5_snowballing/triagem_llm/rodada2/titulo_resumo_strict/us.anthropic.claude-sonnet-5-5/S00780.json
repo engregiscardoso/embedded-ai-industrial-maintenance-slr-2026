@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper presents a smart-sensor for diagnosing induction motor faults (broken rotor bars, misalignment) using STFT, LDA and an FFNN, validated on a laboratory test bench. C1, C2 and C3 are met. Embedded inference is not stated explicitly (only 'on-site' diagnosis is mentioned), so C4 is NR, which does not exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (broken rotor bars, misalignment)",
+  "sensors": "low-cost non-invasive triaxial stray flux sensor",
+  "signals": "stray flux (axial, radial) during start-up transient, STFT",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1982,
+  "output_tokens": 349,
+  "article_id": "S00780",
+  "doi": "10.3390/s20051477",
+  "title": "Smart-Sensor for the Automatic Detection of Electromechanical Faults in Induction Motors Based on the Transient Stray Flux Analysis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper presents a smart-sensor for diagnosing induction motor faults (broken rotor bars, misalignment) using STFT, LDA and an FFNN, validated on a laboratory test bench. C1, C2 and C3 are met. Embedded inference is not stated explicitly (only 'on-site' diagnosis is mentioned), so C4 is NR, which does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (broken rotor bars, misalignment)\",\"sensors\":\"low-cost non-invasive triaxial stray flux sensor\",\"signals\":\"stray flux (axial, radial) during start-up transient, STFT\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

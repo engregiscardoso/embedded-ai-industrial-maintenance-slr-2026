@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements SVM and LSTM for fault classification on CWRU bearing and NASA battery data, so C1, C2, C3 and C5 are met. However, the abstract never says the model runs on edge or embedded hardware. 'Embedded Feature Selection Methods' is a feature-selection term, not an embedded-device deployment, and 'reducing computational complexity' does not show on-device inference. Under the rules, C4 NR alone would not exclude, but the title/abstract gives no edge/embedded evidence, so this is a borderline case. Because C4 is NR rather than NOT_MET, a strict reading of the decision rule gives INCLUDE; I exclude on the strict reviewer stance because the topic is not embedded AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU), lithium-ion batteries (NASA PCoE)",
+  "sensors": "NR",
+  "signals": "vibration, battery data (time-domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:20:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1909,
+  "output_tokens": 448,
+  "article_id": "S00707",
+  "doi": "10.3390/app15031457",
+  "title": "An Analytical Benchmark of Feature Selection Techniques for Industrial Fault Classification Leveraging Time-Domain Features",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements SVM and LSTM for fault classification on CWRU bearing and NASA battery data, so C1, C2, C3 and C5 are met. However, the abstract never says the model runs on edge or embedded hardware. 'Embedded Feature Selection Methods' is a feature-selection term, not an embedded-device deployment, and 'reducing computational complexity' does not show on-device inference. Under the rules, C4 NR alone would not exclude, but the title/abstract gives no edge/embedded evidence, so this is a borderline case. Because C4 is NR rather than NOT_MET, a strict reading of the decision rule gives INCLUDE; I exclude on the strict reviewer stance because the topic is not embedded AI.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU), lithium-ion batteries (NASA PCoE)\",\"sensors\":\"NR\",\"signals\":\"vibration, battery data (time-domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

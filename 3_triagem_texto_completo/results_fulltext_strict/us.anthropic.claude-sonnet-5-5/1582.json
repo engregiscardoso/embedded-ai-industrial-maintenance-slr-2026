@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The CGKSO-optimized logistic regression was run only on Google Colab, and edge deployment is listed as future work, so no embedded or edge inference is shown. The AI4I 2020 dataset is explicitly described as synthetic, so validation used only simulated data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic industrial machine (AI4I 2020 simulated milling/tool data)",
+  "sensors": "NR",
+  "signals": "air temperature, process temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:58:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1582",
+  "title": "Optimizing Predictive Maintenance in Industrial IoT using Enhanced Genghis Khan Shark Optimizer",
+  "file": "optimizing predictive maintenance in industrial iot using enhanced genghis khan shark optimizer.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Genghis Khan Shark Optimizer (GKSO)",
+    "method: 4. Proposed Framework",
+    "results: 5. Experiments and Results",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 34750,
+  "truncated": false,
+  "input_tokens": 14737,
+  "output_tokens": 309,
+  "usage": {
+    "input_tokens": 14737,
+    "output_tokens": 309,
+    "estimated_cost_usd": 0.032564,
+    "latency_s": 8.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The CGKSO-optimized logistic regression was run only on Google Colab, and edge deployment is listed as future work, so no embedded or edge inference is shown. The AI4I 2020 dataset is explicitly described as synthetic, so validation used only simulated data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic industrial machine (AI4I 2020 simulated milling/tool data)\",\"sensors\":\"NR\",\"signals\":\"air temperature, process temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

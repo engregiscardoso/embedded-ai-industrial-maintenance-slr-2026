@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses IIoT/industrial automation with a CNN-LSTM model trained and evaluated for real-time fault/anomaly detection on industrial sensor data (vibration, temperature, pressure) from a public dataset, framed as enabling proactive maintenance and equipment health monitoring. Edge inference is explicitly indicated throughout (EAD-IoTNet on edge nodes) and no criterion is violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial equipment/machines",
+  "sensors": "vibration, temperature, pressure",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:56:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "656",
+  "title": "proactive anomaly detection framework utilizing edge-driven ubiquitous iot for industrial automation systems",
+  "file": "Proactive_Anomaly_Detection_Framework_Utilizing_Edge-Driven_Ubiquitous_IoT_for_Industrial_Automation_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROBLEM STATEMENT",
+    "method: IV. PROPOSED METHODOLOGY",
+    "results: V. RESULT AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORKS"
+  ],
+  "chars_sent": 21819,
+  "truncated": false,
+  "input_tokens": 5287,
+  "output_tokens": 4469,
+  "usage": {
+    "input_tokens": 5287,
+    "output_tokens": 4469,
+    "estimated_cost_usd": 0.041127,
+    "latency_s": 29.2
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper addresses IIoT/industrial automation with a CNN-LSTM model trained and evaluated for real-time fault/anomaly detection on industrial sensor data (vibration, temperature, pressure) from a public dataset, framed as enabling proactive maintenance and equipment health monitoring. Edge inference is explicitly indicated throughout (EAD-IoTNet on edge nodes) and no criterion is violated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"industrial equipment/machines\",\n \"sensors\": \"vibration, temperature, pressure\",\n \"signals\": \"vibration, temperature, pressure\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

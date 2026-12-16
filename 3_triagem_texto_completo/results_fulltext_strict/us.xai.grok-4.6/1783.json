@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a quantized CAE-BiLSTM anomaly detector on Arduino for real-time fault detection (tilting/jamming) on a physical BDB 825 industrial drilling machine using 6-axis IMU data collected from the equipment; a held-out real test set is used for evaluation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno / Arduino microcontroller with TensorFlow Lite Micro",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BDB 825 diamond dry drilling machine",
+  "sensors": "6-axis IMU WSEN-EVAL ISDS (accelerometer + gyroscope)",
+  "signals": "acceleration, gyroscope, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:18:53-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1783",
+  "title": "Real-Time Anomaly Detection with LSTM-Autoencoder Network on Microcontrollers for Industrial Applications",
+  "file": "real-time anomaly detection with lstm-autoencoder network on microcontrollers for industrial applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 DATA COLLECTION",
+    "method: 4 METHODOLOGY",
+    "results: 5 DISCUSSION",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 19954,
+  "truncated": false,
+  "input_tokens": 5048,
+  "output_tokens": 3539,
+  "usage": {
+    "input_tokens": 5048,
+    "output_tokens": 3539,
+    "estimated_cost_usd": 0.034463,
+    "latency_s": 23.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements a quantized CAE-BiLSTM anomaly detector on Arduino for real-time fault detection (tilting/jamming) on a physical BDB 825 industrial drilling machine using 6-axis IMU data collected from the equipment; a held-out real test set is used for evaluation.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Arduino Uno / Arduino microcontroller with TensorFlow Lite Micro\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"BDB 825 diamond dry drilling machine\",\n  \"sensors\": \"6-axis IMU WSEN-EVAL ISDS (accelerometer + gyroscope)\",\n  \"signals\": \"acceleration, gyroscope, vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

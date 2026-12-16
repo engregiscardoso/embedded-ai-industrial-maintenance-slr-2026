@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies CNN/VAE transfer-learning fault diagnosis for bearings in an intelligent manufacturing and IIoT context. The MSDF-VAE and LAE models are deployed and run at an edge server (Intel i5 with a GTX 1060 GPU) in a cloud-edge framework. Validation uses the real public CWRU bearing dataset. The edge hardware is a small server rather than a microcontroller, but it is still resource-limited edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge server: Intel Core i5 dual-core CPU, 16 GB RAM, GTX 1060 Super GPU",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearings (CWRU dataset)",
+  "sensors": "accelerometers (vibration sensors, drive end)",
+  "signals": "vibration (converted to CWT time-frequency images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00218",
+  "title": "msdf-vae: a cloud–edge collaborative method for fault diagnosis based on transfer learning",
+  "file": "S00218 - msdf-vae a cloud-edge collaborative method for fault diagnosis based on transfer learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. MULTISCALE FEATURE TRANSFER-BASED FAULT DIAGNOSIS",
+    "method: IV. CLOUDEDGE COLLABORATIVE FRAMEWORK FOR FAULT DIAGNOSIS",
+    "method: V. CASE STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 40275,
+  "truncated": false,
+  "input_tokens": 15901,
+  "output_tokens": 412,
+  "usage": {
+    "input_tokens": 15901,
+    "output_tokens": 412,
+    "estimated_cost_usd": 0.035922,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies CNN/VAE transfer-learning fault diagnosis for bearings in an intelligent manufacturing and IIoT context. The MSDF-VAE and LAE models are deployed and run at an edge server (Intel i5 with a GTX 1060 GPU) in a cloud-edge framework. Validation uses the real public CWRU bearing dataset. The edge hardware is a small server rather than a microcontroller, but it is still resource-limited edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge server: Intel Core i5 dual-core CPU, 16 GB RAM, GTX 1060 Super GPU\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"motor bearings (CWRU dataset)\",\"sensors\":\"accelerometers (vibration sensors, drive end)\",\"signals\":\"vibration (converted to CWT time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

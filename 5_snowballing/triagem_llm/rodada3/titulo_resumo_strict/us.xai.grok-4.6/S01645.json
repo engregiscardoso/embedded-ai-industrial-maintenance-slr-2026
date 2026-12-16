@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The work targets industrial induction motors with short-circuit turn fault detection as the core task, implements a multilayer perceptron, and deploys it on an FPGA for online in-situ inference. Phase-current measurements and reported classification accuracy indicate physical validation rather than simulation-only work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "low-cost low-range purpose-specific FPGA board",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (stator winding turns)",
+  "sensors": "phase current sensors",
+  "signals": "current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T17:51:13-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1215,
+  "output_tokens": 2015,
+  "article_id": "S01645",
+  "doi": "10.3390/pr13030815",
+  "title": "Detection of Short-Circuit Faults in Induction Motor Winding Turns Using a Neural Network and Its Implementation in FPGA",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4\",\n  \"justification\": \"The work targets industrial induction motors with short-circuit turn fault detection as the core task, implements a multilayer perceptron, and deploys it on an FPGA for online in-situ inference. Phase-current measurements and reported classification accuracy indicate physical validation rather than simulation-only work.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"low-cost low-range purpose-specific FPGA board\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"induction motor (stator winding turns)\",\n  \"sensors\": \"phase current sensors\",\n  \"signals\": \"current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

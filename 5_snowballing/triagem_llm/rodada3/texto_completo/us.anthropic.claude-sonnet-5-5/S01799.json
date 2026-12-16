@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies random forests to a public vibration dataset from a lab test rig for fault diagnosis. C1, C2 and C3 are met. The text never states that inference runs on an embedded or edge device. It only calls the method 'lightweight' and gives an operation count, so the edge criterion is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "induction motor rotating test rig (belt drive, bearing housings, rotor disk)",
+  "sensors": "4 PCB 352C33 accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01799",
+  "title": "lightweight decision-level multi-sensor fusion for rotating machinery fault diagnosis under controlled sensor degradation",
+  "file": "S01799 - lightweight decision-level multi-sensor fusion for rotating machinery fault diagnosis under controlled sensor degradation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHODS",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 14977,
+  "truncated": false,
+  "input_tokens": 7139,
+  "output_tokens": 306,
+  "usage": {
+    "input_tokens": 7139,
+    "output_tokens": 306,
+    "estimated_cost_usd": 0.017338,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies random forests to a public vibration dataset from a lab test rig for fault diagnosis. C1, C2 and C3 are met. The text never states that inference runs on an embedded or edge device. It only calls the method 'lightweight' and gives an operation count, so the edge criterion is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"induction motor rotating test rig (belt drive, bearing housings, rotor disk)\",\"sensors\":\"4 PCB 352C33 accelerometers\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

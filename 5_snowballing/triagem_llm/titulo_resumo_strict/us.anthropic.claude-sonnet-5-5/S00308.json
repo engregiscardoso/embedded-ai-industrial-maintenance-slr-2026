@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial condition-monitoring application (quay cranes) using OCC-SVM on real vibration data. However, the discord detection runs at a central server, so inference is not on edge or embedded hardware. The 'constrained environment' check is vague and does not establish edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "quay cranes",
+  "sensors": "add-on IoT vibration sensors; crane PLC sensors",
+  "signals": "vibration, PLC load data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:19:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2036,
+  "output_tokens": 291,
+  "article_id": "S00308",
+  "doi": "10.1016/j.aei.2024.102444",
+  "title": "Unsupervised constrained discord detection in IoT-based online crane monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial condition-monitoring application (quay cranes) using OCC-SVM on real vibration data. However, the discord detection runs at a central server, so inference is not on edge or embedded hardware. The 'constrained environment' check is vague and does not establish edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"quay cranes\",\"sensors\":\"add-on IoT vibration sensors; crane PLC sensors\",\"signals\":\"vibration, PLC load data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

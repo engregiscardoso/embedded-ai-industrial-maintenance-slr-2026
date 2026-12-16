@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work targets industrial machining TCM on an industrial lathe, with k-means and ridge regression actually trained and used for tool-wear estimation. Inference is supported on a standalone Raspberry Pi 4 setup using real insert lifetime data; C6 is not stated in the title/abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "cutting tool inserts on industrial lathe",
+  "sensors": "PVDF accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T17:51:32-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1102,
+  "output_tokens": 1698,
+  "article_id": "S01646",
+  "doi": "10.1016/j.measurement.2025.117183",
+  "title": "Development of a resource-efficient real-time vibration-based tool condition monitoring system using PVDF accelerometers",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The work targets industrial machining TCM on an industrial lathe, with k-means and ridge regression actually trained and used for tool-wear estimation. Inference is supported on a standalone Raspberry Pi 4 setup using real insert lifetime data; C6 is not stated in the title/abstract.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 4\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"cutting tool inserts on industrial lathe\",\n  \"sensors\": \"PVDF accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

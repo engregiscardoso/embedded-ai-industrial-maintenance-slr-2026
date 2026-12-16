@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C5,C6; C4 (NR)",
+  "justification": "The study evaluates implemented RUL models for predictive maintenance on real public battery and bearing datasets, including a physical bearing test bench. It reports single-thread host measurements emulating an edge-compute budget, but does not explicitly establish that inference actually runs on edge or embedded hardware; C4 is therefore NR, not a basis for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Electrical motor bearings and lithium-ion batteries",
+  "sensors": "Horizontal and vertical accelerometers; battery voltage, current, and temperature measurements",
+  "signals": "Vibration; voltage, current, temperature, discharge capacity and other battery health indicators",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:24:25-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1365",
+  "title": "A Deployment-Oriented Methodology for Remaining Useful Life Estimation Across Electrical Motors and Battery Benchmarks",
+  "file": "A_Deployment-Oriented_Methodology_for_Remaining_Useful_Life_Estimation_Across_Electrical_Motors_and_Battery_Benchmarks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: I. STATISTICAL SIGNIFICANCE OF THE REPORTED DIFFERENCES",
+    "method: V. LIMITATIONS AND FUTURE WORK",
+    "results: IV. EXPERIMENTAL RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 119999,
+  "truncated": true,
+  "input_tokens": 28359,
+  "output_tokens": 1641,
+  "usage": {
+    "input_tokens": 28359,
+    "output_tokens": 1641,
+    "estimated_cost_usd": 0.003656,
+    "latency_s": 13.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C5,C6; C4 (NR)\",\"justification\":\"The study evaluates implemented RUL models for predictive maintenance on real public battery and bearing datasets, including a physical bearing test bench. It reports single-thread host measurements emulating an edge-compute budget, but does not explicitly establish that inference actually runs on edge or embedded hardware; C4 is therefore NR, not a basis for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Electrical motor bearings and lithium-ion batteries\",\"sensors\":\"Horizontal and vertical accelerometers; battery voltage, current, and temperature measurements\",\"signals\":\"Vibration; voltage, current, temperature, discharge capacity and other battery health indicators\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

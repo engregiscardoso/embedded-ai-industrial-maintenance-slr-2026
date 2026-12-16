@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "Title and abstract focus on real-time anomaly detection and multi-task deep learning (MLP, CNN, LSTM, GRU) for industrial conveyor belt systems in an Industry 4.0 context, with models trained on high-frequency sensor data and explicitly deployed/optimized for TinyML inference on STM32 MCU to enable predictive maintenance. Anomaly detection and real-time equipment health monitoring are central, with evaluation of classification (99% accuracy) and regression tasks. C4 is MET via on-device TinyML; C5 and C6 are NR as data source (real vs. simulated) and publication type are not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 MCU",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial conveyors",
+  "sensors": "vibration, motor current, belt speed sensors",
+  "signals": "vibration, motor current, belt speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:18:00-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1356,
+  "output_tokens": 294,
+  "article_id": "96",
+  "doi": "10.1063/5.0309148",
+  "title": "real-time anomaly detection for industrial conveyors using multi-task deep learning and tinyml",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"Title and abstract focus on real-time anomaly detection and multi-task deep learning (MLP, CNN, LSTM, GRU) for industrial conveyor belt systems in an Industry 4.0 context, with models trained on high-frequency sensor data and explicitly deployed/optimized for TinyML inference on STM32 MCU to enable predictive maintenance. Anomaly detection and real-time equipment health monitoring are central, with evaluation of classification (99% accuracy) and regression tasks. C4 is MET via on-device TinyML; C5 and C6 are NR as data source (real vs. simulated) and publication type are not explicitly stated.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"STM32 MCU\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"industrial conveyors\",\n  \"sensors\": \"vibration, motor current, belt speed sensors\",\n  \"signals\": \"vibration, motor current, belt speed\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

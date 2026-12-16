@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study applies a CNN-based wear severity assessment to worn-surface images from a roller-ring test rig, which meets the industrial, maintenance, AI and real-data criteria. However, it never deploys inference on an embedded or edge device. The only hardware described is a digital microscope and a computer, so the edge/embedded requirement is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "roller-ring friction pair (roller bearing slip contact test rig)",
+  "sensors": "digital microscope 30x with eight angular light sources (photometric stereo)",
+  "signals": "images (2D worn surface and reconstructed 3D topography)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00154",
+  "title": "comparison-embedded evidence-cnn model for fuzzy assessment of wear severity using multi-dimensional surface images",
+  "file": "S00154 - comparison-embedded evidence-cnn model for fuzzy assessment of wear severity using multi-dimensional surface images.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Materials and methods",
+    "method: 3 Verification",
+    "results: 4 Discussion and outlook",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 50916,
+  "truncated": false,
+  "input_tokens": 20268,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 20268,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.044036,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study applies a CNN-based wear severity assessment to worn-surface images from a roller-ring test rig, which meets the industrial, maintenance, AI and real-data criteria. However, it never deploys inference on an embedded or edge device. The only hardware described is a digital microscope and a computer, so the edge/embedded requirement is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"roller-ring friction pair (roller bearing slip contact test rig)\",\"sensors\":\"digital microscope 30x with eight angular light sources (photometric stereo)\",\"signals\":\"images (2D worn surface and reconstructed 3D topography)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

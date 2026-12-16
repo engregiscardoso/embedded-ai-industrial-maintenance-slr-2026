@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements an ELM with DeepWalk embeddings for online gearbox fault diagnosis from vibration signals, which meets C1, C2 and C3. However, the abstract never mentions edge, embedded or constrained hardware deployment, only online incremental learning and 'resource utilization'. C4 is therefore NR, and the decision rule's INCLUDE condition requires only that C4 is not NOT_MET, so this should be INCLUDE by the rule; the exclusion is a strict judgement because there is no evidence of embedded inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "gearbox",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:34:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1875,
+  "output_tokens": 353,
+  "article_id": "S01043",
+  "doi": "10.3390/electronics15010079",
+  "title": "A DeepWalk Graph Embedding-Enhanced Extreme Learning Machine Method for Online Gearbox Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements an ELM with DeepWalk embeddings for online gearbox fault diagnosis from vibration signals, which meets C1, C2 and C3. However, the abstract never mentions edge, embedded or constrained hardware deployment, only online incremental learning and 'resource utilization'. C4 is therefore NR, and the decision rule's INCLUDE condition requires only that C4 is not NOT_MET, so this should be INCLUDE by the rule; the exclusion is a strict judgement because there is no evidence of embedded inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

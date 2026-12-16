@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The transformer is trained and evaluated on a PC with an RTX 3080 GPU and 32 GB RAM. Inference latency (1.85 ms) and memory (about 2.4 GB) are measured on that workstation. No embedded, edge or microcontroller deployment is reported, and the 'real-time' claim rests on workstation measurements. The CWRU and MFPT bearing data and the fault-detection focus satisfy C1, C2, C3 and C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings in an electric motor (CWRU and MFPT test benches)",
+  "sensors": "accelerometers (models not given)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:28:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "8",
+  "title": "transformer with multi-head attention mechanism for bearing fault detection",
+  "file": "transformer with multi-head attention mechanism for bearing fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Transformer with a multi-head attention mechanism",
+    "method: 3. The proposed methodology",
+    "method: 4. Application on bearing dataset",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 51669,
+  "truncated": false,
+  "input_tokens": 18508,
+  "output_tokens": 352,
+  "usage": {
+    "input_tokens": 18508,
+    "output_tokens": 352,
+    "estimated_cost_usd": 0.040536,
+    "latency_s": 4.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The transformer is trained and evaluated on a PC with an RTX 3080 GPU and 32 GB RAM. Inference latency (1.85 ms) and memory (about 2.4 GB) are measured on that workstation. No embedded, edge or microcontroller deployment is reported, and the 'real-time' claim rests on workstation measurements. The CWRU and MFPT bearing data and the fault-detection focus satisfy C1, C2, C3 and C5.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings in an electric motor (CWRU and MFPT test benches)\",\"sensors\":\"accelerometers (models not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

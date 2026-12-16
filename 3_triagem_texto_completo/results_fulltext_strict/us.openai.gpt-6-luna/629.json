@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates predictive maintenance for factory equipment, implements LSTM, Random Forest, and reinforcement-learning models, and reports a manufacturing-plant deployment using Azure IoT Edge hardware. The text describes real industrial sensor and historical equipment data; peer-review status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Azure IoT Edge (8 vCPUs, 32 GB RAM); Raspberry Pi 4 clusters are also described for preprocessing",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "motors, conveyors, pumps",
+  "sensors": "industrial-grade accelerometers, thermocouples, vibration sensors",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:34-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "629",
+  "title": "adaptive data processing framework for enhanced predictive maintenance in industrial iot ecosystems",
+  "file": "adaptive data processing framework for enhanced predictive maintenance in industrial iot ecosystems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED ARCHITECTURE",
+    "results: IV. IMPLEMENTATION AND RESULTS",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19557,
+  "truncated": false,
+  "input_tokens": 4983,
+  "output_tokens": 859,
+  "usage": {
+    "input_tokens": 4983,
+    "output_tokens": 859,
+    "estimated_cost_usd": 0.000928,
+    "latency_s": 7.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates predictive maintenance for factory equipment, implements LSTM, Random Forest, and reinforcement-learning models, and reports a manufacturing-plant deployment using Azure IoT Edge hardware. The text describes real industrial sensor and historical equipment data; peer-review status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Azure IoT Edge (8 vCPUs, 32 GB RAM); Raspberry Pi 4 clusters are also described for preprocessing\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"motors, conveyors, pumps\",\"sensors\":\"industrial-grade accelerometers, thermocouples, vibration sensors\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"BOTH\"}"
+}

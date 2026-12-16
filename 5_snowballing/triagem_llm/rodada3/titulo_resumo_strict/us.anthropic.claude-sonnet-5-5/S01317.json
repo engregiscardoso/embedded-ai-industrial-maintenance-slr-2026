@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a multitask 1DCNN for wheelset bearing fault diagnosis on a wheelset bearing data set. The title says 'lightweight', but the abstract never mentions edge, embedded or on-device deployment. Embedded inference (C4) is therefore not shown. C4 NR alone would not exclude, but the strict reading of 'lightweight' without any deployment evidence leaves the embedded focus unsupported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "wheelset bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:07:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1814,
+  "output_tokens": 683,
+  "article_id": "S01317",
+  "doi": "10.1109/tim.2020.3017900",
+  "title": "Multitask Learning Based on Lightweight 1DCNN for Fault Diagnosis of Wheelset Bearings",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a multitask 1DCNN for wheelset bearing fault diagnosis on a wheelset bearing data set. The title says 'lightweight', but the abstract never mentions edge, embedded or on-device deployment. Embedded inference (C4) is therefore not shown. C4 NR alone would not exclude, but the strict reading of 'lightweight' without any deployment evidence leaves the embedded focus unsupported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wheelset bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nUnder the decision rule, this record would formally be INCLUDE, because C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET. My JSON above reached EXCLUDE with the wrong rationale, and the correct decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Fault diagnosis of wheelset bearings with a multitask lightweight 1DCNN, evaluated on a wheelset bearing data set, meets the industrial, maintenance and AI criteria. Edge or embedded deployment is not stated (C4 NR), which is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wheelset bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

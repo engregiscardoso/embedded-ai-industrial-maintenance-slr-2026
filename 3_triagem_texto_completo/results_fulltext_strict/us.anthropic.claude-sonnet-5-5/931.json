@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it is a real textile plant, it classifies machine stops for predictive maintenance, and it uses AdaBoost. The ESP32 only acquires and transmits data to a server with MongoDB. Nothing in the text shows the model running on an embedded or edge device, so the AI appears to run on a server or PC. The decision rule excludes on NOT_MET, not on NR, so this exclusion is a strict judgement. C4 is marked NR rather than NOT_MET, and the edge part is clearly only data acquisition.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 on a custom PCB (data acquisition and transmission only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "circular knitting machines",
+  "sensors": "machine speed sensor, yarn feeder sensors, stop detection sensors (feeder, gate, idle, lycra, needle), proximity sensor; models not given",
+  "signals": "PWM signals for machine speed and stops, event durations",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "931",
+  "title": "enhancing predictive maintenance in industrial iot through machine learning models",
+  "file": "enhancing predictive maintenance in industrial iot through machine learning models.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM IMPLEMENTATION",
+    "method: IV. DATASET",
+    "method: VI. CONCLUTION",
+    "results: V. RESULT AND DISCUSSION:"
+  ],
+  "chars_sent": 20512,
+  "truncated": false,
+  "input_tokens": 8244,
+  "output_tokens": 446,
+  "usage": {
+    "input_tokens": 8244,
+    "output_tokens": 446,
+    "estimated_cost_usd": 0.020948,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it is a real textile plant, it classifies machine stops for predictive maintenance, and it uses AdaBoost. The ESP32 only acquires and transmits data to a server with MongoDB. Nothing in the text shows the model running on an embedded or edge device, so the AI appears to run on a server or PC. The decision rule excludes on NOT_MET, not on NR, so this exclusion is a strict judgement. C4 is marked NR rather than NOT_MET, and the edge part is clearly only data acquisition.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 on a custom PCB (data acquisition and transmission only)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"circular knitting machines\",\"sensors\":\"machine speed sensor, yarn feeder sensors, stop detection sensors (feeder, gate, idle, lycra, needle), proximity sensor; models not given\",\"signals\":\"PWM signals for machine speed and stops, event durations\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

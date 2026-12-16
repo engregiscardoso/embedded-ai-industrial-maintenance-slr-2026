@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4, C5",
+  "justification": "The model was trained and evaluated on a Windows workstation with an NVIDIA GPU, and no edge or embedded deployment was tested. The authors admit the model may not suit resource-constrained edge devices and that real-time deployment suitability still needs evaluation. The 'IIoT Edge Computing' dataset is described as simulated and the second dataset is network-attack traffic, so the data are not clearly real equipment data and the work is not equipment maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (workstation with Intel CPU, 32 GB RAM and NVIDIA GPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Smart manufacturing process (Fuzzy PID controller data), not a specific machine",
+  "sensors": "NR",
+  "signals": "IIoT sensor data (pressure, temperature, vibration, network latency, edge processing time); network traffic for Edge-IIoT",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:30:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00538",
+  "title": "data-driven hybrid deep learning architecture for predictive failure analysis in edge computing-enabled iiot environment",
+  "file": "S00538 - Data-Driven Hybrid Deep Learning Architecture for Predictive Failure Analysis in Edge Computing-Enabled IIoT Environment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Review of Existing Works",
+    "method: 3 Proposed Framework",
+    "results: 4 Performance Evaluation",
+    "conclusion: 5 Conclusion and Future Work"
+  ],
+  "chars_sent": 56617,
+  "truncated": false,
+  "input_tokens": 22812,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 22812,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.049874,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4, C5\",\"justification\":\"The model was trained and evaluated on a Windows workstation with an NVIDIA GPU, and no edge or embedded deployment was tested. The authors admit the model may not suit resource-constrained edge devices and that real-time deployment suitability still needs evaluation. The 'IIoT Edge Computing' dataset is described as simulated and the second dataset is network-attack traffic, so the data are not clearly real equipment data and the work is not equipment maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (workstation with Intel CPU, 32 GB RAM and NVIDIA GPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Smart manufacturing process (Fuzzy PID controller data), not a specific machine\",\"sensors\":\"NR\",\"signals\":\"IIoT sensor data (pressure, temperature, vibration, network latency, edge processing time); network traffic for Edge-IIoT\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

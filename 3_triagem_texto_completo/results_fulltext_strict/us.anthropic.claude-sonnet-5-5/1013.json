@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies DeepESN and LSTM anomaly detection to energy data from a real metal-filter production line, framed as predictive maintenance. The system runs on a Raspberry Pi edge device that sends alerts to the cloud. Real field data was used, but the anomalies in the validation and test sets were emulated by adding noise.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi (edge device) with Seneca S604 smart meter",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Automated metal filter production line (punching press, asynchronous and brushless motors)",
+  "sensors": "Seneca S604 three-phase smart meter / network analyzer (88 energy variables)",
+  "signals": "Electrical energy parameters (current, voltage, power, power factor, THD, harmonics, frequency)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1013",
+  "title": "deepesn neural networks for industrial predictive maintenance through anomaly detection from production energy data",
+  "file": "DeepESN Neural Networks for Industrial Predictive Maintenance through Anomaly Detection from Production Energy Data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 4. Anomaly Detection Method Based on DeepESN",
+    "method: 5. Experimental Setup",
+    "method: 6. Materials and Methods",
+    "results: 7. Results and Discussion",
+    "conclusion: 8. Conclusions"
+  ],
+  "chars_sent": 46990,
+  "truncated": false,
+  "input_tokens": 17564,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 17564,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.038988,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies DeepESN and LSTM anomaly detection to energy data from a real metal-filter production line, framed as predictive maintenance. The system runs on a Raspberry Pi edge device that sends alerts to the cloud. Real field data was used, but the anomalies in the validation and test sets were emulated by adding noise.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi (edge device) with Seneca S604 smart meter\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Automated metal filter production line (punching press, asynchronous and brushless motors)\",\"sensors\":\"Seneca S604 three-phase smart meter / network analyzer (88 energy variables)\",\"signals\":\"Electrical energy parameters (current, voltage, power, power factor, THD, harmonics, frequency)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

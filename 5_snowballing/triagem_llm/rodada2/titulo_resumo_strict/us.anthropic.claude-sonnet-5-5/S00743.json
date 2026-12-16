@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A BLDC motor test bench with an ADXL345 accelerometer and a Raspberry Pi 4 runs a 1D CNN locally on the edge device to classify motor faults (imbalance, misalignment, bearing wear), so the study is about predictive maintenance diagnosis. Data were acquired from a physical motor at several speeds. Publication status is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BLDC motor",
+  "sensors": "ADXL345 tri-axial accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:21:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1830,
+  "output_tokens": 325,
+  "article_id": "S00743",
+  "doi": "10.1109/raeeucci67649.2026.11504862",
+  "title": "Vibration-Based Predictive Maintenance for Motors Using Edge AI",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A BLDC motor test bench with an ADXL345 accelerometer and a Raspberry Pi 4 runs a 1D CNN locally on the edge device to classify motor faults (imbalance, misalignment, bearing wear), so the study is about predictive maintenance diagnosis. Data were acquired from a physical motor at several speeds. Publication status is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BLDC motor\",\"sensors\":\"ADXL345 tri-axial accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

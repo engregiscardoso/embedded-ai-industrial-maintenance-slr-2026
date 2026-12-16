@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "Bearing fault diagnosis for rotating machinery is the central focus. A lightweight S-AlexNet CNN is trained on a PC and its parameters are transplanted to an STM32H743 MCU, where inference runs on the edge. Validation used the real CWRU dataset and a self-built physical test bench, and the work is a peer-reviewed Electronics 2023 paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H743VIT6 MCU (2 MB Flash, 1060 KB SRAM)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (CWRU SKF6203; self-built NSK 6012 test bench)",
+  "sensors": "PCB352C03 single-axis accelerometer with NI PXIe-4492 acquisition; CWRU accelerometer",
+  "signals": "vibration (converted to 32x32 grayscale images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00295",
+  "title": "an edge intelligent method for bearing fault diagnosis based on a parameter transplantation convolutional neural network",
+  "file": "S00295 - an edge intelligent method for bearing fault diagnosis based on a parameter transplantation convolutional neural network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. A CNN Model Based on Embedded Systems",
+    "method: 3. Parameter Training and Transplantation",
+    "results: 4. Experimental Validation",
+    "conclusion: 5. Conclusions and Future Research"
+  ],
+  "chars_sent": 46611,
+  "truncated": false,
+  "input_tokens": 18630,
+  "output_tokens": 419,
+  "usage": {
+    "input_tokens": 18630,
+    "output_tokens": 419,
+    "estimated_cost_usd": 0.04145,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"Bearing fault diagnosis for rotating machinery is the central focus. A lightweight S-AlexNet CNN is trained on a PC and its parameters are transplanted to an STM32H743 MCU, where inference runs on the edge. Validation used the real CWRU dataset and a self-built physical test bench, and the work is a peer-reviewed Electronics 2023 paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H743VIT6 MCU (2 MB Flash, 1060 KB SRAM)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (CWRU SKF6203; self-built NSK 6012 test bench)\",\"sensors\":\"PCB352C03 single-axis accelerometer with NI PXIe-4492 acquisition; CWRU accelerometer\",\"signals\":\"vibration (converted to 32x32 grayscale images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

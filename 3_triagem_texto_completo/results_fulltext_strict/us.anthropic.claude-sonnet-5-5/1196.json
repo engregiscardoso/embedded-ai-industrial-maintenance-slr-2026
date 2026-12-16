@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements ML/DL (RF, LSTM, CNN) for predictive maintenance (time-to-failure) on the real 2018 PHM ion mill etching dataset, so C1, C2, C3 and C5 are met. However, nothing indicates embedded or edge deployment. Feature reduction is motivated only by computational cost, with no edge hardware or inference location mentioned. The strict reading is therefore that C4 is not shown, and the study does not belong in an Embedded/Edge AI review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Ion mill etching (IME) tool in semiconductor manufacturing (flow-cool system)",
+  "sensors": "NR",
+  "signals": "Multivariate sensor time series (24 features every 4 s, including flow-cool pressure)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1196",
+  "title": "an efficient fault-prediction mechanism for improving yield in industry 5.0",
+  "file": "an efficient fault-prediction mechanism for improving yield in industry 50.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTAL ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 19388,
+  "truncated": false,
+  "input_tokens": 7641,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 7641,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.019212,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements ML/DL (RF, LSTM, CNN) for predictive maintenance (time-to-failure) on the real 2018 PHM ion mill etching dataset, so C1, C2, C3 and C5 are met. However, nothing indicates embedded or edge deployment. Feature reduction is motivated only by computational cost, with no edge hardware or inference location mentioned. The strict reading is therefore that C4 is not shown, and the study does not belong in an Embedded/Edge AI review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Ion mill etching (IME) tool in semiconductor manufacturing (flow-cool system)\",\"sensors\":\"NR\",\"signals\":\"Multivariate sensor time series (24 features every 4 s, including flow-cool pressure)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

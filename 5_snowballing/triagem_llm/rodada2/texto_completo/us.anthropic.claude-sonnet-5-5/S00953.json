@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Gear fault diagnosis (7 classes) with an MSCNN-MKD CNN distilled to a lightweight model and deployed on an Orange Pi AI Pro edge node (Ascend AI processor, Arm CPU), with 1.07 ms inference. Validated on real vibration data from a physical manipulator/gear test platform. Peer-review status is not stated explicitly but the paper appears to be a conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Orange Pi AI Pro (Ascend AI processor, 4-core 64-bit Arm)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "parallel shaft gear system driven by servo motor (manipulator rotation platform)",
+  "sensors": "four acceleration sensors (models NR), data acquisition device",
+  "signals": "vibration (4-channel, 20 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00953",
+  "title": "application of edge computing based on multiscale convolutional neural networks in gear fault diagnosis",
+  "file": "S00953 - application of edge computing based on multiscale convolutional neural networks in gear fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHOD",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 20429,
+  "truncated": false,
+  "input_tokens": 8673,
+  "output_tokens": 405,
+  "usage": {
+    "input_tokens": 8673,
+    "output_tokens": 405,
+    "estimated_cost_usd": 0.021396,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Gear fault diagnosis (7 classes) with an MSCNN-MKD CNN distilled to a lightweight model and deployed on an Orange Pi AI Pro edge node (Ascend AI processor, Arm CPU), with 1.07 ms inference. Validated on real vibration data from a physical manipulator/gear test platform. Peer-review status is not stated explicitly but the paper appears to be a conference paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Orange Pi AI Pro (Ascend AI processor, 4-core 64-bit Arm)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"parallel shaft gear system driven by servo motor (manipulator rotation platform)\",\"sensors\":\"four acceleration sensors (models NR), data acquisition device\",\"signals\":\"vibration (4-channel, 20 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

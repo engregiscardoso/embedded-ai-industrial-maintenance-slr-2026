@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper centers on predictive maintenance and fault detection for an induction motor tested on a physical lathe in a laboratory. It implements an SVM classifier and FFT processing locally on an Arduino platform; C6 is NR because peer-review status and publication year are not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Mega",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "AEG AM 100 LZ 4 three-phase induction motor on a Pinacho A.75 lathe",
+  "sensors": "YHDC SCT013-030 current clamp; AD623 instrumentation amplifier and OP113 operational amplifier for signal conditioning",
+  "signals": "motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:49:26-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1956",
+  "title": "Predictive Maintenance in Electrical Machines: An Edge Computing Approach",
+  "file": "predictive maintenance in electrical machines an edge computing approach.pdf",
+  "sections_status": "partial_no_method_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: Input power analysis.",
+    "results: IV. EXPERIMENTAL RESULTS"
+  ],
+  "chars_sent": 22517,
+  "truncated": false,
+  "input_tokens": 6295,
+  "output_tokens": 550,
+  "usage": {
+    "input_tokens": 6295,
+    "output_tokens": 550,
+    "estimated_cost_usd": 0.000905,
+    "latency_s": 5.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper centers on predictive maintenance and fault detection for an induction motor tested on a physical lathe in a laboratory. It implements an SVM classifier and FFT processing locally on an Arduino platform; C6 is NR because peer-review status and publication year are not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Mega\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AEG AM 100 LZ 4 three-phase induction motor on a Pinacho A.75 lathe\",\"sensors\":\"YHDC SCT013-030 current clamp; AD623 instrumentation amplifier and OP113 operational amplifier for signal conditioning\",\"signals\":\"motor current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

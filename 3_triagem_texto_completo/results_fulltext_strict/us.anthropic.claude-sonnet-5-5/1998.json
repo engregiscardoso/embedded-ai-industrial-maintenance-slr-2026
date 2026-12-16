@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The DNN (ResNet-50) classification runs on cloud servers (Classification Layer). The edge and fog nodes only acquire data and convert it to grayscale images, so AI inference is not on the edge or an embedded device. The IMS NASA bearing dataset is real and the focus is maintenance, but C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi mentioned only as a possible fog node for image transformation; not used for inference",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (IMS/NASA endurance test rig, Rexnord ZA-2115)",
+  "sensors": "accelerometers (two per bearing, 8 total)",
+  "signals": "vibration (20.48 kHz), converted to 2D grayscale images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1998",
+  "title": "An AI-based Prediction-as-a-Service Model for Estimating Machine Bearing Health Status in Industry 4.0 5G Applications",
+  "file": "an ai-based prediction-as-a-service model for estimating machine bearing health status in industry 40 5g applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE AND IMPLEMENTATION",
+    "method: IV. IMPLEMENTATION AND TECHNICAL DETAILS",
+    "results: V. EXPERIMENTAL EVALUATION",
+    "conclusion: VI. CONCLUSIONS"
+  ],
+  "chars_sent": 29312,
+  "truncated": false,
+  "input_tokens": 11657,
+  "output_tokens": 377,
+  "usage": {
+    "input_tokens": 11657,
+    "output_tokens": 377,
+    "estimated_cost_usd": 0.027084,
+    "latency_s": 4.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The DNN (ResNet-50) classification runs on cloud servers (Classification Layer). The edge and fog nodes only acquire data and convert it to grayscale images, so AI inference is not on the edge or an embedded device. The IMS NASA bearing dataset is real and the focus is maintenance, but C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi mentioned only as a possible fog node for image transformation; not used for inference\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (IMS/NASA endurance test rig, Rexnord ZA-2115)\",\"sensors\":\"accelerometers (two per bearing, 8 total)\",\"signals\":\"vibration (20.48 kHz), converted to 2D grayscale images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

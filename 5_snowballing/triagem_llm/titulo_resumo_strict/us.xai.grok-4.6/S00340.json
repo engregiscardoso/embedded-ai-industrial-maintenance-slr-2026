@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C3,C4",
+  "justification": "The work addresses communication-anomaly monitoring of IIoT nodes via a data center, not predictive/prescriptive maintenance, diagnosis, prognosis or equipment health monitoring (C2 NOT_MET). No AI/ML model is stated as implemented (C3 NR). The method is explicitly data-center-based, so inference is not on embedded/edge hardware (C4 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial IoT node / networked node equipment",
+  "sensors": "NR",
+  "signals": "communication / network traffic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T14:51:40-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1127,
+  "output_tokens": 1903,
+  "article_id": "S00340",
+  "doi": "10.3233/faia250267",
+  "title": "An Online Monitoring Method for the Operating Status of Industrial IoT Devices Based on a Data Center",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2,C3,C4\",\n  \"justification\": \"The work addresses communication-anomaly monitoring of IIoT nodes via a data center, not predictive/prescriptive maintenance, diagnosis, prognosis or equipment health monitoring (C2 NOT_MET). No AI/ML model is stated as implemented (C3 NR). The method is explicitly data-center-based, so inference is not on embedded/edge hardware (C4 NOT_MET).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"NOT_MET\", \"C3\": \"NR\", \"C4\": \"NOT_MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"industrial IoT node / networked node equipment\",\n  \"sensors\": \"NR\",\n  \"signals\": \"communication / network traffic\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

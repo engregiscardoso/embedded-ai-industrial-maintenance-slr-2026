@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A quantized 1D-CNN for unbalance fault classification in rotating machinery was trained on 192 real vibration records from a physical test bench and deployed on an Artix-7 FPGA (INT8, 101.84 ms per inference, 16/16 correct on-board). The on-board test uses stored preprocessed records rather than live streaming, but inference does run on embedded hardware. Maintenance focus is condition monitoring and fault diagnosis, so C2 is met, though it is not framed as prescriptive.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Nexys A7-100T with Xilinx Artix-7 XC7A100T FPGA",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating disc/rotor test bench with induced static unbalance",
+  "sensors": "ADXL345 triaxial MEMS accelerometer (PmodACL)",
+  "signals": "vibration (triaxial acceleration, 200 Hz, 1024 samples)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01217",
+  "title": "fpga-based quantized 1d-cnn for real-time mechanical unbalance classification in rotating machinery",
+  "file": "S01217 - fpga-based quantized 1d-cnn for real-time mechanical unbalance classification in rotating machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. SYSTEM ARCHITECTURE AND SPECIFICATIONS",
+    "method: IV. SYSTEM DESCRIPTION AND MECHANICAL UNBALANCE MODEL",
+    "results: V. VIBRATION ACQUISITION, DATASET CONSTRUCTION, AND ANALYSIS METHODOLOGY",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 52982,
+  "truncated": false,
+  "input_tokens": 21415,
+  "output_tokens": 444,
+  "usage": {
+    "input_tokens": 21415,
+    "output_tokens": 444,
+    "estimated_cost_usd": 0.04727,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A quantized 1D-CNN for unbalance fault classification in rotating machinery was trained on 192 real vibration records from a physical test bench and deployed on an Artix-7 FPGA (INT8, 101.84 ms per inference, 16/16 correct on-board). The on-board test uses stored preprocessed records rather than live streaming, but inference does run on embedded hardware. Maintenance focus is condition monitoring and fault diagnosis, so C2 is met, though it is not framed as prescriptive.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Nexys A7-100T with Xilinx Artix-7 XC7A100T FPGA\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating disc/rotor test bench with induced static unbalance\",\"sensors\":\"ADXL345 triaxial MEMS accelerometer (PmodACL)\",\"signals\":\"vibration (triaxial acceleration, 200 Hz, 1024 samples)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

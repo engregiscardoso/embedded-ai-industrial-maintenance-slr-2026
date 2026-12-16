@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) and C3 (NR)",
+  "justification": "The study addresses predictive maintenance of machine tools in manufacturing (C1, C2 met). It applies text mining and computational linguistics to log files, and the abstract does not clearly say that an AI/ML model was implemented. There is also no indication of edge or embedded inference, since the algorithm is integrated in a cyber-physical system with a Digital Twin. With C3 unclear, the core criteria are not all met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "machine tool",
+  "sensors": "NR",
+  "signals": "machine control log files (execution parameters)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:46:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1840,
+  "output_tokens": 326,
+  "article_id": "1970",
+  "doi": "10.1016/j.procs.2022.01.276",
+  "title": "Text mining techniques for the management of predictive maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) and C3 (NR)\",\"justification\":\"The study addresses predictive maintenance of machine tools in manufacturing (C1, C2 met). It applies text mining and computational linguistics to log files, and the abstract does not clearly say that an AI/ML model was implemented. There is also no indication of edge or embedded inference, since the algorithm is integrated in a cyber-physical system with a Digital Twin. With C3 unclear, the core criteria are not all met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"machine tool\",\"sensors\":\"NR\",\"signals\":\"machine control log files (execution parameters)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

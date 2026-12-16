@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4,C5",
+  "justification": "The study forecasts network faults (latency, jitter, retransmissions) in TSN to trigger FRER activation. This is network reliability management, not maintenance of industrial machines or equipment health monitoring. The abstract mentions no edge or embedded inference, and the evaluation uses a Python-based simulation environment, so the data appear simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "TSN industrial network links",
+  "sensors": "NR",
+  "signals": "network KPIs (latency, jitter, retransmission rate)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:33:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1847,
+  "output_tokens": 317,
+  "article_id": "S01005",
+  "doi": "10.3390/iot6040060",
+  "title": "BiLSTM-Based Fault Anticipation for Predictive Activation of FRER in Time-Sensitive Industrial Networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4,C5\",\"justification\":\"The study forecasts network faults (latency, jitter, retransmissions) in TSN to trigger FRER activation. This is network reliability management, not maintenance of industrial machines or equipment health monitoring. The abstract mentions no edge or embedded inference, and the evaluation uses a Python-based simulation environment, so the data appear simulated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"TSN industrial network links\",\"sensors\":\"NR\",\"signals\":\"network KPIs (latency, jitter, retransmission rate)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The study is an IoT condition-monitoring setup on real DC motor/AC generator benches. The IoT2040 gateway only acquires and streams vibration data, and the analysis (statistical classification-based signal decomposition and time-frequency analysis) runs in the cloud or offline. The abstract does not describe ML/AI models, and inference is not on edge hardware, so the edge part is acquisition only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "IoT2040 Gateway (acquisition/streaming only); myRIO for local acquisition",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC motors coupled to AC generator",
+  "sensors": "vibration sensors on motor shaft",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1934,
+  "output_tokens": 362,
+  "article_id": "S01269",
+  "doi": "10.1109/jiot.2018.2835724",
+  "title": "IoT-Based Vibration Analytics of Electrical Machines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The study is an IoT condition-monitoring setup on real DC motor/AC generator benches. The IoT2040 gateway only acquires and streams vibration data, and the analysis (statistical classification-based signal decomposition and time-frequency analysis) runs in the cloud or offline. The abstract does not describe ML/AI models, and inference is not on edge hardware, so the edge part is acquisition only.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"IoT2040 Gateway (acquisition/streaming only); myRIO for local acquisition\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DC motors coupled to AC generator\",\"sensors\":\"vibration sensors on motor shaft\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

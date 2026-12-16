@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper applies an LSTM-VAE for fault detection on a real maritime diesel engine, so C1, C2, C3 and C5 are met. It never mentions embedded, edge or on-device inference, and the 'online' detection algorithm is not tied to any constrained hardware. The decision rule makes NR on C4 non-excluding, but nothing in the text indicates edge deployment, so the study does not fit an Embedded/Edge AI review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "marine diesel engine (R/V Gunnerus), air filter clogging fault",
+  "sensors": "9 logging system sensors on the diesel engine (models not given)",
+  "signals": "multivariate engine sensor time series at 1 Hz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00092",
+  "title": "fault detection with lstm-based variational autoencoder for maritime components",
+  "file": "S00092 - fault detection with lstm-based variational autoencoder for maritime components.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: IV. EXPERIMENTAL STUDY",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 33754,
+  "truncated": false,
+  "input_tokens": 13368,
+  "output_tokens": 375,
+  "usage": {
+    "input_tokens": 13368,
+    "output_tokens": 375,
+    "estimated_cost_usd": 0.030486,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper applies an LSTM-VAE for fault detection on a real maritime diesel engine, so C1, C2, C3 and C5 are met. It never mentions embedded, edge or on-device inference, and the 'online' detection algorithm is not tied to any constrained hardware. The decision rule makes NR on C4 non-excluding, but nothing in the text indicates edge deployment, so the study does not fit an Embedded/Edge AI review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"marine diesel engine (R/V Gunnerus), air filter clogging fault\",\"sensors\":\"9 logging system sensors on the diesel engine (models not given)\",\"signals\":\"multivariate engine sensor time series at 1 Hz\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

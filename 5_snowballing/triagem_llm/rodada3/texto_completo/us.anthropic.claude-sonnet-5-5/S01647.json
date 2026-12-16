@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The edge device (ESP8266 with ADXL345) only acquires and transmits data. The MSCNN-LSTM inference runs on a cloud/central server, and the paper states that edge devices handle only data collection and transmission, not processing. C1-C3 and C5 are met, but C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Custom PCB with ESP8266 (ESP-12F) Wi-Fi module and ADXL345 accelerometer, used only for acquisition and transmission",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "250 W three-phase induction motor with RS6202 ball bearings (outer race and ball faults)",
+  "sensors": "ADXL345 3-axis MEMS accelerometer; stator current measurement on the board",
+  "signals": "vibration (3-axis, 3.2 kHz sampling)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01647",
+  "title": "a low cost iot-based hybrid multiscale cnn-lstm approach for bearing fault diagnosis using low sampling rate vibration data",
+  "file": "S01647 - a low cost iot-based hybrid multiscale cnn-lstm approach for bearing fault diagnosis using low sampling rate vibration data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. The Proposed Method 3-1. Fault Diagnosis Model",
+    "method: 4. Experiments",
+    "results: 4-3. Data Processing and Results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 36774,
+  "truncated": false,
+  "input_tokens": 13972,
+  "output_tokens": 400,
+  "usage": {
+    "input_tokens": 13972,
+    "output_tokens": 400,
+    "estimated_cost_usd": 0.031944,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The edge device (ESP8266 with ADXL345) only acquires and transmits data. The MSCNN-LSTM inference runs on a cloud/central server, and the paper states that edge devices handle only data collection and transmission, not processing. C1-C3 and C5 are met, but C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Custom PCB with ESP8266 (ESP-12F) Wi-Fi module and ADXL345 accelerometer, used only for acquisition and transmission\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"250 W three-phase induction motor with RS6202 ball bearings (outer race and ball faults)\",\"sensors\":\"ADXL345 3-axis MEMS accelerometer; stator current measurement on the board\",\"signals\":\"vibration (3-axis, 3.2 kHz sampling)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

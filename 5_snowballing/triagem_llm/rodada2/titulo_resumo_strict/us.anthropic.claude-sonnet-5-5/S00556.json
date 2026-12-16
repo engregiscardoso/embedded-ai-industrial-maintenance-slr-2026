@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses bearing faults in machinery using AE signals and an SVM classifier, and it runs inference on an FPGA multicore (64 PEs, Virtex-7) for real-time operation. The abstract does not state the data origin explicitly, but AE signals sampled at 1 MHz imply physical measurements, so no criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx Virtex-7 FPGA multicore (64 processing elements at 50 MHz); compared against TI TMS320C6713/C6748 DSPs",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "acoustic emission sensor (1 MHz sampling)",
+  "signals": "acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:13:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1912,
+  "output_tokens": 364,
+  "article_id": "S00556",
+  "doi": "10.1109/tie.2014.2361317",
+  "title": "An FPGA-Based Multicore System for Real-Time Bearing Fault Diagnosis Using Ultrasampling Rate AE Signals",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses bearing faults in machinery using AE signals and an SVM classifier, and it runs inference on an FPGA multicore (64 PEs, Virtex-7) for real-time operation. The abstract does not state the data origin explicitly, but AE signals sampled at 1 MHz imply physical measurements, so no criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx Virtex-7 FPGA multicore (64 processing elements at 50 MHz); compared against TI TMS320C6713/C6748 DSPs\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"acoustic emission sensor (1 MHz sampling)\",\"signals\":\"acoustic emission\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

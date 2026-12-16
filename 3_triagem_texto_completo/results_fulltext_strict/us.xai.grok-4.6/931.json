@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "ESP32 is used only for sensor data acquisition and wireless transmission to a server/MongoDB; AdaBoost training, evaluation and classification occur on retrieved historical data (PC/server), with no on-device or local inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "circular knitting machine",
+  "sensors": "machine speed sensors, yarn feeder sensors, stop-detection sensors, proximity sensor",
+  "signals": "speed, steps, PWM, stop events",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:43:51-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "931",
+  "title": "enhancing predictive maintenance in industrial iot through machine learning models",
+  "file": "enhancing predictive maintenance in industrial iot through machine learning models.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM IMPLEMENTATION",
+    "method: IV. DATASET",
+    "method: VI. CONCLUTION",
+    "results: V. RESULT AND DISCUSSION:"
+  ],
+  "chars_sent": 20512,
+  "truncated": false,
+  "input_tokens": 5088,
+  "output_tokens": 2955,
+  "usage": {
+    "input_tokens": 5088,
+    "output_tokens": 2955,
+    "estimated_cost_usd": 0.030697,
+    "latency_s": 24.8
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"ESP32 is used only for sensor data acquisition and wireless transmission to a server/MongoDB; AdaBoost training, evaluation and classification occur on retrieved historical data (PC/server), with no on-device or local inference.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ESP32\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"circular knitting machine\",\n \"sensors\": \"machine speed sensors, yarn feeder sensors, stop-detection sensors, proximity sensor\",\n \"signals\": \"speed, steps, PWM, stop events\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

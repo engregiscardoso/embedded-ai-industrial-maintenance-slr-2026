@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study monitors hydrogen COPVs on a physical test bench using DFOS, with a linear regression residual as a damage indicator. The text does not report any embedded or edge deployment of the model, and the measurement system is a commercial LUNA ODiSI 6100 interrogator. Maintenance is central only as SHM/damage detection, and the ML is minimal (simple linear regression). With no edge component shown, the core of the review is not visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Type IV composite overwrapped pressure vessel (COPV) for hydrogen storage",
+  "sensors": "Distributed fiber optic sensors (OFDR, LUNA ODiSI 6100, Fibercore SM1500 fiber)",
+  "signals": "strain, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "592",
+  "title": "real-time monitoring of hydrogen composite pressure vessels using surface-applied distributed fiber optic sensors",
+  "file": "real-time monitoring of hydrogen composite pressure vessels using surface-applied distributed fiber optic sensors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 27002,
+  "truncated": false,
+  "input_tokens": 10262,
+  "output_tokens": 383,
+  "usage": {
+    "input_tokens": 10262,
+    "output_tokens": 383,
+    "estimated_cost_usd": 0.024354,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study monitors hydrogen COPVs on a physical test bench using DFOS, with a linear regression residual as a damage indicator. The text does not report any embedded or edge deployment of the model, and the measurement system is a commercial LUNA ODiSI 6100 interrogator. Maintenance is central only as SHM/damage detection, and the ML is minimal (simple linear regression). With no edge component shown, the core of the review is not visible.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Type IV composite overwrapped pressure vessel (COPV) for hydrogen storage\",\"sensors\":\"Distributed fiber optic sensors (OFDR, LUNA ODiSI 6100, Fibercore SM1500 fiber)\",\"signals\":\"strain, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

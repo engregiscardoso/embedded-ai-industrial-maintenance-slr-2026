@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Experimental bench with an induction motor and accelerometers; a k-NN classifier assigns ISO 2372 vibration severity for predictive maintenance. The 'smartbox' gateways (NI DAQ and Arduino with EtherCAT shield) incorporate the ML classification, which indicates embedded/edge inference, though the text does not detail where it runs. No criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino board with EtherCAT Shield; NI DAQ 6008 (smartbox gateway)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor with misalignment setup",
+  "sensors": "accelerometers on different axes (models NR)",
+  "signals": "vibration (velocity, FFT)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1338",
+  "title": "predictive maintenance of induction motors in the context of industry 4.0",
+  "file": "predictive maintenance of induction motors in the context of industry 40.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. IIoT and Cyber-Physical Systems",
+    "method: 3. OPC Servers",
+    "method: 4. Industrial Communications",
+    "results: 5. Case Study Predictive Maintenance in Induction Motors based on Vibrations Analysis",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 16219,
+  "truncated": false,
+  "input_tokens": 6712,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 6712,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.017134,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Experimental bench with an induction motor and accelerometers; a k-NN classifier assigns ISO 2372 vibration severity for predictive maintenance. The 'smartbox' gateways (NI DAQ and Arduino with EtherCAT shield) incorporate the ML classification, which indicates embedded/edge inference, though the text does not detail where it runs. No criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino board with EtherCAT Shield; NI DAQ 6008 (smartbox gateway)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor with misalignment setup\",\"sensors\":\"accelerometers on different axes (models NR)\",\"signals\":\"vibration (velocity, FFT)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses IIoT industrial systems and equipment health via a central predictive-maintenance anomaly-detection pipeline that actually trains and evaluates Isolation Forest, Autoencoder, LSTM, CNN and hybrid LSTM-CNN models. Inference is stated to run on an edge device (Raspberry Pi or NVIDIA Jetson) and validation uses the public NASA C-MAPSS set plus claimed real-world sensor streams; C6 details are absent but do not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi or NVIDIA Jetson",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "temperature, vibration, pressure, energy meters (49 parameters)",
+  "signals": "temperature, vibration, pressure, energy consumption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:59:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "618",
+  "title": "real-time anomaly detection in industrial iot: ai-based predictive maintenance",
+  "file": "real-time anomaly detection in industrial iot ai-based predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LITERATURE REVIEW",
+    "method: VII. ENHANCEMENTS AND FUTURE PROSPECTS",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND DISCUSSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 18269,
+  "truncated": false,
+  "input_tokens": 4449,
+  "output_tokens": 3693,
+  "usage": {
+    "input_tokens": 4449,
+    "output_tokens": 3693,
+    "estimated_cost_usd": 0.034162,
+    "latency_s": 25.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses IIoT industrial systems and equipment health via a central predictive-maintenance anomaly-detection pipeline that actually trains and evaluates Isolation Forest, Autoencoder, LSTM, CNN and hybrid LSTM-CNN models. Inference is stated to run on an edge device (Raspberry Pi or NVIDIA Jetson) and validation uses the public NASA C-MAPSS set plus claimed real-world sensor streams; C6 details are absent but do not trigger exclusion.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi or NVIDIA Jetson\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"turbofan engine\",\n  \"sensors\": \"temperature, vibration, pressure, energy meters (49 parameters)\",\n  \"signals\": \"temperature, vibration, pressure, energy consumption\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

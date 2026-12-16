@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The study centers on predictive vehicle-engine health monitoring and implements LightGBM with Bayesian optimization in an Edge–Fog–Cloud framework. However, its dataset is explicitly described as a toy dataset used to simulate vehicle-like engine behavior, rather than data from real equipment or an industrial environment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3 Model B edge units and Raspberry Pi 4 Model B fog units",
+  "inference_location": "edge",
+  "training_location": "edge/fog and cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "vehicle engine",
+  "sensors": "Temperature sensors, accelerometers, GPS modules are described for the architecture; sensor models NR",
+  "signals": "Air temperature, process temperature, rotational speed, torque, tool wear; accelerometer and GPS signals are mentioned for the architecture",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:13-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "819",
+  "title": "intelligent predictive maintenance: multivariate ml model optimization in an edge-fog-cloud environment",
+  "file": "intelligent predictive maintenance multivariate ml model optimization in an edge-fog-cloud environment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Proposed Edge-Fog-Cloud architecture",
+    "method: 4 Proposed prediction framework",
+    "results: 5 Experimental analysis",
+    "results: 6 Results and discussion",
+    "conclusion: 7 Conclusion"
+  ],
+  "chars_sent": 61246,
+  "truncated": false,
+  "input_tokens": 15610,
+  "output_tokens": 980,
+  "usage": {
+    "input_tokens": 15610,
+    "output_tokens": 980,
+    "estimated_cost_usd": 0.002051,
+    "latency_s": 8.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The study centers on predictive vehicle-engine health monitoring and implements LightGBM with Bayesian optimization in an Edge–Fog–Cloud framework. However, its dataset is explicitly described as a toy dataset used to simulate vehicle-like engine behavior, rather than data from real equipment or an industrial environment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 3 Model B edge units and Raspberry Pi 4 Model B fog units\",\"inference_location\":\"edge\",\"training_location\":\"edge/fog and cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"vehicle engine\",\"sensors\":\"Temperature sensors, accelerometers, GPS modules are described for the architecture; sensor models NR\",\"signals\":\"Air temperature, process temperature, rotational speed, torque, tool wear; accelerometer and GPS signals are mentioned for the architecture\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

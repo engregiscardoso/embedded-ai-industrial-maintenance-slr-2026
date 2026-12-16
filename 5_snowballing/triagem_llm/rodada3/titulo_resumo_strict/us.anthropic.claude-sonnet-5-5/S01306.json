@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The study covers fault diagnosis of IGBT and current sensor faults in an induction motor drive inverter, using FFT, ReliefF and a random vector functional link network (C1, C2, C3 met). However, the abstract does not say the model runs on embedded or edge hardware; it mentions only an online method and a real-time hardware-in-the-loop test. The data appear to be simulation or HIL based, but this is not explicit. Strictly, the edge/embedded element is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "three-phase PWM inverter (IGBTs and current sensors) in induction motor drive",
+  "sensors": "current sensors",
+  "signals": "three-phase currents (FFT spectrum)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:07:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1903,
+  "output_tokens": 380,
+  "article_id": "S01306",
+  "doi": "10.1109/tpel.2020.2994351",
+  "title": "An Online Data-Driven Method for Simultaneous Diagnosis of IGBT and Current Sensor Fault of Three-Phase PWM Inverter in Induction Motor Drives",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The study covers fault diagnosis of IGBT and current sensor faults in an induction motor drive inverter, using FFT, ReliefF and a random vector functional link network (C1, C2, C3 met). However, the abstract does not say the model runs on embedded or edge hardware; it mentions only an online method and a real-time hardware-in-the-loop test. The data appear to be simulation or HIL based, but this is not explicit. Strictly, the edge/embedded element is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"three-phase PWM inverter (IGBTs and current sensors) in induction motor drive\",\"sensors\":\"current sensors\",\"signals\":\"three-phase currents (FFT spectrum)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

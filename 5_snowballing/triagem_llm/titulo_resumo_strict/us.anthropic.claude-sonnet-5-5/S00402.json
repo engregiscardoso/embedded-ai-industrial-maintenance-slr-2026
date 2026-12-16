@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A recurrent spiking neural network runs on an FPGA accelerator at the edge to predict condenser fouling factor in a chiller as predictive maintenance. The model was trained on experimental data from controlled tests where the condenser was manually obstructed, which is real bench data. C1, C2, C3 and C4 are met, and C5 is met on the experimental data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA-based RSNN accelerator (low-power edge device)",
+  "inference_location": "edge",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "chiller condenser (fouling)",
+  "sensors": "pressure and temperature sensors",
+  "signals": "pressure, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:22:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1818,
+  "output_tokens": 331,
+  "article_id": "S00402",
+  "doi": "10.1109/smc58881.2025.11342629",
+  "title": "Toward Chiller Condenser Fouling Factor Prediction using Spiking EdgeAI",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A recurrent spiking neural network runs on an FPGA accelerator at the edge to predict condenser fouling factor in a chiller as predictive maintenance. The model was trained on experimental data from controlled tests where the condenser was manually obstructed, which is real bench data. C1, C2, C3 and C4 are met, and C5 is met on the experimental data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA-based RSNN accelerator (low-power edge device)\",\"inference_location\":\"edge\",\"training_location\":\"device\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"chiller condenser (fouling)\",\"sensors\":\"pressure and temperature sensors\",\"signals\":\"pressure, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

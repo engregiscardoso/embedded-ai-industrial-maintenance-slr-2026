@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial wind turbine bearing fault diagnosis with a CNN trained on real data (C1, C2, C3, C5 met). However, the model is only evaluated on a workstation. Parameters, FLOPs and training time are compared, and embedded deployment is mentioned only as a future possibility, with no edge or embedded inference implemented or tested. Since the review needs the AI to run on embedded or edge hardware, C4 is treated as not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine generator rolling bearing",
+  "sensors": "NR (vibration sensor, model not given)",
+  "signals": "vibration (GAF images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01523",
+  "title": "a lightweight neural network based on gaf and eca for bearing fault diagnosis",
+  "file": "S01523 - a lightweight neural network based on gaf and eca for bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Model Structure Design",
+    "method: 4. Test Verification",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 23455,
+  "truncated": false,
+  "input_tokens": 9645,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 9645,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.02279,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial wind turbine bearing fault diagnosis with a CNN trained on real data (C1, C2, C3, C5 met). However, the model is only evaluated on a workstation. Parameters, FLOPs and training time are compared, and embedded deployment is mentioned only as a future possibility, with no edge or embedded inference implemented or tested. Since the review needs the AI to run on embedded or edge hardware, C4 is treated as not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbine generator rolling bearing\",\"sensors\":\"NR (vibration sensor, model not given)\",\"signals\":\"vibration (GAF images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

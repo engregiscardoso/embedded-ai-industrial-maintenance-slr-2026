@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Raspberry Pi is explicitly described only as a signal acquisition system; SVM and RF are applied offline to the collected datasets, with no indication that inference runs on the Pi or any other constrained/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor",
+  "sensors": "MPU6050",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T14:29:11-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1131,
+  "output_tokens": 2986,
+  "article_id": "S00274",
+  "doi": "10.1109/etecte63967.2024.10824020",
+  "title": "Supervised Learning Approaches for Vibration Analysis and Anomaly Detection in Rotating Machines",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Raspberry Pi is explicitly described only as a signal acquisition system; SVM and RF are applied offline to the collected datasets, with no indication that inference runs on the Pi or any other constrained/edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"three-phase induction motor\",\n  \"sensors\": \"MPU6050\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

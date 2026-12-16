@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial fault diagnosis of beam pumping units. It implements a deep network and validates it on data from 45 real oil wells. However, it only claims a lightweight model with low computational load, and does not report edge, embedded or on-device deployment. Under the decision rule, C4 NR alone would not exclude, but the abstract is too weak on embedded inference to justify inclusion in a strict review. Marked EXCLUDE as a borderline case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "beam pumping unit (oilfield)",
+  "sensors": "NR",
+  "signals": "displacement and load time series (indicator diagram)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:19:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1844,
+  "output_tokens": 342,
+  "article_id": "S01577",
+  "doi": "10.1109/tsmc.2023.3328731",
+  "title": "A Lightweight Fault Diagnosis Method of Beam Pumping Units Based on Dynamic Warping Matching and Parallel Deep Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial fault diagnosis of beam pumping units. It implements a deep network and validates it on data from 45 real oil wells. However, it only claims a lightweight model with low computational load, and does not report edge, embedded or on-device deployment. Under the decision rule, C4 NR alone would not exclude, but the abstract is too weak on embedded inference to justify inclusion in a strict review. Marked EXCLUDE as a borderline case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"beam pumping unit (oilfield)\",\"sensors\":\"NR\",\"signals\":\"displacement and load time series (indicator diagram)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

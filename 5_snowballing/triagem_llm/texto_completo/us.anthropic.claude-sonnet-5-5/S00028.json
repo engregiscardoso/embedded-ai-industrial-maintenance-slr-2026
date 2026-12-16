@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial milling tool wear monitoring work using a CNN trained and tested on the real 2010 PHM dataset, so C1, C2, C3 and C5 are met. However, the text never mentions embedded, edge or on-device inference. The CNN was trained and evaluated offline on a dataset, and the in-process deployment is only planned. Under the strict reading, the embedded/edge requirement is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Milling ball endmill cutter (tool flank wear) on a CNC machine",
+  "sensors": "Kistler piezoelectric dynamometer 9255C (force); NI cDAQ 9191 with NI 9215 for acquisition",
+  "signals": "Cutting forces Fx, Fy, Fz encoded as GASF images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:18:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00028",
+  "title": "in-process tool wear prediction system based on machine learning techniques and force analysis",
+  "file": "S00028 - in-process tool wear prediction system based on machine learning techniques and force analysis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "results: 3. Result & Discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 18901,
+  "truncated": false,
+  "input_tokens": 7445,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 7445,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.01879,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial milling tool wear monitoring work using a CNN trained and tested on the real 2010 PHM dataset, so C1, C2, C3 and C5 are met. However, the text never mentions embedded, edge or on-device inference. The CNN was trained and evaluated offline on a dataset, and the in-process deployment is only planned. Under the strict reading, the embedded/edge requirement is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Milling ball endmill cutter (tool flank wear) on a CNC machine\",\"sensors\":\"Kistler piezoelectric dynamometer 9255C (force); NI cDAQ 9191 with NI 9215 for acquisition\",\"signals\":\"Cutting forces Fx, Fy, Fz encoded as GASF images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

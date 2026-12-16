@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4,C5",
+  "justification": "The paper is a conceptual methodology with no reported implementation, experiments, or results. The abstract mentions TensorFlow Lite on edge devices, but the body describes deployment on cloud platforms (SageMaker, Azure ML) and treats edge computing as future work. No real data or trained model is evaluated, so C3 is not demonstrated and C5 is not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "IIoT sensors (generic: vibration, temperature, pressure, sound)",
+  "signals": "vibration, temperature, pressure, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "467",
+  "title": "big data driven machine learning models for predictive maintenance in smart industries",
+  "file": "Big_Data_Driven_Machine_Learning_Models_For_Predictive_Maintenance_In_Smart_Industries.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EXISTING SOLUTIONS",
+    "method: III. METHODOLOGY",
+    "method: IV. FUTURE SCOPE",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 25984,
+  "truncated": false,
+  "input_tokens": 9478,
+  "output_tokens": 335,
+  "usage": {
+    "input_tokens": 9478,
+    "output_tokens": 335,
+    "estimated_cost_usd": 0.022306,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4,C5\",\"justification\":\"The paper is a conceptual methodology with no reported implementation, experiments, or results. The abstract mentions TensorFlow Lite on edge devices, but the body describes deployment on cloud platforms (SageMaker, Azure ML) and treats edge computing as future work. No real data or trained model is evaluated, so C3 is not demonstrated and C5 is not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"IIoT sensors (generic: vibration, temperature, pressure, sound)\",\"signals\":\"vibration, temperature, pressure, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

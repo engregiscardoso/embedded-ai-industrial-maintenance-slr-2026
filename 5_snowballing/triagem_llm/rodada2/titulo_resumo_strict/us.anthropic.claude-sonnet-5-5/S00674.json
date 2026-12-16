@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (C1), focuses on predictive maintenance of ball bearings (C2), and implements ML/DL models (C3). However, the abstract does not mention embedded or edge deployment; it only reports training time as a computation metric. Under the decision rule C4 NR alone does not exclude, but the study is a pure model comparison with no indication of edge inference, so I judge the embedded focus not shown and exclude it as strictly as the review requires.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "ball bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:18:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2027,
+  "output_tokens": 319,
+  "article_id": "S00674",
+  "doi": "10.3390/electronics13020438",
+  "title": "Comparative Analysis of Machine Learning Models for Predictive Maintenance of Ball Bearing Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (C1), focuses on predictive maintenance of ball bearings (C2), and implements ML/DL models (C3). However, the abstract does not mention embedded or edge deployment; it only reports training time as a computation metric. Under the decision rule C4 NR alone does not exclude, but the study is a pure model comparison with no indication of edge inference, so I judge the embedded focus not shown and exclude it as strictly as the review requires.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"ball bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

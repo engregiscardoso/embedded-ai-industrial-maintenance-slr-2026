@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses motor fault diagnosis from accelerometer vibration signals, tested in actual motor operation. It uses a decision-tree-inspired classifier implemented in pure analog hardware, so inference runs on-device on resource-constrained hardware. Whether this counts as 'AI/ML actually implemented' is borderline because the circuit is only inspired by a decision tree, but the classifier is implemented and evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Pure analog circuit filter matrix (decision-tree-inspired classifier)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "motor / rotating machinery",
+  "sensors": "accelerometer",
+  "signals": "vibration (analog)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:34:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2001,
+  "output_tokens": 351,
+  "article_id": "S01042",
+  "doi": "10.1109/tim.2025.3648101",
+  "title": "Motor Signal Processing and Fault Diagnosis Based on an Analog Circuit Inspired by a Machine Learning Algorithm",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses motor fault diagnosis from accelerometer vibration signals, tested in actual motor operation. It uses a decision-tree-inspired classifier implemented in pure analog hardware, so inference runs on-device on resource-constrained hardware. Whether this counts as 'AI/ML actually implemented' is borderline because the circuit is only inspired by a decision tree, but the classifier is implemented and evaluated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Pure analog circuit filter matrix (decision-tree-inspired classifier)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motor / rotating machinery\",\"sensors\":\"accelerometer\",\"signals\":\"vibration (analog)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

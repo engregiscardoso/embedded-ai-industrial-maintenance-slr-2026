@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NOT_MET)",
+  "justification": "The abstract describes Arduino-based data collection and signal monitoring using standard C coding, but does not report implementing an AI/ML model. Machine learning is mentioned as a general possibility for predictive maintenance, not as an evaluated part of this system.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno; ESP32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Intelligent manufacturing demonstration system, including spindle, tool holder, coolant system, control cabinet, and conveyor",
+  "sensors": "Sensors for spindle speed, spindle vibration, tool holder temperature, coolant level, control-cabinet temperature, and conveyor speed; models NR",
+  "signals": "Spindle speed, vibration, temperature, coolant level, and conveyor speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:00:44-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1203,
+  "output_tokens": 514,
+  "article_id": "920",
+  "doi": "10.1007/s12008-023-01453-y",
+  "title": "concept and development of iot-based e-maintenance platform for demonstrated system",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NOT_MET)\",\"justification\":\"The abstract describes Arduino-based data collection and signal monitoring using standard C coding, but does not report implementing an AI/ML model. Machine learning is mentioned as a general possibility for predictive maintenance, not as an evaluated part of this system.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno; ESP32\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Intelligent manufacturing demonstration system, including spindle, tool holder, coolant system, control cabinet, and conveyor\",\"sensors\":\"Sensors for spindle speed, spindle vibration, tool holder temperature, coolant level, control-cabinet temperature, and conveyor speed; models NR\",\"signals\":\"Spindle speed, vibration, temperature, coolant level, and conveyor speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

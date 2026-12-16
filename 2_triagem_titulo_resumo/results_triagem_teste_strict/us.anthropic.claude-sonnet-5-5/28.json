@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2, C4",
+  "justification": "The paper proposes a spatial-temporal transformer for energy demand forecasting, with maintenance only as a downstream use. It does not do fault detection, diagnosis, prognosis or health monitoring. The abstract also never mentions edge or embedded deployment, so C4 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "charging infrastructure / mobile power assets (energy demand)",
+  "sensors": "NR",
+  "signals": "energy demand time series (spatial-temporal)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T14:25:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "28",
+  "doi": "10.6180/jase.202610_33.064",
+  "title": "stgformer: a spatial-temporal transformer for energy-driven predictive maintenance in smart manufacturing"
+}

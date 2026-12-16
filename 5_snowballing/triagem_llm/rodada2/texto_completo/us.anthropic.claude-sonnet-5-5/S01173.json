@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "VARADE++ is an autoregressive deep-learning anomaly detector run in real time on edge hardware (Raspberry Pi 5, Jetson Xavier NX, Jetson AGX Orin) for an industrial KUKA robot in a pilot production line. It is validated on real sensor data from that robot and on the public SMD and Exathlon benchmarks. Maintenance focus is somewhat borderline (anomaly detection and process monitoring, with maintenance scheduling only as a possible countermeasure), but fault/anomaly detection for equipment health is the core.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 5, NVIDIA Jetson Xavier NX, NVIDIA Jetson AGX Orin (plus desktop PC i7 8700 as reference)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "KUKA LBR iiwa collaborative robot (7-axis) in a pilot production line",
+  "sensors": "DFRobot SEN0386 IMU on each of 7 joints; Eastron SDM230 single-phase energy meter via Olimex ESP32-EVB",
+  "signals": "angles, acceleration, angular velocity, temperature, energy/power (86 channels, 200 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01173",
+  "title": "varade++: an edge-friendly framework for real-time anomaly detection in production plants",
+  "file": "S01173 - varade++ an edge-friendly framework for real-time anomaly detection in production plants.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. BACKGROUND AND RELATED WORKS",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSIONS AND FUTURE WORK",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 61100,
+  "truncated": false,
+  "input_tokens": 22231,
+  "output_tokens": 537,
+  "usage": {
+    "input_tokens": 22231,
+    "output_tokens": 537,
+    "estimated_cost_usd": 0.049832,
+    "latency_s": 4.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"VARADE++ is an autoregressive deep-learning anomaly detector run in real time on edge hardware (Raspberry Pi 5, Jetson Xavier NX, Jetson AGX Orin) for an industrial KUKA robot in a pilot production line. It is validated on real sensor data from that robot and on the public SMD and Exathlon benchmarks. Maintenance focus is somewhat borderline (anomaly detection and process monitoring, with maintenance scheduling only as a possible countermeasure), but fault/anomaly detection for equipment health is the core.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 5, NVIDIA Jetson Xavier NX, NVIDIA Jetson AGX Orin (plus desktop PC i7 8700 as reference)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"KUKA LBR iiwa collaborative robot (7-axis) in a pilot production line\",\"sensors\":\"DFRobot SEN0386 IMU on each of 7 joints; Eastron SDM230 single-phase energy meter via Olimex ESP32-EVB\",\"signals\":\"angles, acceleration, angular velocity, temperature, energy/power (86 channels, 200 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

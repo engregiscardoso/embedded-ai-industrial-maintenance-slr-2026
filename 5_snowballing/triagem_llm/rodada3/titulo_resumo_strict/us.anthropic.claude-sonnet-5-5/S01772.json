@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a Random Forest with SHAP to RUL prediction on the NASA CMAPSS dataset. This is industrial predictive maintenance with implemented ML. However, the abstract never mentions edge, embedded or on-device inference (\"lightweight\" is not enough), and the data are simulated. CMAPSS is a simulated turbofan dataset, so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines (NASA CMAPSS FD001)",
+  "sensors": "NR",
+  "signals": "multivariate condition-monitoring sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1921,
+  "output_tokens": 336,
+  "article_id": "S01772",
+  "doi": "10.1109/fet68771.2026.11601724",
+  "title": "Baseline Explainable Framework for Remaining Useful Life Prediction of Rotating Equipment",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a Random Forest with SHAP to RUL prediction on the NASA CMAPSS dataset. This is industrial predictive maintenance with implemented ML. However, the abstract never mentions edge, embedded or on-device inference (\\\"lightweight\\\" is not enough), and the data are simulated. CMAPSS is a simulated turbofan dataset, so C5 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engines (NASA CMAPSS FD001)\",\"sensors\":\"NR\",\"signals\":\"multivariate condition-monitoring sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

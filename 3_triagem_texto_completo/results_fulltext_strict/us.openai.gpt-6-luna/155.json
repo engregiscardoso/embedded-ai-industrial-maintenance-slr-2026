@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates deep-learning wear-debris recognition for mechanical fault diagnosis and predictive maintenance using images collected on a physical test bench from oil samples. It reports inference performance on an RK3588 chip; the article is published in IEEE Transactions on Instrumentation and Measurement in 2026.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "RK3588 chip",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Mechanical equipment (specific equipment NR)",
+  "sensors": "OWDVS optical wear debris visual system",
+  "signals": "Wear debris images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:51-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "155",
+  "title": "lms-convnet: a cyclegan-augmented lightweight recognition model for wear debris",
+  "file": "LMS-ConvNet_A_CycleGAN-Augmented_Lightweight_Recognition_Model_for_Wear_Debris.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. METHODOLOGY",
+    "results: IV. EXPERIMENTS AND RESULT ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 26543,
+  "truncated": false,
+  "input_tokens": 6655,
+  "output_tokens": 629,
+  "usage": {
+    "input_tokens": 6655,
+    "output_tokens": 629,
+    "estimated_cost_usd": 0.00098,
+    "latency_s": 5.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates deep-learning wear-debris recognition for mechanical fault diagnosis and predictive maintenance using images collected on a physical test bench from oil samples. It reports inference performance on an RK3588 chip; the article is published in IEEE Transactions on Instrumentation and Measurement in 2026.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"RK3588 chip\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Mechanical equipment (specific equipment NR)\",\"sensors\":\"OWDVS optical wear debris visual system\",\"signals\":\"Wear debris images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

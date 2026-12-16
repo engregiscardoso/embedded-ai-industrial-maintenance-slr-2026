@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study classifies chip form in a turning process, which is a manufacturing application framed as PdM. Neural networks were trained and deployed on STM32 microcontrollers (X-CUBE-AI), with inference times of a few milliseconds measured on-device. The data are real cutting-force measurements from a Kistler dynamometer, taken from a prior experimental study.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32 NUCLEO-H743ZI2, B-U585IIOT02A, NUCLEO-F401RE",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "lathe / turning process (chip form classification)",
+  "sensors": "Kistler 9263 three-channel piezoelectric dynamometer",
+  "signals": "cutting forces (Fc, Ff, Fp) sampled at 2500 Hz, with LPA/Durbin predictor coefficients as features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "973",
+  "title": "a detailed study on algorithms for predictive maintenance in smart manufacturing: chip form classification using edge machine learning",
+  "file": "A_Detailed_Study_on_Algorithms_for_Predictive_Maintenance_in_Smart_Manufacturing_Chip_Form_Classification_Using_Edge_Machine_Learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MAINTENANCE",
+    "method: IV. EDGE ML",
+    "method: V. CASE STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 53356,
+  "truncated": false,
+  "input_tokens": 18419,
+  "output_tokens": 410,
+  "usage": {
+    "input_tokens": 18419,
+    "output_tokens": 410,
+    "estimated_cost_usd": 0.040938,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study classifies chip form in a turning process, which is a manufacturing application framed as PdM. Neural networks were trained and deployed on STM32 microcontrollers (X-CUBE-AI), with inference times of a few milliseconds measured on-device. The data are real cutting-force measurements from a Kistler dynamometer, taken from a prior experimental study.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32 NUCLEO-H743ZI2, B-U585IIOT02A, NUCLEO-F401RE\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"lathe / turning process (chip form classification)\",\"sensors\":\"Kistler 9263 three-channel piezoelectric dynamometer\",\"signals\":\"cutting forces (Fc, Ff, Fp) sampled at 2500 Hz, with LPA/Durbin predictor coefficients as features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

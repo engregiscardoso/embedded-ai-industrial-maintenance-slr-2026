@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study proposes a lightweight CNN for bearing fault diagnosis and tests it on the real XJTU-SY and SEU datasets, so C1, C2, C3 and C5 are met. The abstract reports only reduced FLOPs, parameters and inference time. It never mentions deployment on embedded or edge hardware, so lightweight design alone does not demonstrate C4. Since C4 is NR rather than NOT_MET, the strict reading under the decision rule is that the study does not show embedded/edge inference, so it is excluded as a borderline case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1862,
+  "output_tokens": 359,
+  "article_id": "S01767",
+  "doi": "10.1088/2631-8695/ae8804",
+  "title": "GLNet: a lightweight convolutional neural network for bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study proposes a lightweight CNN for bearing fault diagnosis and tests it on the real XJTU-SY and SEU datasets, so C1, C2, C3 and C5 are met. The abstract reports only reduced FLOPs, parameters and inference time. It never mentions deployment on embedded or edge hardware, so lightweight design alone does not demonstrate C4. Since C4 is NR rather than NOT_MET, the strict reading under the decision rule is that the study does not show embedded/edge inference, so it is excluded as a borderline case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

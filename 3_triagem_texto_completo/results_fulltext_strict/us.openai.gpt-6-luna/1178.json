@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study centers on predictive maintenance and downtime estimation for industrial machines, implements and evaluates supervised ML models, and states that maintenance estimation is performed at the network edge by IEC servers. It reports evaluation using the NASA Turbofan Jet Engine dataset and is identified as a 2023 IEEE conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "IEC servers; specific hardware not reported",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "Turbofan jet engines / industrial machines",
+  "sensors": "Not specified; dataset features include air temperature, process temperature, rotational speed, torque, and tool wear",
+  "signals": "Air temperature, process temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:15:07-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1178",
+  "title": "a combined approach of industrial edge computing and machine learning for predictive maintenance",
+  "file": "A_Combined_Approach_of_Industrial_Edge_Computing_and_Machine_Learning_for_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM MODEL AND PROBLEM FORMULATION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. NUMERICAL ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 29725,
+  "truncated": false,
+  "input_tokens": 7871,
+  "output_tokens": 531,
+  "usage": {
+    "input_tokens": 7871,
+    "output_tokens": 531,
+    "estimated_cost_usd": 0.001053,
+    "latency_s": 5.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study centers on predictive maintenance and downtime estimation for industrial machines, implements and evaluates supervised ML models, and states that maintenance estimation is performed at the network edge by IEC servers. It reports evaluation using the NASA Turbofan Jet Engine dataset and is identified as a 2023 IEEE conference paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"IEC servers; specific hardware not reported\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Turbofan jet engines / industrial machines\",\"sensors\":\"Not specified; dataset features include air temperature, process temperature, rotational speed, torque, and tool wear\",\"signals\":\"Air temperature, process temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

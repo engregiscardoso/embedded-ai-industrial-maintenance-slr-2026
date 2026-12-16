@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses open-circuit faults in PV inverters using a CS-CNN in an edge-cloud scenario. Signals are compressed at edge nodes and evaluated on an edge-cloud semi-physical platform. Inference location is not explicit (training is in the cloud), and the semi-physical platform may mix simulation with hardware, so C4 and C5 are only partly clear.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "photovoltaic inverter",
+  "sensors": "NR",
+  "signals": "inverter electrical signals (raw signals, compressed via compressed sensing)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:09:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1907,
+  "output_tokens": 330,
+  "article_id": "S01361",
+  "doi": "10.1049/rpg2.12383",
+  "title": "A compressed sensing and CNN‐based method for fault diagnosis of photovoltaic inverters in edge computing scenarios",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses open-circuit faults in PV inverters using a CS-CNN in an edge-cloud scenario. Signals are compressed at edge nodes and evaluated on an edge-cloud semi-physical platform. Inference location is not explicit (training is in the cloud), and the semi-physical platform may mix simulation with hardware, so C4 and C5 are only partly clear.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"photovoltaic inverter\",\"sensors\":\"NR\",\"signals\":\"inverter electrical signals (raw signals, compressed via compressed sensing)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

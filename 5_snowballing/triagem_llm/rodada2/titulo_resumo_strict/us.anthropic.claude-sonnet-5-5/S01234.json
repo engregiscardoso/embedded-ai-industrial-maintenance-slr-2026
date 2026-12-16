@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The study diagnoses gearbox faults from vibration with CWT-MobileNetV2 on public gearbox datasets, so C2, C3 and C5 are satisfied. However, the context is automotive transmissions rather than clearly industrial/manufacturing maintenance, and no embedded deployment is shown. Inference time is measured only on a generic CPU platform, with onboard constraints cited only as motivation.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "automotive gearbox",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2104,
+  "output_tokens": 307,
+  "article_id": "S01234",
+  "doi": "10.1177/09544070261502672",
+  "title": "Lightweight fault diagnosis of automotive gearboxes via CWT-MobileNetV2 collaborative transfer learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4\",\"justification\":\"The study diagnoses gearbox faults from vibration with CWT-MobileNetV2 on public gearbox datasets, so C2, C3 and C5 are satisfied. However, the context is automotive transmissions rather than clearly industrial/manufacturing maintenance, and no embedded deployment is shown. Inference time is measured only on a generic CPU platform, with onboard constraints cited only as motivation.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"automotive gearbox\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "Aero-engine RUL prediction is industrial equipment prognosis (C1, C2) and a LightGBM model is actually trained and evaluated on CMAPSS (C3). Edge deployment is explicitly targeted via feature lightweighting, so C4 is not violated; data origin and publication metadata are not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "aero-engine",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:42:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1161,
+  "output_tokens": 4292,
+  "article_id": "S01130",
+  "doi": "10.1109/aiita69518.2026.11567340",
+  "title": "Aero-Engine Remaining Useful Life Prediction Method Based on Feature Lightweighting",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"Aero-engine RUL prediction is industrial equipment prognosis (C1, C2) and a LightGBM model is actually trained and evaluated on CMAPSS (C3). Edge deployment is explicitly targeted via feature lightweighting, so C4 is not violated; data origin and publication metadata are not stated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"aero-engine\",\n \"sensors\": \"NR\",\n \"signals\": \"NR\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

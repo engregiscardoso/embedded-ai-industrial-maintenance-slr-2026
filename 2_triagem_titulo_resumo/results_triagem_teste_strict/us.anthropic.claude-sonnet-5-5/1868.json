@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The system is mainly a temperature-based speed controller for a BLDC cooling motor. The linear regression predicts motor speed, which is a control task and not fault detection, diagnosis, prognosis or equipment health monitoring. The 'system health' wording is only a secondary claim and is not evaluated as maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BLDC motor (cooling application)",
+  "sensors": "temperature sensor (model NR)",
+  "signals": "temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:42:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1743,
+  "output_tokens": 300,
+  "article_id": "1868",
+  "doi": "10.1109/CSITSS64042.2024.10816891",
+  "title": "Smart Cooling: Temperature-Controlled BLDC Motor with Advanced System Health Monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The system is mainly a temperature-based speed controller for a BLDC cooling motor. The linear regression predicts motor speed, which is a control task and not fault detection, diagnosis, prognosis or equipment health monitoring. The 'system health' wording is only a secondary claim and is not evaluated as maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BLDC motor (cooling application)\",\"sensors\":\"temperature sensor (model NR)\",\"signals\":\"temperature\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements wavelet-based ML ensemble classifiers (RF, SVM, GB, meta-learner) for acoustic fault classification of industrial equipment (bearings, gears, motors) using 12,500 real recordings from four manufacturing plants, framed as health monitoring and predictive maintenance, with reported CPU-only/edge-device inference times.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "industrial PC / edge devices (Intel Xeon for traditional-method experiments)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "bearings, gearboxes, motors (automotive, metal processing, textile, chemical plants)",
+  "sensors": "Brüel & Kjær Type 4189 free-field microphones",
+  "signals": "acoustic (industrial noise)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:42-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "136",
+  "title": "multi-dimensional feature extraction and classification method for industrial noise integrating wavelet transform and machine learning",
+  "file": "Multi-Dimensional_Feature_Extraction_and_Classification_Method_for_Industrial_Noise_Integrating_Wavelet_Transform_and_Machine_Learning.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LIMITATIONS OF EXISTING METHODS AND IMPROVEMENT OPPORTUNITIES",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTAL DESIGN AND IMPLEMENTATION",
+    "method: VI. LIMITATIONS AND CONSIDERATIONS",
+    "results: V. RESULTS AND DISCUSSION"
+  ],
+  "chars_sent": 100714,
+  "truncated": false,
+  "input_tokens": 19861,
+  "output_tokens": 2976,
+  "usage": {
+    "input_tokens": 19861,
+    "output_tokens": 2976,
+    "estimated_cost_usd": 0.063336,
+    "latency_s": 19.2
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements wavelet-based ML ensemble classifiers (RF, SVM, GB, meta-learner) for acoustic fault classification of industrial equipment (bearings, gears, motors) using 12,500 real recordings from four manufacturing plants, framed as health monitoring and predictive maintenance, with reported CPU-only/edge-device inference times.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"industrial PC / edge devices (Intel Xeon for traditional-method experiments)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"bearings, gearboxes, motors (automotive, metal processing, textile, chemical plants)\",\n \"sensors\": \"Brüel & Kjær Type 4189 free-field microphones\",\n \"signals\": \"acoustic (industrial noise)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

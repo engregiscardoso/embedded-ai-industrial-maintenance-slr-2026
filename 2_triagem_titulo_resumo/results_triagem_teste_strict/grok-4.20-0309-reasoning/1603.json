@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2, C5",
+  "justification": "Abstract centers on Equi-Euler GraphNet GNN for dual force/trajectory prediction in multi-body systems (bearings) using simulations; maintenance/fault detection/RUL are cited as downstream uses without performing or evaluating any maintenance task. Validation uses only high-fidelity multiphysics simulations and lumped-parameter dynamics with no real equipment data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "cylindrical roller bearings",
+  "sensors": "NR",
+  "signals": "contact forces, ground reaction force, trajectories",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T22:35:43-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1534,
+  "output_tokens": 232,
+  "article_id": "1603",
+  "doi": "10.1016/j.ymssp.2025.113533",
+  "title": "Equi-Euler GraphNet: An equivariant, temporal-dynamics informed graph neural network for dual force and trajectory prediction in multi-body systems",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2, C5\",\n  \"justification\": \"Abstract centers on Equi-Euler GraphNet GNN for dual force/trajectory prediction in multi-body systems (bearings) using simulations; maintenance/fault detection/RUL are cited as downstream uses without performing or evaluating any maintenance task. Validation uses only high-fidelity multiphysics simulations and lumped-parameter dynamics with no real equipment data.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"NOT_MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"cylindrical roller bearings\",\n  \"sensors\": \"NR\",\n  \"signals\": \"contact forces, ground reaction force, trajectories\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

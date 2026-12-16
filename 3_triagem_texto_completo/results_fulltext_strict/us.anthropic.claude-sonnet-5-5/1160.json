@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET), C5 (NOT_MET)",
+  "justification": "A CNN-LSTM model was trained in Keras/Colab to predict RUL on NASA C-MAPSS FD003, a simulated run-to-failure dataset. No embedded or edge deployment was done; the only mention is that the lean network 'could be used' in low-computation applications. The data is simulated, and validation used only that dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan aircraft engine (simulated, C-MAPSS)",
+  "sensors": "NR (simulated sensor channels: temperatures, pressures, fan/core speeds)",
+  "signals": "temperature, pressure, speed, and other engine sensor readings (multivariate time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1160",
+  "title": "machine learning-based predictive maintenance: using cnn – lstm network",
+  "file": "Machine Learning-Based Predictive Maintenance Using CNN - LSTM network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DATA SETS",
+    "method: IV.MODEL DEVELOPMENT AND TESTING",
+    "method: V.Reflections and Future Work",
+    "conclusion: VI.Conclusion"
+  ],
+  "chars_sent": 25888,
+  "truncated": false,
+  "input_tokens": 14070,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 14070,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.03192,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET), C5 (NOT_MET)\",\"justification\":\"A CNN-LSTM model was trained in Keras/Colab to predict RUL on NASA C-MAPSS FD003, a simulated run-to-failure dataset. No embedded or edge deployment was done; the only mention is that the lean network 'could be used' in low-computation applications. The data is simulated, and validation used only that dataset.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan aircraft engine (simulated, C-MAPSS)\",\"sensors\":\"NR (simulated sensor channels: temperatures, pressures, fan/core speeds)\",\"signals\":\"temperature, pressure, speed, and other engine sensor readings (multivariate time series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

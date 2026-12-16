@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The wireless sensor only acquires data. Vibration signals are processed and classified with fuzzy logic in MATLAB on a central computer, so the AI does not run on embedded or edge hardware. The central computer is not described as an edge device, so the inference location is effectively server/PC-side.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "wireless vibration sensor (X-Y-Z axes accelerometer)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1840,
+  "output_tokens": 288,
+  "article_id": "S00785",
+  "doi": "10.11591/ijai.v9.i3.pp545-552",
+  "title": "Design and implementation of wireless system for vibration fault detection using fuzzy logic",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The wireless sensor only acquires data. Vibration signals are processed and classified with fuzzy logic in MATLAB on a central computer, so the AI does not run on embedded or edge hardware. The central computer is not described as an edge device, so the inference location is effectively server/PC-side.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"wireless vibration sensor (X-Y-Z axes accelerometer)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

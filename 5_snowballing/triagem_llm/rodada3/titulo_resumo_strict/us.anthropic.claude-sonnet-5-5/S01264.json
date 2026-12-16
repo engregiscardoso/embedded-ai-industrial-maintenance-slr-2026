@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper applies an SVM to early detection and classification of bearing faults in rotating machinery, and validates it on run-to-failure experimental test data, so C1, C2, C3 and C5 are met. The abstract only says the classifier 'can be employed for real-time' detection and never states embedded or edge deployment, so C4 is NR. NR in C4 is not grounds for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings in rotating machinery (electrical motors/generators)",
+  "sensors": "NR",
+  "signals": "vibration (time and frequency domain features, inferred from bearing run-to-failure data)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1675,
+  "output_tokens": 339,
+  "article_id": "S01264",
+  "doi": "10.1109/wemdcd.2017.7947755",
+  "title": "Early detection and classification of bearing faults using support vector machine algorithm",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper applies an SVM to early detection and classification of bearing faults in rotating machinery, and validates it on run-to-failure experimental test data, so C1, C2, C3 and C5 are met. The abstract only says the classifier 'can be employed for real-time' detection and never states embedded or edge deployment, so C4 is NR. NR in C4 is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings in rotating machinery (electrical motors/generators)\",\"sensors\":\"NR\",\"signals\":\"vibration (time and frequency domain features, inferred from bearing run-to-failure data)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

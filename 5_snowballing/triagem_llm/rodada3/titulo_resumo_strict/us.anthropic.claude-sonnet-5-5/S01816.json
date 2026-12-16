@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is about wind turbine bearing fault diagnosis with a lightweight deep model (C1, C2, C3 met), validated on CWRU and a real wind turbine dataset. However, it only claims low computational complexity and does not mention edge, embedded or on-device deployment, so C4 is NR. Under a strict reading, a lightweight model alone does not show embedded inference, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "wind turbine bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1875,
+  "output_tokens": 309,
+  "article_id": "S01816",
+  "doi": "10.3390/machines14111298",
+  "title": "A Lightweight Multi-Scale Attention Gated Network for Wind Turbine Bearing Fault Diagnosis Under Complex Operating Conditions",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is about wind turbine bearing fault diagnosis with a lightweight deep model (C1, C2, C3 met), validated on CWRU and a real wind turbine dataset. However, it only claims low computational complexity and does not mention edge, embedded or on-device deployment, so C4 is NR. Under a strict reading, a lightweight model alone does not show embedded inference, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"wind turbine bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The study recognizes service engineer actions from video during maintenance operations. It does not do predictive maintenance, diagnosis, prognosis, fault detection or equipment health monitoring, so maintenance is only the application setting (C2 NOT_MET). Edge inference is not clearly stated: the abstract only says that high-powered devices are not needed on-site.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "centrifugal oil pump disassembly and smart electricity distribution panel (human actions, not equipment health)",
+  "sensors": "video camera",
+  "signals": "images/video, hand coordinates",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:26:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1924,
+  "output_tokens": 329,
+  "article_id": "S00478",
+  "doi": "10.3390/app16178891",
+  "title": "Vision-Based Human Action Recognition for Automated Maintenance Operation Detection in Industrial Equipment Using Machine Learning Algorithms",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The study recognizes service engineer actions from video during maintenance operations. It does not do predictive maintenance, diagnosis, prognosis, fault detection or equipment health monitoring, so maintenance is only the application setting (C2 NOT_MET). Edge inference is not clearly stated: the abstract only says that high-powered devices are not needed on-site.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"centrifugal oil pump disassembly and smart electricity distribution panel (human actions, not equipment health)\",\"sensors\":\"video camera\",\"signals\":\"images/video, hand coordinates\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

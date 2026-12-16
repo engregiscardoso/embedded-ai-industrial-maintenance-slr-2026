@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study applies GNNs (GCN, GRN, GAT) to predict RUL of milling tools from CNC multi-sensor data, which satisfies C1, C2 and C3. However, the abstract mentions no edge or embedded deployment. Real-time application is listed only as future work, and models were trained and tested offline, so there is no evidence of embedded inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC milling cutting tool",
+  "sensors": "vibration, spindle load, cutting force sensors",
+  "signals": "vibration, spindle load, cutting force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:55:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1961,
+  "output_tokens": 324,
+  "article_id": "252",
+  "doi": "10.1007/s42452-026-08390-x",
+  "title": "graph neural network-based remaining useful life prediction of milling tools using multi-sensor data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study applies GNNs (GCN, GRN, GAT) to predict RUL of milling tools from CNC multi-sensor data, which satisfies C1, C2 and C3. However, the abstract mentions no edge or embedded deployment. Real-time application is listed only as future work, and models were trained and tested offline, so there is no evidence of embedded inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC milling cutting tool\",\"sensors\":\"vibration, spindle load, cutting force sensors\",\"signals\":\"vibration, spindle load, cutting force\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Random Forest fault classifier for imbalance in rotating machinery runs on-device on an ESP32-S3 with an MPU6050 accelerometer, framed as predictive maintenance in Industry 4.0. Validation includes real fan-based trials (>95%) besides synthetic data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machinery (fan, imbalance faults)",
+  "sensors": "MPU6050 MEMS accelerometer",
+  "signals": "vibration (time and frequency domain, FFT)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2039,
+  "output_tokens": 321,
+  "article_id": "S01147",
+  "doi": "10.1117/12.3120071",
+  "title": "Low-cost edge AI fault diagnosis system for rotating machinery based on ESP32-S3",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Random Forest fault classifier for imbalance in rotating machinery runs on-device on an ESP32-S3 with an MPU6050 accelerometer, framed as predictive maintenance in Industry 4.0. Validation includes real fan-based trials (>95%) besides synthetic data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating machinery (fan, imbalance faults)\",\"sensors\":\"MPU6050 MEMS accelerometer\",\"signals\":\"vibration (time and frequency domain, FFT)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

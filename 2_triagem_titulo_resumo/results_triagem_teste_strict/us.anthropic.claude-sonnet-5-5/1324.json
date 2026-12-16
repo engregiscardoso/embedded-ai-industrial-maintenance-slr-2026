@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial IoT/factory maintenance scheduling using POMDP with particle-filter learning, which is a model-based decision method. Computations run on GPU-accelerated edge devices (C4 met). Evaluation is mostly via simulations, but historical sensor data are used for learning, so C5 is not clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "GPU-accelerated edge devices (model not specified)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "generic factory machines",
+  "sensors": "NR",
+  "signals": "historical sensor data (unspecified)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:38:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1862,
+  "output_tokens": 310,
+  "article_id": "1324",
+  "doi": "10.1109/ICPADS47876.2019.00113",
+  "title": "predictive maintenance using gpu-accelerated partially observable markov decision process",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial IoT/factory maintenance scheduling using POMDP with particle-filter learning, which is a model-based decision method. Computations run on GPU-accelerated edge devices (C4 met). Evaluation is mostly via simulations, but historical sensor data are used for learning, so C5 is not clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"GPU-accelerated edge devices (model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic factory machines\",\"sensors\":\"NR\",\"signals\":\"historical sensor data (unspecified)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

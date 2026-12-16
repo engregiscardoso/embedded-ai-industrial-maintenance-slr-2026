@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it uses an SVM to diagnose induction motor bearing faults from vibration data on an experimental setup. The abstract does not say where inference runs and mentions no edge, embedded or microcontroller deployment, so C4 is NR. Under the stated rule, NR in C4 does not by itself exclude, so the decision depends on how strictly 'be strict' is applied. Because nothing in the abstract indicates embedded deployment, I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor bearings",
+  "sensors": "NR (vibration sensor)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:30:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1837,
+  "output_tokens": 342,
+  "article_id": "1564",
+  "doi": "10.1109/CIEES66347.2025.11300105",
+  "title": "Intelligent Fault Diagnosis of Induction Motor Bearings Using SVM Algorithm for Predictive Maintenance Industrial Applications",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it uses an SVM to diagnose induction motor bearing faults from vibration data on an experimental setup. The abstract does not say where inference runs and mentions no edge, embedded or microcontroller deployment, so C4 is NR. Under the stated rule, NR in C4 does not by itself exclude, so the decision depends on how strictly 'be strict' is applied. Because nothing in the abstract indicates embedded deployment, I exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor bearings\",\"sensors\":\"NR (vibration sensor)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

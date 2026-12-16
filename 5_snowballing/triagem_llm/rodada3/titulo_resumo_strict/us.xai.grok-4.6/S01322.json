@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "FFT feature extraction runs on the microcontroller nodes, but the implemented classifiers (logistic regression and neural network) are applied after features are sent to a cloud platform, so AI inference is not on embedded/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "highly-integrated microcontroller with built-in Wi-Fi/BLE antenna (model NR)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machine (electric bicycle motor)",
+  "sensors": "MEMS accelerometers",
+  "signals": "vibration (acceleration), FFT spectrum",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:31:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1209,
+  "output_tokens": 2284,
+  "article_id": "S01322",
+  "doi": "10.1109/mim.2020.9234762",
+  "title": "Low-cost MEMS accelerometer network for rotating machine vibration diagnostics",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"FFT feature extraction runs on the microcontroller nodes, but the implemented classifiers (logistic regression and neural network) are applied after features are sent to a cloud platform, so AI inference is not on embedded/edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"highly-integrated microcontroller with built-in Wi-Fi/BLE antenna (model NR)\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"rotating machine (electric bicycle motor)\",\n  \"sensors\": \"MEMS accelerometers\",\n  \"signals\": \"vibration (acceleration), FFT spectrum\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

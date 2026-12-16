@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies AdaBoost to classify knitting machine stop types in an industrial IoT setting for predictive maintenance, so C1-C3 are met. However, the abstract does not say where inference runs (edge, embedded or cloud). Real-time classification alone does not show edge deployment. C4 is NR, which on its own is not an exclusion reason, but the evidence for embedded/edge AI, the core of the review, is absent, so I take a strict reading and exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "knitting machines",
+  "sensors": "NR",
+  "signals": "machine speeds and steps (IoT machine data)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:22:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1802,
+  "output_tokens": 340,
+  "article_id": "931",
+  "doi": "10.1109/ASIANCON62057.2024.10837788",
+  "title": "enhancing predictive maintenance in industrial iot through machine learning models",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies AdaBoost to classify knitting machine stop types in an industrial IoT setting for predictive maintenance, so C1-C3 are met. However, the abstract does not say where inference runs (edge, embedded or cloud). Real-time classification alone does not show edge deployment. C4 is NR, which on its own is not an exclusion reason, but the evidence for embedded/edge AI, the core of the review, is absent, so I take a strict reading and exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"knitting machines\",\"sensors\":\"NR\",\"signals\":\"machine speeds and steps (IoT machine data)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

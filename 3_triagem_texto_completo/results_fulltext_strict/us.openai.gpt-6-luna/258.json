@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR (not grounds for exclusion)",
+  "justification": "The study develops and evaluates machine-learning and LSTM predictive-maintenance models for an industrial SAG mill using one year of operational telemetry. Model processing is described through a Streamlit/MQTT architecture, but no inference hardware or location is explicitly identified, so C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Semi-Autogenous Grinding (SAG) mill",
+  "sensors": "Motor power, bearing pressure, vibration, acoustic emission, feed flow rate, material density, mill speed",
+  "signals": "Motor power, bearing pressure, vibration, acoustic emissions/sound, feed flow, material density, mill speed",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:32-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "258",
+  "title": "from reactive to resilient: a hybrid digital twin and deep learning framework for mining operational reliability",
+  "file": "from reactive to resilient a hybrid digital twin and deep learning framework for mining operational reliability.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "conclusion: 4. Discussion and Conclusions"
+  ],
+  "chars_sent": 50399,
+  "truncated": false,
+  "input_tokens": 11931,
+  "output_tokens": 560,
+  "usage": {
+    "input_tokens": 11931,
+    "output_tokens": 560,
+    "estimated_cost_usd": 0.001473,
+    "latency_s": 5.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR (not grounds for exclusion)\",\"justification\":\"The study develops and evaluates machine-learning and LSTM predictive-maintenance models for an industrial SAG mill using one year of operational telemetry. Model processing is described through a Streamlit/MQTT architecture, but no inference hardware or location is explicitly identified, so C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Semi-Autogenous Grinding (SAG) mill\",\"sensors\":\"Motor power, bearing pressure, vibration, acoustic emission, feed flow rate, material density, mill speed\",\"signals\":\"Motor power, bearing pressure, vibration, acoustic emissions/sound, feed flow, material density, mill speed\",\"maintenance_type\":\"BOTH\"}"
+}

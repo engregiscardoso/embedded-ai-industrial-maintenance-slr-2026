@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses an IIoT framework for industrial machines with predictive maintenance (fault prediction, RUL estimation, alerts) as a core evaluated objective using LSTM/CNN models. Edge inference is indicated via an edge-server digital twin (Raspberry Pi/Jetson-class) and C5/C6 are not shown as violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi / Jetson-class",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machines",
+  "sensors": "IoT sensors (vibration, temperature, current, acoustic)",
+  "signals": "vibration, temperature, current, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:17-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "24",
+  "title": "a digital twin-assisted industrial iot framework for predictive maintenance and energy optimization",
+  "file": "A_Digital_TwinAssisted_Industrial_IoT_Framework_for_Predictive_Maintenance_and_Energy_Optimization.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM MODEL & PROBLEM FORMULATION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17840,
+  "truncated": false,
+  "input_tokens": 4519,
+  "output_tokens": 4131,
+  "usage": {
+    "input_tokens": 4519,
+    "output_tokens": 4131,
+    "estimated_cost_usd": 0.037206,
+    "latency_s": 47.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper addresses an IIoT framework for industrial machines with predictive maintenance (fault prediction, RUL estimation, alerts) as a core evaluated objective using LSTM/CNN models. Edge inference is indicated via an edge-server digital twin (Raspberry Pi/Jetson-class) and C5/C6 are not shown as violated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Raspberry Pi / Jetson-class\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"industrial machines\",\n \"sensors\": \"IoT sensors (vibration, temperature, current, acoustic)\",\n \"signals\": \"vibration, temperature, current, acoustic\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

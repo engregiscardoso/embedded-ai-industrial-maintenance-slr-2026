@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses industrial fault diagnosis (bearings, motors, gearboxes) with implemented GAN and CNN-Transformer models. Clients run on industrial edge computers (Intel i5 and Jetson AGX Orin) and the data are real public datasets (CWRU, SEU, PHM gearbox). Edge inference is not explicitly separated from training, but the edge hardware is stated, so C4 is accepted as MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Industrial edge computers (Intel Core i5-12400, 16GB; Jetson AGX Orin, 32GB) as clients; server is a Xeon workstation",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearings, induction motors, gearboxes",
+  "sensors": "NR",
+  "signals": "vibration, stator current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1349",
+  "title": "Federated Generative AI for Privacy-Preserving Industrial Fault Diagnosis An Adaptive Heterogeneity-Aware Framework",
+  "file": "federated generative ai for privacy-preserving industrial fault diagnosis an adaptive heterogeneity-aware framework.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 FL-GAN FRAMEWORK",
+    "method: 4 EXPERIMENTAL SETUP",
+    "results: 5 EXPERIMENTAL RESULTS AND DISCUSSION 5.1 Fidelity and Quality of Synthetic Data",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 14041,
+  "truncated": false,
+  "input_tokens": 7924,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 7924,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.019728,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses industrial fault diagnosis (bearings, motors, gearboxes) with implemented GAN and CNN-Transformer models. Clients run on industrial edge computers (Intel i5 and Jetson AGX Orin) and the data are real public datasets (CWRU, SEU, PHM gearbox). Edge inference is not explicitly separated from training, but the edge hardware is stated, so C4 is accepted as MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Industrial edge computers (Intel Core i5-12400, 16GB; Jetson AGX Orin, 32GB) as clients; server is a Xeon workstation\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"motor bearings, induction motors, gearboxes\",\"sensors\":\"NR\",\"signals\":\"vibration, stator current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

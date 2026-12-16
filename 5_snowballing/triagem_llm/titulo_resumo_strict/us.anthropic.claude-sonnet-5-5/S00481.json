@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2,C4",
+  "justification": "Maintenance is only one of three phases, and the main focus is household energy forecasting. The industrial context is weak. Evaluation ran in a software environment on public datasets, and physical edge deployment is stated as future validation, so the edge inference is not actually demonstrated.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (sensor acquisition), Raspberry Pi 5 (local AI, planned/published results only)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "household appliances; generic machine failure classification",
+  "sensors": "NR",
+  "signals": "energy consumption, environmental/weather variables, machine failure data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:26:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1849,
+  "output_tokens": 333,
+  "article_id": "S00481",
+  "doi": "10.1109/icesc70182.2026.11687696",
+  "title": "Adaptive Edge AI-based Smart Energy Optimization and Predictive Fault Intelligence",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2,C4\",\"justification\":\"Maintenance is only one of three phases, and the main focus is household energy forecasting. The industrial context is weak. Evaluation ran in a software environment on public datasets, and physical edge deployment is stated as future validation, so the edge inference is not actually demonstrated.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 (sensor acquisition), Raspberry Pi 5 (local AI, planned/published results only)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"household appliances; generic machine failure classification\",\"sensors\":\"NR\",\"signals\":\"energy consumption, environmental/weather variables, machine failure data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

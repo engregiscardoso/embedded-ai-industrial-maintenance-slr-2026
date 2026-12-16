@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study deploys a TinyML defect classifier on battery-powered microcontrollers that run on-device inference for sewer pipe fault detection and condition assessment, with a LoRa link for results. Sewer infrastructure is borderline for the industrial context, but it is infrastructure maintenance and fault detection. Validation used a dataset of sewer pipe images, which are real images, and 94% accuracy was reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Resource-constrained microcontroller (model not specified), battery-powered with LoRa radio",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Sewer pipes (municipal sewer network)",
+  "sensors": "Camera (image sensor)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:34:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1956,
+  "output_tokens": 353,
+  "article_id": "S01028",
+  "doi": "10.3390/ecsa-12-26508",
+  "title": "Scalable Sewer Fault Detection and Condition Assessment Using Embedded Machine Vision",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study deploys a TinyML defect classifier on battery-powered microcontrollers that run on-device inference for sewer pipe fault detection and condition assessment, with a LoRa link for results. Sewer infrastructure is borderline for the industrial context, but it is infrastructure maintenance and fault detection. Validation used a dataset of sewer pipe images, which are real images, and 94% accuracy was reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Resource-constrained microcontroller (model not specified), battery-powered with LoRa radio\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Sewer pipes (municipal sewer network)\",\"sensors\":\"Camera (image sensor)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

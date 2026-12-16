@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "TinyML 1D-CNN classifies bearing faults in motors from vibration signals. It is deployed on microcontrollers via Edge Impulse (30 ms latency, 29.3 kB RAM) and targets IIoT. Data come from a laboratory experimental test bench with an ADXL354C accelerometer.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Microcontroller (via Edge Impulse; specific model not stated)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "motor bearings",
+  "sensors": "ADXL354C accelerometer (3-axis)",
+  "signals": "vibration (raw x, y, z)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:00:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1900,
+  "output_tokens": 326,
+  "article_id": "394",
+  "doi": "10.1145/3716368.3735272",
+  "title": "tinyml enabled real-time bearing fault classification in motors using vibration signals",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"TinyML 1D-CNN classifies bearing faults in motors from vibration signals. It is deployed on microcontrollers via Edge Impulse (30 ms latency, 29.3 kB RAM) and targets IIoT. Data come from a laboratory experimental test bench with an ADXL354C accelerometer.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Microcontroller (via Edge Impulse; specific model not stated)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motor bearings\",\"sensors\":\"ADXL354C accelerometer (3-axis)\",\"signals\":\"vibration (raw x, y, z)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

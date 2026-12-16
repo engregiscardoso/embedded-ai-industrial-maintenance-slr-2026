@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper meets C1, C2 and C3: it applies a 1D-CNN for motor fault diagnosis on a physical test bench. However, it never states that inference runs on an embedded or edge device. It mentions only 'online diagnosis' and sending results to an 'upper computer', and training and evaluation appear to run on a workstation. C4 is therefore not demonstrated, and the review requires embedded or edge AI. Because the text neither shows nor excludes local inference, I mark C4 as NR, but judge the study out of scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase asynchronous AC motor (stator, rotor, bearings)",
+  "sensors": "voltage sensors (0-500 V), current sensors (0-10 A), vibration sensors, temperature sensors; USB2085 data acquisition card",
+  "signals": "voltage, current, vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:47:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00834",
+  "title": "motor on-line fault diagnosis method research based on 1d-cnn and multi-sensor information",
+  "file": "S00834 - motor on-line fault diagnosis method research based on 1d-cnn and multi-sensor information.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Motor Multi-Source Information Fusion Processing",
+    "method: 3. Multi-Source Homogeneous Sensor Information Data Layer Fusion",
+    "method: 4. Feature Layer Fusion of Multi-Source Heterogeneous Sensors Based on 1D-CNN",
+    "method: 5. Practical Fault Diagnosis Application",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 41321,
+  "truncated": false,
+  "input_tokens": 16031,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 16031,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.036312,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper meets C1, C2 and C3: it applies a 1D-CNN for motor fault diagnosis on a physical test bench. However, it never states that inference runs on an embedded or edge device. It mentions only 'online diagnosis' and sending results to an 'upper computer', and training and evaluation appear to run on a workstation. C4 is therefore not demonstrated, and the review requires embedded or edge AI. Because the text neither shows nor excludes local inference, I mark C4 as NR, but judge the study out of scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase asynchronous AC motor (stator, rotor, bearings)\",\"sensors\":\"voltage sensors (0-500 V), current sensors (0-10 A), vibration sensors, temperature sensors; USB2085 data acquisition card\",\"signals\":\"voltage, current, vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

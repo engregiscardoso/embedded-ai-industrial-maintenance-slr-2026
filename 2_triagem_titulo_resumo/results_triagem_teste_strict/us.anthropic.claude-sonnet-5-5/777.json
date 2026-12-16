@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "NanoRULNet is a lightweight deep learning model (Bi-GRU plus a compact transformer) for RUL prediction in predictive maintenance of industrial machinery. It is designed for edge-enabled PdM and low-power edge devices, though no edge hardware deployment is explicitly reported. It is evaluated on C-MAPSS, a public dataset that is simulated, but the abstract does not make clear that no real data were used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "turbofan engines (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:16:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1913,
+  "output_tokens": 334,
+  "article_id": "777",
+  "doi": "10.1109/SITA67914.2025.11273399",
+  "title": "nanorulnet: an efficient and interpretable deep learning framework for remaining useful life prediction in smart manufacturing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"NanoRULNet is a lightweight deep learning model (Bi-GRU plus a compact transformer) for RUL prediction in predictive maintenance of industrial machinery. It is designed for edge-enabled PdM and low-power edge devices, though no edge hardware deployment is explicitly reported. It is evaluated on C-MAPSS, a public dataset that is simulated, but the abstract does not make clear that no real data were used.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"turbofan engines (C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

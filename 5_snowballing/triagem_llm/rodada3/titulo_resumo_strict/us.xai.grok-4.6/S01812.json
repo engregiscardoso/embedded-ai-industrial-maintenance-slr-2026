@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1",
+  "justification": "The application is health monitoring of autonomous electric vehicle powertrains (traction motor, inverter, battery), which is automotive rather than industry, manufacturing, IIoT, or industrial machines/equipment. C2–C3 are met (fault/health monitoring with an implemented neural network) and C4 is met (FPGA inference), but C1 is not.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "traction motor, inverter, battery pack",
+  "sensors": "electrical, thermal, and mechanical sensors (unspecified)",
+  "signals": "electrical, thermal, mechanical",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T19:15:48-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1184,
+  "output_tokens": 1685,
+  "article_id": "S01812",
+  "doi": "10.1109/i-smac70384.2026.11747419",
+  "title": "AI-Enabled Reconfigurable FPGA Digital Twin for Real-Time Autonomous Electric Vehicle Powertrain Health Monitoring",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1\",\n  \"justification\": \"The application is health monitoring of autonomous electric vehicle powertrains (traction motor, inverter, battery), which is automotive rather than industry, manufacturing, IIoT, or industrial machines/equipment. C2–C3 are met (fault/health monitoring with an implemented neural network) and C4 is met (FPGA inference), but C1 is not.\",\n  \"criteria_status\": {\"C1\": \"NOT_MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"FPGA\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"traction motor, inverter, battery pack\",\n  \"sensors\": \"electrical, thermal, and mechanical sensors (unspecified)\",\n  \"signals\": \"electrical, thermal, mechanical\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

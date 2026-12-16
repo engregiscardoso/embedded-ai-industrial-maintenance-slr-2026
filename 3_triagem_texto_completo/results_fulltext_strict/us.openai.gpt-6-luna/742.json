@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET; C4 and C6 NR are permitted)",
+  "justification": "The text centers on predictive maintenance of industrial equipment and describes trained deep-learning models for failure prediction, with results presented. It reports validation using IIoT production-line sensor data and benchmark data; edge inference is mentioned as an option, but actual deployment location and publication details are not established.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial; real public",
+  "monitored_equipment": "CNC lathe, conveyor motor, pump assembly, industrial fan, robotic arm",
+  "sensors": "NR (sensor types named, models not given)",
+  "signals": "vibration, temperature, pressure, operational cycles, humidity, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:26-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "742",
+  "title": "improve deep learning for industrial iot predictive maintenance: mechanisms for time-series forecasting to prevent equipment failure",
+  "file": "improve deep learning for industrial iot predictive maintenance mechanisms for time-series forecasting to prevent equipm.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM IMPLEMENTATION",
+    "results: IV. RESULTAND DISCUSSION:",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 26799,
+  "truncated": false,
+  "input_tokens": 6443,
+  "output_tokens": 1151,
+  "usage": {
+    "input_tokens": 6443,
+    "output_tokens": 1151,
+    "estimated_cost_usd": 0.00122,
+    "latency_s": 9.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET; C4 and C6 NR are permitted)\",\"justification\":\"The text centers on predictive maintenance of industrial equipment and describes trained deep-learning models for failure prediction, with results presented. It reports validation using IIoT production-line sensor data and benchmark data; edge inference is mentioned as an option, but actual deployment location and publication details are not established.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial; real public\",\"monitored_equipment\":\"CNC lathe, conveyor motor, pump assembly, industrial fan, robotic arm\",\"sensors\":\"NR (sensor types named, models not given)\",\"signals\":\"vibration, temperature, pressure, operational cycles, humidity, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The abstract places the system in IIoT/smart manufacturing and centers it on predictive maintenance through vibration diagnosis. It reports a trained TinyML model deployed for on-device inference on a low-cost MCU; the dataset is described as collected in a simulated vibration environment, while a lab test validates the system, so exclusive synthetic-data validation is not established.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Low-cost microcontroller (MCU)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "NR",
+  "sensors": "Piezoelectric energy harvester used as a self-powered sensor",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:41:06-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1174,
+  "output_tokens": 772,
+  "article_id": "1176",
+  "doi": "10.1109/ISLPED58423.2023.10244321",
+  "title": "a self-powered predictive maintenance system based on piezoelectric energy harvesting and tinyml",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The abstract places the system in IIoT/smart manufacturing and centers it on predictive maintenance through vibration diagnosis. It reports a trained TinyML model deployed for on-device inference on a low-cost MCU; the dataset is described as collected in a simulated vibration environment, while a lab test validates the system, so exclusive synthetic-data validation is not established.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Low-cost microcontroller (MCU)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"NR\",\"sensors\":\"Piezoelectric energy harvester used as a self-powered sensor\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

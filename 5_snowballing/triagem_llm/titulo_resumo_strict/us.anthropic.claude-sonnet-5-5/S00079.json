@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies binarized DNN feature extraction with a random forest classifier to fault diagnosis of rotating machinery (rolling element bearings). The model is trained in the cloud and deployed on distributed edge nodes for real-time inference. Experiments use bearing datasets, which are presumably real, but the abstract does not say so explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (generic edge nodes)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling element bearings / rotating machines",
+  "sensors": "NR",
+  "signals": "vibration (presumed from bearing datasets)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:09:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2501,
+  "output_tokens": 321,
+  "article_id": "S00079",
+  "doi": "10.1109/tase.2020.3048056",
+  "title": "Intelligent Fault Diagnosis for Large-Scale Rotating Machines Using Binarized Deep Neural Networks and Random Forests",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies binarized DNN feature extraction with a random forest classifier to fault diagnosis of rotating machinery (rolling element bearings). The model is trained in the cloud and deployed on distributed edge nodes for real-time inference. Experiments use bearing datasets, which are presumably real, but the abstract does not say so explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (generic edge nodes)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling element bearings / rotating machines\",\"sensors\":\"NR\",\"signals\":\"vibration (presumed from bearing datasets)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

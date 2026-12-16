@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is a bearing fault diagnosis with a Light CNN on experimental bench data, so C1, C2 and C3 are met. However, it never states deployment on an embedded or edge device. It reports only inference throughput (IPS) and computational efficiency, which is not enough to show edge inference. Under a strict reading, C4 is not shown; NR in C4 alone is not an exclusion reason, so this exclusion is borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball bearings",
+  "sensors": "ultrasonic camera/sensor, vibration sensor, acoustic emission sensor",
+  "signals": "ultrasonic images, vibration, acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:26:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1884,
+  "output_tokens": 356,
+  "article_id": "S01759",
+  "doi": "10.3390/lubricants14070249",
+  "title": "A New Condition Diagnosis Method for Ball Bearings Using Ultrasonic Visualization and Light CNN",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is a bearing fault diagnosis with a Light CNN on experimental bench data, so C1, C2 and C3 are met. However, it never states deployment on an embedded or edge device. It reports only inference throughput (IPS) and computational efficiency, which is not enough to show edge inference. Under a strict reading, C4 is not shown; NR in C4 alone is not an exclusion reason, so this exclusion is borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball bearings\",\"sensors\":\"ultrasonic camera/sensor, vibration sensor, acoustic emission sensor\",\"signals\":\"ultrasonic images, vibration, acoustic emission\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

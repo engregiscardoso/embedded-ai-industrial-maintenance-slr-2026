@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The model is trained and run on a server-class workstation (Xeon, Tesla V100/RTX 3090, 64 GB RAM) with Kafka and Docker. No edge, embedded or on-device inference is reported. Validation uses only the AI4I 2020 dataset, which the paper itself says is synthetically created, so C5 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (server with Xeon CPU and NVIDIA V100/RTX 3090 GPU)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic industrial machine (AI4I 2020 milling-type dataset)",
+  "sensors": "NR (air/process temperature, rotational speed, torque, tool wear as dataset features)",
+  "signals": "temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "340",
+  "title": "deep learning based computational intelligence for real-time predictive maintenance in industrial iot systems",
+  "file": "deep learning based computational intelligence for real-time predictive maintenance in industrial iot systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 21345,
+  "truncated": false,
+  "input_tokens": 9157,
+  "output_tokens": 385,
+  "usage": {
+    "input_tokens": 9157,
+    "output_tokens": 385,
+    "estimated_cost_usd": 0.022164,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The model is trained and run on a server-class workstation (Xeon, Tesla V100/RTX 3090, 64 GB RAM) with Kafka and Docker. No edge, embedded or on-device inference is reported. Validation uses only the AI4I 2020 dataset, which the paper itself says is synthetically created, so C5 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (server with Xeon CPU and NVIDIA V100/RTX 3090 GPU)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic industrial machine (AI4I 2020 milling-type dataset)\",\"sensors\":\"NR (air/process temperature, rotational speed, torque, tool wear as dataset features)\",\"signals\":\"temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

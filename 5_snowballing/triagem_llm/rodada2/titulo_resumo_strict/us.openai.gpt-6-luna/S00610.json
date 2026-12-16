@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NR), C4 (NOT_MET)",
+  "justification": "The study detects thermal anomalies in aluminum factories but does not identify maintenance, equipment diagnosis, prognosis, or health monitoring as its focus. It describes the robot-carried edge nodes as monitoring nodes and assigns thermal-anomaly analysis to a cloud back-end, with no local AI inference reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Mobile IoT edge nodes carried by autonomous robots; companion drones as fog nodes",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Thermal anomalies in aluminum factories; specific equipment NR",
+  "sensors": "Thermal and visual cameras (models NR)",
+  "signals": "Thermal and visual images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:17:41-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1061,
+  "output_tokens": 834,
+  "article_id": "S00610",
+  "doi": "10.3390/s20216348",
+  "title": "Cloud-Based Monitoring of Thermal Anomalies in Industrial Environments Using AI and the Internet of Robotic Things",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NR), C4 (NOT_MET)\",\"justification\":\"The study detects thermal anomalies in aluminum factories but does not identify maintenance, equipment diagnosis, prognosis, or health monitoring as its focus. It describes the robot-carried edge nodes as monitoring nodes and assigns thermal-anomaly analysis to a cloud back-end, with no local AI inference reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Mobile IoT edge nodes carried by autonomous robots; companion drones as fog nodes\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Thermal anomalies in aluminum factories; specific equipment NR\",\"sensors\":\"Thermal and visual cameras (models NR)\",\"signals\":\"Thermal and visual images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

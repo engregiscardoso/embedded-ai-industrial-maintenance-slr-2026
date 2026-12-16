@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements on-device neural-network inference on an ESP32 for motor anomaly detection (Healthy/Faulty/Uncertain) using real laboratory vibration and current measurements from a 775 DC motor, which satisfies industrial test-bench context, maintenance-centered fault detection, actual ML use, embedded inference, and real-data validation. Publication venue and year are not stated in the title/abstract (C6 NR), which is not an exclusion reason.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM-32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "775 brushed DC motor",
+  "sensors": "GY-91 IMU, ACS712-20A Hall-effect current sensor, DS18B20 temperature sensor",
+  "signals": "vibration (Y/Z acceleration), current, temperature (telemetry only)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T23:27:43-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1260,
+  "output_tokens": 972,
+  "article_id": "S01244",
+  "doi": "10.1109/icidea71740.2026.11818412",
+  "title": "End-to-End TinyML Predictive Maintenance System for Industrial Motors: Hardware, Signal Processing, and Edge-Deployed Deep Learning",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The paper implements on-device neural-network inference on an ESP32 for motor anomaly detection (Healthy/Faulty/Uncertain) using real laboratory vibration and current measurements from a 775 DC motor, which satisfies industrial test-bench context, maintenance-centered fault detection, actual ML use, embedded inference, and real-data validation. Publication venue and year are not stated in the title/abstract (C6 NR), which is not an exclusion reason.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ESP32 WROOM-32\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"775 brushed DC motor\",\n \"sensors\": \"GY-91 IMU, ACS712-20A Hall-effect current sensor, DS18B20 temperature sensor\",\n \"signals\": \"vibration (Y/Z acceleration), current, temperature (telemetry only)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

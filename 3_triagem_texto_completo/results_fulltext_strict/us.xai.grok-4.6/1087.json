@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper addresses predictive remaining useful life of CNC cutting tools in an industrial manufacturing setting using an implemented AT-LSTM model whose inference is encapsulated on a custom Linux-based edge controller; validation uses real spindle-load data collected on a FANUC Oi-TD machine.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "custom Linux-based edge controller (ESP07S, 4G DTU, WIFI)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine tool (T11 tap)",
+  "sensors": "NR (spindle load via CNC Ethernet/IP)",
+  "signals": "spindle load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:00:59-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1087",
+  "title": "tool remaining life prediction based on edge computing and at-lstm recurrent neural network",
+  "file": "Tool_remaining_life_prediction_based_on_edge_computing_and_AT-LSTM_recurrent_neural_network.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PREDICTION MODEL OF TOOL REMAINING USEFUL LIFE",
+    "results: III. EXPERIMENTS & ANALYSIS",
+    "results: IV. DISCUSSION"
+  ],
+  "chars_sent": 17362,
+  "truncated": false,
+  "input_tokens": 4434,
+  "output_tokens": 2469,
+  "usage": {
+    "input_tokens": 4434,
+    "output_tokens": 2469,
+    "estimated_cost_usd": 0.02605,
+    "latency_s": 18.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper addresses predictive remaining useful life of CNC cutting tools in an industrial manufacturing setting using an implemented AT-LSTM model whose inference is encapsulated on a custom Linux-based edge controller; validation uses real spindle-load data collected on a FANUC Oi-TD machine.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"custom Linux-based edge controller (ESP07S, 4G DTU, WIFI)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"CNC machine tool (T11 tap)\",\n \"sensors\": \"NR (spindle load via CNC Ethernet/IP)\",\n \"signals\": \"spindle load\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

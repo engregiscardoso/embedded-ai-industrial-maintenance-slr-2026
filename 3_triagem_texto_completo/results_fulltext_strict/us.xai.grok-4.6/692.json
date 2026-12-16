@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work implements a TinyML anomaly-detection model on an ESP32-S3 for predictive maintenance of industrial lathe machines, with local inference and experimental validation on physical equipment using real electrical measurements.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "lathe machines",
+  "sensors": "PZEM-004T",
+  "signals": "voltage, current, active/reactive power, energy, frequency, power factor",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:11:45-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "692",
+  "title": "an optimized edge-ai approach for industrial predictive maintenance",
+  "file": "An_Optimized_Edge-AI_Approach_for_Industrial_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: V. LIMITATIONS",
+    "method: VI. FUTURE WORK",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 17638,
+  "truncated": false,
+  "input_tokens": 4085,
+  "output_tokens": 2074,
+  "usage": {
+    "input_tokens": 4085,
+    "output_tokens": 2074,
+    "estimated_cost_usd": 0.022675,
+    "latency_s": 15.5
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The work implements a TinyML anomaly-detection model on an ESP32-S3 for predictive maintenance of industrial lathe machines, with local inference and experimental validation on physical equipment using real electrical measurements.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ESP32-S3\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"lathe machines\",\n \"sensors\": \"PZEM-004T\",\n \"signals\": \"voltage, current, active/reactive power, energy, frequency, power factor\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

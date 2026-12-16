@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study is an oil and gas digital twin platform. Its fault diagnosis model for reciprocating compressors uses ML/DL and is trained on high-fidelity modeling and multi-case simulation data, so it is simulated rather than real data (C5 NOT_MET). Nothing indicates the AI runs on embedded or edge hardware (C4 NR). The abstract treats network transmission and the platform as the main contributions, not embedded maintenance AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "reciprocating compressors",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:25:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2327,
+  "output_tokens": 327,
+  "article_id": "995",
+  "doi": "10.2118/221969-MS",
+  "title": "oil and gas field digital twin full lifecycle management platform and application based on meta-universe technology",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study is an oil and gas digital twin platform. Its fault diagnosis model for reciprocating compressors uses ML/DL and is trained on high-fidelity modeling and multi-case simulation data, so it is simulated rather than real data (C5 NOT_MET). Nothing indicates the AI runs on embedded or edge hardware (C4 NR). The abstract treats network transmission and the platform as the main contributions, not embedded maintenance AI.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"reciprocating compressors\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

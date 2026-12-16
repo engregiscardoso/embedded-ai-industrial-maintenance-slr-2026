@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements transformer-based SAM and SPM models for IIoT predictive maintenance of industrial devices (bearings), with explicit deployment of trained models for inference on edge servers (cloud training only). Validation uses the real CWRU public bearing vibration dataset from a physical motor test rig.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "edge server",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:21:46-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1806",
+  "title": "Predictive Maintenance Based on Identity Resolution and Transformers in IIoT",
+  "file": "predictive maintenance based on identity resolution and transformers in iiot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. System Overview and Identity Resolution",
+    "method: 4. Proposed Framework for Predictive Maintenance",
+    "results: 5. Evaluation",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 47048,
+  "truncated": false,
+  "input_tokens": 11907,
+  "output_tokens": 3263,
+  "usage": {
+    "input_tokens": 11907,
+    "output_tokens": 3263,
+    "estimated_cost_usd": 0.047731,
+    "latency_s": 20.9
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements transformer-based SAM and SPM models for IIoT predictive maintenance of industrial devices (bearings), with explicit deployment of trained models for inference on edge servers (cloud training only). Validation uses the real CWRU public bearing vibration dataset from a physical motor test rig.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"edge server\",\n \"inference_location\": \"edge\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"bearing\",\n \"sensors\": \"accelerometer\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

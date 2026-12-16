@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The evaluation uses maintenance-repair simulation and NASA C-MAPSS data explicitly described as originating from a degradation simulator; the conclusion identifies validation on real-world PdM datasets as future work. The article otherwise presents industrial PdM, implemented fuzzy-CNN/optimization models, and an edge-sensor deployment architecture.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge Sensor (ES) devices are described as the intended deployment target; specific hardware actually used: NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "Turbofan engines (NASA C-MAPSS); equipment in the maintenance-repair simulator is not specified",
+  "sensors": "C-MAPSS sensor suite (21 additional sensors; specific models NR)",
+  "signals": "Temperature, pressure, and other C-MAPSS sensor measurements; exact signals for the simulator are NR",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:28:50-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1578",
+  "title": "A Novel Multi-Objective Fuzzy Deep Learning Framework for Predictive Maintenance in Industrial Internet of Things",
+  "file": "a novel multi-objective fuzzy deep learning framework for predictive maintenance in industrial internet of things.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM MODEL AND PROBLEM FORMULATION",
+    "method: IV. PROPOSED MO-FCNN FRAMEWORK",
+    "results: V. RESULTS AND ANALYSIS",
+    "conclusion: VI. CONCLUSION AND FUTURE RESEARCH DIRECTIONS"
+  ],
+  "chars_sent": 78036,
+  "truncated": false,
+  "input_tokens": 17012,
+  "output_tokens": 1238,
+  "usage": {
+    "input_tokens": 17012,
+    "output_tokens": 1238,
+    "estimated_cost_usd": 0.00232,
+    "latency_s": 10.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The evaluation uses maintenance-repair simulation and NASA C-MAPSS data explicitly described as originating from a degradation simulator; the conclusion identifies validation on real-world PdM datasets as future work. The article otherwise presents industrial PdM, implemented fuzzy-CNN/optimization models, and an edge-sensor deployment architecture.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge Sensor (ES) devices are described as the intended deployment target; specific hardware actually used: NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Turbofan engines (NASA C-MAPSS); equipment in the maintenance-repair simulator is not specified\",\"sensors\":\"C-MAPSS sensor suite (21 additional sensors; specific models NR)\",\"signals\":\"Temperature, pressure, and other C-MAPSS sensor measurements; exact signals for the simulator are NR\",\"maintenance_type\":\"BOTH\"}"
+}

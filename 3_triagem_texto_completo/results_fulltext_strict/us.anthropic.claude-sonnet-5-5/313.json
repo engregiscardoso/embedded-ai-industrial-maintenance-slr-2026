@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper meets C1, C2, C3 and C5: it diagnoses faults in bearings and a planetary gearbox using a spiking residual network on data from real test benches. All experiments ran on an RTX 4060 GPU workstation, and edge deployment is only discussed as future work, with no embedded or edge inference implemented. Because inference is clearly not on constrained hardware, C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an NVIDIA RTX 4060 GPU workstation)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "NU205EM cylindrical roller bearings and planetary gearbox (mining machinery test benches)",
+  "sensors": "C190914078 piezoelectric triaxial accelerometer",
+  "signals": "vibration (25.6 kHz sampling, with injected AWGN)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "313",
+  "title": "asymmetric stochastic-resonance spiking resnet for noise-robust cross-domain fault diagnosis of mining machinery",
+  "file": "asymmetric stochastic-resonance spiking resnet for noise-robust cross-domain fault diagnosis of mining machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Theoretical basis",
+    "method: 3. Timefrequency domain adaptive spiking network",
+    "method: 4. Experimental verification",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 74763,
+  "truncated": false,
+  "input_tokens": 35772,
+  "output_tokens": 400,
+  "usage": {
+    "input_tokens": 35772,
+    "output_tokens": 400,
+    "estimated_cost_usd": 0.075544,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper meets C1, C2, C3 and C5: it diagnoses faults in bearings and a planetary gearbox using a spiking residual network on data from real test benches. All experiments ran on an RTX 4060 GPU workstation, and edge deployment is only discussed as future work, with no embedded or edge inference implemented. Because inference is clearly not on constrained hardware, C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an NVIDIA RTX 4060 GPU workstation)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"NU205EM cylindrical roller bearings and planetary gearbox (mining machinery test benches)\",\"sensors\":\"C190914078 piezoelectric triaxial accelerometer\",\"signals\":\"vibration (25.6 kHz sampling, with injected AWGN)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

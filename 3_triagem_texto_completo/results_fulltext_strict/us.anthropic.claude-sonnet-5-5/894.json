@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system performs UAV-based inspection and defect/leak detection for natural gas pipelines (industrial infrastructure), with predictive maintenance elements such as corrosion trend and perforation risk prediction. YOLOv8-CBAM-SE runs on a Jetson AGX Orin edge node with TensorRT, and it was validated with real pilot data from the Jiaxing pipeline network.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson AGX Orin edge node (TensorRT)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "natural gas pipelines (surface defects, corrosion, leaks)",
+  "sensors": "Sony IMX586 visible camera, Hikvision H10 thermal imager, Lainike MA300 laser methane detector, UAV wind speed sensor",
+  "signals": "images (visible, thermal), gas concentration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "894",
+  "title": "uav inspection system for natural gas pipelines based on multimodal perception and edge intelligence: theory, practice and verification",
+  "file": "UAV_Inspection_System_for_Natural_Gas_Pipelines_Based_on_Multimodal_Perception_and_Edge_Intelligence_Theory_Practice_and_Verification.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM ARCHITECTURE",
+    "conclusion: VI. CONCLUSION AND OUTLOOK"
+  ],
+  "chars_sent": 27518,
+  "truncated": false,
+  "input_tokens": 10933,
+  "output_tokens": 415,
+  "usage": {
+    "input_tokens": 10933,
+    "output_tokens": 415,
+    "estimated_cost_usd": 0.026016,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system performs UAV-based inspection and defect/leak detection for natural gas pipelines (industrial infrastructure), with predictive maintenance elements such as corrosion trend and perforation risk prediction. YOLOv8-CBAM-SE runs on a Jetson AGX Orin edge node with TensorRT, and it was validated with real pilot data from the Jiaxing pipeline network.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson AGX Orin edge node (TensorRT)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"natural gas pipelines (surface defects, corrosion, leaks)\",\"sensors\":\"Sony IMX586 visible camera, Hikvision H10 thermal imager, Lainike MA300 laser methane detector, UAV wind speed sensor\",\"signals\":\"images (visible, thermal), gas concentration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

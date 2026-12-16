@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation uses the NASA C-MAPSS turbofan dataset streamed through an Opal-RT real-time emulator; C-MAPSS is simulated/synthetic, so C5 is not met. C1–C4 are otherwise satisfied (turbofan RUL/health-index CatBoost on Jetson AGX Orin).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Nvidia Jetson AGX Orin (ADS1115 ADCs; Opal-RT OP5707XG emulator)",
+  "inference_location": "edge",
+  "training_location": "workstation | edge",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "14 C-MAPSS sensors (types NR); ADS1115",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:10:28-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1206,
+  "output_tokens": 3705,
+  "article_id": "S00398",
+  "doi": "10.36001/phmap.2025.v5i1.4646",
+  "title": "Real-time Sensor Data Streaming for deployment in Edge AI for Health Index Construction and Remaining Useful Life Prediction",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"Validation uses the NASA C-MAPSS turbofan dataset streamed through an Opal-RT real-time emulator; C-MAPSS is simulated/synthetic, so C5 is not met. C1–C4 are otherwise satisfied (turbofan RUL/health-index CatBoost on Jetson AGX Orin).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Nvidia Jetson AGX Orin (ADS1115 ADCs; Opal-RT OP5707XG emulator)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation | edge\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"turbofan engine\",\n  \"sensors\": \"14 C-MAPSS sensors (types NR); ADS1115\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

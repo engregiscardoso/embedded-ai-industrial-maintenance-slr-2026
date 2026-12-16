@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study evaluates implemented LASSO/RLS relation models and supervised classifiers for diagnosing injected faults in a Volvo truck, so industrial context, maintenance focus, and implemented AI are evident. It discusses on-board data mining but does not explicitly report that the evaluated models ran on embedded or edge hardware; this is NR, not evidence of cloud-only inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Volvo VN780 truck, D12D diesel engine; air-intake system",
+  "sensors": "Internal vehicle network and extra sensors; types/models not specified",
+  "signals": "21 vehicle signals, including engine speed, ambient air temperature, altitude, fuel consumption, charge-air-cooler pressure, and intake-manifold temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:52:17-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "2072",
+  "title": "Towards relation discovery for diagnostics",
+  "file": "towards relation discovery for diagnostics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. DESCRIPTION OF DATA",
+    "method: 4. RELATION DISCOVERY",
+    "results: 5. EVALUATION",
+    "conclusion: 6. CONCLUSIONS"
+  ],
+  "chars_sent": 20194,
+  "truncated": false,
+  "input_tokens": 5289,
+  "output_tokens": 817,
+  "usage": {
+    "input_tokens": 5289,
+    "output_tokens": 817,
+    "estimated_cost_usd": 0.000937,
+    "latency_s": 7.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study evaluates implemented LASSO/RLS relation models and supervised classifiers for diagnosing injected faults in a Volvo truck, so industrial context, maintenance focus, and implemented AI are evident. It discusses on-board data mining but does not explicitly report that the evaluated models ran on embedded or edge hardware; this is NR, not evidence of cloud-only inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Volvo VN780 truck, D12D diesel engine; air-intake system\",\"sensors\":\"Internal vehicle network and extra sensors; types/models not specified\",\"signals\":\"21 vehicle signals, including engine speed, ambient air temperature, altitude, fuel consumption, charge-air-cooler pressure, and intake-manifold temperature\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

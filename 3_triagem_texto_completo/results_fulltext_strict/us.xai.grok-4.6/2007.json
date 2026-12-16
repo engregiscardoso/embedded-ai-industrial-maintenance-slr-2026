@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements CNN, transfer-learning (VGG-16/19) and ResNet-50 models plus conventional ML baselines for condition classification and fault detection on a confined industrial microwave-drying process. Real IR-image data from physical drying experiments are used; no statement indicates that inference occurs only in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "microwave drying chamber (porous foams)",
+  "sensors": "IR cameras",
+  "signals": "infrared images (temperature)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:42:37-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "2007",
+  "title": "Condition Monitoring for Confined Industrial Process Based on Infrared Images by Using Deep Neural Network and Variants",
+  "file": "condition monitoring for confined industrial process based on infrared images by us.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 DEEP LEARNING FOR CONDITION MONITORING",
+    "results: 4 RESULTS",
+    "conclusion: 5 DISCUSSION AND CONCLUSION"
+  ],
+  "chars_sent": 21722,
+  "truncated": false,
+  "input_tokens": 5281,
+  "output_tokens": 3670,
+  "usage": {
+    "input_tokens": 5281,
+    "output_tokens": 3670,
+    "estimated_cost_usd": 0.03584,
+    "latency_s": 29.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements CNN, transfer-learning (VGG-16/19) and ResNet-50 models plus conventional ML baselines for condition classification and fault detection on a confined industrial microwave-drying process. Real IR-image data from physical drying experiments are used; no statement indicates that inference occurs only in the cloud.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"microwave drying chamber (porous foams)\",\n  \"sensors\": \"IR cameras\",\n  \"signals\": \"infrared images (temperature)\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

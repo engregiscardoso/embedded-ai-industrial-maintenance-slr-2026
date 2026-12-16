@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study meets C1, C2, C3 and C5: it detects broken rotor bars from real motor current data with a merged CNN. All experiments, including inference, ran on a Windows PC with an Intel Core i9 CPU using TensorFlow Keras. No embedded or edge deployment is reported, and 'real-time' is claimed only from PC timing, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Windows PC, Intel Core i9 12th Gen CPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "three-phase induction motor (broken rotor bars)",
+  "sensors": "current sensor (three-phase, model NR)",
+  "signals": "motor current (sampled at 50 kHz), converted to HHT and PVM images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00945",
+  "title": "multi-signal induction motor broken rotor bar detection based on merged convolutional neural network",
+  "file": "S00945 - multi-signal induction motor broken rotor bar detection based on merged convolutional neural network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Theoretical Foundation",
+    "method: 3. Proposed Methodology",
+    "results: 4. Experimental Validation",
+    "conclusion: 5. Conclusions and Future Work"
+  ],
+  "chars_sent": 39720,
+  "truncated": false,
+  "input_tokens": 16099,
+  "output_tokens": 369,
+  "usage": {
+    "input_tokens": 16099,
+    "output_tokens": 369,
+    "estimated_cost_usd": 0.035888,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study meets C1, C2, C3 and C5: it detects broken rotor bars from real motor current data with a merged CNN. All experiments, including inference, ran on a Windows PC with an Intel Core i9 CPU using TensorFlow Keras. No embedded or edge deployment is reported, and 'real-time' is claimed only from PC timing, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Windows PC, Intel Core i9 12th Gen CPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"three-phase induction motor (broken rotor bars)\",\"sensors\":\"current sensor (three-phase, model NR)\",\"signals\":\"motor current (sampled at 50 kHz), converted to HHT and PVM images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

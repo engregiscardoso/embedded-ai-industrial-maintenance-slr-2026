@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study predicts gas turbine performance degradation with SVR and AR-Net to set maintenance timing, so C1, C2 and C3 are met. The abstract never mentions edge, embedded or on-device inference, and the data are partly augmented with a mechanism model, so C4 and C5 are not shown. Under the decision rule, NR in C4, C5 or C6 alone would not exclude it; the exclusion rests on the weak evidence that the AI runs on constrained hardware, which is the core of the review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "gas turbine (compressor fouling)",
+  "sensors": "NR",
+  "signals": "operating data (performance parameters)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:18:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1839,
+  "output_tokens": 353,
+  "article_id": "S00677",
+  "doi": "10.3390/en17040781",
+  "title": "A Novel Data-Driven Approach for Predicting the Performance Degradation of a Gas Turbine",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study predicts gas turbine performance degradation with SVR and AR-Net to set maintenance timing, so C1, C2 and C3 are met. The abstract never mentions edge, embedded or on-device inference, and the data are partly augmented with a mechanism model, so C4 and C5 are not shown. Under the decision rule, NR in C4, C5 or C6 alone would not exclude it; the exclusion rests on the weak evidence that the AI runs on constrained hardware, which is the core of the review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"gas turbine (compressor fouling)\",\"sensors\":\"NR\",\"signals\":\"operating data (performance parameters)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

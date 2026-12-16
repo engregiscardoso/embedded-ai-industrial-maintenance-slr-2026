@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The abstract describes fault detection and predictive maintenance for rotating machinery in industrial/cost-sensitive settings, with XGBoost (plus PCA) actually trained, distilled and evaluated. Inference is explicitly deployed on an RP2040 microcontroller; experimental signal-based results are reported and no criterion is shown to be violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "RP2040 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machinery (motor)",
+  "sensors": "NR",
+  "signals": "vibration, motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:00:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1197,
+  "output_tokens": 2075,
+  "article_id": "S00368",
+  "doi": "10.3390/electronics14183670",
+  "title": "Signal Processing Optimization in Resource-Limited IoT for Fault Prediction in Rotating Machinery",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4\",\n \"justification\": \"The abstract describes fault detection and predictive maintenance for rotating machinery in industrial/cost-sensitive settings, with XGBoost (plus PCA) actually trained, distilled and evaluated. Inference is explicitly deployed on an RP2040 microcontroller; experimental signal-based results are reported and no criterion is shown to be violated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"RP2040 microcontroller\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"rotating machinery (motor)\",\n \"sensors\": \"NR\",\n \"signals\": \"vibration, motor current\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

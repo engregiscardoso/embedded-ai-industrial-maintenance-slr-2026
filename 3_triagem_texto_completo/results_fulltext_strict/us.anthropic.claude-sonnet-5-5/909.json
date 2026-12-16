@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1 (NR)",
+  "justification": "The paper applies VAE+PSO anomaly detection to consumer electronics and intelligent energy networks using unspecified 'real-world sensor data'. It never states that inference runs on an embedded or edge device; edge computing appears only as a possible future application. The industrial context (C1) is also not clearly shown, since the setting is consumer electronics and energy networks, with no specific industrial machine or test bench described.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (generic consumer electronics and energy network components such as transformers, meters, breakers)",
+  "sensors": "NR (generic temperature and voltage mentioned)",
+  "signals": "temperature, voltage, system logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "909",
+  "title": "unsupervised learning applications for predictive maintenance in consumer electronics and intelligent energy networks",
+  "file": "Unsupervised_Learning_Applications_for_Predictive_Maintenance_in_Consumer_Electronics_and_Intelligent_Energy_Networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. PROBLEM DEFINITION AND OBJECTIVES",
+    "method: III. ANALYTICAL METHOD",
+    "method: IV. IMPLEMENTATION STRATEGY",
+    "results: V. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 34972,
+  "truncated": false,
+  "input_tokens": 14064,
+  "output_tokens": 359,
+  "usage": {
+    "input_tokens": 14064,
+    "output_tokens": 359,
+    "estimated_cost_usd": 0.031718,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1 (NR)\",\"justification\":\"The paper applies VAE+PSO anomaly detection to consumer electronics and intelligent energy networks using unspecified 'real-world sensor data'. It never states that inference runs on an embedded or edge device; edge computing appears only as a possible future application. The industrial context (C1) is also not clearly shown, since the setting is consumer electronics and energy networks, with no specific industrial machine or test bench described.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (generic consumer electronics and energy network components such as transformers, meters, breakers)\",\"sensors\":\"NR (generic temperature and voltage mentioned)\",\"signals\":\"temperature, voltage, system logs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

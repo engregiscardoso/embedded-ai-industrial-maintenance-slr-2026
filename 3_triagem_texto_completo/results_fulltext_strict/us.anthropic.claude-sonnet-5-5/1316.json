@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A DNN classifying powertrain load from MEMS accelerometer FFT data runs on an STM32F469 Cortex-M4 microcontroller on a physical industrial positioning-drive test bench. The work is framed as condition monitoring / predictive maintenance, though load classification is a somewhat indirect maintenance task. Data are real bench data, and the paper is an IEEE conference paper from 2019.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F469AI ARM Cortex-M4 (180 MHz) on STEVAL-BFA001V1B sensor board, using STM32Cube.AI",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Lenord+Bauer positioning drive powertrain (DC motor, gears, shaft, ball bearing)",
+  "sensors": "3D digital MEMS accelerometer on STEVAL-BFA001V1B (3 kHz bandwidth, ±16 g)",
+  "signals": "vibration (FFT spectrum, 512-point, ODR 6660 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1316",
+  "title": "intelligent embedded load detection at the edge on industry 4.0 powertrains applications",
+  "file": "intelligent embedded load detection at the edge on industry 4.0 powertrains applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EXPERIMENTAL SETUP",
+    "method: III. GENERATION, TRAINING AND IMPLEMENTATION OF THE DEEP NEURAL NETWORK",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 16224,
+  "truncated": false,
+  "input_tokens": 7150,
+  "output_tokens": 465,
+  "usage": {
+    "input_tokens": 7150,
+    "output_tokens": 465,
+    "estimated_cost_usd": 0.01895,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A DNN classifying powertrain load from MEMS accelerometer FFT data runs on an STM32F469 Cortex-M4 microcontroller on a physical industrial positioning-drive test bench. The work is framed as condition monitoring / predictive maintenance, though load classification is a somewhat indirect maintenance task. Data are real bench data, and the paper is an IEEE conference paper from 2019.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F469AI ARM Cortex-M4 (180 MHz) on STEVAL-BFA001V1B sensor board, using STM32Cube.AI\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Lenord+Bauer positioning drive powertrain (DC motor, gears, shaft, ball bearing)\",\"sensors\":\"3D digital MEMS accelerometer on STEVAL-BFA001V1B (3 kHz bandwidth, ±16 g)\",\"signals\":\"vibration (FFT spectrum, 512-point, ODR 6660 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a lightweight CNN to time-frequency images of stray flux signals for induction motor fault classification, which satisfies C1, C2 and C3. However, the abstract does not say that inference runs on embedded or edge hardware. 'Lightweight' alone does not show deployment on constrained hardware. Under the decision rule, NR on C4 is not a reason to exclude, but the abstract never says the signals are real measurements, and the core fit to embedded/edge AI is only weakly supported. I mark it EXCLUDE on a strict reading because no edge or embedded element is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor",
+  "sensors": "NR (stray flux sensor implied)",
+  "signals": "stray flux, time-frequency representations (images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:24:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1829,
+  "output_tokens": 387,
+  "article_id": "S01690",
+  "doi": "10.3390/machines13111001",
+  "title": "Investigation on the Use of 2D-DOST on Time–Frequency Representations of Stray Flux Signals for Induction Motor Fault Classification Using a Lightweight CNN Model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a lightweight CNN to time-frequency images of stray flux signals for induction motor fault classification, which satisfies C1, C2 and C3. However, the abstract does not say that inference runs on embedded or edge hardware. 'Lightweight' alone does not show deployment on constrained hardware. Under the decision rule, NR on C4 is not a reason to exclude, but the abstract never says the signals are real measurements, and the core fit to embedded/edge AI is only weakly supported. I mark it EXCLUDE on a strict reading because no edge or embedded element is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"NR (stray flux sensor implied)\",\"signals\":\"stray flux, time-frequency representations (images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

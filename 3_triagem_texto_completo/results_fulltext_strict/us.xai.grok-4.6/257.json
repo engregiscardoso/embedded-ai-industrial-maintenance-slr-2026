@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work targets predictive maintenance of industrial tea-rolling machinery in manufacturing MSMEs, implements a quantized Random Forest TinyML classifier, and executes inference on an ESP32. Model accuracy is evaluated on the real public CWRU bearing dataset (with noise injection) and the pipeline is HIL-benchmarked on the target MCU.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-WROOM-32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (Orthodox tea roller / motor)",
+  "sensors": "MEMS accelerometer (MPU6050 or ADXL345)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:20-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "257",
+  "title": "frugal edge ai: robust tinyml for predictive maintenance in sri lankan msmes",
+  "file": "Frugal_Edge_AI_Robust_TinyML_for_Predictive_Maintenance_in_Sri_Lankan_MSMEs.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. METHODOLOGY: PHYSICS-INFORMED SIMULATION",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VI. DISCUSSION & INDUSTRY 5.0 IMPLICATIONS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 21282,
+  "truncated": false,
+  "input_tokens": 6096,
+  "output_tokens": 3466,
+  "usage": {
+    "input_tokens": 6096,
+    "output_tokens": 3466,
+    "estimated_cost_usd": 0.036287,
+    "latency_s": 31.5
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The work targets predictive maintenance of industrial tea-rolling machinery in manufacturing MSMEs, implements a quantized Random Forest TinyML classifier, and executes inference on an ESP32. Model accuracy is evaluated on the real public CWRU bearing dataset (with noise injection) and the pipeline is HIL-benchmarked on the target MCU.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"ESP32-WROOM-32\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"bearing (Orthodox tea roller / motor)\",\n \"sensors\": \"MEMS accelerometer (MPU6050 or ADXL345)\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

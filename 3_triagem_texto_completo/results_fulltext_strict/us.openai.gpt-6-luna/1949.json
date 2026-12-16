@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study addresses predictive maintenance of industrially relevant bearings, implements AutoEncoder/k-means labeling and a neural-network degradation-stage classifier, and evaluates them using public FEMTO data collected from physical bearing experiments. Experiments were run on a Lenovo ThinkPad, but the text does not report embedded or edge inference; this is NR rather than evidence that inference is cloud/server-only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Lenovo ThinkPad X390 Touch, Core i5, 16 GB RAM (experimental computer; not identified as embedded hardware)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Rolling-element bearings",
+  "sensors": "Accelerometers (models not reported)",
+  "signals": "Horizontal and vertical vibration acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:48:59-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1949",
+  "title": "Predicting Bearings Degradation Stages for Predictive Maintenance in the Pharmaceutical Industry",
+  "file": "predicting bearings degradation stages for predictive maintenance in the pharmaceutical industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 DOMAIN KNOWLEDGE",
+    "method: 4 METHOD",
+    "method: 5 EXPERIMENTAL FRAMEWORK",
+    "results: 6 EXPERIMENTAL RESULTS",
+    "conclusion: 7 CONCLUSIONS"
+  ],
+  "chars_sent": 33417,
+  "truncated": false,
+  "input_tokens": 8692,
+  "output_tokens": 1095,
+  "usage": {
+    "input_tokens": 8692,
+    "output_tokens": 1095,
+    "estimated_cost_usd": 0.001417,
+    "latency_s": 9.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study addresses predictive maintenance of industrially relevant bearings, implements AutoEncoder/k-means labeling and a neural-network degradation-stage classifier, and evaluates them using public FEMTO data collected from physical bearing experiments. Experiments were run on a Lenovo ThinkPad, but the text does not report embedded or edge inference; this is NR rather than evidence that inference is cloud/server-only.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Lenovo ThinkPad X390 Touch, Core i5, 16 GB RAM (experimental computer; not identified as embedded hardware)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Rolling-element bearings\",\"sensors\":\"Accelerometers (models not reported)\",\"signals\":\"Horizontal and vertical vibration acceleration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

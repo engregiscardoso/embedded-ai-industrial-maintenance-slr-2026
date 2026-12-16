@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "NanoRULNet is a lightweight RUL model evaluated on C-MAPSS, but inference latency was measured only on an NVIDIA RTX A2000 GPU workstation. Testing on Raspberry Pi, Jetson Nano or microcontrollers is listed as future work, so no embedded or edge deployment was implemented. Edge suitability is only claimed from parameter count and latency, which is not actual edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (only an NVIDIA RTX A2000 GPU workstation; edge devices are future work)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (C-MAPSS)",
+  "sensors": "NR (C-MAPSS multivariate sensors, e.g. T24, T30, P30)",
+  "signals": "multivariate sensor time series (temperature, pressure, etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "777",
+  "title": "nanorulnet: an efficient and interpretable deep learning framework for remaining useful life prediction in smart manufacturing",
+  "file": "NanoRULNet_An_Efficient_and_Interpretable_Deep_Learning_Framework_for_Remaining_Useful_Life_Prediction_in_Smart_Manufacturing.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS",
+    "results: V. DISCUSSION"
+  ],
+  "chars_sent": 19734,
+  "truncated": false,
+  "input_tokens": 8995,
+  "output_tokens": 403,
+  "usage": {
+    "input_tokens": 8995,
+    "output_tokens": 403,
+    "estimated_cost_usd": 0.02202,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"NanoRULNet is a lightweight RUL model evaluated on C-MAPSS, but inference latency was measured only on an NVIDIA RTX A2000 GPU workstation. Testing on Raspberry Pi, Jetson Nano or microcontrollers is listed as future work, so no embedded or edge deployment was implemented. Edge suitability is only claimed from parameter count and latency, which is not actual edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (only an NVIDIA RTX A2000 GPU workstation; edge devices are future work)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (C-MAPSS)\",\"sensors\":\"NR (C-MAPSS multivariate sensors, e.g. T24, T30, P30)\",\"signals\":\"multivariate sensor time series (temperature, pressure, etc.)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

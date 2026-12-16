@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study evaluates RF, XGBoost and a TFLite CNN for bearing fault diagnosis on the real NASA IMS run-to-failure data in an industrial predictive-maintenance setting. Inference runs in Docker containers limited to 1 CPU core and 2 GB RAM to emulate an edge device (e.g., Raspberry Pi 4). This is emulation rather than physical embedded hardware, which is borderline, but the criteria do not mark it as NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Emulated edge: Docker container limited to 1 CPU core and 2 GB RAM on an Apple M1 Max (emulating a Raspberry Pi 4-class device)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings on a rotating shaft (NASA IMS run-to-failure test rig)",
+  "sensors": "accelerometers (two axes per bearing, 20 kHz sampling)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01136",
+  "title": "a resource-aware method for evaluating ai models in data streaming systems for predictive maintenance",
+  "file": "S01136 - a resource-aware method for evaluating ai models in data streaming systems for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Methods",
+    "results: 4. Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 53252,
+  "truncated": false,
+  "input_tokens": 18902,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 18902,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.042234,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study evaluates RF, XGBoost and a TFLite CNN for bearing fault diagnosis on the real NASA IMS run-to-failure data in an industrial predictive-maintenance setting. Inference runs in Docker containers limited to 1 CPU core and 2 GB RAM to emulate an edge device (e.g., Raspberry Pi 4). This is emulation rather than physical embedded hardware, which is borderline, but the criteria do not mark it as NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Emulated edge: Docker container limited to 1 CPU core and 2 GB RAM on an Apple M1 Max (emulating a Raspberry Pi 4-class device)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings on a rotating shaft (NASA IMS run-to-failure test rig)\",\"sensors\":\"accelerometers (two axes per bearing, 20 kHz sampling)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

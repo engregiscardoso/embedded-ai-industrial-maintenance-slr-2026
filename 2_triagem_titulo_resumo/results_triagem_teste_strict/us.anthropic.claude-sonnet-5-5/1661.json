@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The work is an energy meter tamper detection system for homes and utilities, not maintenance of industrial machines. Predictive maintenance is mentioned only as a future potential, so maintenance is not the central focus. Edge analytics on a Raspberry Pi with ML-assisted logical sensors is present, but this does not meet the core criteria.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi edge controller with ADE7753 metering IC",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "energy meter (tamper scenarios)",
+  "sensors": "ADE7753 energy metering IC",
+  "signals": "current, voltage, energy consumption, magnetic interference",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:34:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2006,
+  "output_tokens": 346,
+  "article_id": "1661",
+  "doi": "10.1109/ICONSTEM65670.2025.11374671",
+  "title": "IoT-Powered Advanced Energy Meter Monitoring and Tamper Prevention System Using Logical Sensor",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The work is an energy meter tamper detection system for homes and utilities, not maintenance of industrial machines. Predictive maintenance is mentioned only as a future potential, so maintenance is not the central focus. Edge analytics on a Raspberry Pi with ML-assisted logical sensors is present, but this does not meet the core criteria.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi edge controller with ADE7753 metering IC\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"energy meter (tamper scenarios)\",\"sensors\":\"ADE7753 energy metering IC\",\"signals\":\"current, voltage, energy consumption, magnetic interference\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

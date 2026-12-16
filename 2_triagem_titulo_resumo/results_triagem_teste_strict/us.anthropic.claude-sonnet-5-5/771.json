@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets RUL prediction for industrial equipment (predictive maintenance) with an implemented LSTM-to-GRU distillation model validated on NASA C-MAPSS. Edge deployment is motivated and quantization experiments are mentioned, but no actual edge hardware is stated, so C4 is not confirmed. C-MAPSS is simulated data, but the abstract does not say validation was exclusively on simulated data, so C5 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (NASA C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:16:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2063,
+  "output_tokens": 341,
+  "article_id": "771",
+  "doi": "10.1007/s40747-025-01886-w",
+  "title": "an adaptive dual distillation framework for efficient remaining useful life prediction",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper targets RUL prediction for industrial equipment (predictive maintenance) with an implemented LSTM-to-GRU distillation model validated on NASA C-MAPSS. Edge deployment is motivated and quantization experiments are mentioned, but no actual edge hardware is stated, so C4 is not confirmed. C-MAPSS is simulated data, but the abstract does not say validation was exclusively on simulated data, so C5 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (NASA C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract describes a four-layer 'acquisition-edge-bus-application' architecture where the edge gateway only performs Kalman filtering, δ-compression, and data upload via MQTT-TLS to a cloud data lake, Kafka bus, and digital twin/BIM application layer. CNN and BiLSTM for the fault warning system (with 48h predictive accuracy) are at the application level, making clear that AI inference does not occur on the edge/constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "power substation",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:26:07-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1482,
+  "output_tokens": 243,
+  "article_id": "452",
+  "doi": "10.1109/PEEEC67807.2025.00120",
+  "title": "design of intelligent operation and maintenance management system for substation integrating digital twin and bim",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract describes a four-layer 'acquisition-edge-bus-application' architecture where the edge gateway only performs Kalman filtering, δ-compression, and data upload via MQTT-TLS to a cloud data lake, Kafka bus, and digital twin/BIM application layer. CNN and BiLSTM for the fault warning system (with 48h predictive accuracy) are at the application level, making clear that AI inference does not occur on the edge/constrained hardware.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"power substation\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

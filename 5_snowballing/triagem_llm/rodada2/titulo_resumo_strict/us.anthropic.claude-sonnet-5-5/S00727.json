@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a GNN to fault diagnosis on the 2009 PHM gearbox dataset, so industrial context, maintenance focus, ML implementation and real public data are met. The abstract never mentions edge, embedded or on-device inference. Under the strict rule, the paper is excluded only if a criterion is NOT_MET or C1-C3 are NR. Here C4 is NR, which does not by itself justify exclusion, so the decision should be INCLUDE, but it is marginal.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "gearbox",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:21:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1955,
+  "output_tokens": 629,
+  "article_id": "S00727",
+  "doi": "10.48084/etasr.11612",
+  "title": "Improving Mechanical Fault Diagnosis Using Graph Neural Networks with Dynamic and Multiscale Features",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a GNN to fault diagnosis on the 2009 PHM gearbox dataset, so industrial context, maintenance focus, ML implementation and real public data are met. The abstract never mentions edge, embedded or on-device inference. Under the strict rule, the paper is excluded only if a criterion is NOT_MET or C1-C3 are NR. Here C4 is NR, which does not by itself justify exclusion, so the decision should be INCLUDE, but it is marginal.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Gearbox fault diagnosis using a GNN (MRS-GNN) evaluated on the real public 2009 PHM gearbox dataset meets C1, C2, C3 and C5. C4 is not reported, but NR in C4 is not grounds for exclusion. No criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

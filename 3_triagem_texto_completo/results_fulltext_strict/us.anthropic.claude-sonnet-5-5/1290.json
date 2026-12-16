@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The study is about vibration data compression with an autoencoder for transmission in a railway IIoT setting. Diagnosis is only claimed indirectly, through reconstruction quality; no fault detection or diagnosis model is trained or evaluated. The encoder is described as running on the edge sensor, but it is not implemented or tested on embedded hardware, and embedded deployment (pruning) is listed as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "railway axle bearings (axleboxes)",
+  "sensors": "accelerometer (Alstom Motes wireless sensors)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1290",
+  "title": "pushing distributed vibration analysis to the edge with a low-resolution companding autoencoder: industrial iot for phm",
+  "file": "Pushing-distributed-vibration-analysis-to-the-edge-with-a-lowresolution-companding-autoencoder-Industrial-IoT-for-PHM_2020_Prognostics-and-Health-Management-Society.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHOD",
+    "results: 3. RESULTS",
+    "results: 4. DISCUSSION",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 33150,
+  "truncated": false,
+  "input_tokens": 12770,
+  "output_tokens": 339,
+  "usage": {
+    "input_tokens": 12770,
+    "output_tokens": 339,
+    "estimated_cost_usd": 0.02893,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The study is about vibration data compression with an autoencoder for transmission in a railway IIoT setting. Diagnosis is only claimed indirectly, through reconstruction quality; no fault detection or diagnosis model is trained or evaluated. The encoder is described as running on the edge sensor, but it is not implemented or tested on embedded hardware, and embedded deployment (pruning) is listed as future work.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"railway axle bearings (axleboxes)\",\"sensors\":\"accelerometer (Alstom Motes wireless sensors)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "C1–C3 and C5 are met: industrial CPS/SWaT water-treatment plant, PHM/fault detection as the core task, and DL models actually trained and evaluated. C4 is NOT_MET because the abstract only studies compression (pruning, quantization, distillation) to reduce cost; it never states that inference runs on embedded, microcontroller, or edge hardware, and frames deployment as a future barrier rather than an implemented on-device setup.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Secure Water Treatment (SWaT) plant / cyber-physical water treatment system",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:55:10-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1137,
+  "output_tokens": 256,
+  "article_id": "S01167",
+  "doi": "10.1109/iccad69956.2026.11643181",
+  "title": "An Explainable Deep Learning Framework for Prognostics and Health Management of Cyber-Physical Systems",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"C1–C3 and C5 are met: industrial CPS/SWaT water-treatment plant, PHM/fault detection as the core task, and DL models actually trained and evaluated. C4 is NOT_MET because the abstract only studies compression (pruning, quantization, distillation) to reduce cost; it never states that inference runs on embedded, microcontroller, or edge hardware, and frames deployment as a future barrier rather than an implemented on-device setup.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"Secure Water Treatment (SWaT) plant / cyber-physical water treatment system\",\n \"sensors\": \"NR\",\n \"signals\": \"NR\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

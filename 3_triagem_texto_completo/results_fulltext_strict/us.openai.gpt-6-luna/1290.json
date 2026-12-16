@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates an implemented autoencoder for vibration-based diagnosis and condition monitoring of degrading railway axleboxes, using real data collected on a depot test track. It specifies that compression, including the autoencoder encoder, takes place on the edge sensing device; the conference publication is dated 2020, but peer-review status is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "The Motes wireless sensors; specific processor or hardware model NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Railway axleboxes (axle bearings)",
+  "sensors": "Accelerometer; model NR",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:20:04-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1290",
+  "title": "pushing distributed vibration analysis to the edge with a low-resolution companding autoencoder: industrial iot for phm",
+  "file": "Pushing-distributed-vibration-analysis-to-the-edge-with-a-lowresolution-companding-autoencoder-Industrial-IoT-for-PHM_2020_Prognostics-and-Health-Management-Society.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHOD",
+    "results: 3. RESULTS",
+    "results: 4. DISCUSSION",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 33150,
+  "truncated": false,
+  "input_tokens": 8008,
+  "output_tokens": 913,
+  "usage": {
+    "input_tokens": 8008,
+    "output_tokens": 913,
+    "estimated_cost_usd": 0.001257,
+    "latency_s": 8.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates an implemented autoencoder for vibration-based diagnosis and condition monitoring of degrading railway axleboxes, using real data collected on a depot test track. It specifies that compression, including the autoencoder encoder, takes place on the edge sensing device; the conference publication is dated 2020, but peer-review status is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"The Motes wireless sensors; specific processor or hardware model NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Railway axleboxes (axle bearings)\",\"sensors\":\"Accelerometer; model NR\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

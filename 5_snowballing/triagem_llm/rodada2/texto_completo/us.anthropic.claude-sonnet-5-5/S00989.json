@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The LSTM encoder-decoder with attention is run on the Tennessee Eastman Process MATLAB simulation, so the data are simulated. No embedded or edge deployment is reported: the paper only says the computing demands may hinder real-time use and lists optimization as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman chemical process (simulated)",
+  "sensors": "NR",
+  "signals": "process variables (41 measured, 12 manipulated: flows, pressures, temperatures, levels, compositions)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00989",
+  "title": "deep learning based fault recognition and its source analysis for dynamic industrial processes",
+  "file": "S00989 - deep learning based fault recognition and its source analysis for dynamic industrial processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. ARCHITECTURE AND ALGORITHMS",
+    "method: V. STUDYING AND ASSESSING",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 28425,
+  "truncated": false,
+  "input_tokens": 14419,
+  "output_tokens": 316,
+  "usage": {
+    "input_tokens": 14419,
+    "output_tokens": 316,
+    "estimated_cost_usd": 0.031998,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The LSTM encoder-decoder with attention is run on the Tennessee Eastman Process MATLAB simulation, so the data are simulated. No embedded or edge deployment is reported: the paper only says the computing demands may hinder real-time use and lists optimization as future work.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman chemical process (simulated)\",\"sensors\":\"NR\",\"signals\":\"process variables (41 measured, 12 manipulated: flows, pressures, temperatures, levels, compositions)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

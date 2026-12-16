@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper implements FFNN models for predictive maintenance of industrial air compressors, but the described architecture uses a microcontroller only for sensor data acquisition and forwarding to a cloud database, with analysis and the predictive models running on a user computer/server. No on-device or edge inference of the AI models is indicated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial air compressor (bearings, radiators)",
+  "sensors": "speed, engine power, torque, outlet pressure, air flow, noise, outlet temperature, pump pressure, water/oil temperature (models NR)",
+  "signals": "speed, power, torque, pressure, flow, noise, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:27:17-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1861",
+  "title": "Predictive Maintenance of Industrial Equipments combining IoT and Data Science Techniques using Feed Forward Neural Network",
+  "file": "Predictive_Maintenance_of_Industrial_Equipments_combining_IoT_and_Data_Science_Techniques_using_Feed_Forward_Neural_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DESIGN SPECIFICS",
+    "method: IV. METHODOLOGY",
+    "results: V. RESULT AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 18085,
+  "truncated": false,
+  "input_tokens": 4248,
+  "output_tokens": 2579,
+  "usage": {
+    "input_tokens": 4248,
+    "output_tokens": 2579,
+    "estimated_cost_usd": 0.026367,
+    "latency_s": 16.2
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The paper implements FFNN models for predictive maintenance of industrial air compressors, but the described architecture uses a microcontroller only for sensor data acquisition and forwarding to a cloud database, with analysis and the predictive models running on a user computer/server. No on-device or edge inference of the AI models is indicated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"industrial air compressor (bearings, radiators)\",\n  \"sensors\": \"speed, engine power, torque, outlet pressure, air flow, noise, outlet temperature, pump pressure, water/oil temperature (models NR)\",\n  \"signals\": \"speed, power, torque, pressure, flow, noise, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

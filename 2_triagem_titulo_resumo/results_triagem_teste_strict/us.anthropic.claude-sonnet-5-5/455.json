@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Edge system on Intel EII with Neural Compute Sticks runs a U-Net for tool wear detection and a 1D-CNN for temperature compensation in manufacturing. Tool wear detection is equipment health monitoring, so C2 is met, though only marginally. Real data and peer-review status are not stated, and neither is a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Intel Neural Compute Sticks (NCS) on an Intel EII edge platform",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "machining tools (tool wear) and temperature compensation in an industrial inspection system",
+  "sensors": "NR (camera implied for tool wear segmentation, temperature sensor)",
+  "signals": "images, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:03:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1827,
+  "output_tokens": 362,
+  "article_id": "455",
+  "doi": "10.1109/HPCC67675.2025.00143",
+  "title": "design and implementation of a flexible edge computing architecture for a multi-application industrial inspection system",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Edge system on Intel EII with Neural Compute Sticks runs a U-Net for tool wear detection and a 1D-CNN for temperature compensation in manufacturing. Tool wear detection is equipment health monitoring, so C2 is met, though only marginally. Real data and peer-review status are not stated, and neither is a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Intel Neural Compute Sticks (NCS) on an Intel EII edge platform\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"machining tools (tool wear) and temperature compensation in an industrial inspection system\",\"sensors\":\"NR (camera implied for tool wear segmentation, temperature sensor)\",\"signals\":\"images, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

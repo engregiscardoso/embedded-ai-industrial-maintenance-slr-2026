@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies an ACRGCN link-prediction model on a maintenance knowledge graph of oil drilling equipment, which is industrial and maintenance-focused with ML implemented. However, there is no embedded or edge deployment; the model is trained and evaluated offline on graph data, so C4 is not met. The data are textual maintenance records, not sensor signals.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "oil drilling equipment (power end, crankshaft, pinion shaft, fluid end)",
+  "sensors": "NR",
+  "signals": "textual maintenance records and logs (knowledge graph)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1932",
+  "title": "A Knowledge Graph-based Link Prediction for Interpretable Maintenance Planning in Complex Equipment",
+  "file": "a knowledge graph-based link prediction for interpretable maintenance planning in complex equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. CASE STUDY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17308,
+  "truncated": false,
+  "input_tokens": 7946,
+  "output_tokens": 331,
+  "usage": {
+    "input_tokens": 7946,
+    "output_tokens": 331,
+    "estimated_cost_usd": 0.019202,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies an ACRGCN link-prediction model on a maintenance knowledge graph of oil drilling equipment, which is industrial and maintenance-focused with ML implemented. However, there is no embedded or edge deployment; the model is trained and evaluated offline on graph data, so C4 is not met. The data are textual maintenance records, not sensor signals.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"oil drilling equipment (power end, crankshaft, pinion shaft, fluid end)\",\"sensors\":\"NR\",\"signals\":\"textual maintenance records and logs (knowledge graph)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

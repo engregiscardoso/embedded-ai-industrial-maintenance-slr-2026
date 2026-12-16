@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper targets IIoT/Industry 4.0 anomaly and fault detection (vibration, wear, thermal, etc.) for predictive maintenance, implements and evaluates the LEAD-XNet hybrid DL model, deploys inference on multiple constrained edge boards, and reports results on claimed real-world IIoT machinery time-series. It is an English IEEE conference paper from 2026.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jetson Nano, Raspberry Pi 4, Coral Dev Board, BeagleBone AI, Orange Pi 5, Jetson Xavier NX, RK3399, LattePanda Delta, UP Squared Pro, Intel NUC i3",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial machinery / manufacturing lines",
+  "sensors": "vibration, thermal, acoustic microphones, current meters, airflow controllers",
+  "signals": "vibration, temperature, acoustic, current, voltage, pressure, airflow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:38:12-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "158",
+  "title": "lightweight edge based anomaly detection framework for real time industrial iot monitoring",
+  "file": "Lightweight_Edge_based_Anomaly_Detection_Framework_for_Real_Time_Industrial_IoT_Monitoring.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. BACKGROUND AND MOTIVATION",
+    "results: IV. EXPERIMENTAL VALIDATION AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 29343,
+  "truncated": false,
+  "input_tokens": 7430,
+  "output_tokens": 2560,
+  "usage": {
+    "input_tokens": 7430,
+    "output_tokens": 2560,
+    "estimated_cost_usd": 0.033242,
+    "latency_s": 18.1
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper targets IIoT/Industry 4.0 anomaly and fault detection (vibration, wear, thermal, etc.) for predictive maintenance, implements and evaluates the LEAD-XNet hybrid DL model, deploys inference on multiple constrained edge boards, and reports results on claimed real-world IIoT machinery time-series. It is an English IEEE conference paper from 2026.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Jetson Nano, Raspberry Pi 4, Coral Dev Board, BeagleBone AI, Orange Pi 5, Jetson Xavier NX, RK3399, LattePanda Delta, UP Squared Pro, Intel NUC i3\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"industrial machinery / manufacturing lines\",\n \"sensors\": \"vibration, thermal, acoustic microphones, current meters, airflow controllers\",\n \"signals\": \"vibration, temperature, acoustic, current, voltage, pressure, airflow\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

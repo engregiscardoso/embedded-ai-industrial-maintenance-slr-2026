@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR), C6 (NR)",
+  "justification": "The study applies machine-learning models to monitor failures and degradation in mining vibratory screens for predictive maintenance, and validates them using measurements from a physical lab-scale test bench. Embedded sensors are described, but the abstract does not establish where model inference runs; publication venue and peer-review status are also not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Battery-powered embedded wireless sensors; model-processing hardware NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench; simulated",
+  "monitored_equipment": "Vibrating screens (lab-scale vibratory screener)",
+  "sensors": "Embedded 3-axis accelerometers; sensors measuring cumulative damage and wear",
+  "signals": "Three-axis acceleration, cumulative damage, wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:48:19-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1148,
+  "output_tokens": 567,
+  "article_id": "1269",
+  "doi": "10.1109/ACCESS.2021.3118283",
+  "title": "development of a cyber-physical system to monitor early failures detection in vibrating screens",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3; C4 (NR), C6 (NR)\",\n  \"justification\": \"The study applies machine-learning models to monitor failures and degradation in mining vibratory screens for predictive maintenance, and validates them using measurements from a physical lab-scale test bench. Embedded sensors are described, but the abstract does not establish where model inference runs; publication venue and peer-review status are also not reported.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Battery-powered embedded wireless sensors; model-processing hardware NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench; simulated\",\n  \"monitored_equipment\": \"Vibrating screens (lab-scale vibratory screener)\",\n  \"sensors\": \"Embedded 3-axis accelerometers; sensors measuring cumulative damage and wear\",\n  \"signals\": \"Three-axis acceleration, cumulative damage, wear\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

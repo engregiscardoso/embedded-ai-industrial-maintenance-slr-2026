@@ -1,0 +1,49 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements RF/KNN/SVM classifiers for real-time fault detection (spindle unbalance and tailstock misalignment) and health/status monitoring on a physical CNC turning testbed using vibration FFT features. Inference is described as deployed on an edge server/IoT device with on-premises/edge analytics, using real experimental machine data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "edge server / IoT device (NI CompactRIO for DAQ)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC turning machine (spindle, tailstock)",
+  "sensors": "accelerometer (primary; also current, temperature, AE mentioned)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:30:16-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1287",
+  "title": "machine performance monitoring and fault classification using vibration frequency analysis",
+  "file": "Machine_Performance_Monitoring_and_Fault_Classification_using_Vibration_Frequency_Analysis.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: II. DATA COLLECTION AND FEATURE EXTRACTION",
+    "results: Machine Performance Monitoring and Fault Classification using Vibration Frequency Analysis"
+  ],
+  "chars_sent": 18362,
+  "truncated": false,
+  "input_tokens": 4584,
+  "output_tokens": 2925,
+  "usage": {
+    "input_tokens": 4584,
+    "output_tokens": 2925,
+    "estimated_cost_usd": 0.02939,
+    "latency_s": 52.8
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements RF/KNN/SVM classifiers for real-time fault detection (spindle unbalance and tailstock misalignment) and health/status monitoring on a physical CNC turning testbed using vibration FFT features. Inference is described as deployed on an edge server/IoT device with on-premises/edge analytics, using real experimental machine data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"edge server / IoT device (NI CompactRIO for DAQ)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"CNC turning machine (spindle, tailstock)\",\n  \"sensors\": \"accelerometer (primary; also current, temperature, AE mentioned)\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

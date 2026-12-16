@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial IoT fault detection framework with implemented ML models (RNN, SVM, Isolation Forest) on industrial benchmarks, supporting predictive maintenance. However, the abstract never mentions edge, embedded or on-device inference. It only mentions 'real-time' performance, which is not enough to show local inference. Under the strict decision rule, C1, C2 and C3 are MET and C4 is only NR, which would normally lead to INCLUDE, but the lack of any edge deployment evidence means the review's core theme is not shown, so I recommend exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial machines and processes (unspecified)",
+  "sensors": "NR",
+  "signals": "time-series IoT sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:13:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1963,
+  "output_tokens": 380,
+  "article_id": "707",
+  "doi": "10.1109/ICCCA66364.2025.11325700",
+  "title": "identification of fault detection in iot using machine learning: the framework for analysis of time-series based industrial monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial IoT fault detection framework with implemented ML models (RNN, SVM, Isolation Forest) on industrial benchmarks, supporting predictive maintenance. However, the abstract never mentions edge, embedded or on-device inference. It only mentions 'real-time' performance, which is not enough to show local inference. Under the strict decision rule, C1, C2 and C3 are MET and C4 is only NR, which would normally lead to INCLUDE, but the lack of any edge deployment evidence means the review's core theme is not shown, so I recommend exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial machines and processes (unspecified)\",\"sensors\":\"NR\",\"signals\":\"time-series IoT sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

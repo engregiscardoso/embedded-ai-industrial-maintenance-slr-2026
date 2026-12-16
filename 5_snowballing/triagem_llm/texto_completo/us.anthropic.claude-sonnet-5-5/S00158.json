@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight transformer for RUL prediction aimed at edge intelligence, but experiments ran only on a workstation (Ryzen 9 CPU, RTX GPU) with FLOPs, parameter and CPU/GPU timing comparisons. No embedded or edge device was used, and the conclusion lists deployment in cloud-edge scenarios as future work. Inference on constrained hardware is therefore not shown. The N-CMAPSS data are simulated, though they are based on real flight conditions.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine (N-CMAPSS)",
+  "sensors": "NR",
+  "signals": "multisensor turbofan measurements and operative conditions",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00158",
+  "title": "a lightweight group transformer-based time series reduction network for edge intelligence and its application in industrial rul prediction",
+  "file": "S00158 - a lightweight group transformer-based time series reduction network for edge intelligence and its application in industrial rul prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. LIGHTWEIGHT GT-MRNET",
+    "method: IV. EXPERIMENT",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 35588,
+  "truncated": false,
+  "input_tokens": 14511,
+  "output_tokens": 370,
+  "usage": {
+    "input_tokens": 14511,
+    "output_tokens": 370,
+    "estimated_cost_usd": 0.032722,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight transformer for RUL prediction aimed at edge intelligence, but experiments ran only on a workstation (Ryzen 9 CPU, RTX GPU) with FLOPs, parameter and CPU/GPU timing comparisons. No embedded or edge device was used, and the conclusion lists deployment in cloud-edge scenarios as future work. Inference on constrained hardware is therefore not shown. The N-CMAPSS data are simulated, though they are based on real flight conditions.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engine (N-CMAPSS)\",\"sensors\":\"NR\",\"signals\":\"multisensor turbofan measurements and operative conditions\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

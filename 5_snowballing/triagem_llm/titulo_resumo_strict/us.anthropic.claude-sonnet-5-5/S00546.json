@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study deploys a Decision Tree on an ESP32 microcontroller for vibration-based overload and anomaly detection to prevent motor degradation, using real accelerometer data from an experimental setup. The context is a household blender, not an industrial machine, but it is a physical test bench with equipment health monitoring, so it is accepted leniently as an experimental bench. The maintenance focus is moderate: overload detection and motor degradation prevention.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 with MPU6050 accelerometer",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "household blender motor",
+  "sensors": "MPU6050 accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:28:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2025,
+  "output_tokens": 344,
+  "article_id": "S00546",
+  "doi": "10.1109/icic71916.2026.11798763",
+  "title": "Cloud-to-Edge Constraint-Aware Feature Selection for TinyML-Based High-Viscosity Overload Detection in Household Blenders",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study deploys a Decision Tree on an ESP32 microcontroller for vibration-based overload and anomaly detection to prevent motor degradation, using real accelerometer data from an experimental setup. The context is a household blender, not an industrial machine, but it is a physical test bench with equipment health monitoring, so it is accepted leniently as an experimental bench. The maintenance focus is moderate: overload detection and motor degradation prevention.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 with MPU6050 accelerometer\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"household blender motor\",\"sensors\":\"MPU6050 accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

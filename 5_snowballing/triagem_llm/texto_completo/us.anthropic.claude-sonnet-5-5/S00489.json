@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The work is a lab-bench DC motor fault diagnosis study using a real IMU dataset and implemented MSTCN-CBAM models. However, the models were trained and tested on a workstation (TensorFlow Keras). The Arduino Nano 33 BLE was used only for data acquisition. Deployment on it is only claimed as feasible or planned (quantization and a hardware prototype are future work), and the reported latencies are not shown to be measured on the device. The strict reading is that inference on embedded hardware was not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE Sense (used for data acquisition; deployment only proposed)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC motor with elastic coupling and bearings (mechanical transmission)",
+  "sensors": "LSM9DS1 IMU on Arduino Nano 33 BLE Sense (accelerometer, gyroscope, magnetometer)",
+  "signals": "vibration (tri-axial acceleration, angular rate, magnetic field) at 100 Hz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00489",
+  "title": "multi-scale temporal convolutional networks for robust variable-speed fault diagnosis in dc motor transmission systems",
+  "file": "S00489 - Multi-Scale Temporal Convolutional Networks for Robust Variable-Speed Fault Diagnosis in DC Motor Transmission Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Dataset Collection",
+    "method: 3. Proposed Framework",
+    "results: 4. Experimental Results",
+    "conclusion: 5. Conclusion and Future Work"
+  ],
+  "chars_sent": 32472,
+  "truncated": false,
+  "input_tokens": 13724,
+  "output_tokens": 471,
+  "usage": {
+    "input_tokens": 13724,
+    "output_tokens": 471,
+    "estimated_cost_usd": 0.032158,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The work is a lab-bench DC motor fault diagnosis study using a real IMU dataset and implemented MSTCN-CBAM models. However, the models were trained and tested on a workstation (TensorFlow Keras). The Arduino Nano 33 BLE was used only for data acquisition. Deployment on it is only claimed as feasible or planned (quantization and a hardware prototype are future work), and the reported latencies are not shown to be measured on the device. The strict reading is that inference on embedded hardware was not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Nano 33 BLE Sense (used for data acquisition; deployment only proposed)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DC motor with elastic coupling and bearings (mechanical transmission)\",\"sensors\":\"LSM9DS1 IMU on Arduino Nano 33 BLE Sense (accelerometer, gyroscope, magnetometer)\",\"signals\":\"vibration (tri-axial acceleration, angular rate, magnetic field) at 100 Hz\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

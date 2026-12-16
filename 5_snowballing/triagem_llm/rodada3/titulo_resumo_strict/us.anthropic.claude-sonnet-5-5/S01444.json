@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract covers bearing fault diagnosis with ML classifiers (k-NN, SVM, decision tree) on vibration and current signals, validated experimentally on an induction motor. It targets low memory and low computation for real-time implementation, but it never states that inference runs on an embedded or edge device. C4 is NR, which alone does not exclude, but the evidence is weak. Strictly, C1 is only implicit and the system is not shown to be deployed on constrained hardware. Overall it falls short of the inclusion bar.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing, induction motor",
+  "sensors": "NR",
+  "signals": "vibration, phase current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:13:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1881,
+  "output_tokens": 352,
+  "article_id": "S01444",
+  "doi": "10.1080/21642583.2024.2329264",
+  "title": "An efficient method for bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract covers bearing fault diagnosis with ML classifiers (k-NN, SVM, decision tree) on vibration and current signals, validated experimentally on an induction motor. It targets low memory and low computation for real-time implementation, but it never states that inference runs on an embedded or edge device. C4 is NR, which alone does not exclude, but the evidence is weak. Strictly, C1 is only implicit and the system is not shown to be deployed on constrained hardware. Overall it falls short of the inclusion bar.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearing, induction motor\",\"sensors\":\"NR\",\"signals\":\"vibration, phase current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

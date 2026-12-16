@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The paper covers general anomaly detection on edge devices, using industrial testbed datasets (SWaT, WADI) and log datasets (HDFS, OpenStack). Maintenance, diagnosis, or equipment health monitoring is not the central focus, so C2 is not shown. The AI is implemented (Anomaly Transformer, quantized for edge) and the datasets are real public ones.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Water treatment testbeds (SWaT, WADI); system logs (HDFS, OpenStack)",
+  "sensors": "NR",
+  "signals": "multivariate time series, system logs",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:37:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2038,
+  "output_tokens": 335,
+  "article_id": "S01098",
+  "doi": "10.1007/s10844-026-01043-w",
+  "title": "TransEdge: a lightweight transformer-based anomaly detection framework for edge devices",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The paper covers general anomaly detection on edge devices, using industrial testbed datasets (SWaT, WADI) and log datasets (HDFS, OpenStack). Maintenance, diagnosis, or equipment health monitoring is not the central focus, so C2 is not shown. The AI is implemented (Anomaly Transformer, quantized for edge) and the datasets are real public ones.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Water treatment testbeds (SWaT, WADI); system logs (HDFS, OpenStack)\",\"sensors\":\"NR\",\"signals\":\"multivariate time series, system logs\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

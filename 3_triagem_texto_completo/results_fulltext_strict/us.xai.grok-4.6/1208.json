@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper describes an IIoT predictive-maintenance architecture for oil-and-gas equipment whose core is RUL prediction and health assessment performed by trained ML/DL models (XGBoost, Bi-LSTM). The models are explicitly stated to have been trained in the cloud and deployed for inference on edge devices/IoT gateways.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:17:53-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1208",
+  "title": "iiot-based predictive maintenance for oil and gas industry",
+  "file": "IIoT-based Predictive Maintenance for Oil and Gas Industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 INTRODUCTION",
+    "method: ABSTRACT",
+    "method: 2 PREDICTIVE MAINTENANCE SYSTEM",
+    "method: 3 PREDICTION MODEL",
+    "conclusion: 4 SUMMARY AND CHALLENGES"
+  ],
+  "chars_sent": 18039,
+  "truncated": false,
+  "input_tokens": 4158,
+  "output_tokens": 4599,
+  "usage": {
+    "input_tokens": 4158,
+    "output_tokens": 4599,
+    "estimated_cost_usd": 0.039501,
+    "latency_s": 36.9
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4\",\n \"justification\": \"The paper describes an IIoT predictive-maintenance architecture for oil-and-gas equipment whose core is RUL prediction and health assessment performed by trained ML/DL models (XGBoost, Bi-LSTM). The models are explicitly stated to have been trained in the cloud and deployed for inference on edge devices/IoT gateways.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"NR\",\n \"sensors\": \"NR\",\n \"signals\": \"NR\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

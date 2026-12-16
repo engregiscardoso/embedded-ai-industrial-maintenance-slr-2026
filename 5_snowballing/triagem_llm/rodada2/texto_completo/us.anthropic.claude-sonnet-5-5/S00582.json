@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The SRDCNN is a deep learning bearing fault diagnosis model validated on the CWRU bench data, so C1, C2, C3 and C5 are met. However, it was trained and tested only on a desktop PC (Intel i7-7700, 16 GB RAM), and no embedded or edge deployment is described. Real-time operation is claimed only through a sliding window. Because the text clearly shows inference on a workstation, C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (motor-driven test stand, CWRU)",
+  "sensors": "accelerometer (12 kHz)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00582",
+  "title": "a deep learning method for bearing fault diagnosis through stacked residual dilated convolutions",
+  "file": "S00582 - a deep learning method for bearing fault diagnosis through stacked residual dilated convolutions.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. SRDCNN-Based Intelligent Fault Diagnosis Method",
+    "results: 3. Validation of Proposed SRDCNN Model",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 39146,
+  "truncated": false,
+  "input_tokens": 15243,
+  "output_tokens": 349,
+  "usage": {
+    "input_tokens": 15243,
+    "output_tokens": 349,
+    "estimated_cost_usd": 0.033976,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The SRDCNN is a deep learning bearing fault diagnosis model validated on the CWRU bench data, so C1, C2, C3 and C5 are met. However, it was trained and tested only on a desktop PC (Intel i7-7700, 16 GB RAM), and no embedded or edge deployment is described. Real-time operation is claimed only through a sliding window. Because the text clearly shows inference on a workstation, C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (motor-driven test stand, CWRU)\",\"sensors\":\"accelerometer (12 kHz)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The work targets industrial gear and bearing condition monitoring. It trains a lightweight MCSN, and the learned MFK filters run on an STM32F405 MCU node (EPN) with training on an Intel AlxBoard edge device. Validation uses the real XJTU-SY bearing dataset and a self-built gearbox test rig. Inference is a spectral filter rather than a classifier, but the learned model is deployed at the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F405 MCU (Cortex-M4) end-side node EPN; Intel AlxBoard (Celeron N5105) edge node",
+  "inference_location": "device",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings (XJTU-SY) and gears in a two-stage gearbox",
+  "sensors": "ADXL1001 MEMS accelerometer with AD7606 ADC",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01589",
+  "title": "iot-based adaptive multiplication-convolution sparse denoising for equipment edge condition evaluation",
+  "file": "S01589 - iot-based adaptive multiplication-convolution sparse denoising for equipment edge condition evaluation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. ADAPTIVE MULTIPLICATION-CONVOLUTION SPARSE DENOISING",
+    "results: IV. ENDEDGE COLLABORATIVE EQUIPMENT CONDITION EVALUATION BASED ON AMCSD",
+    "results: V. PERFORMANCE VERIFICATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 44567,
+  "truncated": false,
+  "input_tokens": 17515,
+  "output_tokens": 406,
+  "usage": {
+    "input_tokens": 17515,
+    "output_tokens": 406,
+    "estimated_cost_usd": 0.03909,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The work targets industrial gear and bearing condition monitoring. It trains a lightweight MCSN, and the learned MFK filters run on an STM32F405 MCU node (EPN) with training on an Intel AlxBoard edge device. Validation uses the real XJTU-SY bearing dataset and a self-built gearbox test rig. Inference is a spectral filter rather than a classifier, but the learned model is deployed at the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F405 MCU (Cortex-M4) end-side node EPN; Intel AlxBoard (Celeron N5105) edge node\",\"inference_location\":\"device\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings (XJTU-SY) and gears in a two-stage gearbox\",\"sensors\":\"ADXL1001 MEMS accelerometer with AD7606 ADC\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

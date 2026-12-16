@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The industrial fault diagnosis and AI parts are met. However, the model was trained and run on an i9 CPU with an RTX 4090 GPU workstation, and the paper says deployment on resource-constrained edge devices is a limitation and future work. No embedded or edge inference was implemented, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Intel i9-13900K CPU + NVIDIA RTX 4090 GPU workstation only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial electric motor (bearing, rotor bar, unbalance, misalignment faults)",
+  "sensors": "vibration, motor current, torque, RPM (models not specified)",
+  "signals": "vibration, current, torque, RPM time series at 20 kHz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01182",
+  "title": "multi-sensor data-driven intelligent product interaction fault self-diagnosis system",
+  "file": "S01182 - multi-sensor data-driven intelligent product interaction fault self-diagnosis system.pdf",
+  "sections_status": "partial_no_intro",
+  "sections_used": [
+    "abstract",
+    "method: 2 Proposed methodology",
+    "method: 4 Discussions",
+    "results: 3 Experimental setup and performance metrics",
+    "conclusion: 5 Conclusion and future works"
+  ],
+  "chars_sent": 66378,
+  "truncated": false,
+  "input_tokens": 35081,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 35081,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.073872,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The industrial fault diagnosis and AI parts are met. However, the model was trained and run on an i9 CPU with an RTX 4090 GPU workstation, and the paper says deployment on resource-constrained edge devices is a limitation and future work. No embedded or edge inference was implemented, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Intel i9-13900K CPU + NVIDIA RTX 4090 GPU workstation only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial electric motor (bearing, rotor bar, unbalance, misalignment faults)\",\"sensors\":\"vibration, motor current, torque, RPM (models not specified)\",\"signals\":\"vibration, current, torque, RPM time series at 20 kHz\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper applies a lightweight deep model (AST-JDAN) with domain adaptation to planetary gearbox vibration data from the DDS test bench. This meets C1, C2, C3 and C5. However, compression is evaluated only through parameter and FLOP counts. The text never states deployment or inference on an embedded or edge device, and the efficiency gains are only motivated as enabling real-time diagnosis. No edge, TinyML or microcontroller hardware is mentioned. Under the decision rule, C4 is NR rather than NOT_MET, but the study is still excluded because the embedded/edge focus is not shown, so this is a strict, borderline call.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "secondary planetary gearbox (DDS test bench, sun gear faults)",
+  "sensors": "accelerometer (model NR), torque sensor, encoder",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01582",
+  "title": "a lightweight fault diagnosis model for planetary gearbox using domain adaptation and model compression",
+  "file": "S01582 - a lightweight fault diagnosis model for planetary gearbox using domain adaptation and model compression.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Theoretical background",
+    "method: 3. Fault diagnosis test of secondary planetary gearbox",
+    "conclusion: 4. Conclusions",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 38160,
+  "truncated": false,
+  "input_tokens": 17000,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 17000,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.0383,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper applies a lightweight deep model (AST-JDAN) with domain adaptation to planetary gearbox vibration data from the DDS test bench. This meets C1, C2, C3 and C5. However, compression is evaluated only through parameter and FLOP counts. The text never states deployment or inference on an embedded or edge device, and the efficiency gains are only motivated as enabling real-time diagnosis. No edge, TinyML or microcontroller hardware is mentioned. Under the decision rule, C4 is NR rather than NOT_MET, but the study is still excluded because the embedded/edge focus is not shown, so this is a strict, borderline call.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"secondary planetary gearbox (DDS test bench, sun gear faults)\",\"sensors\":\"accelerometer (model NR), torque sensor, encoder\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

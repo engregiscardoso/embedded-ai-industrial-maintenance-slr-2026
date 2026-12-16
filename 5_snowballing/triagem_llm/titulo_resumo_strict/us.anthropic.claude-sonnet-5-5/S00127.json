@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies ML classification of motor current signature analysis for broken rotor bar fault diagnosis in electrical machines under Industry 4.0. Models are implemented on an Arduino (edge, resource-constrained). Training used a public dataset and testing was done on real machines at UCLM.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "electrical machines (induction motor, broken rotor bar)",
+  "sensors": "NR (current sensing for MCSA)",
+  "signals": "motor current (MCSA)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:11:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1803,
+  "output_tokens": 302,
+  "article_id": "S00127",
+  "doi": "10.3390/s23052649",
+  "title": "The Edge Application of Machine Learning Techniques for Fault Diagnosis in Electrical Machines",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies ML classification of motor current signature analysis for broken rotor bar fault diagnosis in electrical machines under Industry 4.0. Models are implemented on an Arduino (edge, resource-constrained). Training used a public dataset and testing was done on real machines at UCLM.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"electrical machines (induction motor, broken rotor bar)\",\"sensors\":\"NR (current sensing for MCSA)\",\"signals\":\"motor current (MCSA)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

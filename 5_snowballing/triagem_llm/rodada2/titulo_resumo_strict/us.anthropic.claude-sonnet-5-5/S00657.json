@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract covers roller bearing fault diagnosis with a semi-supervised ML method validated on bearing fault datasets, so C1, C2 and C3 are met. It does not mention edge, embedded or on-device inference at all. Strictly, the review's focus on embedded/edge AI is not visible, but under the stated rule NR in C4 is not an exclusion reason, so the decision depends on whether the evidence is enough. I mark EXCLUDE because the paper appears to be a purely algorithmic study with no embedded focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "roller bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:17:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1870,
+  "output_tokens": 348,
+  "article_id": "S00657",
+  "doi": "10.1109/tii.2023.3265525",
+  "title": "A Semi-Supervised Matrixized Graph Embedding Machine for Roller Bearing Fault Diagnosis Under Few-Labeled Samples",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract covers roller bearing fault diagnosis with a semi-supervised ML method validated on bearing fault datasets, so C1, C2 and C3 are met. It does not mention edge, embedded or on-device inference at all. Strictly, the review's focus on embedded/edge AI is not visible, but under the stated rule NR in C4 is not an exclusion reason, so the decision depends on whether the evidence is enough. I mark EXCLUDE because the paper appears to be a purely algorithmic study with no embedded focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"roller bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study presents a distilled CNN for bearing fault diagnosis in rotating machinery, deployed on an FPGA accelerator for low-power industrial real-time inference. It reports F1 above 98% on two bearing datasets, which are likely real public data, though the abstract does not say so.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (custom CNN accelerator with Winograd and systolic array; model not specified)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings / rotating machinery",
+  "sensors": "NR",
+  "signals": "vibration (presumed from bearing datasets, not stated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:35:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2019,
+  "output_tokens": 317,
+  "article_id": "S01067",
+  "doi": "10.1109/tim.2026.3666004",
+  "title": "An Efficient Fault Diagnosis Framework for Rotating Machinery Combining Progressive Knowledge Distillation and FPGA-Based Acceleration",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study presents a distilled CNN for bearing fault diagnosis in rotating machinery, deployed on an FPGA accelerator for low-power industrial real-time inference. It reports F1 above 98% on two bearing datasets, which are likely real public data, though the abstract does not say so.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA (custom CNN accelerator with Winograd and systolic array; model not specified)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings / rotating machinery\",\"sensors\":\"NR\",\"signals\":\"vibration (presumed from bearing datasets, not stated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

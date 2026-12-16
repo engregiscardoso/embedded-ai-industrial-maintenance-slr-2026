@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial bearing fault diagnosis work with a lightweight network (HS-KDNet) validated on two classical bearing datasets, so C1, C2 and C3 are met. Lightweight design is motivated by deployment cost, but the abstract never says the model runs on embedded or edge hardware. Because the decision rule says NR in C4 alone is not a reason to exclude, this would normally be an INCLUDE; however, deployment on constrained hardware is only motivated, not shown, so the case is borderline. I include it on the basis that C1-C3 are met and none of C4-C6 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:16:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1948,
+  "output_tokens": 665,
+  "article_id": "S00624",
+  "doi": "10.1109/tim.2021.3091498",
+  "title": "HS-KDNet: A Lightweight Network Based on Hierarchical-Split Block and Knowledge Distillation for Fault Diagnosis With Extremely Imbalanced Data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial bearing fault diagnosis work with a lightweight network (HS-KDNet) validated on two classical bearing datasets, so C1, C2 and C3 are met. Lightweight design is motivated by deployment cost, but the abstract never says the model runs on embedded or edge hardware. Because the decision rule says NR in C4 alone is not a reason to exclude, this would normally be an INCLUDE; however, deployment on constrained hardware is only motivated, not shown, so the case is borderline. I include it on the basis that C1-C3 are met and none of C4-C6 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: following the decision rule strictly, the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Bearing fault diagnosis in an industrial setting using a lightweight knowledge-distillation network, evaluated on two public bearing datasets. The lightweight requirement is tied to industrial deployment, but edge or embedded inference is not explicit (C4 NR), which does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

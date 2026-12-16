@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The abstract covers noise reduction and fault identification in industrial machinery using a CNN plus ANC and wavelet denoising, so C1, C2 and C3 are met. It never mentions edge or embedded deployment, and it does not say what data were used or whether they were real. \"Real-time\" is the only hint of deployment. Under the decision rule, NR on C4 and C5 does not by itself justify exclusion, so this is a borderline case. C2 is also weak because the focus is noise reduction, with fault diagnosis secondary. On balance, the lack of any edge evidence and the secondary maintenance focus tip the decision to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (generic)",
+  "sensors": "NR",
+  "signals": "noisy sensor signals (generic)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:27:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1844,
+  "output_tokens": 403,
+  "article_id": "1052",
+  "doi": "10.1109/ACROSET62108.2024.10743847",
+  "title": "signal processing techniques for noise reduction in industrial machinery",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The abstract covers noise reduction and fault identification in industrial machinery using a CNN plus ANC and wavelet denoising, so C1, C2 and C3 are met. It never mentions edge or embedded deployment, and it does not say what data were used or whether they were real. \\\"Real-time\\\" is the only hint of deployment. Under the decision rule, NR on C4 and C5 does not by itself justify exclusion, so this is a borderline case. C2 is also weak because the focus is noise reduction, with fault diagnosis secondary. On balance, the lack of any edge evidence and the secondary maintenance focus tip the decision to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (generic)\",\"sensors\":\"NR\",\"signals\":\"noisy sensor signals (generic)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

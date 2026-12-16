@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C4 (NR), C6 (NR)",
+  "justification": "The title and abstract identify predictive maintenance of a reciprocating compressor and state that machine-learning analysis is used to predict compressor health. A Raspberry Pi is used for data collection, but the abstract does not specify where inference runs; publication type and peer-review status are also not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi platform (used for data collection; inference use not specified)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Reciprocating compressor",
+  "sensors": "DS18B20 temperature sensor",
+  "signals": "Temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:35-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 912,
+  "output_tokens": 512,
+  "article_id": "S00679",
+  "doi": "10.1109/peeic59336.2023.10450639",
+  "title": "Utilization of DS18B20 Temperature Sensor for Predictive Maintenance of Reciprocating Compressor",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C4 (NR), C6 (NR)\",\"justification\":\"The title and abstract identify predictive maintenance of a reciprocating compressor and state that machine-learning analysis is used to predict compressor health. A Raspberry Pi is used for data collection, but the abstract does not specify where inference runs; publication type and peer-review status are also not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi platform (used for data collection; inference use not specified)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Reciprocating compressor\",\"sensors\":\"DS18B20 temperature sensor\",\"signals\":\"Temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

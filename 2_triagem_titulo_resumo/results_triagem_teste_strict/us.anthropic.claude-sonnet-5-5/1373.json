@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial setting (a cashew factory), focuses on predictive maintenance and trains five ML models on real SME data plus simulated twin data. However, nothing in the title or abstract says the models run on embedded or edge hardware; \"resource-constrained\" refers to the SME's limited resources, not the hardware. Under the decision rule, NR on C4 alone would not exclude, but the work is a digital-twin/ML comparison with no edge component, so I judge it outside the review scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "cashew processing factory machines",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:22:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2030,
+  "output_tokens": 339,
+  "article_id": "1373",
+  "doi": "10.1007/978-3-032-25631-7_19",
+  "title": "Digital Twin–Driven Predictive Maintenance in Resource-Constrained Manufacturing: Comparative Models and Operational Impact from a Vietnam Case",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial setting (a cashew factory), focuses on predictive maintenance and trains five ML models on real SME data plus simulated twin data. However, nothing in the title or abstract says the models run on embedded or edge hardware; \\\"resource-constrained\\\" refers to the SME's limited resources, not the hardware. Under the decision rule, NR on C4 alone would not exclude, but the work is a digital-twin/ML comparison with no edge component, so I judge it outside the review scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"cashew processing factory machines\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

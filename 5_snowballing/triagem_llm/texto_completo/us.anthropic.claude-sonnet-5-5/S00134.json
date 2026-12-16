@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper proposes a TinyML stacked-autoencoder bearing fault diagnosis model targeted at MCUs, with end-edge collaboration, and evaluates it on the real CWRU bench dataset. The resource analysis is computed for an STM32F407-class MCU, but it is unclear whether the model was actually run on hardware. Industrial bearing fault diagnosis is the central focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32F407 MCU (168 MHz, 192 kB RAM) as the reference target; edge node for collaboration",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU test rig)",
+  "sensors": "NR (CWRU accelerometers, drive end)",
+  "signals": "vibration (12 kHz), with added Gaussian noise for SNR tests",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00134",
+  "title": "a novel bearing fault diagnosis method based on stacked autoencoder and end-edge collaboration",
+  "file": "S00134 - a novel bearing fault diagnosis method based on stacked autoencoder and end-edge collaboration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. TINYML BASED FAULT DIAGNOSIS MODEL",
+    "method: V. EXPERIMENT",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19166,
+  "truncated": false,
+  "input_tokens": 8258,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 8258,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.020456,
+    "latency_s": 4.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper proposes a TinyML stacked-autoencoder bearing fault diagnosis model targeted at MCUs, with end-edge collaboration, and evaluates it on the real CWRU bench dataset. The resource analysis is computed for an STM32F407-class MCU, but it is unclear whether the model was actually run on hardware. Industrial bearing fault diagnosis is the central focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32F407 MCU (168 MHz, 192 kB RAM) as the reference target; edge node for collaboration\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU test rig)\",\"sensors\":\"NR (CWRU accelerometers, drive end)\",\"signals\":\"vibration (12 kHz), with added Gaussian noise for SNR tests\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies RF and CNN models to acoustic-emission fault diagnosis in CFRP panels (structural health monitoring on a physical test bench) and deploys them with TinyML on an Arduino Nano 33 BLE MCU, measuring inference time, memory and energy. The data come from real experimental AE tests. The industrial context is structural/engineering SHM, which is somewhat borderline, and maintenance is framed as supporting maintenance planning, but fault diagnosis and health monitoring are the central focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE (MCU)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "carbon fiber (CFRP) panel, structural damage (matrix cracking vs delamination)",
+  "sensors": "Physical Acoustics WD AE sensors with Vallen AEP3 preamplifiers, Vallen AMSY-4 acquisition system",
+  "signals": "acoustic emission waveforms (5 MHz sampling, 4096 points)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00973",
+  "title": "on-device fault diagnosis with augmented acoustic emission data: a case study on carbon fiber panels",
+  "file": "S00973 - on-device fault diagnosis with augmented acoustic emission data a case study on carbon fiber panels.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DATASET",
+    "method: III. METHODS",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 52794,
+  "truncated": false,
+  "input_tokens": 19914,
+  "output_tokens": 461,
+  "usage": {
+    "input_tokens": 19914,
+    "output_tokens": 461,
+    "estimated_cost_usd": 0.044438,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies RF and CNN models to acoustic-emission fault diagnosis in CFRP panels (structural health monitoring on a physical test bench) and deploys them with TinyML on an Arduino Nano 33 BLE MCU, measuring inference time, memory and energy. The data come from real experimental AE tests. The industrial context is structural/engineering SHM, which is somewhat borderline, and maintenance is framed as supporting maintenance planning, but fault diagnosis and health monitoring are the central focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Nano 33 BLE (MCU)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"carbon fiber (CFRP) panel, structural damage (matrix cracking vs delamination)\",\"sensors\":\"Physical Acoustics WD AE sensors with Vallen AEP3 preamplifiers, Vallen AMSY-4 acquisition system\",\"signals\":\"acoustic emission waveforms (5 MHz sampling, 4096 points)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

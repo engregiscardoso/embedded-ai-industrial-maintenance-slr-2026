@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study builds a cavitation detection system for a centrifugal pump prototype. It uses a 2D CNN on MFE acoustic features, deployed with TinyML on an ESP32-S3 microcontroller and tested live, with an automatic interlock. The data come from a physical test bench, and the work is fault detection, so C1-C5 are met. The abstract does not state the publication venue, so C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "small-scale centrifugal pump prototype (33 L/min)",
+  "sensors": "microphone (model NR)",
+  "signals": "acoustic (sound), Mel-Frequency Energy features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:27:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2105,
+  "output_tokens": 359,
+  "article_id": "S00513",
+  "doi": "10.32722/ees.v8i1.8717",
+  "title": "Deteksi Kavitasi Pada Pompa Sentrifugal Berbasis Analisis Sinyal Akustik Menggunakan Metode TinyML",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study builds a cavitation detection system for a centrifugal pump prototype. It uses a 2D CNN on MFE acoustic features, deployed with TinyML on an ESP32-S3 microcontroller and tested live, with an automatic interlock. The data come from a physical test bench, and the work is fault detection, so C1-C5 are met. The abstract does not state the publication venue, so C6 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"small-scale centrifugal pump prototype (33 L/min)\",\"sensors\":\"microphone (model NR)\",\"signals\":\"acoustic (sound), Mel-Frequency Energy features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract describes ESP32 microcontroller with sensors for real-time data capture sent via Zigbee to a centralised server, where AI/ML algorithms perform anomaly detection and predictive maintenance. This makes edge part only data acquisition with inference on server.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "tunnel booster fans",
+  "sensors": "vibration, temperature, airflow, current, voltage sensors",
+  "signals": "vibration, temperature, airflow, current, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:05:37-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1283,
+  "output_tokens": 222,
+  "article_id": "128",
+  "doi": "10.1109/CI2A69097.2026.11577064",
+  "title": "operational intelligence platform for metro tunnel booster fans using ai and iot",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract describes ESP32 microcontroller with sensors for real-time data capture sent via Zigbee to a centralised server, where AI/ML algorithms perform anomaly detection and predictive maintenance. This makes edge part only data acquisition with inference on server.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"ESP32 microcontroller\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"tunnel booster fans\",\n  \"sensors\": \"vibration, temperature, airflow, current, voltage sensors\",\n  \"signals\": \"vibration, temperature, airflow, current, voltage\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

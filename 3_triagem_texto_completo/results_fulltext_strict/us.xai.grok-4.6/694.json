@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper is a full English journal article presenting a real industrial case study of predictive maintenance on a textile quilting machine, with XGBoost and a Bayesian Network actually trained and evaluated on three months of physical sensor and CMMS data. Inference latency of the hybrid models is explicitly measured on an NVIDIA Jetson Nano edge device and the architecture is described as designed for embedded/edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (inference timing); ESP-32 (acquisition)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "multi-needle quilting machine (motors, needle shafts, thread-cutting unit, bearings, belts, encoder)",
+  "sensors": "ADXL345 3-axis accelerometer, DHT21 temperature/humidity, SCT013 clamp current, PMS5003 particulate",
+  "signals": "vibration, temperature, electric current, particulate matter",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:12:00-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "694",
+  "title": "an interpretable hybrid fault prediction framework using xgboost and a probabilistic graphical model for predictive maintenance: a case study in textile manufacturing",
+  "file": "an interpretable hybrid fault prediction framework.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Hybrid Fault Prediction Architecture with XGBoost and Bayesian Networks",
+    "results: 3. Results and Analysis",
+    "results: Evaluation Metrics",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 63466,
+  "truncated": false,
+  "input_tokens": 13391,
+  "output_tokens": 2411,
+  "usage": {
+    "input_tokens": 13391,
+    "output_tokens": 2411,
+    "estimated_cost_usd": 0.045373,
+    "latency_s": 15.5
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper is a full English journal article presenting a real industrial case study of predictive maintenance on a textile quilting machine, with XGBoost and a Bayesian Network actually trained and evaluated on three months of physical sensor and CMMS data. Inference latency of the hybrid models is explicitly measured on an NVIDIA Jetson Nano edge device and the architecture is described as designed for embedded/edge deployment.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NVIDIA Jetson Nano (inference timing); ESP-32 (acquisition)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"multi-needle quilting machine (motors, needle shafts, thread-cutting unit, bearings, belts, encoder)\",\n  \"sensors\": \"ADXL345 3-axis accelerometer, DHT21 temperature/humidity, SCT013 clamp current, PMS5003 particulate\",\n  \"signals\": \"vibration, temperature, electric current, particulate matter\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

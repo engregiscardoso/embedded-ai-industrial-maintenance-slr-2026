@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The work is set in IIoT manufacturing PdM and implements DRL (TLD/DQN) models, but all validation consists of numerical simulations of a generic production line with randomly generated Poisson tasks and synthetic degradation; the text never uses physical equipment, industrial logs or real public datasets.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "simulated",
+  "monitored_equipment": "manufacturing machines (PIM / generic production machines)",
+  "sensors": "air pressure, water-pump temperature, motor rotational speed (examples)",
+  "signals": "time-series sensor data, health-index metadata",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:19:25-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1215",
+  "title": "predictive maintenance model for iiot-based manufacturing: a transferable deep reinforcement learning approach",
+  "file": "Predictive_Maintenance_Model_for_IIoT-Based_Manufacturing_A_Transferable_Deep_Reinforcement_Learning_Approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM MODEL AND JOINT OPTIMIZATION FRAMEWORK",
+    "method: IV. PROBLEM FORMULATION",
+    "method: VI. EXPERIMENTAL SETUP",
+    "results: VII. RESULT ANALYSIS AND DISCUSSION",
+    "conclusion: VIII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 77576,
+  "truncated": false,
+  "input_tokens": 19950,
+  "output_tokens": 3517,
+  "usage": {
+    "input_tokens": 19950,
+    "output_tokens": 3517,
+    "estimated_cost_usd": 0.067102,
+    "latency_s": 25.3
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"The work is set in IIoT manufacturing PdM and implements DRL (TLD/DQN) models, but all validation consists of numerical simulations of a generic production line with randomly generated Poisson tasks and synthetic degradation; the text never uses physical equipment, industrial logs or real public datasets.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"manufacturing machines (PIM / generic production machines)\",\n \"sensors\": \"air pressure, water-pump temperature, motor rotational speed (examples)\",\n \"signals\": \"time-series sensor data, health-index metadata\",\n \"maintenance_type\": \"BOTH\"}"
+}

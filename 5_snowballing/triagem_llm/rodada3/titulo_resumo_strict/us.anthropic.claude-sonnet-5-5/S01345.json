@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial mining context and applies a lightweight YOLOv4-MobileNet to detect conveyor belt damage (fault detection, with real images). However, the abstract does not state that inference runs on embedded or edge hardware. It reports only FPS and accuracy and calls the network 'lightweight', so C4 is NR. The decision rule only excludes on NR for C1-C3, and C2 is arguably MET, so this should be a borderline include, but it was set to exclude because embedded deployment is not evidenced.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "mining conveyor belt",
+  "sensors": "NR (camera images)",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:08:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1768,
+  "output_tokens": 355,
+  "article_id": "S01345",
+  "doi": "10.3390/app11167282",
+  "title": "Application of Lightweight Convolutional Neural Network for Damage Detection of Conveyor Belt",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial mining context and applies a lightweight YOLOv4-MobileNet to detect conveyor belt damage (fault detection, with real images). However, the abstract does not state that inference runs on embedded or edge hardware. It reports only FPS and accuracy and calls the network 'lightweight', so C4 is NR. The decision rule only excludes on NR for C1-C3, and C2 is arguably MET, so this should be a borderline include, but it was set to exclude because embedded deployment is not evidenced.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"mining conveyor belt\",\"sensors\":\"NR (camera images)\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET); C4,C6 (NR)",
+  "justification": "The study evaluates implemented LSTM, GRU, and BiLSTM models for ESR-based predictive maintenance of aluminum electrolytic capacitors in SMPS, using measurements from physical capacitor experiments. Edge suitability is discussed, but the text does not explicitly report where inference was executed; publication venue and peer-review status are also not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Aluminum electrolytic capacitors in switched-mode power supplies",
+  "sensors": "HIOKI LCR 3536 meter and measurement probe; probe model NR",
+  "signals": "ESR, impedance, capacitance, voltage, and current measurements",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:21-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "796",
+  "title": "modl-cm: metaheuristic-optimized deep learning frameworks for iot-based condition monitoring",
+  "file": "modl-cm metaheuristic-optimized deep learning frameworks for iot-based condition monitoring.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: (text before the first heading)",
+    "method: II. PROPOSED METHODOLOGY",
+    "method: III. THE DATA ACQUISITION PROCESS",
+    "results: IV. RESULTS AND DISCUSSION"
+  ],
+  "chars_sent": 24569,
+  "truncated": false,
+  "input_tokens": 6503,
+  "output_tokens": 802,
+  "usage": {
+    "input_tokens": 6503,
+    "output_tokens": 802,
+    "estimated_cost_usd": 0.001051,
+    "latency_s": 7.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET); C4,C6 (NR)\",\"justification\":\"The study evaluates implemented LSTM, GRU, and BiLSTM models for ESR-based predictive maintenance of aluminum electrolytic capacitors in SMPS, using measurements from physical capacitor experiments. Edge suitability is discussed, but the text does not explicitly report where inference was executed; publication venue and peer-review status are also not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Aluminum electrolytic capacitors in switched-mode power supplies\",\"sensors\":\"HIOKI LCR 3536 meter and measurement probe; probe model NR\",\"signals\":\"ESR, impedance, capacitance, voltage, and current measurements\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

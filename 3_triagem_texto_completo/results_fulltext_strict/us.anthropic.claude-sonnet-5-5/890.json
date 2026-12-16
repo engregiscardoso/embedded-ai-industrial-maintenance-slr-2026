@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is on partial discharge anomaly detection in power equipment insulators, framed as predictive maintenance, using real data from the AI Hub dataset. However, all training and inference ran on an NVIDIA RTX 4090 GPU workstation. No embedded or edge hardware was used, and the authors list on-device power and latency evaluation as future work. Edge deployment is only claimed as a potential benefit of the model's small size (15 MB, 2.38M parameters). Because the text shows no edge inference actually performed, C4 is judged NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "power equipment insulation (insulators), partial discharge",
+  "sensors": "NR",
+  "signals": "PRPD images and PD time-series signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "890",
+  "title": "kd-lightmad: knowledge distillation-based lightweight multimodal anomaly detection framework for smart manufacturing",
+  "file": "KD-LightMAD_Knowledge_Distillation-Based_Lightweight_Multimodal_Anomaly_Detection_Framework_for_Smart_Manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED KD-LIGHTMAD FRAMEWORK",
+    "results: IV. EXPERIMENT AND RESULTS",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 45923,
+  "truncated": false,
+  "input_tokens": 16426,
+  "output_tokens": 376,
+  "usage": {
+    "input_tokens": 16426,
+    "output_tokens": 376,
+    "estimated_cost_usd": 0.036612,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is on partial discharge anomaly detection in power equipment insulators, framed as predictive maintenance, using real data from the AI Hub dataset. However, all training and inference ran on an NVIDIA RTX 4090 GPU workstation. No embedded or edge hardware was used, and the authors list on-device power and latency evaluation as future work. Edge deployment is only claimed as a potential benefit of the model's small size (15 MB, 2.38M parameters). Because the text shows no edge inference actually performed, C4 is judged NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"power equipment insulation (insulators), partial discharge\",\"sensors\":\"NR\",\"signals\":\"PRPD images and PD time-series signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

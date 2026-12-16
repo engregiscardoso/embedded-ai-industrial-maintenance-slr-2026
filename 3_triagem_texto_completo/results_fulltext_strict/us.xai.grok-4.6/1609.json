@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation is performed exclusively on the C-MAPSS benchmark, which the text explicitly identifies as the Commercial Modular Aero-Propulsion System Simulation dataset (simulated run-to-failure trajectories of turbofan engines). No real physical equipment, industrial, or experimental-bench data are used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines (HPC/fan)",
+  "sensors": "21 sensors (temperature, pressure, speed)",
+  "signals": "multivariate time-series (temperature, pressure, speed)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:04:48-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1609",
+  "title": "Decomposed Degradation Pattern Alignment for Domain Adaptation in Machine Remaining Useful Life Prediction",
+  "file": "Decomposed_Degradation_Pattern_Alignment_for_Domain_Adaptation_in_Machine_Remaining_Useful_Life_Prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. METHODOLOGY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 21472,
+  "truncated": false,
+  "input_tokens": 5828,
+  "output_tokens": 2861,
+  "usage": {
+    "input_tokens": 5828,
+    "output_tokens": 2861,
+    "estimated_cost_usd": 0.031704,
+    "latency_s": 21.8
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"Validation is performed exclusively on the C-MAPSS benchmark, which the text explicitly identifies as the Commercial Modular Aero-Propulsion System Simulation dataset (simulated run-to-failure trajectories of turbofan engines). No real physical equipment, industrial, or experimental-bench data are used.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"turbofan engines (HPC/fan)\",\n  \"sensors\": \"21 sensors (temperature, pressure, speed)\",\n  \"signals\": \"multivariate time-series (temperature, pressure, speed)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

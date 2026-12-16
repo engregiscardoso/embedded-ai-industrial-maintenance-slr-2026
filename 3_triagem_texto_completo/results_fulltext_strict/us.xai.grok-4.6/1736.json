@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "A 2D-CNN is trained and used for multi-class bearing fault diagnosis, but inference runs on a remote high-end PC after MQTT transfer (HiveMQ Cloud broker); the Jetson Nano performs only acquisition and preprocessing. The text explicitly defers on-device/edge inference to future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jetson Nano B01",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor bearing (SKF 6202RZ)",
+  "sensors": "MLX90640 thermal sensor",
+  "signals": "thermal images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:15:05-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1736",
+  "title": "Thermal Imaging and Deep Learning for Bearing Fault Diagnosis in Induction Motors",
+  "file": "thermal imaging and deep learning for bearing fault diagnosis in induction motors.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EXPERIMENTAL SETUP",
+    "results: IV. RESULTS AND DISCUSSIONS"
+  ],
+  "chars_sent": 24565,
+  "truncated": false,
+  "input_tokens": 6100,
+  "output_tokens": 3995,
+  "usage": {
+    "input_tokens": 6100,
+    "output_tokens": 3995,
+    "estimated_cost_usd": 0.039787,
+    "latency_s": 27.3
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"A 2D-CNN is trained and used for multi-class bearing fault diagnosis, but inference runs on a remote high-end PC after MQTT transfer (HiveMQ Cloud broker); the Jetson Nano performs only acquisition and preprocessing. The text explicitly defers on-device/edge inference to future work.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Jetson Nano B01\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"induction motor bearing (SKF 6202RZ)\",\n \"sensors\": \"MLX90640 thermal sensor\",\n \"signals\": \"thermal images\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

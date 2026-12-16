@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A low-complexity MobileNet classifies bearing fault vibration signals and is designed for deployment on an embedded microcontroller in IoT smart sensors (embedded AI/edge). It was trained and tested on data from a physical test bench with several accelerometers, so the data are real bench data, though the bench emulates the fault patterns.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Embedded microcontroller (model not specified)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "roller bearings",
+  "sensors": "accelerometers (different models, not specified)",
+  "signals": "vibration (converted to images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:11:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1790,
+  "output_tokens": 314,
+  "article_id": "S01404",
+  "doi": "10.1109/i2mtc53148.2023.10176049",
+  "title": "A MobileNet Neural Network Model for Fault Diagnosis in Roller Bearings",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A low-complexity MobileNet classifies bearing fault vibration signals and is designed for deployment on an embedded microcontroller in IoT smart sensors (embedded AI/edge). It was trained and tested on data from a physical test bench with several accelerometers, so the data are real bench data, though the bench emulates the fault patterns.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Embedded microcontroller (model not specified)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"roller bearings\",\"sensors\":\"accelerometers (different models, not specified)\",\"signals\":\"vibration (converted to images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

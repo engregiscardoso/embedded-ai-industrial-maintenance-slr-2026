@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes a self-powered on-device PdM system for IIoT. A Random Forest TinyML model is deployed on a low-cost MCU for on-device diagnosis of vibration classes, and a lab test validates it. The data come from a simulated vibration environment but were collected with a physical harvester on a bench, so C5 is not clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Low-cost microcontroller (MCU), model not specified",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Generic machine vibration (simulated vibration environment)",
+  "sensors": "Piezoelectric energy harvester as self-powered sensor (SPS)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:32:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2013,
+  "output_tokens": 343,
+  "article_id": "1176",
+  "doi": "10.1109/ISLPED58423.2023.10244321",
+  "title": "a self-powered predictive maintenance system based on piezoelectric energy harvesting and tinyml",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper proposes a self-powered on-device PdM system for IIoT. A Random Forest TinyML model is deployed on a low-cost MCU for on-device diagnosis of vibration classes, and a lab test validates it. The data come from a simulated vibration environment but were collected with a physical harvester on a bench, so C5 is not clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Low-cost microcontroller (MCU), model not specified\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Generic machine vibration (simulated vibration environment)\",\"sensors\":\"Piezoelectric energy harvester as self-powered sensor (SPS)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

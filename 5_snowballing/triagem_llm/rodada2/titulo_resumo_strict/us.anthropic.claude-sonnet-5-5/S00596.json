@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1 (unclear)",
+  "justification": "The study detects anomalies in aerators from surveillance video using computer vision and ML classifiers, so ML is implemented (C3) and fault detection is the focus (C2). The setting is aquaculture, which is not clearly an industrial or manufacturing context for machines (C1). The abstract gives no embedded or edge deployment; it only says 'real-time' (C4 NR). Because the industrial context is not clearly established, the study falls outside the review core.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "aerators (aquaculture)",
+  "sensors": "surveillance cameras",
+  "signals": "video images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:14:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1778,
+  "output_tokens": 341,
+  "article_id": "S00596",
+  "doi": "10.1016/j.jvcir.2020.102767",
+  "title": "A real time expert system for anomaly detection of aerators based on computer vision and surveillance cameras",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1 (unclear)\",\"justification\":\"The study detects anomalies in aerators from surveillance video using computer vision and ML classifiers, so ML is implemented (C3) and fault detection is the focus (C2). The setting is aquaculture, which is not clearly an industrial or manufacturing context for machines (C1). The abstract gives no embedded or edge deployment; it only says 'real-time' (C4 NR). Because the industrial context is not clearly established, the study falls outside the review core.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"aerators (aquaculture)\",\"sensors\":\"surveillance cameras\",\"signals\":\"video images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

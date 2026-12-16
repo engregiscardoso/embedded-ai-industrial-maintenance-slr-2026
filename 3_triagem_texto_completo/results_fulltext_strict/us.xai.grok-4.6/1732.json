@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements LSTM–Transformer and distilled lightweight models for CNC tool anomaly/fault detection on a real Bosch industrial CNC vibration dataset. Lightweight models are explicitly designed and assessed for edge/microcontroller deployment (parameter count, 1.2 ms inference, 1 MB RAM), so C1–C5 are met and C6 is a full English scientific paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine tool / cutting tool",
+  "sensors": "three-axis accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:14:38-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1732",
+  "title": "Research on CNC Tool Anomaly Detection with Knowledge-Distillation-Based Lightweight LSTM– Transformer",
+  "file": "research on cnc tool anomaly detection with knowledge-distillation-based lightweight lstm transformer.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VI. DISCUSSION"
+  ],
+  "chars_sent": 43465,
+  "truncated": false,
+  "input_tokens": 9960,
+  "output_tokens": 3376,
+  "usage": {
+    "input_tokens": 9960,
+    "output_tokens": 3376,
+    "estimated_cost_usd": 0.044194,
+    "latency_s": 25.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper implements LSTM–Transformer and distilled lightweight models for CNC tool anomaly/fault detection on a real Bosch industrial CNC vibration dataset. Lightweight models are explicitly designed and assessed for edge/microcontroller deployment (parameter count, 1.2 ms inference, 1 MB RAM), so C1–C5 are met and C6 is a full English scientific paper.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"CNC machine tool / cutting tool\",\n  \"sensors\": \"three-axis accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial-style (aerospace relay) RUL prediction with a CNN-Transformer trained on real bench data, so C1, C2, C3 and C5 are met. However, inference was only evaluated for speed (8.7 ms/sample) on an unspecified platform. Embedded deployment is stated only as a suitability claim, and no embedded or edge hardware was actually used, so C4 is not demonstrated. Strictly, the text shows no actual embedded inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electromagnetic relay contacts (AgSnO2)",
+  "sensors": "Hall-effect current sensor, pressure/dynamic force transducer, contact voltage measurement",
+  "signals": "contact current, voltage, force, contact resistance, arcing energy, bounce energy",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "355",
+  "title": "cnn-transformer-based lifetime prediction and degradation modeling of electromagnetic relay contacts for aerospace materials",
+  "file": "cnn-transformer-based lifetime prediction and degradation modeling of electromagnetic relay contacts for aerospace materials.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Data acquisition",
+    "method: 3 Model overview",
+    "results: 4 Prediction analysis",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 29285,
+  "truncated": false,
+  "input_tokens": 11757,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 11757,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.027444,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial-style (aerospace relay) RUL prediction with a CNN-Transformer trained on real bench data, so C1, C2, C3 and C5 are met. However, inference was only evaluated for speed (8.7 ms/sample) on an unspecified platform. Embedded deployment is stated only as a suitability claim, and no embedded or edge hardware was actually used, so C4 is not demonstrated. Strictly, the text shows no actual embedded inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electromagnetic relay contacts (AgSnO2)\",\"sensors\":\"Hall-effect current sensor, pressure/dynamic force transducer, contact voltage measurement\",\"signals\":\"contact current, voltage, force, contact resistance, arcing energy, bounce energy\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

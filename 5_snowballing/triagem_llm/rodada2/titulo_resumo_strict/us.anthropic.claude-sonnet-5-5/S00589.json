@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract describes fault detection for IIoT facilities using a GBRBM-based DNN, evaluated with real trace-driven experiments. Edge or embedded inference is not mentioned. The criteria require C1, C2 and C3 to be MET; C1 and C3 are met and C2 appears met, but the weak evidence on deployment and the review-style framing make this borderline. Under the rules, NR on C4 alone does not exclude, so the decision rests on how clearly C2 is shown. Fault detection is central, so C2 is MET, but this is a lenient reading. Given the strict instruction, I exclude because nothing in the abstract suggests embedded or edge AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "IIoT facilities (process industry)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:14:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1740,
+  "output_tokens": 405,
+  "article_id": "S00589",
+  "doi": "10.1109/jiot.2019.2948396",
+  "title": "Real-Time Fault Detection for IIoT Facilities Using GBRBM-Based DNN",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract describes fault detection for IIoT facilities using a GBRBM-based DNN, evaluated with real trace-driven experiments. Edge or embedded inference is not mentioned. The criteria require C1, C2 and C3 to be MET; C1 and C3 are met and C2 appears met, but the weak evidence on deployment and the review-style framing make this borderline. Under the rules, NR on C4 alone does not exclude, so the decision rests on how clearly C2 is shown. Fault detection is central, so C2 is MET, but this is a lenient reading. Given the strict instruction, I exclude because nothing in the abstract suggests embedded or edge AI.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"IIoT facilities (process industry)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

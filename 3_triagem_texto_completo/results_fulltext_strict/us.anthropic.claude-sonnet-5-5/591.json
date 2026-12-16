@@ -1,0 +1,48 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The framework is demonstrated in a manufacturing predictive maintenance use case (visual inspection) where edge agents monitor equipment, detect anomalies and forecast failures. It is deployed via Open Horizon on edge nodes. The text gives no detail on the ML models, the hardware or the data. Because C5 and C6 are NR and none of the criteria is NOT_MET, the article is not excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (manufacturing equipment via visual inspection)",
+  "sensors": "NR (camera implied by visual inspection)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "591",
+  "title": "real-time predictive maintenance with edge-orchestrated multi-agent pipelines",
+  "file": "Real-Time Predictive Maintenance with Edge-Orchestrated.pdf",
+  "sections_status": "partial_no_method_conclusion | SHORT",
+  "sections_used": [
+    "abstract",
+    "introduction: 1.Introduction"
+  ],
+  "chars_sent": 3889,
+  "truncated": false,
+  "input_tokens": 2655,
+  "output_tokens": 331,
+  "usage": {
+    "input_tokens": 2655,
+    "output_tokens": 331,
+    "estimated_cost_usd": 0.00862,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The framework is demonstrated in a manufacturing predictive maintenance use case (visual inspection) where edge agents monitor equipment, detect anomalies and forecast failures. It is deployed via Open Horizon on edge nodes. The text gives no detail on the ML models, the hardware or the data. Because C5 and C6 are NR and none of the criteria is NOT_MET, the article is not excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (manufacturing equipment via visual inspection)\",\"sensors\":\"NR (camera implied by visual inspection)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

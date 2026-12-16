@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements a 22k-parameter 1D-CNN for bearing fault diagnosis on the real CWRU bench dataset, so C1, C2, C3 and C5 are met. However, all experiments ran on a single GPU in PyTorch. Embedded deployment is only claimed as suitability and listed as future work, so no edge or embedded inference was actually performed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only a single GPU used; embedded deployment left as future work)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU motor drive-end)",
+  "sensors": "NR (accelerometer implied by CWRU, model not given)",
+  "signals": "vibration (12 kHz drive-end)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01192",
+  "title": "a lightweight noise-robust 1d-cnn for sensor-based bearing fault diagnosis under varying working conditions",
+  "file": "S01192 - a lightweight noise-robust 1d-cnn for sensor-based bearing fault diagnosis under varying working conditions.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHOD",
+    "method: 9: end while",
+    "results: III. EXPERIMENTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 24348,
+  "truncated": false,
+  "input_tokens": 10886,
+  "output_tokens": 358,
+  "usage": {
+    "input_tokens": 10886,
+    "output_tokens": 358,
+    "estimated_cost_usd": 0.025352,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements a 22k-parameter 1D-CNN for bearing fault diagnosis on the real CWRU bench dataset, so C1, C2, C3 and C5 are met. However, all experiments ran on a single GPU in PyTorch. Embedded deployment is only claimed as suitability and listed as future work, so no edge or embedded inference was actually performed.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only a single GPU used; embedded deployment left as future work)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU motor drive-end)\",\"sensors\":\"NR (accelerometer implied by CWRU, model not given)\",\"signals\":\"vibration (12 kHz drive-end)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

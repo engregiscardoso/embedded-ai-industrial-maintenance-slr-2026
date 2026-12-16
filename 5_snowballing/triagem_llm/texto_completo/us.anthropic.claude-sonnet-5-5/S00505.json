@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The system detects defects (cracks, corrosion, weld anomalies) in out-of-service pressure vessels for inspection and ASME compliance. It is an NDT inspection tool, not a predictive maintenance, prognosis or equipment health monitoring system, and the text mentions predictive maintenance only as future work. C1, C3 and C4 are met (YOLOv7-tiny on a Jetson Xavier), but the maintenance focus required by C2 is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "pressure vessels",
+  "sensors": "LiDAR, thermal imaging camera",
+  "signals": "LiDAR point clouds, thermal images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00505",
+  "title": "edge computing enhanced automated inspection and evaluation system for out-of-service pressure vessels",
+  "file": "S00505 - edge computing enhanced automated inspection and evaluation system for out-of-service pressure vessels.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 17416,
+  "truncated": false,
+  "input_tokens": 7129,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 7129,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.017938,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The system detects defects (cracks, corrosion, weld anomalies) in out-of-service pressure vessels for inspection and ASME compliance. It is an NDT inspection tool, not a predictive maintenance, prognosis or equipment health monitoring system, and the text mentions predictive maintenance only as future work. C1, C3 and C4 are met (YOLOv7-tiny on a Jetson Xavier), but the maintenance focus required by C2 is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"pressure vessels\",\"sensors\":\"LiDAR, thermal imaging camera\",\"signals\":\"LiDAR point clouds, thermal images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

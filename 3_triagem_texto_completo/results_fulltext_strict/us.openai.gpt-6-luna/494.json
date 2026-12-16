@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper evaluates federated deep-learning predictive maintenance on an open dataset from a factory covering 100 machines, using a CNN-LSTM model. Its framework describes local training by participants and an edge-fog-cloud architecture; the text does not specify where inference itself runs or identify embedded hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (reported experimental platform: Intel Core i7-10750H workstation with NVIDIA GeForce RTX 3060)",
+  "inference_location": "NR",
+  "training_location": "edge (local participant training described; experimental execution details are not specified)",
+  "data_origin": "real public",
+  "monitored_equipment": "100 factory machines; machine types NR",
+  "sensors": "NR",
+  "signals": "Sensor readings and machine performance metrics; specific signals NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:38-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "494",
+  "title": "big data-enabled federated learning for secure and collaborative industrial iot in industry 4.0",
+  "file": "big data-enabled federated learning for secure and collaborative industrial iot in industry 40.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED MODEL",
+    "results: IV. EXPERIMENTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 31342,
+  "truncated": false,
+  "input_tokens": 6786,
+  "output_tokens": 1048,
+  "usage": {
+    "input_tokens": 6786,
+    "output_tokens": 1048,
+    "estimated_cost_usd": 0.001203,
+    "latency_s": 9.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper evaluates federated deep-learning predictive maintenance on an open dataset from a factory covering 100 machines, using a CNN-LSTM model. Its framework describes local training by participants and an edge-fog-cloud architecture; the text does not specify where inference itself runs or identify embedded hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (reported experimental platform: Intel Core i7-10750H workstation with NVIDIA GeForce RTX 3060)\",\"inference_location\":\"NR\",\"training_location\":\"edge (local participant training described; experimental execution details are not specified)\",\"data_origin\":\"real public\",\"monitored_equipment\":\"100 factory machines; machine types NR\",\"sensors\":\"NR\",\"signals\":\"Sensor readings and machine performance metrics; specific signals NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

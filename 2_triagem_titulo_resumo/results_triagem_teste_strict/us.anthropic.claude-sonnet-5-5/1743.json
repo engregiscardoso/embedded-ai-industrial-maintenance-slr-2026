@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is on industrial induction motor rotor fault detection with a GCN and CatBoost, validated on simulated and experimental datasets, so C1, C2, C3 and C5 are met. However, the abstract does not say where inference runs. The \"32-bit processor-based digital twin simulator\" is only the signal source, so C4 is not clearly shown. Under the rules NR in C4 alone would not justify exclusion, but evidence of embedded or edge inference is weak, and the strict reading favors exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "32-bit processor-based digital twin simulator (role unclear)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (rotor faults)",
+  "sensors": "NR",
+  "signals": "motor signals from digital twin simulation (circuit model) and experimental data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:37:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1889,
+  "output_tokens": 386,
+  "article_id": "1743",
+  "doi": "10.1109/IECON58223.2025.11221112",
+  "title": "A Digital Twin Approach for Enhancing Early Detection of Rotor Faults in Induction Motor Using Graph Convolutional Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is on industrial induction motor rotor fault detection with a GCN and CatBoost, validated on simulated and experimental datasets, so C1, C2, C3 and C5 are met. However, the abstract does not say where inference runs. The \\\"32-bit processor-based digital twin simulator\\\" is only the signal source, so C4 is not clearly shown. Under the rules NR in C4 alone would not justify exclusion, but evidence of embedded or edge inference is weak, and the strict reading favors exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"32-bit processor-based digital twin simulator (role unclear)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (rotor faults)\",\"sensors\":\"NR\",\"signals\":\"motor signals from digital twin simulation (circuit model) and experimental data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

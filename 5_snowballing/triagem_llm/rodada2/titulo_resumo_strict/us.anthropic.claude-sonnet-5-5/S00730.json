@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies DNN/SVM models for predictive maintenance and fault prediction on air compressor components, which is an industrial machine. Models were trained and validated on Raspberry Pi 4 and Jetson Nano, which indicates embedded/edge hardware. The abstract does not state the data origin or publication status, so C5 and C6 are NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B, NVIDIA Jetson Nano (also NVIDIA T4 GPU)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "air compressor (exhaust valve, bearings, water pump, radiator)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:21:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2251,
+  "output_tokens": 359,
+  "article_id": "S00730",
+  "doi": "10.3390/s25185797",
+  "title": "An Explainable Deep Learning-Based Predictive Maintenance Solution for Air Compressor Condition Monitoring",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies DNN/SVM models for predictive maintenance and fault prediction on air compressor components, which is an industrial machine. Models were trained and validated on Raspberry Pi 4 and Jetson Nano, which indicates embedded/edge hardware. The abstract does not state the data origin or publication status, so C5 and C6 are NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B, NVIDIA Jetson Nano (also NVIDIA T4 GPU)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"air compressor (exhaust valve, bearings, water pump, radiator)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

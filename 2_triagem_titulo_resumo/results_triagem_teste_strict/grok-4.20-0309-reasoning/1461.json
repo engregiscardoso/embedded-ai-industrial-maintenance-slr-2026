@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The abstract describes a cloud-enabled digital twin framework with random forest and hybrid ensemble models for fault classification and severity estimation of industrial robot reducers using motor current signatures. While C1-C3 are met, there is no mention of embedded/edge/on-device/TinyML inference on constrained hardware; instead, models are embedded in a cloud-enabled DT, indicating cloud/server inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial robot reducer (harmonic flexspline)",
+  "sensors": "NR",
+  "signals": "motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T21:58:38-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1390,
+  "output_tokens": 234,
+  "article_id": "1461",
+  "doi": "10.1007/s00170-026-18775-2",
+  "title": "Digital twin-assisted intelligent fault diagnostics of industrial robots",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"The abstract describes a cloud-enabled digital twin framework with random forest and hybrid ensemble models for fault classification and severity estimation of industrial robot reducers using motor current signatures. While C1-C3 are met, there is no mention of embedded/edge/on-device/TinyML inference on constrained hardware; instead, models are embedded in a cloud-enabled DT, indicating cloud/server inference.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"industrial robot reducer (harmonic flexspline)\",\n  \"sensors\": \"NR\",\n  \"signals\": \"motor current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

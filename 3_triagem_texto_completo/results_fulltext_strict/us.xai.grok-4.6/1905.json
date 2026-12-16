@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements AIS-based one-class classification and feature-based anomaly detection with self-monitoring/self-healing on a physical TMR angular-decoder test bench attached to a DC motor, explicitly targeting Industry 4.0 condition monitoring and predictive maintenance. Inference is associated with an FPGA/Red Pitaya edge-computing setup; validation uses real laboratory measurements rather than purely simulated data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Red Pitaya FPGA boards, XFAB 0.35 µm CFIA/AFEX chip",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "TMR angular decoder / DC rotary motor shaft",
+  "sensors": "TMR sensor (Sensitec prototype), current-feedback instrumentation amplifier (CFIA)",
+  "signals": "differential sine/cosine voltages, time- and frequency-domain features, computed angle",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:32:23-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1905",
+  "title": "Development of a Self-X Sensory Electronics for Anomaly Detection and its Conceptual Implementation on an XMR-based Angular Decoder Prototype, [Entwicklung einer Selbst-X-Sensorelektronik zur Erkennung von Anomalien und ihre konzeptionelle Umsetzung auf einem XMR-basierten Winkeldecoder-Prototyp]",
+  "file": "development of a self-x sensory electronics for anomaly detection and its conceptual implementation on an xmr-based angu.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Proposed Methodology",
+    "results: 3 Experimental Setup and Results",
+    "conclusion: 4 Conclusions"
+  ],
+  "chars_sent": 18641,
+  "truncated": false,
+  "input_tokens": 4764,
+  "output_tokens": 3461,
+  "usage": {
+    "input_tokens": 4764,
+    "output_tokens": 3461,
+    "estimated_cost_usd": 0.033323,
+    "latency_s": 33.1
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper implements AIS-based one-class classification and feature-based anomaly detection with self-monitoring/self-healing on a physical TMR angular-decoder test bench attached to a DC motor, explicitly targeting Industry 4.0 condition monitoring and predictive maintenance. Inference is associated with an FPGA/Red Pitaya edge-computing setup; validation uses real laboratory measurements rather than purely simulated data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Red Pitaya FPGA boards, XFAB 0.35 µm CFIA/AFEX chip\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"TMR angular decoder / DC rotary motor shaft\",\n  \"sensors\": \"TMR sensor (Sensitec prototype), current-feedback instrumentation amplifier (CFIA)\",\n  \"signals\": \"differential sine/cosine voltages, time- and frequency-domain features, computed angle\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

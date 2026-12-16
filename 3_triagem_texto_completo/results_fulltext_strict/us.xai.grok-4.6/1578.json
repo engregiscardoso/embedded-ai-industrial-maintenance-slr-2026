@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study validates exclusively on simulated data (NASA C-MAPSS degradation simulator for turbofan engines plus a maintenance repair simulator), with the text explicitly describing simulated failure scenarios and no real physical, industrial or bench data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine, industrial equipment (e.g. pumps)",
+  "sensors": "temperature, pressure and 21 additional sensors",
+  "signals": "temperature, pressure, multi-sensor readings",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:01:41-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1578",
+  "title": "A Novel Multi-Objective Fuzzy Deep Learning Framework for Predictive Maintenance in Industrial Internet of Things",
+  "file": "a novel multi-objective fuzzy deep learning framework for predictive maintenance in industrial internet of things.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM MODEL AND PROBLEM FORMULATION",
+    "method: IV. PROPOSED MO-FCNN FRAMEWORK",
+    "results: V. RESULTS AND ANALYSIS",
+    "conclusion: VI. CONCLUSION AND FUTURE RESEARCH DIRECTIONS"
+  ],
+  "chars_sent": 78036,
+  "truncated": false,
+  "input_tokens": 16894,
+  "output_tokens": 4010,
+  "usage": {
+    "input_tokens": 16894,
+    "output_tokens": 4010,
+    "estimated_cost_usd": 0.063633,
+    "latency_s": 28.1
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"The study validates exclusively on simulated data (NASA C-MAPSS degradation simulator for turbofan engines plus a maintenance repair simulator), with the text explicitly describing simulated failure scenarios and no real physical, industrial or bench data.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"turbofan engine, industrial equipment (e.g. pumps)\",\n \"sensors\": \"temperature, pressure and 21 additional sensors\",\n \"signals\": \"temperature, pressure, multi-sensor readings\",\n \"maintenance_type\": \"BOTH\"}"
+}

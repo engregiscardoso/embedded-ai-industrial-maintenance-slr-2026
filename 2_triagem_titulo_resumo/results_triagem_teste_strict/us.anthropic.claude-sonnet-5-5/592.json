@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) and C3 (weak)",
+  "justification": "The study monitors hydrogen COPVs on a physical test bench with DFOS and a simple regression model for damage detection, so C1 and C2 are plausibly met. However, the abstract does not mention any embedded or edge inference; the regression model is only a simple trained model, and ML-based predictive maintenance is mentioned as future outlook. Because the ML is minimal and edge deployment is not indicated, the core review criteria are not clearly met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "composite overwrapped pressure vessels (COPV) for hydrogen storage",
+  "sensors": "surface-applied distributed fiber optic sensors (DFOS)",
+  "signals": "strain, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:08:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1913,
+  "output_tokens": 370,
+  "article_id": "592",
+  "doi": "10.1088/2515-7647/adb9ac",
+  "title": "real-time monitoring of hydrogen composite pressure vessels using surface-applied distributed fiber optic sensors",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) and C3 (weak)\",\"justification\":\"The study monitors hydrogen COPVs on a physical test bench with DFOS and a simple regression model for damage detection, so C1 and C2 are plausibly met. However, the abstract does not mention any embedded or edge inference; the regression model is only a simple trained model, and ML-based predictive maintenance is mentioned as future outlook. Because the ML is minimal and edge deployment is not indicated, the core review criteria are not clearly met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"composite overwrapped pressure vessels (COPV) for hydrogen storage\",\"sensors\":\"surface-applied distributed fiber optic sensors (DFOS)\",\"signals\":\"strain, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The paper detects faults in IIoT communication systems using sensor data (flow, pressure, temperature) from a real refinery dataset. Faults are synthetically injected via a Markov chain, and the target is communication-network faults rather than equipment health or maintenance. Maintenance appears only as a possible triggered response, so C2 is not met. Edge deployment is stated with 35 ms latency, but no edge hardware is specified.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "IIoT communication systems in a petrochemical plant (pipelines, turbines, boilers, conveyors)",
+  "sensors": "NR",
+  "signals": "flow, pressure, temperature, rotation speed, position (time series)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00443",
+  "title": "an adaptive attention-based transformer-tcn framework for intelligent fault detection in industrial iot communication networks",
+  "file": "S00443 - an adaptive attention-based transformer-tcn framework for intelligent fault detection in industrial iot communication networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 24161,
+  "truncated": false,
+  "input_tokens": 9414,
+  "output_tokens": 366,
+  "usage": {
+    "input_tokens": 9414,
+    "output_tokens": 366,
+    "estimated_cost_usd": 0.022488,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The paper detects faults in IIoT communication systems using sensor data (flow, pressure, temperature) from a real refinery dataset. Faults are synthetically injected via a Markov chain, and the target is communication-network faults rather than equipment health or maintenance. Maintenance appears only as a possible triggered response, so C2 is not met. Edge deployment is stated with 35 ms latency, but no edge hardware is specified.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"IIoT communication systems in a petrochemical plant (pipelines, turbines, boilers, conveyors)\",\"sensors\":\"NR\",\"signals\":\"flow, pressure, temperature, rotation speed, position (time series)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

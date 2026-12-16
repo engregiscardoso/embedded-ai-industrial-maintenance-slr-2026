@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C3 (NR)",
+  "justification": "Only the title is available. It indicates machine fault detection with an on-node One-Class SVM, but the abstract does not confirm an industrial context or that the ML model was actually implemented and evaluated. Under the strict rule, NR on C1 and C3 leads to exclusion.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:29:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1455,
+  "output_tokens": 574,
+  "article_id": "S00910",
+  "doi": "10.1016/j.measurement.2024.115843",
+  "title": "A smart WSNs node with sensor computing and unsupervised One-Class SVM classifier for machine fault detection",
+  "raw_response": "The title and abstract fields are empty apart from the title, so only the title can be assessed.\n\nThe title points to a smart wireless sensor network node with on-node (\"sensor computing\") processing and an unsupervised One-Class SVM for machine fault detection. This suggests maintenance, ML and edge computing, but the missing abstract leaves several criteria unverified.\n\n- C1: The title says \"machine fault detection\", but it does not state an industrial context explicitly. This is weak evidence, so I mark it NR.\n- C2: Fault detection is the stated focus, so MET.\n- C3: A One-Class SVM classifier is named, but without an abstract there is nothing showing it was actually implemented, so NR.\n- C4: \"Smart node with sensor computing\" suggests on-node processing, so I treat it as MET.\n\nUnder the decision rule, an NR on C1 or C3 means EXCLUDE, because the core of the review must be visible in the title/abstract.\n\n```json\n{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C3 (NR)\",\"justification\":\"Only the title is available. It indicates machine fault detection with an on-node One-Class SVM, but the abstract does not confirm an industrial context or that the ML model was actually implemented and evaluated. Under the strict rule, NR on C1 and C3 leads to exclusion.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}\n```"
+}

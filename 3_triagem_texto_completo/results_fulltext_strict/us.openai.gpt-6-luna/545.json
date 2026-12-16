@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The study validates only on NASA’s CMAPSS aero-propulsion simulation dataset and states that a real-world operating system was not available; no physical equipment, industrial environment, or experimental bench validation is reported. LSTM-based RUL estimation for predictive maintenance is implemented, while edge inference is not explicitly established.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan jet engines",
+  "sensors": "NR (dataset features include pressure, temperature, and flow measurements)",
+  "signals": "pressure, temperature, flow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:57-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "545",
+  "title": "edge-based federated learning methods for remaining useful life estimation in iiot",
+  "file": "edge-based federated learning methods for remaining useful life estimation in iiot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Datasets",
+    "method: 4 Federated Learning System Architecture",
+    "results: 5 Evaluation",
+    "conclusion: 6 Conclusions"
+  ],
+  "chars_sent": 19647,
+  "truncated": false,
+  "input_tokens": 4894,
+  "output_tokens": 1205,
+  "usage": {
+    "input_tokens": 4894,
+    "output_tokens": 1205,
+    "estimated_cost_usd": 0.001092,
+    "latency_s": 10.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The study validates only on NASA’s CMAPSS aero-propulsion simulation dataset and states that a real-world operating system was not available; no physical equipment, industrial environment, or experimental bench validation is reported. LSTM-based RUL estimation for predictive maintenance is implemented, while edge inference is not explicitly established.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan jet engines\",\"sensors\":\"NR (dataset features include pressure, temperature, and flow measurements)\",\"signals\":\"pressure, temperature, flow\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

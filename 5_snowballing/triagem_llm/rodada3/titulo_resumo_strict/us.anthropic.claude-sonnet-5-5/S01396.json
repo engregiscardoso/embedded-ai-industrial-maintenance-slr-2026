@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "An analog SVM classifier with on-chip learning, designed as a low-power (72 μW) integrated circuit, is tested on a bearing fault application using a real-world dataset. Fault classification is the application and the AI runs on the chip itself. Validation uses a real dataset, though the circuit is only evaluated by post-layout simulation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Custom analog CMOS IC (TSMC 90 nm, Cadence post-layout simulation)",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "NR (bearing fault dataset, likely vibration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:11:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1756,
+  "output_tokens": 328,
+  "article_id": "S01396",
+  "doi": "10.3390/s23083978",
+  "title": "A Low-Power Analog Integrated Implementation of the Support Vector Machine Algorithm with On-Chip Learning Tested on a Bearing Fault Application",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"An analog SVM classifier with on-chip learning, designed as a low-power (72 μW) integrated circuit, is tested on a bearing fault application using a real-world dataset. Fault classification is the application and the AI runs on the chip itself. Validation uses a real dataset, though the circuit is only evaluated by post-layout simulation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Custom analog CMOS IC (TSMC 90 nm, Cadence post-layout simulation)\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"NR (bearing fault dataset, likely vibration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

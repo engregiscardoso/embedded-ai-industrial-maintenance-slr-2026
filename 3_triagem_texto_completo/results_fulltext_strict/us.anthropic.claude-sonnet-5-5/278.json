@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial slurry pump fault diagnosis with real data and implemented ML models, so C1, C2, C3 and C5 are met. However, the data were stored on a cloud server and analysed offline, and the text never mentions edge, embedded or on-device inference or deployment on constrained hardware. Under the criteria, an offline workstation or cloud-style analysis counts as C4 not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "slurry pump (mining)",
+  "sensors": "three accelerometers (models NR); process measurements of flow, pressure and pump grinding",
+  "signals": "vibration features (RMS velocity, acceleration, displacement, skewness, kurtosis, crest factor, RPM) plus process variables (flow, pressure)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "278",
+  "title": "explainable multi-stage self-supervised learning framework for intelligent fault diagnosis",
+  "file": "explainable multi-stage self-supervised learning framework for intelligent fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Method and Approach",
+    "results: 3 Results",
+    "results: 4 Discussion",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 39840,
+  "truncated": false,
+  "input_tokens": 15277,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 15277,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.034494,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial slurry pump fault diagnosis with real data and implemented ML models, so C1, C2, C3 and C5 are met. However, the data were stored on a cloud server and analysed offline, and the text never mentions edge, embedded or on-device inference or deployment on constrained hardware. Under the criteria, an offline workstation or cloud-style analysis counts as C4 not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"slurry pump (mining)\",\"sensors\":\"three accelerometers (models NR); process measurements of flow, pressure and pump grinding\",\"signals\":\"vibration features (RMS velocity, acceleration, displacement, skewness, kurtosis, crest factor, RPM) plus process variables (flow, pressure)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

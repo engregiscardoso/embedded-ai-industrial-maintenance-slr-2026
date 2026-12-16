@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study forecasts defects in physical extrusion 3D printers as an early-warning maintenance application and implements four predictive models. Inference is benchmarked on embedded/edge hardware, and evaluation uses data collected from real printer test jobs; publication venue and peer-review status are not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 5, NVIDIA Jetson Orin NX, STM32H743ZI microcontroller",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Prusa MK3S+ and Creality Ender 3 S1 Pro 3D printers",
+  "sensors": "Load cell, feed proxy, ambient humidity sensor, thermocouple(s); sensor models NR",
+  "signals": "Force/load, feed-rate proxy, ambient humidity, temperature, synchronized video",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:19-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "361",
+  "title": "calibrated multi-sensor models for early defect forecasting in extrusion 3d printing",
+  "file": "calibrated multi-sensor models for early defect forecasting in extrusion 3d printing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: V. FEATURE ENGINEERING",
+    "results: VII. TRAINING PROTOCOL AND LEAKAGE-SAFE EVALUATION",
+    "conclusion: XI. CONCLUSION"
+  ],
+  "chars_sent": 21781,
+  "truncated": false,
+  "input_tokens": 7420,
+  "output_tokens": 533,
+  "usage": {
+    "input_tokens": 7420,
+    "output_tokens": 533,
+    "estimated_cost_usd": 0.001009,
+    "latency_s": 5.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study forecasts defects in physical extrusion 3D printers as an early-warning maintenance application and implements four predictive models. Inference is benchmarked on embedded/edge hardware, and evaluation uses data collected from real printer test jobs; publication venue and peer-review status are not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 5, NVIDIA Jetson Orin NX, STM32H743ZI microcontroller\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Prusa MK3S+ and Creality Ender 3 S1 Pro 3D printers\",\"sensors\":\"Load cell, feed proxy, ambient humidity sensor, thermocouple(s); sensor models NR\",\"signals\":\"Force/load, feed-rate proxy, ambient humidity, temperature, synchronized video\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

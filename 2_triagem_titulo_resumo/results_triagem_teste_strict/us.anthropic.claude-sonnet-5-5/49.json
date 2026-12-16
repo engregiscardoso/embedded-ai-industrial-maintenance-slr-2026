@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study builds a physical test bench with a MEMS accelerometer to diagnose bearing faults using an ANN classifier on power spectrum features, and positions it as predictive maintenance for manufacturing. An embedded PSoC controller is mentioned, but it is unclear whether the ANN runs on it or on a LabVIEW PC, so C4 is NR. This does not cause exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "PSoC controller (embedded), with LabVIEW",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball bearings (inner race, outer race, ball defects)",
+  "sensors": "MEMS accelerometer (high-sensitivity)",
+  "signals": "vibration (amplitude and power spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "49",
+  "doi": "10.1051/epjconf/202635402004",
+  "title": "smart bearing diagnosis system using mems accelerometer and neural network analysis"
+}

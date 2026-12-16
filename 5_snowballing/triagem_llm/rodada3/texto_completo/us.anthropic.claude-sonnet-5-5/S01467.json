@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper detects faults in industrial electric motors with a CNN-RNN trained on real vibration and acoustic data from a physical test motor. Inference timing (25 ms, 50 ms total) is reported on a Raspberry Pi 4B-based low-cost real-time system, which indicates edge deployment, though the text does not state outright that the model runs on the Pi. No criterion is clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B 8GB",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor (non-drive end bearings/housing)",
+  "sensors": "high-sensitivity accelerometers, piezoelectric microphone (acoustic/ultrasound); temperature mentioned",
+  "signals": "vibration, acoustic, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:34:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01467",
+  "title": "real-time low-cost fault detection system placed in non-drive end of motors based on neural networks",
+  "file": "S01467 - real-time low-cost fault detection system placed in non-drive end of motors based on neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 19416,
+  "truncated": false,
+  "input_tokens": 7672,
+  "output_tokens": 380,
+  "usage": {
+    "input_tokens": 7672,
+    "output_tokens": 380,
+    "estimated_cost_usd": 0.019144,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper detects faults in industrial electric motors with a CNN-RNN trained on real vibration and acoustic data from a physical test motor. Inference timing (25 ms, 50 ms total) is reported on a Raspberry Pi 4B-based low-cost real-time system, which indicates edge deployment, though the text does not state outright that the model runs on the Pi. No criterion is clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B 8GB\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric motor (non-drive end bearings/housing)\",\"sensors\":\"high-sensitivity accelerometers, piezoelectric microphone (acoustic/ultrasound); temperature mentioned\",\"signals\":\"vibration, acoustic, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

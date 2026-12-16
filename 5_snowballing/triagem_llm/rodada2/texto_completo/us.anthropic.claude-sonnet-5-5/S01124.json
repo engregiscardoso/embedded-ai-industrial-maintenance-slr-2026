@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper diagnoses faults in induction motors and PMSMs using quantized CNNs, with data from physical experimental platforms. The quantized models were deployed and run for inference on a PYNQ-Z2 FPGA, with latency and accuracy measured. Fault diagnosis counts as the maintenance focus, so all core criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "PYNQ-Z2 FPGA board (Zynq SoC with ARM core, PL fabric via HLS)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (IM) and permanent magnet synchronous motor (PMSM)",
+  "sensors": "CT1010LS triaxial vibration sensor (IM); Coliy AMS-2K single-axis AC magnetic field sensor (PMSM)",
+  "signals": "vibration (IM, 100 kHz) and stray flux leakage (PMSM, 125 kHz), converted to 2-D SDP images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01124",
+  "title": "adaptive quantization for lightweight fault diagnosis with fpga-accelerated edge inference",
+  "file": "S01124 - adaptive quantization for lightweight fault diagnosis with fpga-accelerated edge inference.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTS ON THE IM PLATFORM AND PMSM PLATFORM",
+    "method: V. FPGA HARDWARE DEPLOYMENT AND ACCELERATION OPTIMIZATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 45954,
+  "truncated": false,
+  "input_tokens": 18594,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 18594,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.041618,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper diagnoses faults in induction motors and PMSMs using quantized CNNs, with data from physical experimental platforms. The quantized models were deployed and run for inference on a PYNQ-Z2 FPGA, with latency and accuracy measured. Fault diagnosis counts as the maintenance focus, so all core criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"PYNQ-Z2 FPGA board (Zynq SoC with ARM core, PL fabric via HLS)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (IM) and permanent magnet synchronous motor (PMSM)\",\"sensors\":\"CT1010LS triaxial vibration sensor (IM); Coliy AMS-2K single-axis AC magnetic field sensor (PMSM)\",\"signals\":\"vibration (IM, 100 kHz) and stray flux leakage (PMSM, 125 kHz), converted to 2-D SDP images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

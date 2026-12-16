@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements and evaluates neural-network and LOF novelty/fault detectors for condition monitoring of a kitchen-hood motor and a water-purification pump on IIoT gateways, using physically recorded sensor data and injected anomalies; all core criteria are therefore satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "SECO C23 gateway (NXP Cortex-A9); second case on unspecified 2 GB SBC/gateway",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "kitchen-hood electrical motor, water-purification pump",
+  "sensors": "piezoelectric microphone, accelerometer plus 8 additional sensors (9-D vector)",
+  "signals": "vibration/acoustic spectrogram, accelerometer, water-flow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:39:09-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1332",
+  "title": "machine learning at the edge: a few applicative cases of novelty detection on iiot gateways",
+  "file": "Machine_Learning_at_the_Edge_a_few_applicative_cases_of_Novelty_Detection_on_IIoT_gateways (1).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CONDITION MONITORING AND FAULT DETECTION IN IOT SYSTEMS",
+    "method: III. CASE STUDIES",
+    "results: Results",
+    "results: Results",
+    "conclusion: CONCLUSIONS"
+  ],
+  "chars_sent": 19338,
+  "truncated": false,
+  "input_tokens": 4682,
+  "output_tokens": 2251,
+  "usage": {
+    "input_tokens": 4682,
+    "output_tokens": 2251,
+    "estimated_cost_usd": 0.025157,
+    "latency_s": 15.2
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements and evaluates neural-network and LOF novelty/fault detectors for condition monitoring of a kitchen-hood motor and a water-purification pump on IIoT gateways, using physically recorded sensor data and injected anomalies; all core criteria are therefore satisfied.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"SECO C23 gateway (NXP Cortex-A9); second case on unspecified 2 GB SBC/gateway\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"kitchen-hood electrical motor, water-purification pump\",\n \"sensors\": \"piezoelectric microphone, accelerometer plus 8 additional sensors (9-D vector)\",\n \"signals\": \"vibration/acoustic spectrogram, accelerometer, water-flow\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

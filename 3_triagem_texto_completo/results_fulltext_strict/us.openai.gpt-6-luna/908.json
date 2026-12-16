@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The industrial motor condition-monitoring study implements DBSCAN for anomaly detection and predictive maintenance using real field and test-motor data. The sensor node acquires and transmits measurements to a proprietary server, where the online clustering algorithm is integrated; the text does not indicate on-device inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Simotop Smart Predictive System wireless sensor node; IIS3DWB vibrometer, SPH6611LR5H MEMS microphone, two DRV5055 Hall-effect sensors; TEG energy harvesting",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Three-phase industrial electric motors (11 kW, 55 kW, and 160 kW)",
+  "sensors": "IIS3DWB vibrometer; Knowles SPH6611LR5H MEMS microphone; two Texas Instruments DRV5055 Hall-effect sensors",
+  "signals": "Vibration, acoustic, and magnetic-field signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:58:48-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "908",
+  "title": "unsupervised predictive maintenance on industrial electric motors based on self-sustainable iot wireless sensor nodes",
+  "file": "Unsupervised_Predictive_Maintenance_on_Industrial_Electric_Motors_Based_on_Self-Sustainable_IoT_Wireless_Sensor_Nodes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. CASE STUDY",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 24339,
+  "truncated": false,
+  "input_tokens": 6151,
+  "output_tokens": 945,
+  "usage": {
+    "input_tokens": 6151,
+    "output_tokens": 945,
+    "estimated_cost_usd": 0.001088,
+    "latency_s": 8.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The industrial motor condition-monitoring study implements DBSCAN for anomaly detection and predictive maintenance using real field and test-motor data. The sensor node acquires and transmits measurements to a proprietary server, where the online clustering algorithm is integrated; the text does not indicate on-device inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Simotop Smart Predictive System wireless sensor node; IIS3DWB vibrometer, SPH6611LR5H MEMS microphone, two DRV5055 Hall-effect sensors; TEG energy harvesting\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Three-phase industrial electric motors (11 kW, 55 kW, and 160 kW)\",\"sensors\":\"IIS3DWB vibrometer; Knowles SPH6611LR5H MEMS microphone; two Texas Instruments DRV5055 Hall-effect sensors\",\"signals\":\"Vibration, acoustic, and magnetic-field signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

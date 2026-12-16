@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system monitors an induction motor for unbalance fault detection (industrial maintenance) with vibration and temperature sensors. An ANN for diagnosis is implemented on the ESP32 microcontroller, so inference is embedded. The abstract does not state whether the data are real or give the publication status, but the work uses physical sensors on a motor.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller board",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "flexible lead-free piezoelectric sensor (vibration), infrared thermopile (non-contact temperature)",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:21:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1780,
+  "output_tokens": 333,
+  "article_id": "S00747",
+  "doi": "10.1088/1361-6501/ac4b8f",
+  "title": "Non-invasive intelligent monitoring system for fault detection in induction motor based on lead-free-piezoelectric sensor using ANN",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system monitors an induction motor for unbalance fault detection (industrial maintenance) with vibration and temperature sensors. An ANN for diagnosis is implemented on the ESP32 microcontroller, so inference is embedded. The abstract does not state whether the data are real or give the publication status, but the work uses physical sensors on a motor.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller board\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"flexible lead-free piezoelectric sensor (vibration), infrared thermopile (non-contact temperature)\",\"signals\":\"vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

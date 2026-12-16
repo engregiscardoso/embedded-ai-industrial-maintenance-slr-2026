@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study uses an autoencoder for ground fault detection in industrial power systems and runs inference on a Jetson Nano edge device, with latency and power measured. Data came from a laboratory test rig (Omicron CMC 356, LEM sensors, NI-9239) plus simulation. Fault detection and equipment health monitoring fit the maintenance focus, though the framing is closer to protection/diagnosis than classic predictive maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (TensorRT-optimized model)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "6-10 kV industrial power network (ground faults)",
+  "sensors": "LEM LF 205-S current/voltage sensors; NI-9239 digitizer; Omicron CMC 356 source",
+  "signals": "three-phase currents and voltages, zero-sequence current, FFT harmonics",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00447",
+  "title": "data-driven ai framework for intelligent fault detection in smart power grids",
+  "file": "S00447 - data-driven ai framework for intelligent fault detection in smart power grids.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHOD AND MATERIALS",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 24603,
+  "truncated": false,
+  "input_tokens": 11305,
+  "output_tokens": 420,
+  "usage": {
+    "input_tokens": 11305,
+    "output_tokens": 420,
+    "estimated_cost_usd": 0.02681,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study uses an autoencoder for ground fault detection in industrial power systems and runs inference on a Jetson Nano edge device, with latency and power measured. Data came from a laboratory test rig (Omicron CMC 356, LEM sensors, NI-9239) plus simulation. Fault detection and equipment health monitoring fit the maintenance focus, though the framing is closer to protection/diagnosis than classic predictive maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (TensorRT-optimized model)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"6-10 kV industrial power network (ground faults)\",\"sensors\":\"LEM LF 205-S current/voltage sensors; NI-9239 digitizer; Omicron CMC 356 source\",\"signals\":\"three-phase currents and voltages, zero-sequence current, FFT harmonics\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

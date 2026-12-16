@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system monitors industrial electric motors for fault detection and predictive maintenance. A deep learning classifier was quantised to 8 bits with TinyML and deployed on an ESP32 microcontroller (92.3% accuracy, 16 ms latency). It was trained on an 'industrial dataset' of 8,000 records, which implies real data but does not clearly say so.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Espressif ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electric motor",
+  "sensors": "vibration, temperature, and electrical current sensors (models NR)",
+  "signals": "vibration, temperature, electrical current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2026,
+  "output_tokens": 336,
+  "article_id": "S01160",
+  "doi": "10.2118/234842-ms",
+  "title": "Edge AI-Driven Sensor Data Analysis for Electric Motor Health Monitoring and Predictive Maintenance",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system monitors industrial electric motors for fault detection and predictive maintenance. A deep learning classifier was quantised to 8 bits with TinyML and deployed on an ESP32 microcontroller (92.3% accuracy, 16 ms latency). It was trained on an 'industrial dataset' of 8,000 records, which implies real data but does not clearly say so.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Espressif ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"electric motor\",\"sensors\":\"vibration, temperature, and electrical current sensors (models NR)\",\"signals\":\"vibration, temperature, electrical current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

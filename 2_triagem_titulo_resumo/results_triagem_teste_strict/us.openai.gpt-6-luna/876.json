@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study centers on predictive maintenance and implements a logistic regression model, but the abstract places the analytics and machine-learning model in Azure/cloud services; the embedded ESP32 nodes are described as acquiring and transmitting sensor data. Thus, local embedded AI inference is not indicated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontrollers; MCP2515 CAN transceivers",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "Machine (type unspecified)",
+  "sensors": "Temperature, voltage, current, and vibration sensors (models not reported)",
+  "signals": "Temperature, voltage, current, and vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:56:55-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1128,
+  "output_tokens": 676,
+  "article_id": "876",
+  "doi": "10.1109/ICIRCA65293.2025.11089761",
+  "title": "iot- enabled manufacturing system with freertos using can protocol for predictive maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study centers on predictive maintenance and implements a logistic regression model, but the abstract places the analytics and machine-learning model in Azure/cloud services; the embedded ESP32 nodes are described as acquiring and transmitting sensor data. Thus, local embedded AI inference is not indicated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontrollers; MCP2515 CAN transceivers\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Machine (type unspecified)\",\"sensors\":\"Temperature, voltage, current, and vibration sensors (models not reported)\",\"signals\":\"Temperature, voltage, current, and vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

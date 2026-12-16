@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements an SVR-based reconstruction model for wind turbine fault detection with real-life data, so C1, C2 and C3 are met. However, the abstract says nothing about embedded or edge deployment. Although the title says 'real-time', that does not show where inference runs, so C4 is NR. Under the rule, NR in C4 alone is not grounds for exclusion, so the decision turns on whether C1 to C3 are all MET. Wind turbines are industrial or energy equipment, which I count as an industrial context. Because the review is about Embedded/Edge AI and there is no sign of edge or embedded hardware, I am being strict here and excluding.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine (high temperature fault)",
+  "sensors": "NR",
+  "signals": "time-series SCADA-type signals (temperature etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1835,
+  "output_tokens": 412,
+  "article_id": "S01274",
+  "doi": "10.1016/j.renene.2018.10.062",
+  "title": "Real-time condition monitoring and fault detection of components based on machine-learning reconstruction model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements an SVR-based reconstruction model for wind turbine fault detection with real-life data, so C1, C2 and C3 are met. However, the abstract says nothing about embedded or edge deployment. Although the title says 'real-time', that does not show where inference runs, so C4 is NR. Under the rule, NR in C4 alone is not grounds for exclusion, so the decision turns on whether C1 to C3 are all MET. Wind turbines are industrial or energy equipment, which I count as an industrial context. Because the review is about Embedded/Edge AI and there is no sign of edge or embedded hardware, I am being strict here and excluding.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbine (high temperature fault)\",\"sensors\":\"NR\",\"signals\":\"time-series SCADA-type signals (temperature etc.)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

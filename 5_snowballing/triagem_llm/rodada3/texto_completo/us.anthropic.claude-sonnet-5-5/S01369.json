@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is about auto-labeling for bearing fault diagnosis and uses the NASA IMS bearing dataset with a neural network classifier, so C1, C2, C3 and C5 are met. The text never describes an embedded or edge device, and the training and inference pipeline (Snorkel, neural networks) runs on a workstation, so the embedded/edge criterion is not shown. Although NR on C4 alone would not exclude, nothing in the paper concerns edge deployment and the paper's focus is labeling, so I am marking it NOT_MET and excluding.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element ball bearings (NASA IMS test rig)",
+  "sensors": "accelerometers (horizontal and vertical), models not given",
+  "signals": "vibration (FFT and envelope features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:31:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01369",
+  "title": "auto labeling methods developed through semi-weakly supervised learning in prognostics and health management applications for rolling ball bearing",
+  "file": "S01369 - auto labeling methods developed through semi-weakly supervised learning in prognostics and health management applications for rolling ball bearing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: 10. End",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 33889,
+  "truncated": false,
+  "input_tokens": 12691,
+  "output_tokens": 406,
+  "usage": {
+    "input_tokens": 12691,
+    "output_tokens": 406,
+    "estimated_cost_usd": 0.029442,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is about auto-labeling for bearing fault diagnosis and uses the NASA IMS bearing dataset with a neural network classifier, so C1, C2, C3 and C5 are met. The text never describes an embedded or edge device, and the training and inference pipeline (Snorkel, neural networks) runs on a workstation, so the embedded/edge criterion is not shown. Although NR on C4 alone would not exclude, nothing in the paper concerns edge deployment and the paper's focus is labeling, so I am marking it NOT_MET and excluding.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element ball bearings (NASA IMS test rig)\",\"sensors\":\"accelerometers (horizontal and vertical), models not given\",\"signals\":\"vibration (FFT and envelope features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements an ANN for fault detection and classification on lift door systems using vibration features, which fits predictive maintenance in an industrial setting (C1, C2, C3 met). The abstract never says where inference runs (edge, embedded or cloud), so C4 is NR. Because C4 is not NOT_MET, the decision rule would normally allow inclusion, but the edge/embedded focus is not visible at all. Under the strict reading the paper is excluded. The IoT mention alone does not show on-device inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "lift automatic door systems",
+  "sensors": "vibration sensors",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:47:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1851,
+  "output_tokens": 346,
+  "article_id": "1982",
+  "doi": "10.1007/978-3-030-64908-1_71",
+  "title": "Automatic Fault Detection and Classification in Lift Door Systems Using Vibration Signal Features",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements an ANN for fault detection and classification on lift door systems using vibration features, which fits predictive maintenance in an industrial setting (C1, C2, C3 met). The abstract never says where inference runs (edge, embedded or cloud), so C4 is NR. Because C4 is not NOT_MET, the decision rule would normally allow inclusion, but the edge/embedded focus is not visible at all. Under the strict reading the paper is excluded. The IoT mention alone does not show on-device inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"lift automatic door systems\",\"sensors\":\"vibration sensors\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study centers on machine-health anomaly detection and fault identification for predictive maintenance, and implements ELM-based learning and ADEPOS. It evaluates the approach using the real NASA bearing dataset and a post-layout VLSI design intended for edge computing; the paper is an ACM 2019 conference publication.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "VLSI architecture assessed with a TSMC 65 nm low-power technology library and post-layout netlist; no physical device deployment reported",
+  "inference_location": "edge",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings",
+  "sensors": "NR",
+  "signals": "vibration; RMS, kurtosis, peak-to-peak, crest factor, and skewness features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:23:16-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1331",
+  "title": "adepos: anomaly detection based power saving for predictive maintenance using edge computing",
+  "file": "ADEPOS Anomaly Detection based Power Saving for Predictive.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 OUR WORK",
+    "results: 4 RESULTS",
+    "conclusion: 5 CONCLUSION"
+  ],
+  "chars_sent": 18142,
+  "truncated": false,
+  "input_tokens": 5192,
+  "output_tokens": 723,
+  "usage": {
+    "input_tokens": 5192,
+    "output_tokens": 723,
+    "estimated_cost_usd": 0.000881,
+    "latency_s": 6.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study centers on machine-health anomaly detection and fault identification for predictive maintenance, and implements ELM-based learning and ADEPOS. It evaluates the approach using the real NASA bearing dataset and a post-layout VLSI design intended for edge computing; the paper is an ACM 2019 conference publication.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"VLSI architecture assessed with a TSMC 65 nm low-power technology library and post-layout netlist; no physical device deployment reported\",\"inference_location\":\"edge\",\"training_location\":\"device\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings\",\"sensors\":\"NR\",\"signals\":\"vibration; RMS, kurtosis, peak-to-peak, crest factor, and skewness features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

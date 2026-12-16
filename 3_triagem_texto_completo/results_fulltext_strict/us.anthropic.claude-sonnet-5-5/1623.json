@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system is deployed on 36 industrial sorting cabinets in a tobacco factory for predictive maintenance, using a Boosting-LSTM health index model, XGBoost and a LoRA-tuned LLaMA-7B RAG engine. A Jetson Xavier NX edge node runs preprocessing, anomaly detection and XGBoost inference with latency under 10 ms, and the data are real. The LSTM and LLM run in the cloud, but local edge inference satisfies the hybrid case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Vertical cigarette sorting cabinets (drive shaft, motor bearings, belts, chain drives)",
+  "sensors": "MEMS accelerometers (up to 50 kHz), FLIR A500 thermal cameras, acoustic emission sensors (300 kHz)",
+  "signals": "vibration, thermal imaging/temperature, acoustic emission",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:58:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1623",
+  "title": "Research on Intelligent Maintenance System for Vertical Cigarette Sorting Cabinets Based on Large Language Models",
+  "file": "research on intelligent maintenance system for vertical cigarette sorting cabinets based on large language models.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MULTIMODAL PERCEPTION AND HYBRID MODELING",
+    "results: IV. SYSTEM VALIDATION AND ECONOMIC EVALUATION",
+    "conclusion: V. CONCLUSION AND OUTLOOK"
+  ],
+  "chars_sent": 20102,
+  "truncated": false,
+  "input_tokens": 8927,
+  "output_tokens": 451,
+  "usage": {
+    "input_tokens": 8927,
+    "output_tokens": 451,
+    "estimated_cost_usd": 0.022364,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system is deployed on 36 industrial sorting cabinets in a tobacco factory for predictive maintenance, using a Boosting-LSTM health index model, XGBoost and a LoRA-tuned LLaMA-7B RAG engine. A Jetson Xavier NX edge node runs preprocessing, anomaly detection and XGBoost inference with latency under 10 ms, and the data are real. The LSTM and LLM run in the cloud, but local edge inference satisfies the hybrid case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Vertical cigarette sorting cabinets (drive shaft, motor bearings, belts, chain drives)\",\"sensors\":\"MEMS accelerometers (up to 50 kHz), FLIR A500 thermal cameras, acoustic emission sensors (300 kHz)\",\"signals\":\"vibration, thermal imaging/temperature, acoustic emission\",\"maintenance_type\":\"BOTH\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study compares six ML classifiers for predictive maintenance on a dataset the authors state is synthetic, so C5 is NOT_MET. All models were trained and tested offline in MATLAB's Classification Learner on a workstation. No embedded or edge deployment was done; model size and prediction speed were only measured as proxies, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic industrial machinery",
+  "sensors": "NR",
+  "signals": "temperature, vibration, machine condition",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01003",
+  "title": "comparison of machine learning methods in predictive maintenance of machines",
+  "file": "S01003 - comparison of machine learning methods in predictive maintenance of machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: INTRODUCTION",
+    "method: Comparison of machine learning methods in predictive maintenance of machines",
+    "method: RESEARCH METHODOLOGY",
+    "results: RESULTS",
+    "results: DISCUSSION",
+    "conclusion: CONCLUSIONS"
+  ],
+  "chars_sent": 38854,
+  "truncated": false,
+  "input_tokens": 14879,
+  "output_tokens": 310,
+  "usage": {
+    "input_tokens": 14879,
+    "output_tokens": 310,
+    "estimated_cost_usd": 0.032858,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study compares six ML classifiers for predictive maintenance on a dataset the authors state is synthetic, so C5 is NOT_MET. All models were trained and tested offline in MATLAB's Classification Learner on a workstation. No embedded or edge deployment was done; model size and prediction speed were only measured as proxies, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic industrial machinery\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, machine condition\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

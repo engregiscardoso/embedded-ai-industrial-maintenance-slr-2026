@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "RDAMNet is trained and evaluated on a workstation with an RTX 5080 GPU, and inference time is reported only for the GPU. Edge deployment is mentioned only as a future possibility ('support edge-side deployment') and was never implemented or tested on embedded hardware. Under the strict reading, no embedded or edge inference is shown, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "lab-scale floating wind turbine model (tower, blades, bolted floater connection)",
+  "sensors": "single uniaxial accelerometer on the upper tower (model not given), 1024 Hz",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01760",
+  "title": "a novel residual dual attention multiscale network for vibration-based damage recognition in floating wind turbine structural health monitoring",
+  "file": "S01760 - a novel residual dual attention multiscale network for vibration-based damage recognition in floating wind turbine structural health monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Proposed Method",
+    "results: 3. Experimental Validation",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 71824,
+  "truncated": false,
+  "input_tokens": 27018,
+  "output_tokens": 354,
+  "usage": {
+    "input_tokens": 27018,
+    "output_tokens": 354,
+    "estimated_cost_usd": 0.057576,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"RDAMNet is trained and evaluated on a workstation with an RTX 5080 GPU, and inference time is reported only for the GPU. Edge deployment is mentioned only as a future possibility ('support edge-side deployment') and was never implemented or tested on embedded hardware. Under the strict reading, no embedded or edge inference is shown, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"lab-scale floating wind turbine model (tower, blades, bolted floater connection)\",\"sensors\":\"single uniaxial accelerometer on the upper tower (model not given), 1024 Hz\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

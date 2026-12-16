@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is on industrial gearbox fault diagnosis with an implemented DeepWalk+ELM model, validated on real bench datasets (Southeast University, HUST), so C1, C2, C3 and C5 are met. However, it never mentions embedded, edge or on-device deployment and reports no hardware. The 'online' aspect is incremental learning on a workstation, so the edge/embedded inference requirement is not evidenced. Edge computing appears only in the cited related work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox (planetary gearbox, gear faults)",
+  "sensors": "accelerometer (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01043",
+  "title": "a deepwalk graph embedding-enhanced extreme learning machine method for online gearbox fault diagnosis",
+  "file": "S01043 - a deepwalk graph embedding-enhanced extreme learning machine method for online gearbox fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Fault Recognition Method Based on DWELM",
+    "results: 4. Experiment and Analysis of Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 31776,
+  "truncated": false,
+  "input_tokens": 12320,
+  "output_tokens": 351,
+  "usage": {
+    "input_tokens": 12320,
+    "output_tokens": 351,
+    "estimated_cost_usd": 0.02815,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is on industrial gearbox fault diagnosis with an implemented DeepWalk+ELM model, validated on real bench datasets (Southeast University, HUST), so C1, C2, C3 and C5 are met. However, it never mentions embedded, edge or on-device deployment and reports no hardware. The 'online' aspect is incremental learning on a workstation, so the edge/embedded inference requirement is not evidenced. Edge computing appears only in the cited related work.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (planetary gearbox, gear faults)\",\"sensors\":\"accelerometer (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial bearing fault diagnosis paper that implements a CNN with knowledge distillation and deep forest, validated on the CWRU and Ottawa bench datasets. It compresses the model to reduce computing resources, but never states deployment or inference on embedded or edge hardware. Because C4 is NR, not NOT_MET, the rule would normally allow inclusion, but compression alone is a weak indication of an edge target. Strictly, though, the C1-C3 criteria are met and no criterion is NOT_MET, so INCLUDE would follow; I mark EXCLUDE for the lack of any embedded evidence.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:19:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2016,
+  "output_tokens": 382,
+  "article_id": "S00700",
+  "doi": "10.1109/jsen.2024.3481298",
+  "title": "An Integrated Framework for Bearing Fault Diagnosis: Convolutional Neural Network Model Compression Through Knowledge Distillation",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial bearing fault diagnosis paper that implements a CNN with knowledge distillation and deep forest, validated on the CWRU and Ottawa bench datasets. It compresses the model to reduce computing resources, but never states deployment or inference on embedded or edge hardware. Because C4 is NR, not NOT_MET, the rule would normally allow inclusion, but compression alone is a weak indication of an edge target. Strictly, though, the C1-C3 criteria are met and no criterion is NOT_MET, so INCLUDE would follow; I mark EXCLUDE for the lack of any embedded evidence.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

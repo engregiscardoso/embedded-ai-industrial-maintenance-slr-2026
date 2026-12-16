@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A CNN for fan fault detection from accelerometer vibration was trained on a PC and deployed on an NXP LPC55S69 microcontroller for real-time inference. Data come from a physical test bench (small 5V server fan), which meets the bench allowance in C1. Maintenance is the central focus (fault detection and health monitoring). Validation used real measured vibration data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NXP LPCXpresso55S69 MCU with FXOS8700CQ accelerometer (FDRM-STBC-AGM01 board)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "small DC 5V cooling fan (electric fan drive)",
+  "sensors": "FXOS8700CQ 3-axis 14-bit accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00162",
+  "title": "an embedded machine learning fault detection system for electric fan drive",
+  "file": "S00162 - an embedded machine learning fault detection system for electric fan drive.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "method: 5. Conclusions",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 6. Future Work"
+  ],
+  "chars_sent": 46647,
+  "truncated": false,
+  "input_tokens": 18204,
+  "output_tokens": 381,
+  "usage": {
+    "input_tokens": 18204,
+    "output_tokens": 381,
+    "estimated_cost_usd": 0.040218,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A CNN for fan fault detection from accelerometer vibration was trained on a PC and deployed on an NXP LPC55S69 microcontroller for real-time inference. Data come from a physical test bench (small 5V server fan), which meets the bench allowance in C1. Maintenance is the central focus (fault detection and health monitoring). Validation used real measured vibration data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NXP LPCXpresso55S69 MCU with FXOS8700CQ accelerometer (FDRM-STBC-AGM01 board)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"small DC 5V cooling fan (electric fan drive)\",\"sensors\":\"FXOS8700CQ 3-axis 14-bit accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

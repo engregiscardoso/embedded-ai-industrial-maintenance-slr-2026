@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper focuses on RUL prediction for predictive maintenance in smart-factory/industrial equipment contexts and implements and evaluates an RF-XGBoost stacking model with SHAP on the PHM08 turbofan-engine dataset. It explicitly frames the model for edge computing and edge devices, although the reported experiments use server hardware and do not identify a specific deployed edge device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "No embedded hardware identified; experiments use a server with Intel Core i5-10300H, 16 GB memory, and NVIDIA GeForce GTX 1650 Ti",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Turbofan engine",
+  "sensors": "Engine sensor features are referenced; sensor types or models are NR",
+  "signals": "Multivariate time-series sensor readings; specific signal types are NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:07:52-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "952",
+  "title": "erf-xgb: an edge-iot-based explainable model for predictive maintenance",
+  "file": "ERF-XGB_An_Edge-IoT-Based_Explainable_Model_for_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. ERF-XGB: A EXPLAINABLE MODEL FOR PDM",
+    "results: IV. PERFORMANCE EVALUATION AND DISCUSSIONS",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 28565,
+  "truncated": false,
+  "input_tokens": 7408,
+  "output_tokens": 1486,
+  "usage": {
+    "input_tokens": 7408,
+    "output_tokens": 1486,
+    "estimated_cost_usd": 0.001484,
+    "latency_s": 12.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper focuses on RUL prediction for predictive maintenance in smart-factory/industrial equipment contexts and implements and evaluates an RF-XGBoost stacking model with SHAP on the PHM08 turbofan-engine dataset. It explicitly frames the model for edge computing and edge devices, although the reported experiments use server hardware and do not identify a specific deployed edge device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"No embedded hardware identified; experiments use a server with Intel Core i5-10300H, 16 GB memory, and NVIDIA GeForce GTX 1650 Ti\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Turbofan engine\",\"sensors\":\"Engine sensor features are referenced; sensor types or models are NR\",\"signals\":\"Multivariate time-series sensor readings; specific signal types are NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

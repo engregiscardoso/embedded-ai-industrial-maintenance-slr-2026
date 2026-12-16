@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a lightweight ShuffleNet V2 CNN to rolling bearing fault diagnosis (a train running gear component), so C1, C2 and C3 are met. However, it only mentions that the model is lightweight because monitoring equipment requirements are high. It does not state deployment on embedded or edge hardware, so C4 is NR. Under the rule as written, NR in C4 is not an exclusion reason, which means the strict decision here is a borderline INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rolling bearing (train running gear)",
+  "sensors": "NR",
+  "signals": "vibration (time-domain converted to STFT time-frequency graphs)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:06:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1838,
+  "output_tokens": 357,
+  "article_id": "S01287",
+  "doi": "10.3390/s19224827",
+  "title": "Lightweight Convolutional Neural Network and Its Application in Rolling Bearing Fault Diagnosis under Variable Working Conditions",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a lightweight ShuffleNet V2 CNN to rolling bearing fault diagnosis (a train running gear component), so C1, C2 and C3 are met. However, it only mentions that the model is lightweight because monitoring equipment requirements are high. It does not state deployment on embedded or edge hardware, so C4 is NR. Under the rule as written, NR in C4 is not an exclusion reason, which means the strict decision here is a borderline INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rolling bearing (train running gear)\",\"sensors\":\"NR\",\"signals\":\"vibration (time-domain converted to STFT time-frequency graphs)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

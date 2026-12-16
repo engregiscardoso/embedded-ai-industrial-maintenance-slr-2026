@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper implements DNN/SVM models for predictive maintenance and fault prediction of an air compressor (industrial equipment used in manufacturing and other sectors) and reports training/validation on Raspberry Pi 4 and Jetson Nano as well as a T4 GPU. C1–C3 are explicit; C4 is met by on-device/edge execution; C5 and C6 are not stated as violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA T4 GPU, Raspberry Pi 4 Model B, NVIDIA Jetson Nano",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "air compressor (exhaust valve, bearings, water pump, radiator)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:22:29-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1356,
+  "output_tokens": 2005,
+  "article_id": "S00730",
+  "doi": "10.3390/s25185797",
+  "title": "An Explainable Deep Learning-Based Predictive Maintenance Solution for Air Compressor Condition Monitoring",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4\",\n  \"justification\": \"The paper implements DNN/SVM models for predictive maintenance and fault prediction of an air compressor (industrial equipment used in manufacturing and other sectors) and reports training/validation on Raspberry Pi 4 and Jetson Nano as well as a T4 GPU. C1–C3 are explicit; C4 is met by on-device/edge execution; C5 and C6 are not stated as violated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NVIDIA T4 GPU, Raspberry Pi 4 Model B, NVIDIA Jetson Nano\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"air compressor (exhaust valve, bearings, water pump, radiator)\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

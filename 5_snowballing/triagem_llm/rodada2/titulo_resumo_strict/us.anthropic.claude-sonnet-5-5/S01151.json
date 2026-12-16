@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Embedded acoustic fault detection with on-device lightweight neural network classification on a Raspberry Pi platform, targeting industrial machines and smart maintenance. It is validated on the MIMII public dataset of real industrial machine sounds plus preliminary real-time recordings.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi Nano (as named in the abstract) with a low-power microphone",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial machines (MIMII dataset: electromechanical systems such as pumps, fans, valves, sliders)",
+  "sensors": "low-power microphone",
+  "signals": "acoustic (MFCC, time and frequency domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1870,
+  "output_tokens": 344,
+  "article_id": "S01151",
+  "doi": "10.1109/ecai69016.2026.11613762",
+  "title": "Low-Cost Embedded System for Acoustic Fault Detection",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Embedded acoustic fault detection with on-device lightweight neural network classification on a Raspberry Pi platform, targeting industrial machines and smart maintenance. It is validated on the MIMII public dataset of real industrial machine sounds plus preliminary real-time recordings.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi Nano (as named in the abstract) with a low-power microphone\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial machines (MIMII dataset: electromechanical systems such as pumps, fans, valves, sliders)\",\"sensors\":\"low-power microphone\",\"signals\":\"acoustic (MFCC, time and frequency domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

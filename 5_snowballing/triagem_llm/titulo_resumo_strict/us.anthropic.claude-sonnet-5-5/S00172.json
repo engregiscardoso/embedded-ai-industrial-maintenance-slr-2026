@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study detects electrical panel anomalies and fires for predictive maintenance. It uses ML classifiers (DT, GNB, GPC, SVM) on data collected experimentally with Arduino and Raspberry Pi. The abstract does not say where inference runs, so C4 is NR, which does not justify exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino and Raspberry Pi (used for data collection; inference hardware not specified)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electrical panel",
+  "sensors": "gas, temperature and humidity sensors (models NR)",
+  "signals": "gas, temperature, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:13:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1906,
+  "output_tokens": 328,
+  "article_id": "S00172",
+  "doi": "10.1016/j.aej.2024.03.106",
+  "title": "Enhancing electrical panel anomaly detection for predictive maintenance with machine learning and IoT",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study detects electrical panel anomalies and fires for predictive maintenance. It uses ML classifiers (DT, GNB, GPC, SVM) on data collected experimentally with Arduino and Raspberry Pi. The abstract does not say where inference runs, so C4 is NR, which does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino and Raspberry Pi (used for data collection; inference hardware not specified)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electrical panel\",\"sensors\":\"gas, temperature and humidity sensors (models NR)\",\"signals\":\"gas, temperature, humidity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

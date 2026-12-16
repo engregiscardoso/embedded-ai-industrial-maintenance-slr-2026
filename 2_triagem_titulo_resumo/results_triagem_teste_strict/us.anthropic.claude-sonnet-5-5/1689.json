@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study addresses IIoT predictive maintenance with an ML/optimization method, but data is sent to centralized cloud data centers for predictive analysis. Inference therefore runs in the cloud, not on embedded or edge hardware, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (unspecified)",
+  "sensors": "NR",
+  "signals": "vibration, temperature, speed, torque, operational hours",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:35:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2114,
+  "output_tokens": 283,
+  "article_id": "1689",
+  "doi": "10.1109/JIOT.2025.3582671",
+  "title": "Optimizing Predictive Maintenance in Industrial IoT Cloud Using Dragonfly Algorithm",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study addresses IIoT predictive maintenance with an ML/optimization method, but data is sent to centralized cloud data centers for predictive analysis. Inference therefore runs in the cloud, not on embedded or edge hardware, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (unspecified)\",\"sensors\":\"NR\",\"signals\":\"vibration, temperature, speed, torque, operational hours\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

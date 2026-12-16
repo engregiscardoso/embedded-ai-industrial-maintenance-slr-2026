@@ -1,0 +1,35 @@
+You are a reviewer for a systematic literature review on Embedded/Edge AI applied to industrial maintenance. Assess the article using ONLY its TITLE and the FULL-TEXT sections provided (abstract, introduction, methodology/architecture, results and conclusion). Be strict.
+
+MANDATORY INCLUSION CRITERIA:
+C1. Industrial context: applications in industry, manufacturing, IIoT, or maintenance of industrial machines and equipment, including physical experimental test benches.
+C2. Maintenance as the central focus: predictive/prescriptive maintenance, diagnosis, prognosis, fault detection or equipment health monitoring. Maintenance mentioned only as a future or secondary application, without evaluation, does NOT count.
+C3. AI/ML actually implemented: the study effectively uses artificial intelligence or machine learning models (not only proposes or discusses them).
+C4. Embedded/edge inference: the AI model runs on an embedded device, microcontroller, edge computer or other resource-constrained hardware. Mark MET when the text indicates edge, embedded, on-device, TinyML, microcontroller, edge gateway/computer or deployment on constrained hardware, even without details. Mark NOT_MET only when it is clear that inference runs only in the cloud/server, or that the "edge" part is only data acquisition while the AI runs elsewhere. Hybrid architectures are MET when inference happens locally.
+C5. Validation with real data: data from physical equipment, industrial environments or experimental benches; public datasets with real data are accepted. Mark NOT_MET only when the text makes clear that validation used exclusively simulated or synthetic data.
+C6. Scientific publication: full peer-reviewed paper (journal or conference), in English, 2010 to August 2026.
+
+HOW TO JUDGE EACH CRITERION FROM THE TEXT:
+- For each criterion, use MET (the text shows it), NOT_MET (the text shows it is violated) or NR (not reported in the text).
+- Distinguish absence of evidence (NR) from proven non-compliance (NOT_MET).
+- C4, C5 and C6 are sometimes not detailed in the text: mark NR when not stated; NR in C4, C5 or C6 is NOT a reason to exclude.
+
+DECISION RULE (use only INCLUDE or EXCLUDE):
+- EXCLUDE if any criterion is NOT_MET.
+- EXCLUDE if C1, C2 or C3 is NR (the core of the review must be visible in the text).
+- INCLUDE when C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET.
+
+Use "NR" for any information that is not explicitly given. Do not invent information or infer technical details without evidence.
+
+Reply ONLY with a valid JSON object, with no text before or after it, in this format:
+{"decision": "INCLUDE" or "EXCLUDE",
+ "criterion": "decisive criterion/criteria, e.g. C4 (NR) or C1,C2,C3,C4",
+ "justification": "objective technical explanation, 1 to 3 sentences, based on the text",
+ "criteria_status": {"C1": "MET|NOT_MET|NR", "C2": "...", "C3": "...", "C4": "...", "C5": "...", "C6": "..."},
+ "embedded_hardware": "device actually used, or NR",
+ "inference_location": "device | edge | cloud | NR",
+ "training_location": "device | edge | workstation | cloud | NR",
+ "data_origin": "real industrial | real bench | real public | simulated | NR",
+ "monitored_equipment": "motor, pump, bearing, turbine, CNC machine, etc., or NR",
+ "sensors": "accelerometer, current sensor, temperature, etc. (models when given), or NR",
+ "signals": "vibration, current, voltage, temperature, acoustic, images, etc., or NR",
+ "maintenance_type": "PREDICTIVE | PRESCRIPTIVE | BOTH | NOT IDENTIFIED (prescriptive only if the system actually recommends or optimizes maintenance actions)"}

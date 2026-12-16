@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR),C5,C6 (NR)",
+  "justification": "The study implements and evaluates an online anomaly-detection model for predictive maintenance of a train’s Air Production Unit using operational train data. The text does not specify where inference runs or explicitly report peer review; neither is stated as non-compliant.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Train Air Production Unit (APU), including its compressor system",
+  "sensors": "TP2 and TP3 pressure sensors; H1 valve signal; DV pressure sensor; motor current sensor; oil temperature sensor; flowmeter; COMP, DV electric, TOWERS, MPG, LPS, and oil-level digital signals",
+  "signals": "Pressure, motor current, oil temperature, airflow, and digital APU control/status signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:46:20-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1883",
+  "title": "Data-driven predictive maintenance framework for railway systems",
+  "file": "data-driven predictive maintenance framework for railway systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 4. Methodology",
+    "results: 5. Model Evaluation",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 26092,
+  "truncated": false,
+  "input_tokens": 6690,
+  "output_tokens": 574,
+  "usage": {
+    "input_tokens": 6690,
+    "output_tokens": 574,
+    "estimated_cost_usd": 0.000956,
+    "latency_s": 5.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (NR),C5,C6 (NR)\",\"justification\":\"The study implements and evaluates an online anomaly-detection model for predictive maintenance of a train’s Air Production Unit using operational train data. The text does not specify where inference runs or explicitly report peer review; neither is stated as non-compliant.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Train Air Production Unit (APU), including its compressor system\",\"sensors\":\"TP2 and TP3 pressure sensors; H1 valve signal; DV pressure sensor; motor current sensor; oil temperature sensor; flowmeter; COMP, DV electric, TOWERS, MPG, LPS, and oil-level digital signals\",\"signals\":\"Pressure, motor current, oil temperature, airflow, and digital APU control/status signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

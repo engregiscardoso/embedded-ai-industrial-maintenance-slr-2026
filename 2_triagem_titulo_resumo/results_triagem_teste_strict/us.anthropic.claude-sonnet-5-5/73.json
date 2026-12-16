@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies XGBoost and deep models to diagnose natural gas ultrasonic flowmeters, so C1, C2 and C3 are met. However, the abstract never says the inference runs on edge or embedded hardware, so C4 is NR. Under the strict reading of the review's core, an embedded/edge deployment is not visible. The decision rule says NR in C4 alone is not a reason to exclude, which would normally give INCLUDE. This is borderline, and I am excluding because nothing in the abstract hints at constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "natural gas ultrasonic flowmeters (Daniel and other brands)",
+  "sensors": "NR",
+  "signals": "acoustic velocity, flow velocity, gain, and other operating parameters",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:27:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "73",
+  "doi": "10.1145/3810280.3810347",
+  "title": "a predictive diagnostic method for ultrasonic flowmeters based on the xgboost model"
+}

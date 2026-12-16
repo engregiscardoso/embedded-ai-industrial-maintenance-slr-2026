@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NOT_MET)",
+  "justification": "The study tests electrical-signal monitoring on an AC fan motor, but reports only comparisons between normal and locked-rotor operation. Machine-learning anomaly detection is described as future work, so AI/ML is not implemented in the study.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 5 (used for signal acquisition)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC fan motor",
+  "sensors": "PZEM-004T AC power monitoring module",
+  "signals": "voltage, current, active power, energy consumption, frequency, power factor",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:55:37-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1142,
+  "output_tokens": 503,
+  "article_id": "S01829",
+  "doi": "10.1109/cpese71175.2026.11809481",
+  "title": "A Low-Cost, Non-Intrusive Predictive Maintenance Framework Based on Electrical Signal Monitoring for AC Fan Motors",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NOT_MET)\",\"justification\":\"The study tests electrical-signal monitoring on an AC fan motor, but reports only comparisons between normal and locked-rotor operation. Machine-learning anomaly detection is described as future work, so AI/ML is not implemented in the study.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 5 (used for signal acquisition)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC fan motor\",\"sensors\":\"PZEM-004T AC power monitoring module\",\"signals\":\"voltage, current, active power, energy consumption, frequency, power factor\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

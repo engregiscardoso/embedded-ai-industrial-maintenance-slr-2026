@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about fault diagnosis of rotating machinery, using a lightweight CNN-based network that works on vibration signals and is validated on three benchmark tests. The abstract mentions lightweight design and hardware requirements but never states deployment or inference on embedded or edge hardware. C4 is therefore NR, which does not exclude on its own. However, C1 is only partly visible: rotating machinery benchmarks are industrial, but the industrial application is only implied. Since C1, C2 and C3 can reasonably be read as met, the strict decision turns on C4, which shows no edge evidence, so I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery (bearings/gearbox benchmarks)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:22:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2020,
+  "output_tokens": 391,
+  "article_id": "S01656",
+  "doi": "10.1109/jsen.2025.3560461",
+  "title": "Nonlinear Activation Functions are Not Necessary: A Lightweight Nonlinear Activation Free Network Based on Multiscale Large Kernel Attention Mechanism for Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about fault diagnosis of rotating machinery, using a lightweight CNN-based network that works on vibration signals and is validated on three benchmark tests. The abstract mentions lightweight design and hardware requirements but never states deployment or inference on embedded or edge hardware. C4 is therefore NR, which does not exclude on its own. However, C1 is only partly visible: rotating machinery benchmarks are industrial, but the industrial application is only implied. Since C1, C2 and C3 can reasonably be read as met, the strict decision turns on C4, which shows no edge evidence, so I exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery (bearings/gearbox benchmarks)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

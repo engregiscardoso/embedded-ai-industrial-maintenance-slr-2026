@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study covers tool wear classification in chipboard milling on a CNC machining center with real sensor data, using ML classifiers, so C1, C2, C3 and C5 are met. However, all models were trained and run on a high-end workstation (Threadripper, 2x RTX Titan) with no edge or embedded deployment, and data were acquired on a PC. Inference is therefore clearly not on resource-constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Busellato Jet 130 CNC milling machine, milling cutter tool (chipboard)",
+  "sensors": "Kistler 9601A force, Kistler 8152B acoustic emission, Brüel & Kjær 4189 microphone, Kistler 5127B vibration, Finest HR 30 current sensors, Testec TT-Si9001 voltage sensors",
+  "signals": "force X/Y, acoustic emission, noise, vibration, current and voltage (device, head, servo)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00136",
+  "title": "application of machine learning algorithms for tool condition monitoring in milling chipboard process",
+  "file": "S00136 - application of machine learning algorithms for tool condition monitoring in milling chipboard process.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Data Acquisition",
+    "method: 3. Sensor Fusion",
+    "method: 4. Methods",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 91573,
+  "truncated": false,
+  "input_tokens": 36026,
+  "output_tokens": 448,
+  "usage": {
+    "input_tokens": 36026,
+    "output_tokens": 448,
+    "estimated_cost_usd": 0.076532,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study covers tool wear classification in chipboard milling on a CNC machining center with real sensor data, using ML classifiers, so C1, C2, C3 and C5 are met. However, all models were trained and run on a high-end workstation (Threadripper, 2x RTX Titan) with no edge or embedded deployment, and data were acquired on a PC. Inference is therefore clearly not on resource-constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Busellato Jet 130 CNC milling machine, milling cutter tool (chipboard)\",\"sensors\":\"Kistler 9601A force, Kistler 8152B acoustic emission, Brüel & Kjær 4189 microphone, Kistler 5127B vibration, Finest HR 30 current sensors, Testec TT-Si9001 voltage sensors\",\"signals\":\"force X/Y, acoustic emission, noise, vibration, current and voltage (device, head, servo)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

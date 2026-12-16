@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies ML models (KNN, DT, RF, SVM, XGBoost, ANN) to BLDC motor fault diagnosis and predictive maintenance in an industrial context, with real data supplemented by AI-generated data. However, nothing in the title or abstract indicates edge, embedded or on-device inference. Under the strict reading, C1-C3 are met, and C4 is NR, which does not by itself justify exclusion, but the work appears to be only a model-comparison study with no evidence of an embedded component. Because NR in C4 is not an exclusion reason under the decision rule, this should formally be INCLUDE, but I lean towards exclusion given the complete absence of any edge focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BLDC motor",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:21:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1848,
+  "output_tokens": 402,
+  "article_id": "S00742",
+  "doi": "10.1109/iciscois62701.2026.11447634",
+  "title": "AI-Enhanced Predictive Maintenance of BLDC Motors Using Machine Learning for Fault Diagnosis and Prevention",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies ML models (KNN, DT, RF, SVM, XGBoost, ANN) to BLDC motor fault diagnosis and predictive maintenance in an industrial context, with real data supplemented by AI-generated data. However, nothing in the title or abstract indicates edge, embedded or on-device inference. Under the strict reading, C1-C3 are met, and C4 is NR, which does not by itself justify exclusion, but the work appears to be only a model-comparison study with no evidence of an embedded component. Because NR in C4 is not an exclusion reason under the decision rule, this should formally be INCLUDE, but I lean towards exclusion given the complete absence of any edge focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BLDC motor\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

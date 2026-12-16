@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The abstract explicitly states that the system performs on-device RMS/FFT processing and ISO 10816-3 classification 'without relying on predictive or machine learning algorithms.' C3 requires actual implementation of AI/ML models, which is therefore not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "reciprocating compressor",
+  "sensors": "ADXL345 (vibration), temperature sensors (unspecified model)",
+  "signals": "vibration, temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T16:47:02-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1166,
+  "output_tokens": 2371,
+  "article_id": "S01513",
+  "doi": "10.58291/ijec.v5i1.519",
+  "title": "IoT-Based Real-Time Vibration and Temperature Monitoring System for Industrial Machinery Using ESP32 and MQTT",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C3\",\n  \"justification\": \"The abstract explicitly states that the system performs on-device RMS/FFT processing and ISO 10816-3 classification 'without relying on predictive or machine learning algorithms.' C3 requires actual implementation of AI/ML models, which is therefore not met.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"NOT_MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"ESP32\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"reciprocating compressor\",\n  \"sensors\": \"ADXL345 (vibration), temperature sensors (unspecified model)\",\n  \"signals\": \"vibration, temperature\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

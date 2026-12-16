@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "RF and LSTM models for FDC are executed on the back-end server after PLC transmission of sensor data; the text explicitly states that prediction occurs on the back end with no local/edge/on-device inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wire saw / wafer dicing machine",
+  "sensors": "bearing temperature, slurry temperature, slurry density/gravity/flow, wire speed/tension, clamping pressure, position, chilled-water sensors",
+  "signals": "temperature, density, flow, speed, tension, pressure, position",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:36:56-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1318",
+  "title": "apply machine learning to improve fault detection and classification in cyber physical system",
+  "file": "apply machine learning to improve fault detection and classification in cyber physical system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: Introduction",
+    "method: 2. Method",
+    "method: 3. Case study",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 19363,
+  "truncated": false,
+  "input_tokens": 4891,
+  "output_tokens": 3210,
+  "usage": {
+    "input_tokens": 4891,
+    "output_tokens": 3210,
+    "estimated_cost_usd": 0.031946,
+    "latency_s": 21.6
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"RF and LSTM models for FDC are executed on the back-end server after PLC transmission of sensor data; the text explicitly states that prediction occurs on the back end with no local/edge/on-device inference.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"wire saw / wafer dicing machine\",\n  \"sensors\": \"bearing temperature, slurry temperature, slurry density/gravity/flow, wire speed/tension, clamping pressure, position, chilled-water sensors\",\n  \"signals\": \"temperature, density, flow, speed, tension, pressure, position\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

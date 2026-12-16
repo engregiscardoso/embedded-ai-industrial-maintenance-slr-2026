@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The study evaluates its models using only the AI4I 2020 dataset, which the text explicitly describes as synthetically generated; it reports no validation on physical equipment, an experimental bench, or real-world data. CNC failure prediction and reinforcement-learning optimization are implemented, but the synthetic-only validation violates C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "CNC machining system",
+  "sensors": "Temperature, rotational speed, torque, tool wear (sensor models NR)",
+  "signals": "Temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:42-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "193",
+  "title": "intelligent digital twins for cnc machining optimization using reinforcement learning and iot data",
+  "file": "intelligent digital twins for cnc machining optimization using reinforcement learning and iot data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. EXISTING SYSTEM",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VII. PERFORMANCE EVALUATION",
+    "conclusion: VIII.CONCLUSION"
+  ],
+  "chars_sent": 19942,
+  "truncated": false,
+  "input_tokens": 4241,
+  "output_tokens": 658,
+  "usage": {
+    "input_tokens": 4241,
+    "output_tokens": 658,
+    "estimated_cost_usd": 0.000753,
+    "latency_s": 6.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The study evaluates its models using only the AI4I 2020 dataset, which the text explicitly describes as synthetically generated; it reports no validation on physical equipment, an experimental bench, or real-world data. CNC failure prediction and reinforcement-learning optimization are implemented, but the synthetic-only validation violates C5.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"CNC machining system\",\"sensors\":\"Temperature, rotational speed, torque, tool wear (sensor models NR)\",\"signals\":\"Temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

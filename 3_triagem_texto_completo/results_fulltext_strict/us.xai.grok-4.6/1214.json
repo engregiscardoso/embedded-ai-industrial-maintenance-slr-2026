@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements online As-HMMs for ball-bearing health indexing and RUL estimation in industrial rotating machinery, with validation on the real FEMTO public dataset and a physical RTF test bench. The model is executed on the CMAI embedded SoC (Zynq Ultrascale+) for online/edge inference and model updates.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "CMAI (ZU3 Zynq Ultrascale+ SoC, Cortex-A53)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public | real bench",
+  "monitored_equipment": "ball bearings",
+  "sensors": "accelerometer (IMI 607A61), thermocouple",
+  "signals": "vibration (BPFO, BPFI, BSF, FTF frequencies)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:18:59-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1214",
+  "title": "asymmetric hmms for online ball-bearing health assessments",
+  "file": "Asymmetric_HMMs_for_Online_Ball-Bearing_Health_Assessments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 66815,
+  "truncated": false,
+  "input_tokens": 17175,
+  "output_tokens": 2146,
+  "usage": {
+    "input_tokens": 17175,
+    "output_tokens": 2146,
+    "estimated_cost_usd": 0.051949,
+    "latency_s": 15.5
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements online As-HMMs for ball-bearing health indexing and RUL estimation in industrial rotating machinery, with validation on the real FEMTO public dataset and a physical RTF test bench. The model is executed on the CMAI embedded SoC (Zynq Ultrascale+) for online/edge inference and model updates.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"CMAI (ZU3 Zynq Ultrascale+ SoC, Cortex-A53)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real public | real bench\",\n \"monitored_equipment\": \"ball bearings\",\n \"sensors\": \"accelerometer (IMI 607A61), thermocouple\",\n \"signals\": \"vibration (BPFO, BPFI, BSF, FTF frequencies)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

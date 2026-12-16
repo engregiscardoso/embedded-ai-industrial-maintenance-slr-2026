@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The paper is a generic federated-learning anomaly detection framework for IIoT time-series data. It does not target maintenance, fault diagnosis or equipment health monitoring: the datasets are space shuttle, power demand, ECG and engine, and the study is framed around privacy and communication efficiency. The experiments were run on a virtual workstation, not on embedded hardware, so the edge part is only described conceptually. C2 is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "generic IIoT nodes (engine, power meter, space shuttle, ECG datasets)",
+  "sensors": "NR",
+  "signals": "time-series sensing data (power demand, ECG, engine, space shuttle)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00065",
+  "title": "deep anomaly detection for time-series data in industrial iot: a communication-efficient on-device federated learning approach",
+  "file": "S00065 - deep anomaly detection for time-series data in industrial iot a communication-efficient on-device federated learning approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PRELIMINARY",
+    "method: IV. SYSTEM MODEL",
+    "method: V. COMMUNICATION-EFFICIENT ON-DEVICE DEEP ANOMALY DETECTION FRAMEWORK",
+    "method: VI. EXPERIMENTS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 45079,
+  "truncated": false,
+  "input_tokens": 18855,
+  "output_tokens": 367,
+  "usage": {
+    "input_tokens": 18855,
+    "output_tokens": 367,
+    "estimated_cost_usd": 0.04138,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The paper is a generic federated-learning anomaly detection framework for IIoT time-series data. It does not target maintenance, fault diagnosis or equipment health monitoring: the datasets are space shuttle, power demand, ECG and engine, and the study is framed around privacy and communication efficiency. The experiments were run on a virtual workstation, not on embedded hardware, so the edge part is only described conceptually. C2 is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"generic IIoT nodes (engine, power meter, space shuttle, ECG datasets)\",\"sensors\":\"NR\",\"signals\":\"time-series sensing data (power demand, ECG, engine, space shuttle)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

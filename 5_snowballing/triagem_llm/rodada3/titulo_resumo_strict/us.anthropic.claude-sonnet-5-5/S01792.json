@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a ViT-based model for bearing fault diagnosis and validates it on CWRU and a self-built bench dataset (C1, C2, C3, C5 met). However, it only mentions 'potential for low-latency online deployment' and reports no edge or embedded inference. The decision rule does not exclude on NR in C4, but the lack of any embedded evidence makes this a weak fit. Because the criteria are otherwise met and none is NOT_MET, the strict rule would give INCLUDE, but I judge edge deployment is not demonstrated and exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU and cylindrical roller bearing)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2086,
+  "output_tokens": 376,
+  "article_id": "S01792",
+  "doi": "10.1093/jcde/qwag081",
+  "title": "WT-STCA-ViT: Window-transform synergistic spectro-temporal channel attention Vision Transformer for robust bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a ViT-based model for bearing fault diagnosis and validates it on CWRU and a self-built bench dataset (C1, C2, C3, C5 met). However, it only mentions 'potential for low-latency online deployment' and reports no edge or embedded inference. The decision rule does not exclude on NR in C4, but the lack of any embedded evidence makes this a weak fit. Because the criteria are otherwise met and none is NOT_MET, the strict rule would give INCLUDE, but I judge edge deployment is not demonstrated and exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU and cylindrical roller bearing)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2, C3 and C5: it trains an MLP on vibration spectra from a real 373-kW induction motor test bench to detect electrical faults. It never states that the model runs on an embedded or edge device; it only mentions 'online' or 'real-time' analysis and runs on a data-acquisition PC. C4 is therefore not reported. Under the strict rule, NR in C4 alone is not an exclusion reason, but the study shows no embedded or edge element, so I judge it outside the scope of an embedded/edge AI review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "373-kW three-phase induction motor (GE), stator winding turn-to-turn shorts",
+  "sensors": "accelerometers (6 channels, models not given), IOTech 13-channel DAQ at 40 kHz",
+  "signals": "vibration (STFT spectra)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00554",
+  "title": "vibration signal analysis for electrical fault detection of induction machine using neural networks",
+  "file": "S00554 - vibration signal analysis for electrical fault detection of induction machine using neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Proposed electrical fault detection system",
+    "results: 3 Designing the electrical fault detection system using vibration signal analysis",
+    "results: 4 Experiments and analysis",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 34513,
+  "truncated": false,
+  "input_tokens": 13125,
+  "output_tokens": 420,
+  "usage": {
+    "input_tokens": 13125,
+    "output_tokens": 420,
+    "estimated_cost_usd": 0.03045,
+    "latency_s": 4.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2, C3 and C5: it trains an MLP on vibration spectra from a real 373-kW induction motor test bench to detect electrical faults. It never states that the model runs on an embedded or edge device; it only mentions 'online' or 'real-time' analysis and runs on a data-acquisition PC. C4 is therefore not reported. Under the strict rule, NR in C4 alone is not an exclusion reason, but the study shows no embedded or edge element, so I judge it outside the scope of an embedded/edge AI review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"373-kW three-phase induction motor (GE), stator winding turn-to-turn shorts\",\"sensors\":\"accelerometers (6 channels, models not given), IOTech 13-channel DAQ at 40 kHz\",\"signals\":\"vibration (STFT spectra)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

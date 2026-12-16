@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study uses a CNN, quantized and pruned, to classify faults in 5.5 kW and 11 kW industrial induction motors from ADXL356 vibration data. Inference runs on a Jetson Nano and a Raspberry Pi 4, with latency and power measured. Data come from a physical test bench, and the paper is an IEEE conference publication (AISEI 2026).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano, Raspberry Pi 4 Model B (4 GB)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Siemens SIMOTICS GP asynchronous electric motors (5.5 kW and 11 kW), covering bearing defects, rotor imbalance and loose fasteners",
+  "sensors": "Analog Devices ADXL356 accelerometer, ADS127L01 24-bit ADC",
+  "signals": "vibration (20 kHz sampling; FFT and wavelet features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00450",
+  "title": "edge ai for real-time fault detection in industrial electric motors using vibration sensor data",
+  "file": "S00450 - edge ai for real-time fault detection in industrial electric motors using vibration sensor data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHOD AND MATERIALS",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 22456,
+  "truncated": false,
+  "input_tokens": 9780,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 9780,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.02399,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study uses a CNN, quantized and pruned, to classify faults in 5.5 kW and 11 kW industrial induction motors from ADXL356 vibration data. Inference runs on a Jetson Nano and a Raspberry Pi 4, with latency and power measured. Data come from a physical test bench, and the paper is an IEEE conference publication (AISEI 2026).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano, Raspberry Pi 4 Model B (4 GB)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Siemens SIMOTICS GP asynchronous electric motors (5.5 kW and 11 kW), covering bearing defects, rotor imbalance and loose fasteners\",\"sensors\":\"Analog Devices ADXL356 accelerometer, ADS127L01 24-bit ADC\",\"signals\":\"vibration (20 kHz sampling; FFT and wavelet features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

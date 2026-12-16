@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A compact ANN is embedded in a Siemens S7-1200 PLC for online fault detection on a coupled-tank system, which is resource-constrained hardware. It was validated experimentally on a real Quanser coupled-tank bench. Fault detection is the central focus, so all core criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Siemens S7-1200 PLC",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Quanser coupled-tank liquid-level system (inlet/outlet flow faults)",
+  "sensors": "NR (level measurements)",
+  "signals": "tank level (measured vs ANN-estimated lower-tank level)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1816,
+  "output_tokens": 334,
+  "article_id": "S01150",
+  "doi": "10.1109/ecti-con68836.2026.11609096",
+  "title": "Real Time ANN-Based Fault Detection in PLC Controlled Coupled-Tank Level Systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A compact ANN is embedded in a Siemens S7-1200 PLC for online fault detection on a coupled-tank system, which is resource-constrained hardware. It was validated experimentally on a real Quanser coupled-tank bench. Fault detection is the central focus, so all core criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Siemens S7-1200 PLC\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Quanser coupled-tank liquid-level system (inlet/outlet flow faults)\",\"sensors\":\"NR (level measurements)\",\"signals\":\"tank level (measured vs ANN-estimated lower-tank level)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

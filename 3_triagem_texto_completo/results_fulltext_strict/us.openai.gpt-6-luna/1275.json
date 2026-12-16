@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study evaluates bearing fault diagnosis using an implemented neural-network model on measurements from an experimental industrial-equipment test bench, with predictive maintenance as its focus. The text does not specify where model inference runs or identify embedded/edge inference hardware; this is NR rather than evidence of cloud-only inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "6205-Z bearing on a test bench with motor and pump",
+  "sensors": "Accelerometer; speed sensor not specified",
+  "signals": "Vibration/acceleration and rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:19:17-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1275",
+  "title": "method of implementing maintenance 4.0 in industry-a case study of an industrial system",
+  "file": "method of implementing maintenance 40 in industry-a case study of an industrial system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHODOLOGY",
+    "method: 3. PROJECT ARCHITECTURE",
+    "method: 4. CASE STUDY",
+    "results: 5. RESULT AND INTERPRETATION",
+    "conclusion: 6. CONCLUSIONS"
+  ],
+  "chars_sent": 29904,
+  "truncated": false,
+  "input_tokens": 7843,
+  "output_tokens": 1018,
+  "usage": {
+    "input_tokens": 7843,
+    "output_tokens": 1018,
+    "estimated_cost_usd": 0.001293,
+    "latency_s": 8.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study evaluates bearing fault diagnosis using an implemented neural-network model on measurements from an experimental industrial-equipment test bench, with predictive maintenance as its focus. The text does not specify where model inference runs or identify embedded/edge inference hardware; this is NR rather than evidence of cloud-only inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"6205-Z bearing on a test bench with motor and pump\",\"sensors\":\"Accelerometer; speed sensor not specified\",\"signals\":\"Vibration/acceleration and rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

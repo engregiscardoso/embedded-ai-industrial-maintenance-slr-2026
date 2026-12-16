@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements a transformer for RUL prediction on turbofan engines (maintenance, AI implemented). However, training and evaluation ran on a workstation with 4 RTX 3080 GPUs and there is no embedded or edge deployment. The conclusion even notes quadratic complexity as a limitation. The CMAPSS data is simulated, which also weakens C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan aircraft engine (C-MAPSS)",
+  "sensors": "21 onboard simulated sensors (14 used: temperatures, pressures, speeds, etc.)",
+  "signals": "multivariate time series of temperature, pressure, speed and coolant bleed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01437",
+  "title": "a two-stage attention-based hierarchical transformer for turbofan engine remaining useful life prediction",
+  "file": "S01437 - a two-stage attention-based hierarchical transformer for turbofan engine remaining useful life prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Experimental Results and Analysis",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 35989,
+  "truncated": false,
+  "input_tokens": 14808,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 14808,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.033256,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements a transformer for RUL prediction on turbofan engines (maintenance, AI implemented). However, training and evaluation ran on a workstation with 4 RTX 3080 GPUs and there is no embedded or edge deployment. The conclusion even notes quadratic complexity as a limitation. The CMAPSS data is simulated, which also weakens C5.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan aircraft engine (C-MAPSS)\",\"sensors\":\"21 onboard simulated sensors (14 used: temperatures, pressures, speeds, etc.)\",\"signals\":\"multivariate time series of temperature, pressure, speed and coolant bleed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies ML for fault diagnosis and novelty detection on an industrial machinery sub-system, so C1, C2 and C3 are met. The abstract does not state that inference runs on embedded or edge hardware. It mentions only streaming diagnosis and reduced computational time, so C4 is NR. Under the decision rule, C4 NR alone does not justify exclusion, but the core is only partly supported, so this is a borderline case; I lean toward include given the rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery sub-system",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:17:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1837,
+  "output_tokens": 660,
+  "article_id": "S00269",
+  "doi": "10.3390/app11209580",
+  "title": "Feature-Based Multi-Class Classification and Novelty Detection for Fault Diagnosis of Industrial Machinery",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies ML for fault diagnosis and novelty detection on an industrial machinery sub-system, so C1, C2 and C3 are met. The abstract does not state that inference runs on embedded or edge hardware. It mentions only streaming diagnosis and reduced computational time, so C4 is NR. Under the decision rule, C4 NR alone does not justify exclusion, but the core is only partly supported, so this is a borderline case; I lean toward include given the rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery sub-system\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the stated decision rule, INCLUDE applies when C1, C2 and C3 are MET and none of C4, C5 or C6 is NOT_MET. The final answer should therefore be:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper applies ML classifiers and anomaly detectors for streaming fault diagnosis and novelty detection on an industrial machinery sub-system. C4, C5 and C6 are not reported, and none is NOT_MET, so the rule gives INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery sub-system\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

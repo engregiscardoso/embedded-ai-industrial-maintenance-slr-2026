@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses Maintenance 4.0 for production lines and rotating machines via an experimental test-bench case study that implements and evaluates an LSTM model for fault detection and RUL prognosis on real vibration/temperature data. C4 is only NR (processing unit or cloud mentioned, no explicit edge/embedded inference) and therefore does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing (rotating machine / 2.2 kW motor)",
+  "sensors": "vibration and temperature sensors (DAQ / electronic board)",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:08:29-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1164",
+  "title": "maintenance 4.0 model development for production lines in industry 4.0 using a deep learning approach and iot data in real-time: an experimental case study",
+  "file": "maintenance 40 model development for production lines in industry 40 using a deep learning approach and iot data in real.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHODOLOGY",
+    "method: III. REAL APPLICATION CASE STUDY",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20446,
+  "truncated": false,
+  "input_tokens": 4798,
+  "output_tokens": 2256,
+  "usage": {
+    "input_tokens": 4798,
+    "output_tokens": 2256,
+    "estimated_cost_usd": 0.025445,
+    "latency_s": 14.1
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses Maintenance 4.0 for production lines and rotating machines via an experimental test-bench case study that implements and evaluates an LSTM model for fault detection and RUL prognosis on real vibration/temperature data. C4 is only NR (processing unit or cloud mentioned, no explicit edge/embedded inference) and therefore does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"bearing (rotating machine / 2.2 kW motor)\",\n  \"sensors\": \"vibration and temperature sensors (DAQ / electronic board)\",\n  \"signals\": \"vibration, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial wind-turbine bearing fault diagnosis on a test bench with a ResNet18 model, so C1, C2, C3 and C5 are met. However, the model was trained and evaluated on a workstation (Intel i5 CPU, GTX 4060Ti GPU) with MATLAB/Python. No embedded or edge inference is reported, and the self-powered sensor is only the data acquisition part, with an NI 9222 ADC for acquisition. Under the strict rule, C4 is not shown and the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "double-row tapered roller bearing (wind turbine test bench)",
+  "sensors": "triboelectric nanogenerator (single-electrode TENG) sensor; NI 9222 ADC; Keithley 6514 electrometer",
+  "signals": "triboelectric voltage signals (STFT spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:34:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01489",
+  "title": "symmetrical triboelectric in situ self‐powered sensing and fault diagnosis for double‐row tapered roller bearings in wind turbines: an integrated and real‐time approach",
+  "file": "S01489 - symmetrical triboelectric in situ self‐powered sensing and fault diagnosis for double‐row tapered roller bearings in wind turbines an integrated and r.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Structure and Working Mechanism of SST-DTRB",
+    "method: 4. Application of SST-DTRB in Wind Turbine Test Bench",
+    "method: 6. Experimental Section",
+    "results: 3. Main Parameters Analysis and Output Performance of SST-DTRB",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 36983,
+  "truncated": false,
+  "input_tokens": 14244,
+  "output_tokens": 431,
+  "usage": {
+    "input_tokens": 14244,
+    "output_tokens": 431,
+    "estimated_cost_usd": 0.032798,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial wind-turbine bearing fault diagnosis on a test bench with a ResNet18 model, so C1, C2, C3 and C5 are met. However, the model was trained and evaluated on a workstation (Intel i5 CPU, GTX 4060Ti GPU) with MATLAB/Python. No embedded or edge inference is reported, and the self-powered sensor is only the data acquisition part, with an NI 9222 ADC for acquisition. Under the strict rule, C4 is not shown and the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"double-row tapered roller bearing (wind turbine test bench)\",\"sensors\":\"triboelectric nanogenerator (single-electrode TENG) sensor; NI 9222 ADC; Keithley 6514 electrometer\",\"signals\":\"triboelectric voltage signals (STFT spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

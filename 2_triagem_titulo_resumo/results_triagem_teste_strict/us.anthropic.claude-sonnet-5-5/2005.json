@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The paper addresses RUL estimation for predictive maintenance of a robotic arm, but the RUL method relies on partial knowledge of a degradation function, and no ML/AI model is clearly implemented. The analytics run as cloud services, and the edge gateways appear to handle only data acquisition and storage, so inference is not shown to run at the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "edge gateways (unspecified)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "robotic arm",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:48:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1937,
+  "output_tokens": 298,
+  "article_id": "2005",
+  "doi": "10.3390/electronics9030492",
+  "title": "A cloud-to-edge approach to support predictive analytics in robotics industry",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The paper addresses RUL estimation for predictive maintenance of a robotic arm, but the RUL method relies on partial knowledge of a degradation function, and no ML/AI model is clearly implemented. The analytics run as cloud services, and the edge gateways appear to handle only data acquisition and storage, so inference is not shown to run at the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"edge gateways (unspecified)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"robotic arm\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

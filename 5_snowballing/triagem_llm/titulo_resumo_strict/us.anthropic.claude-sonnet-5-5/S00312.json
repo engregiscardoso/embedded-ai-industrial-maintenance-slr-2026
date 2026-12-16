@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study addresses RUL prediction for IIoT equipment (gear shaft) with a hidden semi-Markov model and validates it on accelerated life test data, so C1, C2 and C3 are met. However, the title/abstract gives no indication of embedded or edge deployment, so C4 is NR. The model is a statistical one with no on-device inference reported. Under the stated rule, NR in C4 alone does not force exclusion, but the work is a purely methodological RUL model with no embedded/edge element, which is strictly outside the scope of the review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "gear shaft",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:19:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2020,
+  "output_tokens": 350,
+  "article_id": "S00312",
+  "doi": "10.1109/jiot.2024.3415745",
+  "title": "Remaining Useful Life Prediction of IIoT Equipment Using Hidden Semi-Markov Model With Hyper-Erlang Sojourn Time",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study addresses RUL prediction for IIoT equipment (gear shaft) with a hidden semi-Markov model and validates it on accelerated life test data, so C1, C2 and C3 are met. However, the title/abstract gives no indication of embedded or edge deployment, so C4 is NR. The model is a statistical one with no on-device inference reported. Under the stated rule, NR in C4 alone does not force exclusion, but the work is a purely methodological RUL model with no embedded/edge element, which is strictly outside the scope of the review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gear shaft\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

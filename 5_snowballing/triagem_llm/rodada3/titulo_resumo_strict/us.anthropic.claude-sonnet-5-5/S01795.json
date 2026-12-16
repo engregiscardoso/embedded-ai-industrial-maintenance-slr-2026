@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper compresses Random Forest models for edge fault detection and failure-mode classification on industrial tabular data (AI4I 2020, SECOM). Edge deployment is the stated target, with latency estimated for Raspberry Pi 4 and Jetson Nano. The estimates come from clock-frequency scaling of desktop measurements, so inference was not actually run on the devices, but the abstract does not clearly rule out edge inference. C4 is therefore accepted as MET. AI4I 2020 is a synthetic dataset, but SECOM is real, so C5 is not clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4, Jetson Nano (latency estimated, not measured)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "generic industrial machines/processes (AI4I 2020, SECOM semiconductor manufacturing)",
+  "sensors": "NR",
+  "signals": "tabular process/sensor features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1923,
+  "output_tokens": 437,
+  "article_id": "S01795",
+  "doi": "10.3390/electronics15184262",
+  "title": "TreeSHAP-Guided Iterative Compression of Random Forests for Interpretable Edge Fault Detection and Failure-Mode Classification",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper compresses Random Forest models for edge fault detection and failure-mode classification on industrial tabular data (AI4I 2020, SECOM). Edge deployment is the stated target, with latency estimated for Raspberry Pi 4 and Jetson Nano. The estimates come from clock-frequency scaling of desktop measurements, so inference was not actually run on the devices, but the abstract does not clearly rule out edge inference. C4 is therefore accepted as MET. AI4I 2020 is a synthetic dataset, but SECOM is real, so C5 is not clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4, Jetson Nano (latency estimated, not measured)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"generic industrial machines/processes (AI4I 2020, SECOM semiconductor manufacturing)\",\"sensors\":\"NR\",\"signals\":\"tabular process/sensor features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

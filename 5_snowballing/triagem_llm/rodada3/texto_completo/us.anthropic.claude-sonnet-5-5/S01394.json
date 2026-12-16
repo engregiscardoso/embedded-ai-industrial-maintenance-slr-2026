@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The paper targets anomaly detection in IIoT time series, where the anomalies are sensor values caused by cyber attacks and outliers in web logins. It does not address maintenance, equipment fault diagnosis or health monitoring. MCU inference is only simulated (on-MCU simulation), and the target hardware is a NodeMCU described only by its memory budget.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "MCU-class devices (NodeMCU memory budget: Flash ≤1 MB, SRAM ≤64 kB); MCU inference only simulated",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Water treatment testbed (SWaT), water circulation testbed (SKAB), Yahoo login time series",
+  "sensors": "NR",
+  "signals": "univariate sensor time series (flow rate, level), login counts",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:31:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01394",
+  "title": "tinyad: memory-efficient anomaly detection for time-series data in industrial iot",
+  "file": "S01394 - tinyad memory-efficient anomaly detection for time-series data in industrial iot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENT",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 36961,
+  "truncated": false,
+  "input_tokens": 14601,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 14601,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.033072,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The paper targets anomaly detection in IIoT time series, where the anomalies are sensor values caused by cyber attacks and outliers in web logins. It does not address maintenance, equipment fault diagnosis or health monitoring. MCU inference is only simulated (on-MCU simulation), and the target hardware is a NodeMCU described only by its memory budget.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"MCU-class devices (NodeMCU memory budget: Flash ≤1 MB, SRAM ≤64 kB); MCU inference only simulated\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Water treatment testbed (SWaT), water circulation testbed (SKAB), Yahoo login time series\",\"sensors\":\"NR\",\"signals\":\"univariate sensor time series (flow rate, level), login counts\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

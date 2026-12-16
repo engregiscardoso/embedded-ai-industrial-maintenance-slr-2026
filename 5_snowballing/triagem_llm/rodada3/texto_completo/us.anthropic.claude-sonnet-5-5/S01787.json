@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it classifies induction motor faults on a physical test bench using DT, RF, ANN and CNN models. However, it never mentions edge, embedded or on-device inference. The models are trained and evaluated offline in PyTorch, and the only claim of real-time use is a generic one in the abstract. Because C4 is NR, the criterion is not demonstrated and the article is excluded under a strict reading.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (1 HP, 415 V) with stator inter-turn fault",
+  "sensors": "2:1 ratio current sensor, 80-turn flux coil, USB-1208FS DAQ, DSO-X 3024A oscilloscope",
+  "signals": "stator current, magnetic flux",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01787",
+  "title": "predictive maintenance for induction motors: a novel synergy of deep learning and machine learning techniques",
+  "file": "S01787 - predictive maintenance for induction motors a novel synergy of deep learning and machine learning techniques.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: V. Rajini 1 , Karunya Harikrishnan 2 , Krismadinata 3",
+    "method: 2. METHOD",
+    "results: 3. FAULT CLASSIFICATION METHODS AND RESULTS",
+    "results: 4. INFERENCES AND DISCUSSION",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 27523,
+  "truncated": false,
+  "input_tokens": 10495,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 10495,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.02493,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it classifies induction motor faults on a physical test bench using DT, RF, ANN and CNN models. However, it never mentions edge, embedded or on-device inference. The models are trained and evaluated offline in PyTorch, and the only claim of real-time use is a generic one in the abstract. Because C4 is NR, the criterion is not demonstrated and the article is excluded under a strict reading.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (1 HP, 415 V) with stator inter-turn fault\",\"sensors\":\"2:1 ratio current sensor, 80-turn flux coil, USB-1208FS DAQ, DSO-X 3024A oscilloscope\",\"signals\":\"stator current, magnetic flux\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

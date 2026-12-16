@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study predicts tool wear in milling with random forest, which satisfies the industrial, maintenance and ML criteria. However, the algorithm is implemented in parallel on Amazon EC2 via MapReduce, so inference runs in the cloud and not on embedded or edge hardware (C4 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "milling machine cutting tool",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:06:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1885,
+  "output_tokens": 280,
+  "article_id": "S00014",
+  "doi": "10.1109/bigdata.2016.7840831",
+  "title": "Cloud-based machine learning for predictive analytics: Tool wear prediction in milling",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study predicts tool wear in milling with random forest, which satisfies the industrial, maintenance and ML criteria. However, the algorithm is implemented in parallel on Amazon EC2 via MapReduce, so inference runs in the cloud and not on embedded or edge hardware (C4 NOT_MET).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"milling machine cutting tool\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

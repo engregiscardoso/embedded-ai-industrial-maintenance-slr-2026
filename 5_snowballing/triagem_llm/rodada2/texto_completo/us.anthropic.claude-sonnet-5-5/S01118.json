@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "BEAM-Net is a lightweight bearing fault diagnosis CNN evaluated on public CWRU, PU and MFPT data. All training and inference latency were measured on an NVIDIA RTX 3080 GPU. FPGA/microcontroller deployment is only motivated and listed as future work, so no inference on embedded or edge hardware was done; the paper only claims suitability for edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (RTX 3080 GPU used; FPGA deployment only planned as future work)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU motor test rig, PU, MFPT)",
+  "sensors": "drive-end accelerometer (CWRU); sensor models NR",
+  "signals": "vibration (FFT half-spectrum) with injected Gaussian noise",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01118",
+  "title": "beam-net: a lightweight bearing fault diagnosis network via spectral trend decomposition and weighted convolution",
+  "file": "S01118 - beam-net a lightweight bearing fault diagnosis network via spectral trend decomposition and weighted convolution.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Method",
+    "method: 4. Experiments",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 74357,
+  "truncated": false,
+  "input_tokens": 32212,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 32212,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.068354,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"BEAM-Net is a lightweight bearing fault diagnosis CNN evaluated on public CWRU, PU and MFPT data. All training and inference latency were measured on an NVIDIA RTX 3080 GPU. FPGA/microcontroller deployment is only motivated and listed as future work, so no inference on embedded or edge hardware was done; the paper only claims suitability for edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (RTX 3080 GPU used; FPGA deployment only planned as future work)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU motor test rig, PU, MFPT)\",\"sensors\":\"drive-end accelerometer (CWRU); sensor models NR\",\"signals\":\"vibration (FFT half-spectrum) with injected Gaussian noise\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

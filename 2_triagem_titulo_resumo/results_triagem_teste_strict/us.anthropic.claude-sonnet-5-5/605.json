@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study compares ML models (RF, SVM, XGBoost, LSTM) for fault detection on sensor data from industrial machinery in an IIoT setting, so C1-C3 are met. However, it never mentions edge, embedded or on-device inference, so C4 is NR. The strict reading is that the core review focus on embedded/edge AI is not visible in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "critical industrial machinery (unspecified)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:09:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1851,
+  "output_tokens": 302,
+  "article_id": "605",
+  "doi": "10.1109/ASIANComNet68615.2025.11579716",
+  "title": "enhancing predictive maintenance in industrial iot: comparative analysis of machine learning models for fault detection and performance optimization",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study compares ML models (RF, SVM, XGBoost, LSTM) for fault detection on sensor data from industrial machinery in an IIoT setting, so C1-C3 are met. However, it never mentions edge, embedded or on-device inference, so C4 is NR. The strict reading is that the core review focus on embedded/edge AI is not visible in the abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"critical industrial machinery (unspecified)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

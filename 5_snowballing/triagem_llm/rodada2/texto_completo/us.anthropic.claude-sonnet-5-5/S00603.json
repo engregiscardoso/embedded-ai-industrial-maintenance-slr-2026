@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper proposes a cloud-edge framework in which a lightweight ST-LTCN runs in the edge plane for bearing RUL prediction in IIoT. It is evaluated on the real PRONOSTIA bearing run-to-failure dataset. Edge inference is only stated by design and simulated on a CPU (i5-6300HQ), with no actual embedded hardware deployment, but the criteria accept this as MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (experiments on an Intel i5-6300HQ CPU used to emulate edge computing)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (PRONOSTIA platform)",
+  "sensors": "vibration accelerometers (horizontal and vertical; models not given)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:41:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00603",
+  "title": "cloud–edge-based lightweight temporal convolutional networks for remaining useful life prediction in iiot",
+  "file": "S00603 - cloud–edge-based lightweight temporal convolutional networks for remaining useful life prediction in iiot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. CLOUDEDGE-BASED FRAMEWORK FOR BEARING REMAINING USEFUL LIFE PREDICTION",
+    "method: IV. LIGHTWEIGHT TEMPORAL CONVOLUTIONAL NETWORK",
+    "method: V. RUL PREDICTION METHOD AND INCREMENTAL LEARNING METHOD",
+    "results: VI. EXPERIMENT AND ANALYSIS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 34773,
+  "truncated": false,
+  "input_tokens": 13816,
+  "output_tokens": 382,
+  "usage": {
+    "input_tokens": 13816,
+    "output_tokens": 382,
+    "estimated_cost_usd": 0.031452,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper proposes a cloud-edge framework in which a lightweight ST-LTCN runs in the edge plane for bearing RUL prediction in IIoT. It is evaluated on the real PRONOSTIA bearing run-to-failure dataset. Edge inference is only stated by design and simulated on a CPU (i5-6300HQ), with no actual embedded hardware deployment, but the criteria accept this as MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (experiments on an Intel i5-6300HQ CPU used to emulate edge computing)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (PRONOSTIA platform)\",\"sensors\":\"vibration accelerometers (horizontal and vertical; models not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

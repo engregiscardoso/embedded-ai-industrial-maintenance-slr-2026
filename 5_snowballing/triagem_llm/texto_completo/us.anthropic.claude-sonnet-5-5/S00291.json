@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The framework applies regression-based novelty detection to bearing data (IMS dataset and a Spea industrial machine). Inference runs on a workstation: the text says the framework is 'uploaded in a workstation to compute the predictions'. Deployment on embedded devices or TinyML is listed only as future work, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (workstation used; embedded deployment only future work)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (IMS run-to-failure test rig), spring probes on a Spea test machine; also a simulated shaft-bearing-gear model",
+  "sensors": "High sensitivity quartz ICP accelerometers (IMS); electrical resistance measurement of probes (Spea)",
+  "signals": "vibration (acceleration at 20 kHz), electrical resistance",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00291",
+  "title": "a real-time novelty recognition framework based on machine learning for fault detection",
+  "file": "S00291 - a real-time novelty recognition framework based on machine learning for fault detection.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed Predictive Maintenance Architecture",
+    "method: 4. Proof of ConceptDigital Model",
+    "method: 5. Real Case Study",
+    "results: 6. Discussion"
+  ],
+  "chars_sent": 58391,
+  "truncated": false,
+  "input_tokens": 20837,
+  "output_tokens": 397,
+  "usage": {
+    "input_tokens": 20837,
+    "output_tokens": 397,
+    "estimated_cost_usd": 0.045644,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The framework applies regression-based novelty detection to bearing data (IMS dataset and a Spea industrial machine). Inference runs on a workstation: the text says the framework is 'uploaded in a workstation to compute the predictions'. Deployment on embedded devices or TinyML is listed only as future work, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (workstation used; embedded deployment only future work)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (IMS run-to-failure test rig), spring probes on a Spea test machine; also a simulated shaft-bearing-gear model\",\"sensors\":\"High sensitivity quartz ICP accelerometers (IMS); electrical resistance measurement of probes (Spea)\",\"signals\":\"vibration (acceleration at 20 kHz), electrical resistance\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1 (NR), C2 (NOT_MET), C4 (NOT_MET)",
+  "justification": "The title and abstract describe an IoT-based water quality monitoring system for potability assessment using a random forest model, with no mention of industrial machines, manufacturing, IIoT for maintenance, fault detection, or equipment health monitoring. The random forest processes data on a cloud backend (PythonAnywhere) after transmission from the ESP32, making inference cloud-based despite a passing reference to edge computing. Core review topics are absent and C4 is violated.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR",
+  "sensors": "pH, temperature, turbidity, TDS sensors",
+  "signals": "pH, temperature, turbidity, TDS",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T18:35:17-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1278,
+  "output_tokens": 271,
+  "article_id": "708",
+  "doi": "10.1109/ICCTDC64446.2025.11158736",
+  "title": "hydrosense 2.0: an iot-based smart water quality monitoring and alert system with machine learning and cloud integration",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1 (NR), C2 (NOT_MET), C4 (NOT_MET)\",\n  \"justification\": \"The title and abstract describe an IoT-based water quality monitoring system for potability assessment using a random forest model, with no mention of industrial machines, manufacturing, IIoT for maintenance, fault detection, or equipment health monitoring. The random forest processes data on a cloud backend (PythonAnywhere) after transmission from the ESP32, making inference cloud-based despite a passing reference to edge computing. Core review topics are absent and C4 is violated.\",\n  \"criteria_status\": {\n    \"C1\": \"NR\",\n    \"C2\": \"NOT_MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"ESP32 microcontroller\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"pH, temperature, turbidity, TDS sensors\",\n  \"signals\": \"pH, temperature, turbidity, TDS\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

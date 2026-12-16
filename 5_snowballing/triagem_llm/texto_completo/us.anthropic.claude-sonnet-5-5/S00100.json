@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "CLFormer is a lightweight transformer for bearing fault diagnosis, evaluated on a self-made real test-rig dataset, so C1, C2, C3 and C5 are met. However, lightweight is measured only by parameters and FLOPs. The text reports no deployment or inference on any embedded or edge device, and it frames deployment only as future practical goals. Under the strict rule, C4 is not shown, so the article is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machinery bearings (test rig)",
+  "sensors": "accelerometer (single sensor, voltage output ±5 V)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00100",
+  "title": "clformer: a lightweight transformer based on convolutional embedding and linear self-attention with strong robustness for bearing fault diagnosis under limited sample conditions",
+  "file": "S00100 - clformer a lightweight transformer based on convolutional embedding and linear self-attention with strong robustness for bearing fault diagno.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED APPROACH",
+    "method: IV. EXPERIMENTAL PROCEDURE",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 31399,
+  "truncated": false,
+  "input_tokens": 13139,
+  "output_tokens": 356,
+  "usage": {
+    "input_tokens": 13139,
+    "output_tokens": 356,
+    "estimated_cost_usd": 0.029838,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"CLFormer is a lightweight transformer for bearing fault diagnosis, evaluated on a self-made real test-rig dataset, so C1, C2, C3 and C5 are met. However, lightweight is measured only by parameters and FLOPs. The text reports no deployment or inference on any embedded or edge device, and it frames deployment only as future practical goals. Under the strict rule, C4 is not shown, so the article is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating machinery bearings (test rig)\",\"sensors\":\"accelerometer (single sensor, voltage output ±5 V)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

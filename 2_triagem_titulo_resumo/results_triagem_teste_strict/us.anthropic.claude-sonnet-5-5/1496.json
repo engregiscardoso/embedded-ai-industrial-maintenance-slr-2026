@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract is about IIoT-enabled predictive maintenance of aircraft using LSTM and RNN models, and it reports 98.9% accuracy. It never mentions edge, embedded or on-device inference, and the cloud/server option is not excluded either. Under the decision rule only C1-C3 need to be MET and C4 NR is not exclusionary, but aviation as an industrial context (C1) is borderline and the data source is vague, so a strict reviewer would exclude.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "aircraft systems",
+  "sensors": "NR",
+  "signals": "aircraft sensor data (flight systems)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:27:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1845,
+  "output_tokens": 341,
+  "article_id": "1496",
+  "doi": "10.1109/I3CTCON68242.2026.11508084",
+  "title": "IoT Enabled Predictive Maintenance in Aviation using LSTM and RNN Models",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract is about IIoT-enabled predictive maintenance of aircraft using LSTM and RNN models, and it reports 98.9% accuracy. It never mentions edge, embedded or on-device inference, and the cloud/server option is not excluded either. Under the decision rule only C1-C3 need to be MET and C4 NR is not exclusionary, but aviation as an industrial context (C1) is borderline and the data source is vague, so a strict reviewer would exclude.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"aircraft systems\",\"sensors\":\"NR\",\"signals\":\"aircraft sensor data (flight systems)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

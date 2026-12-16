@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET), C4 (NOT_MET)",
+  "justification": "The model predicts machined-part rejection from surface roughness, temperature, and vibration rather than equipment faults or health, so maintenance is not demonstrated as the evaluated task. The abstract states that the regression-tree model runs in the cloud, not on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Haas CNC turning centre",
+  "sensors": "Temperature and vibration sensors; models NR",
+  "signals": "Temperature, vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:53:44-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 995,
+  "output_tokens": 564,
+  "article_id": "1336",
+  "doi": "10.1109/ICE.2018.8436307",
+  "title": "an industry 4.0-enabled low cost predictive maintenance approach for smes",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NOT_MET), C4 (NOT_MET)\",\"justification\":\"The model predicts machined-part rejection from surface roughness, temperature, and vibration rather than equipment faults or health, so maintenance is not demonstrated as the evaluated task. The abstract states that the regression-tree model runs in the cloud, not on embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Haas CNC turning centre\",\"sensors\":\"Temperature and vibration sensors; models NR\",\"signals\":\"Temperature, vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

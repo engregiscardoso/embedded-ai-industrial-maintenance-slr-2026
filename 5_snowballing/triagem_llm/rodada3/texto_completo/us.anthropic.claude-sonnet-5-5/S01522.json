@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Bearing fault diagnosis on a physical motor test bench using a lightweight transformer-CNN (XACNN, 7.6k params) that is deployed and run on an Android smartphone (TFLite) for on-device inference. Data are real acoustic recordings from the bench, with noise added for robustness testing. The publication is a peer-reviewed IEEE Sensors Journal paper (2023).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Oppo Reno 5 Pro smartphone (Android, TFLite)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "motor bearings (inner ring, outer ring, ball faults) on a test rig",
+  "sensors": "smartphone microphone (44.1 kHz, 50 cm from bearing)",
+  "signals": "acoustic emission/sound, with FFT absolute-value spectra",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01522",
+  "title": "a lightweight transformer with strong robustness application in portable bearing fault diagnosis",
+  "file": "S01522 - a lightweight transformer with strong robustness application in portable bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PRELIMINARIES",
+    "results: V. RESULTS AND DISCUSSIONS",
+    "conclusion: VI. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 32040,
+  "truncated": false,
+  "input_tokens": 13005,
+  "output_tokens": 398,
+  "usage": {
+    "input_tokens": 13005,
+    "output_tokens": 398,
+    "estimated_cost_usd": 0.02999,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Bearing fault diagnosis on a physical motor test bench using a lightweight transformer-CNN (XACNN, 7.6k params) that is deployed and run on an Android smartphone (TFLite) for on-device inference. Data are real acoustic recordings from the bench, with noise added for robustness testing. The publication is a peer-reviewed IEEE Sensors Journal paper (2023).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Oppo Reno 5 Pro smartphone (Android, TFLite)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motor bearings (inner ring, outer ring, ball faults) on a test rig\",\"sensors\":\"smartphone microphone (44.1 kHz, 50 cm from bearing)\",\"signals\":\"acoustic emission/sound, with FFT absolute-value spectra\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

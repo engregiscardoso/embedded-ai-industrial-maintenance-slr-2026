@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is on rolling bearing fault diagnosis (industrial, maintenance, CNN implemented). The model is lightweight and aimed at IIoT applicability, but the abstract does not report deployment or inference on embedded or edge hardware. The decision rule says NR in C4 alone is not a reason to exclude, so this is borderline. Strictly, lightweight design without edge deployment is not enough to mark C4 as MET, but nothing is NOT_MET, so INCLUDE is the rule-consistent outcome.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:08:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1944,
+  "output_tokens": 668,
+  "article_id": "S01327",
+  "doi": "10.1109/access.2020.3041735",
+  "title": "Enhanced Lightweight Multiscale Convolutional Neural Network for Rolling Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is on rolling bearing fault diagnosis (industrial, maintenance, CNN implemented). The model is lightweight and aimed at IIoT applicability, but the abstract does not report deployment or inference on embedded or edge hardware. The decision rule says NR in C4 alone is not a reason to exclude, so this is borderline. Strictly, lightweight design without edge deployment is not enough to mark C4 as MET, but nothing is NOT_MET, so INCLUDE is the rule-consistent outcome.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: following the decision rule strictly (C1, C2, C3 MET and none of C4, C5, C6 NOT_MET), the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Rolling bearing fault diagnosis with a lightweight multiscale CNN in an industrial/IIoT context, evaluated on a bearing dataset. Edge deployment is not explicitly stated (C4 NR), but NR is not grounds for exclusion under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

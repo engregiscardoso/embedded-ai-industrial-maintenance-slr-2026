@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The evaluation used only a synthetic SCADA dataset of 100,000 records, so C5 is NOT_MET. The architecture (Kafka and Spark streaming) is not shown to run on embedded or edge hardware. Maintenance is also not clearly the central focus, since the work is anomaly detection for process supervision.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "spiral steel pipe manufacturing line (motors, temperature sensors)",
+  "sensors": "NR",
+  "signals": "temperature, motor current, sensor drift",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:08:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2122,
+  "output_tokens": 311,
+  "article_id": "582",
+  "doi": "10.21272/JES.2025.12(2).B1",
+  "title": "enhanced super scada architecture with integrated predictive analytics for spiral steel pipe manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The evaluation used only a synthetic SCADA dataset of 100,000 records, so C5 is NOT_MET. The architecture (Kafka and Spark streaming) is not shown to run on embedded or edge hardware. Maintenance is also not clearly the central focus, since the work is anomaly detection for process supervision.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"spiral steel pipe manufacturing line (motors, temperature sensors)\",\"sensors\":\"NR\",\"signals\":\"temperature, motor current, sensor drift\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

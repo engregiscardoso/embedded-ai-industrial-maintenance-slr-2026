@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1, C5",
+  "justification": "The paper focuses on PCB integrity monitoring with embedded AI (lightweight model on Raspberry Pi) for biomedical/electromedical devices and mentions predictive maintenance with >97% classification accuracy. However, the context is biomedical rather than industrial/manufacturing/IIoT (C1 NOT_MET), and validation is explicitly simulation-based with no real equipment data (C5 NOT_MET).",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "PCB in biomedical devices",
+  "sensors": "Hall-effect current sensor",
+  "signals": "current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T22:07:43-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1278,
+  "output_tokens": 237,
+  "article_id": "1490",
+  "doi": "10.3390/electronics15040833",
+  "title": "Design and Simulation-Based Validation of an Embedded Acquisition Architecture for In Situ PCB Integrity Monitoring in Biomedical Devices",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1, C5\",\n  \"justification\": \"The paper focuses on PCB integrity monitoring with embedded AI (lightweight model on Raspberry Pi) for biomedical/electromedical devices and mentions predictive maintenance with >97% classification accuracy. However, the context is biomedical rather than industrial/manufacturing/IIoT (C1 NOT_MET), and validation is explicitly simulation-based with no real equipment data (C5 NOT_MET).\",\n  \"criteria_status\": {\n    \"C1\": \"NOT_MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"PCB in biomedical devices\",\n  \"sensors\": \"Hall-effect current sensor\",\n  \"signals\": \"current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

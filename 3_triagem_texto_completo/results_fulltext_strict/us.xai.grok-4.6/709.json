@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study implements a hybrid TCN plus gradient-boosting model for fault classification and RUL estimation on 23 CNC milling machines in an IIoT plant, using real multi-sensor telemetry and evaluating inference on a Raspberry Pi 4. C1–C3 are therefore MET and C4–C5 are MET, so the paper meets the inclusion rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (1.5 GHz ARM Cortex-A53, 4 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC milling machines (cross-domain tests also on hydraulic pumps, air compressors, bearing units)",
+  "sensors": "118 sensors per machine (vibration, temperature, acoustic emission, electrical load, spindle speed)",
+  "signals": "vibration, temperature, acoustic, current/electrical load, spindle speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:14:51-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "709",
+  "title": "hybrid machine learning and ai model for predictive maintenance in industrial iot environments",
+  "file": "Hybrid_Machine_Learning_and_AI_Model_for_Predictive_Maintenance_in_Industrial_IoT_Environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 15966,
+  "truncated": false,
+  "input_tokens": 4511,
+  "output_tokens": 2888,
+  "usage": {
+    "input_tokens": 4511,
+    "output_tokens": 2888,
+    "estimated_cost_usd": 0.028985,
+    "latency_s": 36.1
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The study implements a hybrid TCN plus gradient-boosting model for fault classification and RUL estimation on 23 CNC milling machines in an IIoT plant, using real multi-sensor telemetry and evaluating inference on a Raspberry Pi 4. C1–C3 are therefore MET and C4–C5 are MET, so the paper meets the inclusion rule.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 4 Model B (1.5 GHz ARM Cortex-A53, 4 GB RAM)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"CNC milling machines (cross-domain tests also on hydraulic pumps, air compressors, bearing units)\",\n  \"sensors\": \"118 sensors per machine (vibration, temperature, acoustic emission, electrical load, spindle speed)\",\n  \"signals\": \"vibration, temperature, acoustic, current/electrical load, spindle speed\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET)",
+  "justification": "The paper implements an embedded ANN to classify sensor readings and demonstrates energy harvesting, but it does not evaluate fault detection, diagnosis, prognosis, or equipment health monitoring. Predictive maintenance is stated as an intended application rather than an evaluated maintenance task.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ATmega32U4 microcontroller with BLE chip",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "Wireless current sensor; temperature is mentioned as a possible sensor input",
+  "signals": "Current; temperature is mentioned as a possible input",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:22:52-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1335",
+  "title": "smart self-sufficient wireless current sensor",
+  "file": "Smart_Self-Sufficient_Wireless_Current_Sensor.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SIGNAL PROCESSING",
+    "conclusion: CONCLUSION"
+  ],
+  "chars_sent": 22905,
+  "truncated": false,
+  "input_tokens": 5926,
+  "output_tokens": 914,
+  "usage": {
+    "input_tokens": 5926,
+    "output_tokens": 914,
+    "estimated_cost_usd": 0.00105,
+    "latency_s": 7.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NOT_MET)\",\"justification\":\"The paper implements an embedded ANN to classify sensor readings and demonstrates energy harvesting, but it does not evaluate fault detection, diagnosis, prognosis, or equipment health monitoring. Predictive maintenance is stated as an intended application rather than an evaluated maintenance task.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ATmega32U4 microcontroller with BLE chip\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"Wireless current sensor; temperature is mentioned as a possible sensor input\",\"signals\":\"Current; temperature is mentioned as a possible input\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

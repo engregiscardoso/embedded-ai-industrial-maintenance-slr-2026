@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study implements a lightweight 1D-CNN for motor current signature analysis with on-device TinyML inference on a microcontroller, for predictive diagnosis of industrial electric motors. The prototype was evaluated with a dataset and resource profiling. The abstract does not say whether the data came from a physical bench or were simulated, so C5 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (microcontroller, model not specified)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electric motor",
+  "sensors": "non-invasive current transducer",
+  "signals": "motor current (RMS in overlapping windows)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:22:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1826,
+  "output_tokens": 319,
+  "article_id": "S00390",
+  "doi": "10.36825/riti.13.30.006",
+  "title": "Diagnóstico predictivo de motores eléctricos basado en TinyML y análisis de firma de corriente",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study implements a lightweight 1D-CNN for motor current signature analysis with on-device TinyML inference on a microcontroller, for predictive diagnosis of industrial electric motors. The prototype was evaluated with a dataset and resource profiling. The abstract does not say whether the data came from a physical bench or were simulated, so C5 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (microcontroller, model not specified)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electric motor\",\"sensors\":\"non-invasive current transducer\",\"signals\":\"motor current (RMS in overlapping windows)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

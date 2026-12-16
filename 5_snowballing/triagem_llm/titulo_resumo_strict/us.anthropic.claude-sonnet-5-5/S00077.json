@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Machine fault diagnosis from operating sound in an industrial IIoT setting. Supervised ML models (LPC/MFCC features) are deployed on fog servers such as industrial controllers or micro data centers, which counts as local edge/fog inference. The abstract does not say whether the data are real, though the sound is recorded at different SNR levels.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Fog server: industrial controller unit / micro data center (specific model NR)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial machines (generic), classified by operating sound",
+  "sensors": "Audio sensors (microphones; models NR)",
+  "signals": "acoustic (LPC and MFCC features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:09:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1821,
+  "output_tokens": 347,
+  "article_id": "S00077",
+  "doi": "10.1109/tii.2021.3056076",
+  "title": "Fog-Based Intelligent Machine Malfunction Monitoring System for Industry 4.0",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Machine fault diagnosis from operating sound in an industrial IIoT setting. Supervised ML models (LPC/MFCC features) are deployed on fog servers such as industrial controllers or micro data centers, which counts as local edge/fog inference. The abstract does not say whether the data are real, though the sound is recorded at different SNR levels.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Fog server: industrial controller unit / micro data center (specific model NR)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial machines (generic), classified by operating sound\",\"sensors\":\"Audio sensors (microphones; models NR)\",\"signals\":\"acoustic (LPC and MFCC features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

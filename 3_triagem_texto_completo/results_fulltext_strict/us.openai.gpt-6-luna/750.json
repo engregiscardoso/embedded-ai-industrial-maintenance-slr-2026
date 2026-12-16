@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates trained classification models for predictive maintenance of peristaltic pumps using real public data recorded from physical biomedical equipment. It evaluates no-code Edge AI frameworks intended to deploy models on embedded/edge devices, including a generic ARM Cortex M4 target; the article is a 2025 journal paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Generic ARM Cortex M4 target; actual device used for the framework tests is NR",
+  "inference_location": "edge",
+  "training_location": "cloud and workstation (framework-dependent)",
+  "data_origin": "real public (recorded from physical biomedical equipment)",
+  "monitored_equipment": "Peristaltic pumps in a hydraulic block from biomedical equipment",
+  "sensors": "LIS2MSL magnetometer; LSM6DSOX accelerometer",
+  "signals": "Magnetometer and accelerometer data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:48-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "750",
+  "title": "no-code edge artificial intelligence frameworks comparison using a multi-sensor predictive maintenance dataset",
+  "file": "no-code edge artificial intelligence frameworks comparison using a multi-sensor predictive maintenance dataset.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 47395,
+  "truncated": false,
+  "input_tokens": 13174,
+  "output_tokens": 1024,
+  "usage": {
+    "input_tokens": 13174,
+    "output_tokens": 1024,
+    "estimated_cost_usd": 0.001829,
+    "latency_s": 8.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates trained classification models for predictive maintenance of peristaltic pumps using real public data recorded from physical biomedical equipment. It evaluates no-code Edge AI frameworks intended to deploy models on embedded/edge devices, including a generic ARM Cortex M4 target; the article is a 2025 journal paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Generic ARM Cortex M4 target; actual device used for the framework tests is NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud and workstation (framework-dependent)\",\"data_origin\":\"real public (recorded from physical biomedical equipment)\",\"monitored_equipment\":\"Peristaltic pumps in a hydraulic block from biomedical equipment\",\"sensors\":\"LIS2MSL magnetometer; LSM6DSOX accelerometer\",\"signals\":\"Magnetometer and accelerometer data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

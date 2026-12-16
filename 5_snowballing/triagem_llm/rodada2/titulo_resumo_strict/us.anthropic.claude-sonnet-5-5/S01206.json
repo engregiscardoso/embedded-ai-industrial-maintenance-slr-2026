@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Deep temporal NN models (RNN, LSTM, GRU, TCN, MS-TCN) were trained on experimental data from a steel manufacturing plant for hydraulic valve health monitoring and leak detection. Real-time constraints for edge deployment were assessed with FLOPs and inference latency, but actual deployment on edge hardware is not clearly shown, so C4 is only weakly met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "two-stage proportional cartridge hydraulic valve",
+  "sensors": "NR",
+  "signals": "NR (valve input-output dynamics, pressure/flow likely)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1825,
+  "output_tokens": 342,
+  "article_id": "S01206",
+  "doi": "10.1109/etfa68377.2026.11725093",
+  "title": "Recurrent and Convolutional Temporal Neural Networks for State Detection of a Hydraulic Valve in the Steel Industry",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Deep temporal NN models (RNN, LSTM, GRU, TCN, MS-TCN) were trained on experimental data from a steel manufacturing plant for hydraulic valve health monitoring and leak detection. Real-time constraints for edge deployment were assessed with FLOPs and inference latency, but actual deployment on edge hardware is not clearly shown, so C4 is only weakly met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"two-stage proportional cartridge hydraulic valve\",\"sensors\":\"NR\",\"signals\":\"NR (valve input-output dynamics, pressure/flow likely)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

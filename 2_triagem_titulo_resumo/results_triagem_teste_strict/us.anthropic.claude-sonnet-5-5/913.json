@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C2 (weak)",
+  "justification": "The study applies random forest to IoT-collected PV data (temperature, radiation, voltage) for performance classification and anomaly detection. Predictive maintenance is only mentioned as a benefit, and the main focus is on efficiency monitoring. The abstract does not say that inference runs on an embedded or edge device, so it appears to be IoT monitoring with the model run elsewhere. PV systems are also a borderline industrial context. The core criteria are not clearly met.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "photovoltaic system",
+  "sensors": "temperature, solar radiation, voltage and current sensors (models not given)",
+  "signals": "temperature, solar radiation, voltage, current, power",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:21:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1826,
+  "output_tokens": 372,
+  "article_id": "913",
+  "doi": "10.1049/icp.2025.0282",
+  "title": "classification of random forest method on photovoltaic temperature and iot monitoring for energy conversion",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C2 (weak)\",\"justification\":\"The study applies random forest to IoT-collected PV data (temperature, radiation, voltage) for performance classification and anomaly detection. Predictive maintenance is only mentioned as a benefit, and the main focus is on efficiency monitoring. The abstract does not say that inference runs on an embedded or edge device, so it appears to be IoT monitoring with the model run elsewhere. PV systems are also a borderline industrial context. The core criteria are not clearly met.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"photovoltaic system\",\"sensors\":\"temperature, solar radiation, voltage and current sensors (models not given)\",\"signals\":\"temperature, solar radiation, voltage, current, power\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

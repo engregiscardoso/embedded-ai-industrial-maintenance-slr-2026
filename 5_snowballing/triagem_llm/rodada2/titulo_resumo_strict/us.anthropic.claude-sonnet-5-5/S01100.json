@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies an unsupervised autoencoder for anomaly detection and health monitoring of BLDC fuel pumps on gas turbine testbeds. Inference runs in real time on an STM32 microcontroller (TinyML), and the data are real, collected from the testbeds.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 microcontroller platform",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BLDC fuel pump of a gas turbine engine",
+  "sensors": "NR",
+  "signals": "electrical-mechanical-hydraulic pump operating logs (48 handcrafted statistical, energetic, derivative and autocorrelation features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:37:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2154,
+  "output_tokens": 333,
+  "article_id": "S01100",
+  "doi": "10.1109/access.2026.3683502",
+  "title": "From Dataset to Deployment: A Full-Stack Autoencoder-Based Anomaly Detection Pipeline for Gas Turbine BLDC Fuel Pumps",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies an unsupervised autoencoder for anomaly detection and health monitoring of BLDC fuel pumps on gas turbine testbeds. Inference runs in real time on an STM32 microcontroller (TinyML), and the data are real, collected from the testbeds.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32 microcontroller platform\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BLDC fuel pump of a gas turbine engine\",\"sensors\":\"NR\",\"signals\":\"electrical-mechanical-hydraulic pump operating logs (48 handcrafted statistical, energetic, derivative and autocorrelation features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

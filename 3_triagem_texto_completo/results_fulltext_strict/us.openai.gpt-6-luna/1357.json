@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4; C5 and C6 are NR but do not trigger exclusion",
+  "justification": "The study centers on industrial predictive-maintenance anomaly detection and implements an LSTM autoencoder on a Raspberry Pi for edge screening, with cloud-based verification. It evaluates the system on a public dataset, but the provided text does not establish the data’s physical origin or explicitly state peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (64-bit, 1GB RAM)",
+  "inference_location": "edge and cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR (temperature, vibration, and humidity are mentioned as general industrial sensor examples)",
+  "signals": "Multivariate telemetry time series; specific signal channels are NR",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:23:41-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1357",
+  "title": "ECLAD: An Edge-Cloud Collaborative Agentic Framework for Interpretable Anomaly Detection in Predictive Maintenance",
+  "file": "eclad an edge-cloud collaborative agentic framework for interpretable anomaly detection in predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Framework",
+    "method: 3 Implementation",
+    "method: 6 Ethical Use of Data and Informed Consent",
+    "results: 4 Demonstration and Results",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 16635,
+  "truncated": false,
+  "input_tokens": 4312,
+  "output_tokens": 1094,
+  "usage": {
+    "input_tokens": 4312,
+    "output_tokens": 1094,
+    "estimated_cost_usd": 0.000978,
+    "latency_s": 9.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4; C5 and C6 are NR but do not trigger exclusion\",\"justification\":\"The study centers on industrial predictive-maintenance anomaly detection and implements an LSTM autoencoder on a Raspberry Pi for edge screening, with cloud-based verification. It evaluates the system on a public dataset, but the provided text does not establish the data’s physical origin or explicitly state peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (64-bit, 1GB RAM)\",\"inference_location\":\"edge and cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR (temperature, vibration, and humidity are mentioned as general industrial sensor examples)\",\"signals\":\"Multivariate telemetry time series; specific signal channels are NR\",\"maintenance_type\":\"BOTH\"}"
+}

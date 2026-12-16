@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The system monitors water quality (turbidity) and filters it automatically; it is not equipment maintenance, diagnosis or prognosis. The IQR anomaly detection is a simple statistical method on an ESP32, and 'potential sensor failure' is only a side remark. The context is smart water management, not industrial machine maintenance.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "water quality / filtration system",
+  "sensors": "turbidity sensor",
+  "signals": "turbidity",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:19:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1859,
+  "output_tokens": 298,
+  "article_id": "848",
+  "doi": "10.1109/ICISS66954.2025.11389483",
+  "title": "iot sensors for detecting and filtering water impurities in smart water",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The system monitors water quality (turbidity) and filters it automatically; it is not equipment maintenance, diagnosis or prognosis. The IQR anomaly detection is a simple statistical method on an ESP32, and 'potential sensor failure' is only a side remark. The context is smart water management, not industrial machine maintenance.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"water quality / filtration system\",\"sensors\":\"turbidity sensor\",\"signals\":\"turbidity\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

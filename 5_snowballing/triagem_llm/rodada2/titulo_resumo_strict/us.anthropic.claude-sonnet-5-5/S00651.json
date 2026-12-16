@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about induction motor fault diagnosis (bearing and electrical faults) using MODWT and a lightweight 1-D CNN on measured stator current. C1, C2 and C3 are met and the data come from physical motors. However, the abstract never says the model runs on embedded or edge hardware. 'Lightweight' alone does not establish this, so C4 is NR. Under the decision rule, NR in C4 is not a reason to exclude, so the strict INCLUDE condition (C1-C3 MET, none NOT_MET) holds.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "1 hp induction motor powered by grid and ASD (bearing outer race, turn-to-turn and phase-to-ground faults)",
+  "sensors": "stator current sensors (models NR)",
+  "signals": "stator current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:17:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1849,
+  "output_tokens": 791,
+  "article_id": "S00651",
+  "doi": "10.1109/tii.2021.3120975",
+  "title": "Diagnostic of Combined Mechanical and Electrical Faults in ASD-Powered Induction Motor Using MODWT and a Lightweight 1-D CNN",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about induction motor fault diagnosis (bearing and electrical faults) using MODWT and a lightweight 1-D CNN on measured stator current. C1, C2 and C3 are met and the data come from physical motors. However, the abstract never says the model runs on embedded or edge hardware. 'Lightweight' alone does not establish this, so C4 is NR. Under the decision rule, NR in C4 is not a reason to exclude, so the strict INCLUDE condition (C1-C3 MET, none NOT_MET) holds.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1 hp induction motor powered by grid and ASD (bearing outer race, turn-to-turn and phase-to-ground faults)\",\"sensors\":\"stator current sensors (models NR)\",\"signals\":\"stator current\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: the decision rule gives INCLUDE here, so the JSON above is inconsistent with its own justification. The corrected final answer is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Induction motor fault diagnosis (bearing, turn-to-turn and phase-to-ground faults) using MODWT and a lightweight 1-D CNN on measured stator currents. C1, C2 and C3 are met, and C5 is met by the real motor data. C4 is NR because the abstract does not mention embedded or edge deployment, but NR is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1 hp induction motor powered by grid and ASD (bearing outer race, turn-to-turn and phase-to-ground faults)\",\"sensors\":\"stator current sensors (models NR)\",\"signals\":\"stator current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

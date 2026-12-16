@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight attention network for planetary gearbox fault diagnosis, validated on real test-rig data. The text never reports deploying or running inference on any embedded or edge hardware. It only claims the model is 'suitable for resource-constrained environments' based on complexity analysis. Because C4 is not demonstrated, the study cannot be treated as Embedded/Edge AI, so it is excluded despite C1-C3 being met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "planetary gearbox (wind turbine drivetrain test rig) and bearing",
+  "sensors": "x- and y-axis vibration sensors, encoder, motor torque signal",
+  "signals": "vibration, encoder, torque",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01741",
+  "title": "a lightweight multihead attention network with hierarchical cross-modal fusion for planetary gearbox fault diagnosis",
+  "file": "S01741 - a lightweight multihead attention network with hierarchical cross-modal fusion for planetary gearbox fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHOD",
+    "results: IV. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 48454,
+  "truncated": false,
+  "input_tokens": 18674,
+  "output_tokens": 367,
+  "usage": {
+    "input_tokens": 18674,
+    "output_tokens": 367,
+    "estimated_cost_usd": 0.041018,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight attention network for planetary gearbox fault diagnosis, validated on real test-rig data. The text never reports deploying or running inference on any embedded or edge hardware. It only claims the model is 'suitable for resource-constrained environments' based on complexity analysis. Because C4 is not demonstrated, the study cannot be treated as Embedded/Edge AI, so it is excluded despite C1-C3 being met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"planetary gearbox (wind turbine drivetrain test rig) and bearing\",\"sensors\":\"x- and y-axis vibration sensors, encoder, motor torque signal\",\"signals\":\"vibration, encoder, torque\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

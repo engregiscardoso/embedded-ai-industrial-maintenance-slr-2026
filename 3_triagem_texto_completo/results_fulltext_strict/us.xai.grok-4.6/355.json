@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper addresses aerospace-industry relay contacts via a physical surge-load test bench, implements a CNN-Transformer for RUL/degradation prognosis as the core contribution, and explicitly indicates suitability for embedded/edge inference; validation uses real experimental-bench signals.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electromagnetic relay contacts (AgSnO2)",
+  "sensors": "pressure transducer, Hall-effect current sensor (plus voltage/force/resistance acquisition)",
+  "signals": "current, voltage, force, contact resistance, arcing energy, bounce energy",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:21:47-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "355",
+  "title": "cnn-transformer-based lifetime prediction and degradation modeling of electromagnetic relay contacts for aerospace materials",
+  "file": "cnn-transformer-based lifetime prediction and degradation modeling of electromagnetic relay contacts for aerospace materials.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Data acquisition",
+    "method: 3 Model overview",
+    "results: 4 Prediction analysis",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 29285,
+  "truncated": false,
+  "input_tokens": 6850,
+  "output_tokens": 2541,
+  "usage": {
+    "input_tokens": 6850,
+    "output_tokens": 2541,
+    "estimated_cost_usd": 0.031841,
+    "latency_s": 25.8
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper addresses aerospace-industry relay contacts via a physical surge-load test bench, implements a CNN-Transformer for RUL/degradation prognosis as the core contribution, and explicitly indicates suitability for embedded/edge inference; validation uses real experimental-bench signals.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"electromagnetic relay contacts (AgSnO2)\",\n \"sensors\": \"pressure transducer, Hall-effect current sensor (plus voltage/force/resistance acquisition)\",\n \"signals\": \"current, voltage, force, contact resistance, arcing energy, bounce energy\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

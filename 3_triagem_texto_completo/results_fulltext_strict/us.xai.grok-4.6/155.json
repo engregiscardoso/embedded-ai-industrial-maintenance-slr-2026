@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements CycleGAN and LMS-ConvNet for wear-debris classification as a core component of mechanical fault diagnosis and predictive maintenance, using real oil-sample images from a physical OWDVS test bench and deploying inference on the RK3588 edge chip.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "RK3588",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "mechanical equipment (lubricating-oil wear debris)",
+  "sensors": "OWDVS optical imaging system",
+  "signals": "optical images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:34-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "155",
+  "title": "lms-convnet: a cyclegan-augmented lightweight recognition model for wear debris",
+  "file": "LMS-ConvNet_A_CycleGAN-Augmented_Lightweight_Recognition_Model_for_Wear_Debris.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. METHODOLOGY",
+    "results: IV. EXPERIMENTS AND RESULT ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 26543,
+  "truncated": false,
+  "input_tokens": 6602,
+  "output_tokens": 1828,
+  "usage": {
+    "input_tokens": 6602,
+    "output_tokens": 1828,
+    "estimated_cost_usd": 0.026589,
+    "latency_s": 14.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements CycleGAN and LMS-ConvNet for wear-debris classification as a core component of mechanical fault diagnosis and predictive maintenance, using real oil-sample images from a physical OWDVS test bench and deploying inference on the RK3588 edge chip.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"RK3588\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"mechanical equipment (lubricating-oil wear debris)\",\n  \"sensors\": \"OWDVS optical imaging system\",\n  \"signals\": \"optical images\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

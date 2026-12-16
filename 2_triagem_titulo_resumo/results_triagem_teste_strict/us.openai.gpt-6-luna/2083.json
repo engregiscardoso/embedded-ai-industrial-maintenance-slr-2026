@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR), C4 (NOT_MET)",
+  "justification": "The abstract describes vibration analysis using FFTs, trend analysis, and comparison against expected profiles, but does not report an implemented AI/ML model (C3 NR). Sensor data are forwarded to a central server for analysis, while the motes and gateways acquire, aggregate, and transport data; thus inference is not reported as running on embedded or edge hardware (C4 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Battery-powered motes and line-powered gateways; model inference on these devices is not reported",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Pumps and other equipment in an Intel fabrication plant's ultra-pure water facility",
+  "sensors": "Vibration sensors and RPM sensor; models NR",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:57:35-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1456,
+  "output_tokens": 769,
+  "article_id": "2083",
+  "doi": "10.1145/1031495.1031567",
+  "title": "Sensor networks in Intel fabrication plants",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C3 (NR), C4 (NOT_MET)\",\n  \"justification\": \"The abstract describes vibration analysis using FFTs, trend analysis, and comparison against expected profiles, but does not report an implemented AI/ML model (C3 NR). Sensor data are forwarded to a central server for analysis, while the motes and gateways acquire, aggregate, and transport data; thus inference is not reported as running on embedded or edge hardware (C4 NOT_MET).\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"NR\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Battery-powered motes and line-powered gateways; model inference on these devices is not reported\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"Pumps and other equipment in an Intel fabrication plant's ultra-pure water facility\",\n  \"sensors\": \"Vibration sensors and RPM sensor; models NR\",\n  \"signals\": \"Vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

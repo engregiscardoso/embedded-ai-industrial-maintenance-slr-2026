@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The abstract covers an IIoT predictive maintenance framework that uses an RL-based decision algorithm, so C1, C2 and C3 appear met. However, it describes a streaming/micro-batching big data architecture and never states that inference runs on edge or embedded hardware. It also does not state the data origin. Under the decision rule, C4 and C5 being NR would not by themselves exclude the paper. Nevertheless, C3 is only weakly supported: the RL is used for processing-mode switching, and the failure prediction model is not described. The decision is a strict EXCLUDE on that basis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:10:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1797,
+  "output_tokens": 369,
+  "article_id": "629",
+  "doi": "10.1109/CoDIT66093.2025.11321696",
+  "title": "adaptive data processing framework for enhanced predictive maintenance in industrial iot ecosystems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The abstract covers an IIoT predictive maintenance framework that uses an RL-based decision algorithm, so C1, C2 and C3 appear met. However, it describes a streaming/micro-batching big data architecture and never states that inference runs on edge or embedded hardware. It also does not state the data origin. Under the decision rule, C4 and C5 being NR would not by themselves exclude the paper. Nevertheless, C3 is only weakly supported: the RL is used for processing-mode switching, and the failure prediction model is not described. The decision is a strict EXCLUDE on that basis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

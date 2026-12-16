@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET); C4,C6 (NR)",
+  "justification": "The title and abstract identify industrial textile-machine predictive maintenance and report an implemented Random Forest classifier that identifies when the machine needs service. The ESP32 is explicitly used for sensor-data collection, but the inference location and peer-reviewed publication type are not specified; neither is reported as non-compliant.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller (used for sensor-data collection; inference use not stated)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Cloth polishing machine",
+  "sensors": "IR sensor; vibration sensor; cloth length and clip depreciation entered manually",
+  "signals": "Speed (RPM), vibration (mm/sec), cloth length (meters), clip depreciation (count)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:41:25-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1150,
+  "output_tokens": 661,
+  "article_id": "697",
+  "doi": "10.1109/ICSSAS66150.2025.11081301",
+  "title": "predictive maintenance approach in textile industry using machine learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET); C4,C6 (NR)\",\"justification\":\"The title and abstract identify industrial textile-machine predictive maintenance and report an implemented Random Forest classifier that identifies when the machine needs service. The ESP32 is explicitly used for sensor-data collection, but the inference location and peer-reviewed publication type are not specified; neither is reported as non-compliant.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller (used for sensor-data collection; inference use not stated)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Cloth polishing machine\",\"sensors\":\"IR sensor; vibration sensor; cloth length and clip depreciation entered manually\",\"signals\":\"Speed (RPM), vibration (mm/sec), cloth length (meters), clip depreciation (count)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

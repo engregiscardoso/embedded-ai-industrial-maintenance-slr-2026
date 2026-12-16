@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR); decisive: C1 NR",
+  "justification": "The study concerns power converter health monitoring with an SNN that estimates parameters and detects faults, so maintenance and AI are covered. However, it is a benchmark on a buck converter, and the abstract does not make clear that this is an industrial context. Neuromorphic deployment is only projected, not implemented, and the data origin is not stated as real. C1 is strict and not clearly shown, so exclude.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (Intel Loihi 2 / BrainChip Akida only as projected targets)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "synchronous buck power converter (passive components)",
+  "sensors": "NR",
+  "signals": "converter electrical signals with EMI corruption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:50:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1801,
+  "output_tokens": 366,
+  "article_id": "131",
+  "doi": "10.1145/3822454.3822481",
+  "title": "neuromorphic parameter estimation for power converter health monitoring using spiking neural networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR); decisive: C1 NR\",\"justification\":\"The study concerns power converter health monitoring with an SNN that estimates parameters and detects faults, so maintenance and AI are covered. However, it is a benchmark on a buck converter, and the abstract does not make clear that this is an industrial context. Neuromorphic deployment is only projected, not implemented, and the data origin is not stated as real. C1 is strict and not clearly shown, so exclude.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (Intel Loihi 2 / BrainChip Akida only as projected targets)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"synchronous buck power converter (passive components)\",\"sensors\":\"NR\",\"signals\":\"converter electrical signals with EMI corruption\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

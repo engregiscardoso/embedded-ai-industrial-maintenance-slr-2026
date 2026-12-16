@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study covers anomaly detection on industrial induction motors as a first step toward predictive maintenance, using ML models (with FFT/WT features) validated on a custom dataset acquired from real motors. Low-computational-cost models and inference speed are emphasized, but edge deployment is not explicitly stated, so C4 is NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motors (pumps, compressors, fans)",
+  "sensors": "low-cost IoT sensors (vibration, temperature, noise); models NR",
+  "signals": "vibration, temperature, noise (FFT, wavelet, binning features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:18:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1974,
+  "output_tokens": 346,
+  "article_id": "S00667",
+  "doi": "10.3850/978-981-18-8071-1_p578-cd",
+  "title": "Predictive Maintenance Model Based on Anomaly Detection in Induction Motors: A Machine Learning Approach Using Real-Time IoT Data",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study covers anomaly detection on industrial induction motors as a first step toward predictive maintenance, using ML models (with FFT/WT features) validated on a custom dataset acquired from real motors. Low-computational-cost models and inference speed are emphasized, but edge deployment is not explicitly stated, so C4 is NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motors (pumps, compressors, fans)\",\"sensors\":\"low-cost IoT sensors (vibration, temperature, noise); models NR\",\"signals\":\"vibration, temperature, noise (FFT, wavelet, binning features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

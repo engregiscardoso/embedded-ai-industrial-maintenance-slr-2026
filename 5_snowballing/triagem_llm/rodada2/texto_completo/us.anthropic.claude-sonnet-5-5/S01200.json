@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study builds an experimental DC motor test bench with MPU6050, INA219, DS18B20 and IR sensors. FFT features feed an MLP classifier that runs on an ESP32-S3 (quantized, about 20-30 KB, under 100 ms inference) to detect shaft and bearing faults. Data are real bench measurements, and the paper is a peer-reviewed conference paper (ICIPAI 2026). Industrial context is weaker because the target is EV motors, but the bench is a physical motor test setup and the introduction covers industrial motors.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller (plus ESP32 for data acquisition)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC motor (shaft misalignment, bearing fault) as an EV motor model",
+  "sensors": "MPU6050 accelerometer, INA219 current sensor, DS18B20 temperature sensor, IR speed sensor",
+  "signals": "vibration, current, temperature, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01200",
+  "title": "ai-based fault detection in electric vehicle motors using fft-based vibration analysis and edge ai",
+  "file": "S01200 - ai-based fault detection in electric vehicle motors using fft-based vibration analysis and edge ai.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Development Of The Motor Failure Detection Model",
+    "method: 3 Outcomes And Assessment",
+    "results: Dataset Description and Evaluation Methodology.",
+    "conclusion: 4 Conclusions"
+  ],
+  "chars_sent": 30471,
+  "truncated": false,
+  "input_tokens": 11292,
+  "output_tokens": 460,
+  "usage": {
+    "input_tokens": 11292,
+    "output_tokens": 460,
+    "estimated_cost_usd": 0.027184,
+    "latency_s": 4.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study builds an experimental DC motor test bench with MPU6050, INA219, DS18B20 and IR sensors. FFT features feed an MLP classifier that runs on an ESP32-S3 (quantized, about 20-30 KB, under 100 ms inference) to detect shaft and bearing faults. Data are real bench measurements, and the paper is a peer-reviewed conference paper (ICIPAI 2026). Industrial context is weaker because the target is EV motors, but the bench is a physical motor test setup and the introduction covers industrial motors.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 microcontroller (plus ESP32 for data acquisition)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DC motor (shaft misalignment, bearing fault) as an EV motor model\",\"sensors\":\"MPU6050 accelerometer, INA219 current sensor, DS18B20 temperature sensor, IR speed sensor\",\"signals\":\"vibration, current, temperature, speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

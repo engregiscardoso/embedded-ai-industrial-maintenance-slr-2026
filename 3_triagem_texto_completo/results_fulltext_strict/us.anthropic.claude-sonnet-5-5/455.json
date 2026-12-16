@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system runs a U-Net for tool wear detection and a 1D-CNN for temperature compensation on an industrial PC with Intel NCS accelerators next to a CNC machine. Tool wear monitoring is condition monitoring for maintenance decisions and is the main use case, though temperature compensation is more process control than maintenance. Validation data come from a real CNC setup, but the text does not state whether the sources are real or public, and no accuracy figures are reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Industrial PC with Intel Edge Insights for Industrial (EII) and Intel Neural Compute Sticks (NCS, Myriad)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC machine (cutting tool, ball screw, spindle, bearings)",
+  "sensors": "High-resolution camera; thermocouples",
+  "signals": "images; temperature time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "455",
+  "title": "design and implementation of a flexible edge computing architecture for a multi-application industrial inspection system",
+  "file": "Design_and_Implementation_of_a_Flexible_Edge_Computing_Architecture_for_a_Multi-Application_Industrial_Inspection_System.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHOD",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 18813,
+  "truncated": false,
+  "input_tokens": 7429,
+  "output_tokens": 408,
+  "usage": {
+    "input_tokens": 7429,
+    "output_tokens": 408,
+    "estimated_cost_usd": 0.018938,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system runs a U-Net for tool wear detection and a 1D-CNN for temperature compensation on an industrial PC with Intel NCS accelerators next to a CNC machine. Tool wear monitoring is condition monitoring for maintenance decisions and is the main use case, though temperature compensation is more process control than maintenance. Validation data come from a real CNC setup, but the text does not state whether the sources are real or public, and no accuracy figures are reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Industrial PC with Intel Edge Insights for Industrial (EII) and Intel Neural Compute Sticks (NCS, Myriad)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC machine (cutting tool, ball screw, spindle, bearings)\",\"sensors\":\"High-resolution camera; thermocouples\",\"signals\":\"images; temperature time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

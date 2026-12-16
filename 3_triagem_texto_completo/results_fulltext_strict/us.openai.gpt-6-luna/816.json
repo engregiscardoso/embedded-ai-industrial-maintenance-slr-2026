@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study centers on predictive fault detection and maintenance for an oil-and-gas platform pump, and implements GRU, LSTM, and CNN models using pump sensor data. An edge/cloud pipeline is described, but the text does not explicitly locate model inference at the edge; this is NR, not a stated violation. The methodology reports data collected from an instrumented platform pump, although the results also describe the case study as simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "MOL pump",
+  "sensors": "Vibration, bearing temperature, motor current, discharge pressure, flow rate; models NR",
+  "signals": "Vibration, temperature, current, pressure, flow rate",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:05-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "816",
+  "title": "maintenance 5.0: iot-enabled smart maintenance systems in oil & gas",
+  "file": "Maintenance_5.0_IoT-Enabled_Smart_Maintenance_Systems_in_Oil_amp_Gas.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 27703,
+  "truncated": false,
+  "input_tokens": 6658,
+  "output_tokens": 1041,
+  "usage": {
+    "input_tokens": 6658,
+    "output_tokens": 1041,
+    "estimated_cost_usd": 0.001186,
+    "latency_s": 8.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study centers on predictive fault detection and maintenance for an oil-and-gas platform pump, and implements GRU, LSTM, and CNN models using pump sensor data. An edge/cloud pipeline is described, but the text does not explicitly locate model inference at the edge; this is NR, not a stated violation. The methodology reports data collected from an instrumented platform pump, although the results also describe the case study as simulated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"MOL pump\",\"sensors\":\"Vibration, bearing temperature, motor current, discharge pressure, flow rate; models NR\",\"signals\":\"Vibration, temperature, current, pressure, flow rate\",\"maintenance_type\":\"BOTH\"}"
+}

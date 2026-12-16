@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial rotating-shaft unbalance detection task (fault detection) with a DL model (ResNet-CNN) trained on accelerometer data, so C1-C3 are met. However, the abstract does not mention edge, embedded or on-device inference; real-time use is only suggested as a possible application. Under the rules, NR on C4 is not a reason to exclude, but the embedded/edge focus is absent. I judge the decision strictly as EXCLUDE only if a criterion is NOT_MET; here none is NOT_MET, so by the rule it should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating shaft (rotor unbalance)",
+  "sensors": "accelerometer (vibration sensor)",
+  "signals": "vibration (FFT, STFT)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:11:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2057,
+  "output_tokens": 713,
+  "article_id": "S01412",
+  "doi": "10.3390/s23167141",
+  "title": "A New Deep Learning Framework for Imbalance Detection of a Rotating Shaft",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial rotating-shaft unbalance detection task (fault detection) with a DL model (ResNet-CNN) trained on accelerometer data, so C1-C3 are met. However, the abstract does not mention edge, embedded or on-device inference; real-time use is only suggested as a possible application. Under the rules, NR on C4 is not a reason to exclude, but the embedded/edge focus is absent. I judge the decision strictly as EXCLUDE only if a criterion is NOT_MET; here none is NOT_MET, so by the rule it should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating shaft (rotor unbalance)\",\"sensors\":\"accelerometer (vibration sensor)\",\"signals\":\"vibration (FFT, STFT)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection to apply the decision rule consistently:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Rotor unbalance fault detection in industrial rotating machinery is the central focus, with a ResNet-CNN deep learning model trained on real accelerometer data. C4 and C6 are not reported (NR), which is not grounds for exclusion under the rule, and no criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating shaft (rotor unbalance)\",\"sensors\":\"accelerometer (vibration sensor)\",\"signals\":\"vibration (FFT, STFT)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

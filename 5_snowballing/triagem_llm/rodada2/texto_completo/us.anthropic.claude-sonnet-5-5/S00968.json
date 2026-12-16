@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies a 1D-CNN self-supervised auxiliary classifier plus LOF anomaly detection to rotating machinery fault detection on real test-bench and run-to-failure vibration datasets (UOS, HUST, XJTU-SY). Inference time was measured on a Raspberry Pi 4B, with a maximum of 6.77 ms, which supports edge inference. The text does not state the publication venue's peer-review status as a criterion, but the paper is in IEEE Trans. Instrum. Meas. 2025.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery: bearings, rotors, gearboxes (test benches)",
+  "sensors": "accelerometer, Hall sensor (rotating speed)",
+  "signals": "vibration, rotating speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00968",
+  "title": "hybrid approach for machine anomaly detection across diverse operating conditions: combining self-supervised learning with vibration statistics",
+  "file": "S00968 - hybrid approach for machine anomaly detection across diverse operating conditions combining self-supervised learning with vibration statistics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. PERFORMANCE EVALUATION",
+    "results: V. ANALYSIS OF THE PROPOSED METHOD",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 48389,
+  "truncated": false,
+  "input_tokens": 18842,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 18842,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.041754,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies a 1D-CNN self-supervised auxiliary classifier plus LOF anomaly detection to rotating machinery fault detection on real test-bench and run-to-failure vibration datasets (UOS, HUST, XJTU-SY). Inference time was measured on a Raspberry Pi 4B, with a maximum of 6.77 ms, which supports edge inference. The text does not state the publication venue's peer-review status as a criterion, but the paper is in IEEE Trans. Instrum. Meas. 2025.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery: bearings, rotors, gearboxes (test benches)\",\"sensors\":\"accelerometer, Hall sensor (rotating speed)\",\"signals\":\"vibration, rotating speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

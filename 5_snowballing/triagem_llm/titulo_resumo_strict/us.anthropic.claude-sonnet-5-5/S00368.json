@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study performs fault detection on rotating machinery using vibration and motor current signals, with PCA and a distilled XGBoost classifier deployed on an RP2040 microcontroller. Industrial context, maintenance focus, ML use and embedded deployment are all stated. Real data are implied by 'experimental evaluation' but not explicitly described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "RP2040 microcontroller (264 KB RAM, 2 MB Flash)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machinery (motor)",
+  "sensors": "vibration sensor and motor current sensor (models NR)",
+  "signals": "vibration, motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:21:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1998,
+  "output_tokens": 339,
+  "article_id": "S00368",
+  "doi": "10.3390/electronics14183670",
+  "title": "Signal Processing Optimization in Resource-Limited IoT for Fault Prediction in Rotating Machinery",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study performs fault detection on rotating machinery using vibration and motor current signals, with PCA and a distilled XGBoost classifier deployed on an RP2040 microcontroller. Industrial context, maintenance focus, ML use and embedded deployment are all stated. Real data are implied by 'experimental evaluation' but not explicitly described.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"RP2040 microcontroller (264 KB RAM, 2 MB Flash)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating machinery (motor)\",\"sensors\":\"vibration sensor and motor current sensor (models NR)\",\"signals\":\"vibration, motor current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

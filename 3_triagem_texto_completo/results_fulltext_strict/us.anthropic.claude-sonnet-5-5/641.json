@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial equipment fault prediction (rotary machinery, pumps, motors, valves) with a lightweight Transformer and LSTM implemented. Inference and local training run on edge devices (Raspberry Pi 4B, Intel NUC), with federated aggregation in the cloud. Data come from a self-built industrial sensor dataset, which is presumably real, although the abstract also mentions simulated scenarios.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4B, Intel NUC",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "rotary machinery, pump system, motor, control valve",
+  "sensors": "temperature, vibration, current, voltage, pressure, flow (models NR)",
+  "signals": "vibration, current, voltage, temperature, pressure, flow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "641",
+  "title": "fl-transformer: a privacy-preserving approach for predictive maintenance of distributed industrial equipment using multi-sensor edge intelligence",
+  "file": "FL-Transformer_A_Privacy-Preserving_Approach_for_Predictive_Maintenance_of_Distributed_Industrial_Equipment_Using_Multi-Sensor_Edge_Intelligence.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PREVIOUS STUDIES",
+    "results: IV. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 23466,
+  "truncated": false,
+  "input_tokens": 11066,
+  "output_tokens": 382,
+  "usage": {
+    "input_tokens": 11066,
+    "output_tokens": 382,
+    "estimated_cost_usd": 0.025952,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial equipment fault prediction (rotary machinery, pumps, motors, valves) with a lightweight Transformer and LSTM implemented. Inference and local training run on edge devices (Raspberry Pi 4B, Intel NUC), with federated aggregation in the cloud. Data come from a self-built industrial sensor dataset, which is presumably real, although the abstract also mentions simulated scenarios.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4B, Intel NUC\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"rotary machinery, pump system, motor, control valve\",\"sensors\":\"temperature, vibration, current, voltage, pressure, flow (models NR)\",\"signals\":\"vibration, current, voltage, temperature, pressure, flow\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

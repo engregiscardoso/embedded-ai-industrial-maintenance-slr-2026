@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper detects bearing faults in rotating machinery on an experimental test bench. A 1D-ViT model runs on a Zynq-7045 FPGA, with online inference at 0.108 ms and 97.5% accuracy. Data come from real bench experiments with a triboelectric sensor, and the paper is published in Advanced Science (peer-reviewed).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Zynq-7045 FPGA SoC (PS+PL accelerator)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Deep groove ball bearing (SKF 6208) on a motor test rig, with healthy, inner race, outer race and combined faults",
+  "sensors": "Non-invasive single-electrode triboelectric bearing sensor (NSE-TBS); 16-bit ADC; conventional accelerometer for comparison",
+  "signals": "Triboelectric voltage signals (sampled at 12.8 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:53:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01101",
+  "title": "self‐powered bearing sensing and real‐time fault diagnosis enabled by non‐invasive triboelectric sensors and edge ai acceleration",
+  "file": "S01101 - self‐powered bearing sensing and real‐time fault diagnosis enabled by non‐invasive triboelectric sensors and edge ai acceleration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 System Design Methodology",
+    "method: 5 Real-Time Intelligent Bearing Diagnosis Enabled by FPGA Acceleration",
+    "results: 3 Performance Analysis and Evaluation of NSE-TBS Sensing",
+    "results: 4 Sensing Performance and Assessment of NSE-TBS under Complex Conditions",
+    "conclusion: 7 Conclusion"
+  ],
+  "chars_sent": 72481,
+  "truncated": false,
+  "input_tokens": 27113,
+  "output_tokens": 441,
+  "usage": {
+    "input_tokens": 27113,
+    "output_tokens": 441,
+    "estimated_cost_usd": 0.058636,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper detects bearing faults in rotating machinery on an experimental test bench. A 1D-ViT model runs on a Zynq-7045 FPGA, with online inference at 0.108 ms and 97.5% accuracy. Data come from real bench experiments with a triboelectric sensor, and the paper is published in Advanced Science (peer-reviewed).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Zynq-7045 FPGA SoC (PS+PL accelerator)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Deep groove ball bearing (SKF 6208) on a motor test rig, with healthy, inner race, outer race and combined faults\",\"sensors\":\"Non-invasive single-electrode triboelectric bearing sensor (NSE-TBS); 16-bit ADC; conventional accelerometer for comparison\",\"signals\":\"Triboelectric voltage signals (sampled at 12.8 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

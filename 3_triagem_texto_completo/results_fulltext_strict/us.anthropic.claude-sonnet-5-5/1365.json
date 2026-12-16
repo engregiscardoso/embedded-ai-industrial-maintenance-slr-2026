@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is a methodological study of RUL estimation on public bearing and battery datasets. It states explicitly that 'deployment-oriented' does not refer to embedded or edge deployment. All models were trained and run on an x86 workstation CPU. The only edge element is a single-thread latency emulation on that host, not deployment on embedded or edge hardware, so the edge/embedded inference criterion is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (4-core x86 CPU host, single-thread emulation of an edge gateway)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearings (XJTU-SY) and Li-ion battery cells (NASA PCoE, Oxford)",
+  "sensors": "PCB 352C33 accelerometers (horizontal and vertical); battery voltage, current and temperature measurements",
+  "signals": "vibration (25.6 kHz); battery charge-discharge voltage, current and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1365",
+  "title": "A Deployment-Oriented Methodology for Remaining Useful Life Estimation Across Electrical Motors and Battery Benchmarks",
+  "file": "A_Deployment-Oriented_Methodology_for_Remaining_Useful_Life_Estimation_Across_Electrical_Motors_and_Battery_Benchmarks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: I. STATISTICAL SIGNIFICANCE OF THE REPORTED DIFFERENCES",
+    "method: V. LIMITATIONS AND FUTURE WORK",
+    "results: IV. EXPERIMENTAL RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 119999,
+  "truncated": true,
+  "input_tokens": 45920,
+  "output_tokens": 428,
+  "usage": {
+    "input_tokens": 45920,
+    "output_tokens": 428,
+    "estimated_cost_usd": 0.09612,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is a methodological study of RUL estimation on public bearing and battery datasets. It states explicitly that 'deployment-oriented' does not refer to embedded or edge deployment. All models were trained and run on an x86 workstation CPU. The only edge element is a single-thread latency emulation on that host, not deployment on embedded or edge hardware, so the edge/embedded inference criterion is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (4-core x86 CPU host, single-thread emulation of an edge gateway)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling-element bearings (XJTU-SY) and Li-ion battery cells (NASA PCoE, Oxford)\",\"sensors\":\"PCB 352C33 accelerometers (horizontal and vertical); battery voltage, current and temperature measurements\",\"signals\":\"vibration (25.6 kHz); battery charge-discharge voltage, current and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

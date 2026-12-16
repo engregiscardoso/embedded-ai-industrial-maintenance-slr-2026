@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight 1D-CNN for PMSM fault diagnosis (C1, C2, C3 met) and validates it with experiments. The abstract only says the model reduces storage and computation. It never states deployment or inference on embedded or edge hardware, so C4 is NR. Under the decision rule, NR on C4 is not grounds for exclusion, so this should be INCLUDE; however, the lightweight design alone is weak evidence of edge deployment, and on strict reading I mark C4 NR, which still permits inclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "permanent magnet synchronous machine (PMSM)",
+  "sensors": "NR",
+  "signals": "multisource (unspecified) signals fused at data layer",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:13:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1879,
+  "output_tokens": 713,
+  "article_id": "S01460",
+  "doi": "10.1109/tpel.2024.3432163",
+  "title": "Improved Fault Diagnosis Method for Permanent Magnet Synchronous Machine System Based on Lightweight Multisource Information Data Layer Fusion",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight 1D-CNN for PMSM fault diagnosis (C1, C2, C3 met) and validates it with experiments. The abstract only says the model reduces storage and computation. It never states deployment or inference on embedded or edge hardware, so C4 is NR. Under the decision rule, NR on C4 is not grounds for exclusion, so this should be INCLUDE; however, the lightweight design alone is weak evidence of edge deployment, and on strict reading I mark C4 NR, which still permits inclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"permanent magnet synchronous machine (PMSM)\",\"sensors\":\"NR\",\"signals\":\"multisource (unspecified) signals fused at data layer\",\"maintenance_type\":\"NOT IDENTIFIED\"}\n\nCorrection: following the decision rule strictly (C1, C2 and C3 MET, no criterion NOT_MET), the decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"PMSM fault diagnosis with a lightweight 1D-CNN (depthwise separable convolution, global average pooling) is implemented and tested experimentally. Edge deployment is not stated (C4 NR), but NR does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"permanent magnet synchronous machine (PMSM)\",\"sensors\":\"NR\",\"signals\":\"multisource signals fused at data layer (unspecified)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

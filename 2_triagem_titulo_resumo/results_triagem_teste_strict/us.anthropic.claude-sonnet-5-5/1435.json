@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets industrial equipment fault detection and diagnosis (transformers) and implements a GAT-based fault classifier on real vibration data from deployments. The abstract does not say where inference runs, so C4 is NR, which does not justify exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Battery-free RFID backscatter tags with a JFET analog frontend (sensing only; AI hardware NR)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "transformers, industrial equipment",
+  "sensors": "dual-JFET analog frontend with passive RFID tags",
+  "signals": "vibration (micron-level amplitude and frequency)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:25:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1926,
+  "output_tokens": 329,
+  "article_id": "1435",
+  "doi": "10.1109/TMC.2025.3640243",
+  "title": "Battery-Free Monitoring of Micron-Level Vibrations With Sub-Hertz Frequency Accuracy: Toward Robust and Accurate Industrial Sensing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper targets industrial equipment fault detection and diagnosis (transformers) and implements a GAT-based fault classifier on real vibration data from deployments. The abstract does not say where inference runs, so C4 is NR, which does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Battery-free RFID backscatter tags with a JFET analog frontend (sensing only; AI hardware NR)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"transformers, industrial equipment\",\"sensors\":\"dual-JFET analog frontend with passive RFID tags\",\"signals\":\"vibration (micron-level amplitude and frequency)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

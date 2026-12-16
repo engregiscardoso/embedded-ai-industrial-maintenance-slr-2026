@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR (not an exclusion under the decision rule)",
+  "justification": "The study addresses DIT failure prediction in semiconductor wafer-probe manufacturing, implements and evaluates machine-learning classifiers using historical production data, and describes a Python-based prediction deployment. The text does not specify an embedded or edge inference device, but C4 is NR rather than NOT_MET; the paper is identified as an ACM ICBIM 2025 conference publication.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Wafer-probe tester–probercard configurations",
+  "sensors": "NR",
+  "signals": "Test-bin metrics, Statistical Bin Limits, yield metrics, and PASS/FAIL outcomes",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:03-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "60",
+  "title": "selection and application of optimized machine learning models in predicting difference-in-tester (dit) failures in wafer probe for enhanced efficiency in lean semiconductor manufacturing",
+  "file": "selection and application of optimized machine learning models in predicting difference-in-tester dit failures in wafer .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 METHODOLOGY",
+    "results: 4 RESULTS AND DISCUSSION",
+    "conclusion: 5 CONCLUSION AND RECOMMENDATION"
+  ],
+  "chars_sent": 28522,
+  "truncated": false,
+  "input_tokens": 6599,
+  "output_tokens": 598,
+  "usage": {
+    "input_tokens": 6599,
+    "output_tokens": 598,
+    "estimated_cost_usd": 0.000959,
+    "latency_s": 5.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR (not an exclusion under the decision rule)\",\"justification\":\"The study addresses DIT failure prediction in semiconductor wafer-probe manufacturing, implements and evaluates machine-learning classifiers using historical production data, and describes a Python-based prediction deployment. The text does not specify an embedded or edge inference device, but C4 is NR rather than NOT_MET; the paper is identified as an ACM ICBIM 2025 conference publication.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Wafer-probe tester–probercard configurations\",\"sensors\":\"NR\",\"signals\":\"Test-bin metrics, Statistical Bin Limits, yield metrics, and PASS/FAIL outcomes\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

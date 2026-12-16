@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The work implements and compares unsupervised anomaly detectors on unlabeled sensor streams from a real e-coating plant, yet explicitly treats the mapping of those anomalies to equipment faults/failures and the construction of a predictive-maintenance system as future research that is not evaluated in the present study.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "e-coating plant (paint tank, ultrafiltration filters, circulation/heating radiator)",
+  "sensors": "flowmeter FM1, pressure PE1-PE4, temperature TP1-TP2",
+  "signals": "flow, pressure, temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:13:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1181",
+  "title": "unsupervised machine learning approach for anomaly detection in e-coating plant",
+  "file": "unsupervised machine learning approach for anomaly detection in e-coating plant.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PLANT DESCRIPTION",
+    "method: IV. UNSUPERVISED MACHINE LEARNING ALGORITHMS FOR DETECTING PLANT ANOMALIES",
+    "method: V. COMPARISON OF THE ANOMALY DETECTION CAPABILITIES OF EACH OF THE ALGORITHMS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 20915,
+  "truncated": false,
+  "input_tokens": 5254,
+  "output_tokens": 3525,
+  "usage": {
+    "input_tokens": 5254,
+    "output_tokens": 3525,
+    "estimated_cost_usd": 0.034824,
+    "latency_s": 26.5
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C2\",\n \"justification\": \"The work implements and compares unsupervised anomaly detectors on unlabeled sensor streams from a real e-coating plant, yet explicitly treats the mapping of those anomalies to equipment faults/failures and the construction of a predictive-maintenance system as future research that is not evaluated in the present study.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"NOT_MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"e-coating plant (paint tank, ultrafiltration filters, circulation/heating radiator)\",\n \"sensors\": \"flowmeter FM1, pressure PE1-PE4, temperature TP1-TP2\",\n \"signals\": \"flow, pressure, temperature\",\n \"maintenance_type\": \"NOT IDENTIFIED\"}"
+}

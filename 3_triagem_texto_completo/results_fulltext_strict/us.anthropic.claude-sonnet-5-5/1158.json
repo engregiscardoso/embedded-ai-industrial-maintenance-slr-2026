@@ -1,0 +1,47 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Oil and gas bolt inspection (broken/loosened bolts) supports predictive maintenance. A ViT teacher was distilled into a 100k-parameter student (88% accuracy) intended for edge devices in robots. Deployment is stated as feasible, but the hardware is not named and real-time edge inference is not clearly demonstrated. The data is a proprietary real bolt dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial bolts (pipeline flanges, pressure vessels)",
+  "sensors": "NR (camera on robot implied)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1158",
+  "title": "revamping bolt inspection in oil and gas industry: edge-deployed robotic machine vision model applying knowledge distillation",
+  "file": "revamping bolt inspection in oil and gas industry edge-deployed robotic machine vision model applying knowledge distilla.pdf",
+  "sections_status": "partial_no_intro_method_conclusion | SHORT",
+  "sections_used": [
+    "abstract"
+  ],
+  "chars_sent": 3332,
+  "truncated": false,
+  "input_tokens": 2471,
+  "output_tokens": 330,
+  "usage": {
+    "input_tokens": 2471,
+    "output_tokens": 330,
+    "estimated_cost_usd": 0.008242,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Oil and gas bolt inspection (broken/loosened bolts) supports predictive maintenance. A ViT teacher was distilled into a 100k-parameter student (88% accuracy) intended for edge devices in robots. Deployment is stated as feasible, but the hardware is not named and real-time edge inference is not clearly demonstrated. The data is a proprietary real bolt dataset.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial bolts (pipeline flanges, pressure vessels)\",\"sensors\":\"NR (camera on robot implied)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

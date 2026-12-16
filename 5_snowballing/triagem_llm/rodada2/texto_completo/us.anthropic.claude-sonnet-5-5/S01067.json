@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study diagnoses bearing faults in rotating machinery using a distilled 1D-CNN. The CNN runs on a ZYNQ-7045 FPGA, with online tests on a real test bench using an accelerometer. Validation used the real HUST dataset and a lab bench dataset (BUCEA). Gaussian noise was added to the signals, but the signals themselves are real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx ZYNQ-7045 FPGA (HLS-designed CNN accelerator, AD9269 ADC module)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings in rotating machinery (test benches with gearbox/wind turbine drivetrain, motor)",
+  "sensors": "accelerometer with preamplifier and AD9269 ADC (16-bit); CoCo 80X data acquisition for the BUCEA dataset",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:53:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01067",
+  "title": "an efficient fault diagnosis framework for rotating machinery combining progressive knowledge distillation and fpga-based acceleration",
+  "file": "S01067 - an efficient fault diagnosis framework for rotating machinery combining progressive knowledge distillation and fpga-based acceleration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 61575,
+  "truncated": false,
+  "input_tokens": 24155,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 24155,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.05256,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study diagnoses bearing faults in rotating machinery using a distilled 1D-CNN. The CNN runs on a ZYNQ-7045 FPGA, with online tests on a real test bench using an accelerometer. Validation used the real HUST dataset and a lab bench dataset (BUCEA). Gaussian noise was added to the signals, but the signals themselves are real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx ZYNQ-7045 FPGA (HLS-designed CNN accelerator, AD9269 ADC module)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings in rotating machinery (test benches with gearbox/wind turbine drivetrain, motor)\",\"sensors\":\"accelerometer with preamplifier and AD9269 ADC (16-bit); CoCo 80X data acquisition for the BUCEA dataset\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

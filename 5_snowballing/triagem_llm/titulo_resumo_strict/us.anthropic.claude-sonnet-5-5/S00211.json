@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1 (NR)",
+  "justification": "The study implements an improved random forest for battery health diagnostics and anomaly detection, so C2 and C3 are met. However, the abstract gives no evidence of edge or embedded deployment (only 'real-time adaptability' and 'computational efficiency'), and the industrial context is vague (batteries in EVs and energy storage). The core industrial context (C1) is therefore not clearly shown, and the decision rule excludes when C1 is NR.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "lithium-ion batteries",
+  "sensors": "NR",
+  "signals": "SOC, energy efficiency, capacity decline",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:15:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2034,
+  "output_tokens": 341,
+  "article_id": "S00211",
+  "doi": "10.1038/s41598-025-90810-w",
+  "title": "Hybrid machine learning framework for predictive maintenance and anomaly detection in lithium-ion batteries using enhanced random forest",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1 (NR)\",\"justification\":\"The study implements an improved random forest for battery health diagnostics and anomaly detection, so C2 and C3 are met. However, the abstract gives no evidence of edge or embedded deployment (only 'real-time adaptability' and 'computational efficiency'), and the industrial context is vague (batteries in EVs and energy storage). The core industrial context (C1) is therefore not clearly shown, and the decision rule excludes when C1 is NR.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"lithium-ion batteries\",\"sensors\":\"NR\",\"signals\":\"SOC, energy efficiency, capacity decline\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

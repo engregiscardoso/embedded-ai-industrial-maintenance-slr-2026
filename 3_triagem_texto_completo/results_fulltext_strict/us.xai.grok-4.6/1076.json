@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper centers on TinyML autoencoder-based semi-supervised anomaly detection with multi-target domain adaptation for predictive maintenance and condition monitoring in IIoT/factory automation. Models are implemented and evaluated (vs. baselines) on the real ToyADMOS 2 test-bench recordings; the method is explicitly designed as resource-efficient for MCUs even though the reported experiments ran on a workstation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "toy cars",
+  "sensors": "microphone",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:00:07-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1076",
+  "title": "semi-supervised anomaly detection in the tinyml domain through multi-target few-shot domain adaptation",
+  "file": "Semi-Supervised Anomaly Detection in the TinyML Domain Through Multi-Target Few-Shot Domain Adaptation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODS",
+    "results: IV. EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 31630,
+  "truncated": false,
+  "input_tokens": 8781,
+  "output_tokens": 3625,
+  "usage": {
+    "input_tokens": 8781,
+    "output_tokens": 3625,
+    "estimated_cost_usd": 0.043243,
+    "latency_s": 23.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper centers on TinyML autoencoder-based semi-supervised anomaly detection with multi-target domain adaptation for predictive maintenance and condition monitoring in IIoT/factory automation. Models are implemented and evaluated (vs. baselines) on the real ToyADMOS 2 test-bench recordings; the method is explicitly designed as resource-efficient for MCUs even though the reported experiments ran on a workstation.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"toy cars\",\n  \"sensors\": \"microphone\",\n  \"signals\": \"acoustic\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

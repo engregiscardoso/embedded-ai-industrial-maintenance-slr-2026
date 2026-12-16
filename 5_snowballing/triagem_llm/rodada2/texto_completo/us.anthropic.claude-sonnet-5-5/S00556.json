@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Bearing fault diagnosis on a machinery fault simulator with real AE signals at 1 MHz. An SVM classifier (99.36% accuracy) runs online on a 64-PE multicore implemented on a Virtex-7 FPGA, which counts as embedded hardware inference. It is compared against TI DSPs on speed and energy. Peer-reviewed IEEE TIE paper, 2015.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Virtex-7 XC7VX485T FPGA (VC707 kit), 64-PE multicore; compared with TI TMS320C6713/C6748 DSPs",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "cylindrical roller bearing (FAG NJ206-E-TVP2) on a machinery fault simulator",
+  "sensors": "wideband AE sensor (Physical Acoustics WSα), PCI-2 AE acquisition system",
+  "signals": "acoustic emission at 1 MHz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00556",
+  "title": "an fpga-based multicore system for real-time bearing fault diagnosis using ultrasampling rate ae signals",
+  "file": "S00556 - an fpga-based multicore system for real-time bearing fault diagnosis using ultrasampling rate ae signals.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MACHINERY FAULT SIMULATOR",
+    "method: III. PROPOSED BEARING FAULT DIAGNOSIS SCHEME",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 34815,
+  "truncated": false,
+  "input_tokens": 14538,
+  "output_tokens": 444,
+  "usage": {
+    "input_tokens": 14538,
+    "output_tokens": 444,
+    "estimated_cost_usd": 0.033516,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Bearing fault diagnosis on a machinery fault simulator with real AE signals at 1 MHz. An SVM classifier (99.36% accuracy) runs online on a 64-PE multicore implemented on a Virtex-7 FPGA, which counts as embedded hardware inference. It is compared against TI DSPs on speed and energy. Peer-reviewed IEEE TIE paper, 2015.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Virtex-7 XC7VX485T FPGA (VC707 kit), 64-PE multicore; compared with TI TMS320C6713/C6748 DSPs\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"cylindrical roller bearing (FAG NJ206-E-TVP2) on a machinery fault simulator\",\"sensors\":\"wideband AE sensor (Physical Acoustics WSα), PCI-2 AE acquisition system\",\"signals\":\"acoustic emission at 1 MHz\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

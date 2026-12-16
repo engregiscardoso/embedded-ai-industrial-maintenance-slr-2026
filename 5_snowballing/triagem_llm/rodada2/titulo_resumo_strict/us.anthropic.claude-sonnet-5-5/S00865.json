@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "TinyRCE is a general on-device learning method for microcontrollers, evaluated mainly on human activity datasets (PAMAP2, SHL) plus one bearing anomaly dataset (CWRU). Industrial maintenance is not the central focus; CWRU is only one of several case studies, and no maintenance application is developed.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "MCU clocked at 480MHz (model NR)",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "ball bearings (CWRU), human activity (PAMAP2, SHL)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:27:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1967,
+  "output_tokens": 318,
+  "article_id": "S00865",
+  "doi": "10.1109/metroxraine58569.2023.10405784",
+  "title": "TinyRCE: Forward Learning Under Tiny Constraints",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"TinyRCE is a general on-device learning method for microcontrollers, evaluated mainly on human activity datasets (PAMAP2, SHL) plus one bearing anomaly dataset (CWRU). Industrial maintenance is not the central focus; CWRU is only one of several case studies, and no maintenance application is developed.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"MCU clocked at 480MHz (model NR)\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real public\",\"monitored_equipment\":\"ball bearings (CWRU), human activity (PAMAP2, SHL)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

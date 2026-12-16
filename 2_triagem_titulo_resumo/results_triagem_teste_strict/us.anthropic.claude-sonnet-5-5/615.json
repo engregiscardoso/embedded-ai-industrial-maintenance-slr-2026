@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about bearing fault diagnosis for predictive maintenance and implements ANN-MLP, 1D-CNN and ResNet-1D models on vibration features, so C1-C3 are met. Nothing in the abstract mentions edge, embedded or on-device inference, so C4 is NR. The decision rule only requires C1-C3 to be MET with no NOT_MET criterion, but this is a strict review and the abstract gives no edge or embedded evidence, so I lean to exclude. By the stated rule alone it would be INCLUDE, but the review is specifically about Embedded/Edge AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rolling element bearing",
+  "sensors": "NR (vibration sensors, sensor 1 mentioned)",
+  "signals": "vibration (15 statistical features, e.g., crest factor)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:09:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2036,
+  "output_tokens": 410,
+  "article_id": "615",
+  "doi": "10.3390/electronics14244875",
+  "title": "explainable deep learning for bearing fault diagnosis: architectural superiority of resnet-1d validated by shap",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about bearing fault diagnosis for predictive maintenance and implements ANN-MLP, 1D-CNN and ResNet-1D models on vibration features, so C1-C3 are met. Nothing in the abstract mentions edge, embedded or on-device inference, so C4 is NR. The decision rule only requires C1-C3 to be MET with no NOT_MET criterion, but this is a strict review and the abstract gives no edge or embedded evidence, so I lean to exclude. By the stated rule alone it would be INCLUDE, but the review is specifically about Embedded/Edge AI.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rolling element bearing\",\"sensors\":\"NR (vibration sensors, sensor 1 mentioned)\",\"signals\":\"vibration (15 statistical features, e.g., crest factor)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

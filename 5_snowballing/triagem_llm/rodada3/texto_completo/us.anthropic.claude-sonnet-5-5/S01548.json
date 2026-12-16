@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The STM32L0 MCU terminal only acquires and transmits vibration data over NB-IoT. The WPD+OCSVM inference runs on a MATLAB GUI client/server, so the edge part is data acquisition only and the AI runs elsewhere.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32L0 MCU with BC95-B5 NB-IoT module and MPU-6050 (acquisition and transmission only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "small fan (blade imbalance)",
+  "sensors": "MPU-6050 3-axis accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01548",
+  "title": "lifelong condition monitoring based on nb-iot for anomaly detection of machinery equipment",
+  "file": "S01548 - lifelong condition monitoring based on nb-iot for anomaly detection of machinery equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Systematic design",
+    "method: 3. System test and experiment",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 21973,
+  "truncated": false,
+  "input_tokens": 8930,
+  "output_tokens": 321,
+  "usage": {
+    "input_tokens": 8930,
+    "output_tokens": 321,
+    "estimated_cost_usd": 0.02107,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The STM32L0 MCU terminal only acquires and transmits vibration data over NB-IoT. The WPD+OCSVM inference runs on a MATLAB GUI client/server, so the edge part is data acquisition only and the AI runs elsewhere.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32L0 MCU with BC95-B5 NB-IoT module and MPU-6050 (acquisition and transmission only)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"small fan (blade imbalance)\",\"sensors\":\"MPU-6050 3-axis accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

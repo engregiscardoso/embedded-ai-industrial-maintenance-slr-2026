@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study classifies industrial acoustic noise and bearing/gear faults for predictive maintenance using wavelet features and an RF/SVM/GB ensemble with a meta-learner on real recordings from four facilities. Inference runs on CPU-only industrial PCs and edge devices (186 ms on an edge device, 78 ms on CPU), which satisfies the lenient C4 reading, although no specific embedded hardware is named.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Unspecified edge device and CPU-based industrial PC (Intel Xeon CPU); no specific embedded board named",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Industrial machinery in four facilities: bearings, gearboxes, motors, pumps (cavitation, hydraulic faults, air leaks)",
+  "sensors": "Brüel & Kjær Type 4189 free-field microphones (3 per machine); K-type thermocouples and Vaisala HMP60 humidity sensors for environmental monitoring",
+  "signals": "acoustic (48 kHz, 24-bit)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "136",
+  "title": "multi-dimensional feature extraction and classification method for industrial noise integrating wavelet transform and machine learning",
+  "file": "Multi-Dimensional_Feature_Extraction_and_Classification_Method_for_Industrial_Noise_Integrating_Wavelet_Transform_and_Machine_Learning.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LIMITATIONS OF EXISTING METHODS AND IMPROVEMENT OPPORTUNITIES",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTAL DESIGN AND IMPLEMENTATION",
+    "method: VI. LIMITATIONS AND CONSIDERATIONS",
+    "results: V. RESULTS AND DISCUSSION"
+  ],
+  "chars_sent": 100714,
+  "truncated": false,
+  "input_tokens": 36307,
+  "output_tokens": 473,
+  "usage": {
+    "input_tokens": 36307,
+    "output_tokens": 473,
+    "estimated_cost_usd": 0.077344,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study classifies industrial acoustic noise and bearing/gear faults for predictive maintenance using wavelet features and an RF/SVM/GB ensemble with a meta-learner on real recordings from four facilities. Inference runs on CPU-only industrial PCs and edge devices (186 ms on an edge device, 78 ms on CPU), which satisfies the lenient C4 reading, although no specific embedded hardware is named.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Unspecified edge device and CPU-based industrial PC (Intel Xeon CPU); no specific embedded board named\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Industrial machinery in four facilities: bearings, gearboxes, motors, pumps (cavitation, hydraulic faults, air leaks)\",\"sensors\":\"Brüel & Kjær Type 4189 free-field microphones (3 per machine); K-type thermocouples and Vaisala HMP60 humidity sensors for environmental monitoring\",\"signals\":\"acoustic (48 kHz, 24-bit)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

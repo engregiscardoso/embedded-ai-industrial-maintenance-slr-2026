@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study meets C1, C2 and C3: it predicts RUL for a jaw crusher in ore mining using ML models trained on real sensor data. However, data are stored in the cloud and the models are built and evaluated on Microsoft Azure ML Studio, with no embedded or edge inference. Inference therefore appears to be cloud/workstation only, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "jaw crusher (electric motors and bearings) in ore mining",
+  "sensors": "wireless smart sensors (models not given)",
+  "signals": "vibration velocity (mm/s), acceleration (g), temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00285",
+  "title": "machine learning technics for remaining useful life prediction using diagnosis data: a case study of a jaw crusher",
+  "file": "S00285 - Machine Learning Technics for Remaining useful Life Prediction using Diagnosis Data a Case Study of a Jaw Crusher.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHODS",
+    "conclusion: IV. CONCLUSION AND PERSPECTIVES"
+  ],
+  "chars_sent": 27134,
+  "truncated": false,
+  "input_tokens": 11414,
+  "output_tokens": 347,
+  "usage": {
+    "input_tokens": 11414,
+    "output_tokens": 347,
+    "estimated_cost_usd": 0.026298,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study meets C1, C2 and C3: it predicts RUL for a jaw crusher in ore mining using ML models trained on real sensor data. However, data are stored in the cloud and the models are built and evaluated on Microsoft Azure ML Studio, with no embedded or edge inference. Inference therefore appears to be cloud/workstation only, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"jaw crusher (electric motors and bearings) in ore mining\",\"sensors\":\"wireless smart sensors (models not given)\",\"signals\":\"vibration velocity (mm/s), acceleration (g), temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

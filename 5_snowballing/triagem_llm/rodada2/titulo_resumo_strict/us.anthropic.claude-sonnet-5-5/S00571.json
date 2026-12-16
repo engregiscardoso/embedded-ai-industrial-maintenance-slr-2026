@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study uses envelope analysis of vibration signals with a decision tree to detect and classify bearing faults, validated on experimental data. Nothing in the abstract says the model runs on embedded or edge hardware; 'online' is only a future extension. C1 (industrial context) is only implied by 'critical machines', so the case for inclusion is weak, but the exclusion rests mainly on the lack of any embedded or edge evidence.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:13:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1619,
+  "output_tokens": 310,
+  "article_id": "S00571",
+  "doi": "10.1109/icems.2017.8056146",
+  "title": "Towards online bearing fault detection using envelope analysis of vibration signal and decision tree classification algorithm",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study uses envelope analysis of vibration signals with a decision tree to detect and classify bearing faults, validated on experimental data. Nothing in the abstract says the model runs on embedded or edge hardware; 'online' is only a future extension. C1 (industrial context) is only implied by 'critical machines', so the case for inclusion is weak, but the exclusion rests mainly on the lack of any embedded or edge evidence.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

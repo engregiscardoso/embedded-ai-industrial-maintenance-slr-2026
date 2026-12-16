@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study evaluates anomaly detection on a physical industrial drilling machine, using an implemented CAE/BiLSTM model for equipment anomaly and potential malfunction detection. It explicitly deploys the quantized model for inference on an Arduino microcontroller; testing includes data collected from the machine in a separate session.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BDB 825 diamond dry drilling machine",
+  "sensors": "6-axis IMU (WSEN-EVAL ISDS); accelerometer and gyroscope",
+  "signals": "Acceleration, vibration, and gyroscope signals on X, Y, and Z axes",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:43:34-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1783",
+  "title": "Real-Time Anomaly Detection with LSTM-Autoencoder Network on Microcontrollers for Industrial Applications",
+  "file": "real-time anomaly detection with lstm-autoencoder network on microcontrollers for industrial applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 DATA COLLECTION",
+    "method: 4 METHODOLOGY",
+    "results: 5 DISCUSSION",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 19954,
+  "truncated": false,
+  "input_tokens": 5105,
+  "output_tokens": 580,
+  "usage": {
+    "input_tokens": 5105,
+    "output_tokens": 580,
+    "estimated_cost_usd": 0.0008,
+    "latency_s": 5.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study evaluates anomaly detection on a physical industrial drilling machine, using an implemented CAE/BiLSTM model for equipment anomaly and potential malfunction detection. It explicitly deploys the quantized model for inference on an Arduino microcontroller; testing includes data collected from the machine in a separate session.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BDB 825 diamond dry drilling machine\",\"sensors\":\"6-axis IMU (WSEN-EVAL ISDS); accelerometer and gyroscope\",\"signals\":\"Acceleration, vibration, and gyroscope signals on X, Y, and Z axes\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

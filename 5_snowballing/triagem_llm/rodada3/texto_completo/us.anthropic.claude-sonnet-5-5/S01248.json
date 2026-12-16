@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper implements neuro-fuzzy and particle-filter prognosis on real helicopter gearbox and bearing vibration data, so C1, C2, C3 and C5 are met. It never mentions embedded, edge or on-device deployment; \"real-time\" refers only to online updating of the algorithm. C4 is therefore NR, and the work is not an embedded/edge AI study; the NR in C4 alone is not a formal exclusion trigger, so the exclusion is a strict judgment on the review's focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "helicopter main gearbox planetary carrier plate (seeded crack) and helicopter oil cooler bearing",
+  "sensors": "accelerometer (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:27:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01248",
+  "title": "prediction of machine health condition using neuro-fuzzy and bayesian algorithms",
+  "file": "S01248 - prediction of machine health condition using neuro-fuzzy and bayesian algorithms.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PREDICTION USING RNN, NFS, AND RNFS",
+    "method: III. PROPOSED PREDICTION SCHEME",
+    "method: IV. EXPERIMENTAL STUDIES",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 31094,
+  "truncated": false,
+  "input_tokens": 13176,
+  "output_tokens": 382,
+  "usage": {
+    "input_tokens": 13176,
+    "output_tokens": 382,
+    "estimated_cost_usd": 0.030172,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper implements neuro-fuzzy and particle-filter prognosis on real helicopter gearbox and bearing vibration data, so C1, C2, C3 and C5 are met. It never mentions embedded, edge or on-device deployment; \\\"real-time\\\" refers only to online updating of the algorithm. C4 is therefore NR, and the work is not an embedded/edge AI study; the NR in C4 alone is not a formal exclusion trigger, so the exclusion is a strict judgment on the review's focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"helicopter main gearbox planetary carrier plate (seeded crack) and helicopter oil cooler bearing\",\"sensors\":\"accelerometer (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

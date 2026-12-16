@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A three-phase induction motor is monitored with tri-axial vibration, and an unsupervised K-means anomaly detector trained in Edge Impulse runs on Arduino edge hardware (GIGA R1 WiFi). It is evaluated on real recordings of normal and unbalanced-load operation. The condition monitoring focus is predictive/diagnostic. Evaluation of the exported model was offline, but the data come from a physical bench.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino GIGA R1 WiFi (with Arduino OPTA PLC, Nicla Sense ME sensor board)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (Siemens Sinamics V20 drive)",
+  "sensors": "Arduino Nicla Sense ME tri-axial accelerometer",
+  "signals": "vibration (tri-axial acceleration, 50 Hz sampling)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:28:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1949,
+  "output_tokens": 424,
+  "article_id": "S00543",
+  "doi": "10.1109/icate72085.2026.11804984",
+  "title": "An Edge Artificial Intelligence and Internet of Things-Driven Smart Motor Control and Vibration Diagnostic System Powered by Dual-Board Hardware Architecture",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A three-phase induction motor is monitored with tri-axial vibration, and an unsupervised K-means anomaly detector trained in Edge Impulse runs on Arduino edge hardware (GIGA R1 WiFi). It is evaluated on real recordings of normal and unbalanced-load operation. The condition monitoring focus is predictive/diagnostic. Evaluation of the exported model was offline, but the data come from a physical bench.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino GIGA R1 WiFi (with Arduino OPTA PLC, Nicla Sense ME sensor board)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (Siemens Sinamics V20 drive)\",\"sensors\":\"Arduino Nicla Sense ME tri-axial accelerometer\",\"signals\":\"vibration (tri-axial acceleration, 50 Hz sampling)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

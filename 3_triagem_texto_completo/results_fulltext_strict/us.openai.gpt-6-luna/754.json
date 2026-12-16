@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET)",
+  "justification": "The evaluated task classifies environmental sensor readings as normal or CO, smoke, and LPG anomalies; the text does not evaluate equipment faults, degradation, or health monitoring. Predictive maintenance is claimed, but the reported validation concerns environmental hazard detection rather than maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR",
+  "sensors": "Environmental sensors: barometric pressure, light, humidity, temperature, and CO2; other sensor types are inconsistently mentioned",
+  "signals": "Barometric pressure, light, humidity, temperature, CO2/gas; vibration is also claimed but not specified in the dataset description",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:58-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "754",
+  "title": "neurofusionnet adaptive deep learning for intelligent real-time industrial iot decisions",
+  "file": "neurofusionnet adaptive deep learning for intelligent real-time industrial iot decisions.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 51085,
+  "truncated": false,
+  "input_tokens": 11550,
+  "output_tokens": 1149,
+  "usage": {
+    "input_tokens": 11550,
+    "output_tokens": 1149,
+    "estimated_cost_usd": 0.00173,
+    "latency_s": 10.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NOT_MET)\",\"justification\":\"The evaluated task classifies environmental sensor readings as normal or CO, smoke, and LPG anomalies; the text does not evaluate equipment faults, degradation, or health monitoring. Predictive maintenance is claimed, but the reported validation concerns environmental hazard detection rather than maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR\",\"sensors\":\"Environmental sensors: barometric pressure, light, humidity, temperature, and CO2; other sensor types are inconsistently mentioned\",\"signals\":\"Barometric pressure, light, humidity, temperature, CO2/gas; vibration is also claimed but not specified in the dataset description\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The article addresses predictive-maintenance diagnosis and bearing fault detection using trained artificial neural networks. One network is deployed on an NVIDIA Jetson, and validation includes measurements from a real custom-made motor; publication details are not reported in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson platform",
+  "inference_location": "edge (Jetson for motor diagnosis); PC (bearing fault detection)",
+  "training_location": "NR",
+  "data_origin": "real bench; real public datasets; simulated data also used",
+  "monitored_equipment": "Six-phase e-motor; bearing",
+  "sensors": "NR for motor; vibration measurement for bearing",
+  "signals": "Vibration; motor signal types NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:14-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1090,
+  "output_tokens": 692,
+  "article_id": "S01382",
+  "doi": "10.1201/9781003337232-8",
+  "title": "Real-Time Predictive Maintenance – Artificial Neural Network Based Diagnosis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The article addresses predictive-maintenance diagnosis and bearing fault detection using trained artificial neural networks. One network is deployed on an NVIDIA Jetson, and validation includes measurements from a real custom-made motor; publication details are not reported in the abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson platform\",\"inference_location\":\"edge (Jetson for motor diagnosis); PC (bearing fault detection)\",\"training_location\":\"NR\",\"data_origin\":\"real bench; real public datasets; simulated data also used\",\"monitored_equipment\":\"Six-phase e-motor; bearing\",\"sensors\":\"NR for motor; vibration measurement for bearing\",\"signals\":\"Vibration; motor signal types NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

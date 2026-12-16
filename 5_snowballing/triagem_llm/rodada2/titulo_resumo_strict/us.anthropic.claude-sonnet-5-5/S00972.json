@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight deep learning model for bearing fault diagnosis on real public datasets (HUSTBearing, DHU, HIT). It reports parameter and FLOP counts but never mentions edge, embedded or on-device deployment, so C4 is not shown. Because C4 is NR rather than NOT_MET, the decision rule would normally allow inclusion; however, the strict review treats lightweight design alone as insufficient evidence of embedded inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:31:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1972,
+  "output_tokens": 323,
+  "article_id": "S00972",
+  "doi": "10.1080/10589759.2025.2517694",
+  "title": "DSC-SparseFormer: a lightweight framework for bearing fault diagnosis based on depthwise separable convolution and sparse attention mechanism",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight deep learning model for bearing fault diagnosis on real public datasets (HUSTBearing, DHU, HIT). It reports parameter and FLOP counts but never mentions edge, embedded or on-device deployment, so C4 is not shown. Because C4 is NR rather than NOT_MET, the decision rule would normally allow inclusion; however, the strict review treats lightweight design alone as insufficient evidence of embedded inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

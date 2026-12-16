@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The ESP32 node performs edge feature extraction and condition-monitoring acquisition for power facility auxiliary equipment. However, the abstract reports no AI/ML model and states that diagnostic performance is not evidenced, so C3 is not met. The validation was only a functional development run.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 node with LIS3DH, INMP441, BME280 sensors",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "auxiliary motors, transformer cooling fans, pumps, converter cabinets (power facility)",
+  "sensors": "LIS3DH accelerometer, INMP441 MEMS microphone, BME280 environmental sensor",
+  "signals": "vibration, acoustic, temperature/humidity/pressure",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1851,
+  "output_tokens": 368,
+  "article_id": "S01208",
+  "doi": "10.1109/uralcon71028.2026.11734723",
+  "title": "Condition Monitoring Vibro-Acoustic IoT System for the Power Facility Auxiliary Equipment",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The ESP32 node performs edge feature extraction and condition-monitoring acquisition for power facility auxiliary equipment. However, the abstract reports no AI/ML model and states that diagnostic performance is not evidenced, so C3 is not met. The validation was only a functional development run.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 node with LIS3DH, INMP441, BME280 sensors\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"auxiliary motors, transformer cooling fans, pumps, converter cabinets (power facility)\",\"sensors\":\"LIS3DH accelerometer, INMP441 MEMS microphone, BME280 environmental sensor\",\"signals\":\"vibration, acoustic, temperature/humidity/pressure\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

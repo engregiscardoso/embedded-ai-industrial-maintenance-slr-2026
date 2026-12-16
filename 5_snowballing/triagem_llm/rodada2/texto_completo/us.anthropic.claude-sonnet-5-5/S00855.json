@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a bearing condition monitoring (anomaly detection) study using a spiking neural network and real bench and wind turbine data. However, the pipeline was only simulated in Python on a workstation. No neuromorphic or edge hardware was used, and the hardware implementation is explicitly deferred to future work. Edge deployment appears only as motivation and projection, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation (Python simulation)",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "rolling element bearings (lab test rig bearing; wind turbine gearbox output shaft tapered roller bearing)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:47:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00855",
+  "title": "co-design model for neuromorphic technology development in rolling element bearing condition monitoring",
+  "file": "S00855 - co-design model for neuromorphic technology development in rolling element bearing condition monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. CO-DESIGN MODEL",
+    "results: 3. RESULTS",
+    "conclusion: 4. CONCLUSIONS"
+  ],
+  "chars_sent": 39313,
+  "truncated": false,
+  "input_tokens": 15057,
+  "output_tokens": 341,
+  "usage": {
+    "input_tokens": 15057,
+    "output_tokens": 341,
+    "estimated_cost_usd": 0.033524,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a bearing condition monitoring (anomaly detection) study using a spiking neural network and real bench and wind turbine data. However, the pipeline was only simulated in Python on a workstation. No neuromorphic or edge hardware was used, and the hardware implementation is explicitly deferred to future work. Edge deployment appears only as motivation and projection, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation (Python simulation)\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"rolling element bearings (lab test rig bearing; wind turbine gearbox output shaft tapered roller bearing)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

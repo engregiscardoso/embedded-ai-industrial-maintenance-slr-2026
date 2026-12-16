@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C5,C6 (NR)",
+  "justification": "The study addresses predictive maintenance and health monitoring of marine propulsion equipment and reports training and evaluating a neural network. It specifies a microcontroller-based processing unit in the monitoring system, but does not explicitly locate neural-network inference; the data’s origin and peer-review status are also not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32F767ZI microcontroller; ESP32 communication module (specified for the system)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Marine propulsion system",
+  "sensors": "Vibration, temperature, pressure, fluid-level, speed, flow, proximity and inertial sensors; models not given",
+  "signals": "Vibration, temperature, pressure, fluid levels, speed, fluid flow, proximity and inertial data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:44:51-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1827",
+  "title": "Marine Propulsion Health Monitoring: Integrating Neural Networks and IoT Sensor Fusion in Predictive Maintenance",
+  "file": "marine propulsion health monitoring integrating neural networks and iot sensor fusion in predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED SYSTEM",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 24499,
+  "truncated": false,
+  "input_tokens": 5429,
+  "output_tokens": 1448,
+  "usage": {
+    "input_tokens": 5429,
+    "output_tokens": 1448,
+    "estimated_cost_usd": 0.001267,
+    "latency_s": 12.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C5,C6 (NR)\",\"justification\":\"The study addresses predictive maintenance and health monitoring of marine propulsion equipment and reports training and evaluating a neural network. It specifies a microcontroller-based processing unit in the monitoring system, but does not explicitly locate neural-network inference; the data’s origin and peer-review status are also not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32F767ZI microcontroller; ESP32 communication module (specified for the system)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Marine propulsion system\",\"sensors\":\"Vibration, temperature, pressure, fluid-level, speed, flow, proximity and inertial sensors; models not given\",\"signals\":\"Vibration, temperature, pressure, fluid levels, speed, fluid flow, proximity and inertial data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

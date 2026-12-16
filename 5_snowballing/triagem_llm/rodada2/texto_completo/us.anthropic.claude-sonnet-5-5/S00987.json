@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study proposes an SNN for bearing fault diagnosis and evaluates it on public vibration benchmarks (MFPT, JNU, Bearing, Gearbox). All training and inference ran on an NVIDIA TITAN RTX GPU workstation. Energy figures are theoretical AC/MAC estimates, and neuromorphic or edge deployment is only mentioned as a future possibility, so no embedded or edge inference is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only a GPU workstation; neuromorphic chips mentioned as future deployment)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings and gearbox",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00987",
+  "title": "toward end-to-end bearing fault diagnosis for industrial scenarios with spiking neural networks",
+  "file": "S00987 - toward end-to-end bearing fault diagnosis for industrial scenarios with spiking neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Preliminary",
+    "method: 4 Methodology",
+    "method: 5 Experiments",
+    "results: 6 Discussion",
+    "conclusion: 7 Conclusion"
+  ],
+  "chars_sent": 39494,
+  "truncated": false,
+  "input_tokens": 19079,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 19079,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.041658,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study proposes an SNN for bearing fault diagnosis and evaluates it on public vibration benchmarks (MFPT, JNU, Bearing, Gearbox). All training and inference ran on an NVIDIA TITAN RTX GPU workstation. Energy figures are theoretical AC/MAC estimates, and neuromorphic or edge deployment is only mentioned as a future possibility, so no embedded or edge inference is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only a GPU workstation; neuromorphic chips mentioned as future deployment)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings and gearbox\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study covers extrusion 3D printing (manufacturing) and forecasts defects early to trigger preventive interventions, using a TCN and a transformer. The TCN runs inference on a Raspberry Pi 5 at 1.2 ms latency, which satisfies the edge requirement. Maintenance focus is borderline, since it is defect/process-fault forecasting rather than equipment health, but it is early fault warning with preventive action. Data come from real printers, with cross-printer evaluation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 5",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "extrusion 3D printer (additive manufacturing)",
+  "sensors": "multi-sensor process telemetry plus a camera for vision-based defect detection",
+  "signals": "process telemetry, images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:59:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1741,
+  "output_tokens": 386,
+  "article_id": "361",
+  "doi": "10.1109/ECAI69016.2026.11613737",
+  "title": "calibrated multi-sensor models for early defect forecasting in extrusion 3d printing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study covers extrusion 3D printing (manufacturing) and forecasts defects early to trigger preventive interventions, using a TCN and a transformer. The TCN runs inference on a Raspberry Pi 5 at 1.2 ms latency, which satisfies the edge requirement. Maintenance focus is borderline, since it is defect/process-fault forecasting rather than equipment health, but it is early fault warning with preventive action. Data come from real printers, with cross-printer evaluation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 5\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"extrusion 3D printer (additive manufacturing)\",\"sensors\":\"multi-sensor process telemetry plus a camera for vision-based defect detection\",\"signals\":\"process telemetry, images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

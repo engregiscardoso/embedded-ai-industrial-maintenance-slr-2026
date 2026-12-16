@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (hydro-turbine rig), focuses on fault diagnosis, and implements ML with real rig data. However, inference was only measured on a desktop AMD 9950X CPU and an RTX 5090 GPU. The authors state that embedded feasibility is not certified and that on-device profiling is future work, so no deployment on embedded or edge hardware was actually done.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only desktop AMD 9950X CPU and RTX 5090 GPU used for latency measurement)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "ZZ500 Kaplan hydro-turbine model test rig (also the public PU bearing dataset)",
+  "sensors": "4 microphones (CoCo-80X dynamic signal analyzer); PU dataset accelerometer",
+  "signals": "acoustic waveform and Mel spectrogram; vibration (PU)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01156",
+  "title": "edge intelligence for hydropower iiot: a physics-aware time-acoustic fusion network under few-shot conditions",
+  "file": "S01156 - edge intelligence for hydropower iiot a physics-aware time-acoustic fusion network under few-shot conditions.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROBLEM FORMULATION",
+    "method: III. METHODOLOGY",
+    "method: I. Engineering Applicability as a Nonintrusive CMS Supplement",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 103883,
+  "truncated": false,
+  "input_tokens": 38661,
+  "output_tokens": 415,
+  "usage": {
+    "input_tokens": 38661,
+    "output_tokens": 415,
+    "estimated_cost_usd": 0.081472,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (hydro-turbine rig), focuses on fault diagnosis, and implements ML with real rig data. However, inference was only measured on a desktop AMD 9950X CPU and an RTX 5090 GPU. The authors state that embedded feasibility is not certified and that on-device profiling is future work, so no deployment on embedded or edge hardware was actually done.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only desktop AMD 9950X CPU and RTX 5090 GPU used for latency measurement)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ZZ500 Kaplan hydro-turbine model test rig (also the public PU bearing dataset)\",\"sensors\":\"4 microphones (CoCo-80X dynamic signal analyzer); PU dataset accelerometer\",\"signals\":\"acoustic waveform and Mel spectrogram; vibration (PU)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

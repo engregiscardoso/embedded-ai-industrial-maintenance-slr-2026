@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is in an industrial setting (packaging robots on a production line) and focuses on predictive maintenance with an ANN for failure prediction. The abstract says the model works without IoT technology and never mentions edge or embedded deployment, so C4 cannot be confirmed from the title and abstract. The decision rule treats NR on C4 as not exclusionary, but the lack of any embedded or edge element, together with the explicit non-IoT approach, makes this a poor fit for the review. C5 is also unclear, since the data are MTTF values and breakdown history.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial packaging robot",
+  "sensors": "NR",
+  "signals": "MTTF values and breakdown history",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:37:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1698,
+  "output_tokens": 365,
+  "article_id": "1303",
+  "doi": "10.1109/DAS49615.2020.9108913",
+  "title": "advanced predictive maintenance with machine learning failure estimation in industrial packaging robots",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is in an industrial setting (packaging robots on a production line) and focuses on predictive maintenance with an ANN for failure prediction. The abstract says the model works without IoT technology and never mentions edge or embedded deployment, so C4 cannot be confirmed from the title and abstract. The decision rule treats NR on C4 as not exclusionary, but the lack of any embedded or edge element, together with the explicit non-IoT approach, makes this a poor fit for the review. C5 is also unclear, since the data are MTTF values and breakdown history.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial packaging robot\",\"sensors\":\"NR\",\"signals\":\"MTTF values and breakdown history\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

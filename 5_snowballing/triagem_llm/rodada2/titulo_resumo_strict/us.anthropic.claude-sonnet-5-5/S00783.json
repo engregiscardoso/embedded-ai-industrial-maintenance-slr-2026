@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses fault diagnosis in smart-factory IIoT using a random forest for feature selection, combined with edge-PLC selection via set coverage. Edge-PLCs gather and process data locally, and the evaluation uses a real data trace. It is not fully explicit that inference runs on the edge-PLCs, so C4 is marked MET only under a lenient reading.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge-PLC",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR (industrial equipment in smart factory)",
+  "sensors": "NR",
+  "signals": "NR (multiple sensed features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1877,
+  "output_tokens": 320,
+  "article_id": "S00783",
+  "doi": "10.1109/jiot.2020.2994200",
+  "title": "Optimization of Edge-PLC-Based Fault Diagnosis With Random Forest in Industrial Internet of Things",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper addresses fault diagnosis in smart-factory IIoT using a random forest for feature selection, combined with edge-PLC selection via set coverage. Edge-PLCs gather and process data locally, and the evaluation uses a real data trace. It is not fully explicit that inference runs on the edge-PLCs, so C4 is marked MET only under a lenient reading.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge-PLC\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR (industrial equipment in smart factory)\",\"sensors\":\"NR\",\"signals\":\"NR (multiple sensed features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

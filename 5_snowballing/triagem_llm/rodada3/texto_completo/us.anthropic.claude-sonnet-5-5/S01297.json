@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The deep feedforward network runs on a computer: the FPGA controller only sends data over the network, and the text says AI algorithms \"can only run on computer\". The paper also frames the work as converter fault diagnosis with no embedded or edge deployment, so C4 is NOT_MET. The paper does meet C1, C2, C3 and C5, though maintenance is framed mainly as fault diagnosis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (FPGA controller only acquires and sends data; a computer or micro industrial computer runs the AI)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Three-phase PWM voltage-source rectifier (IGBT open-circuit faults)",
+  "sensors": "Phase current and DC output voltage measurements; 25 MHz oscilloscope used for data capture",
+  "signals": "Three-phase currents (transient features) and output voltage",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01297",
+  "title": "fault diagnosis for three-phase pwm rectifier based on deep feedforward network with transient synthetic features",
+  "file": "S01297 - fault diagnosis for three-phase pwm rectifier based on deep feedforward network with transient synthetic features.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. OCFs data acquisition based on actual experiments",
+    "method: 4. Online OCFs diagnosis and locations experiments",
+    "results: 3. Training and evaluation of OCFs diagnosis classifier based on deep feedforward network",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 28270,
+  "truncated": false,
+  "input_tokens": 12697,
+  "output_tokens": 410,
+  "usage": {
+    "input_tokens": 12697,
+    "output_tokens": 410,
+    "estimated_cost_usd": 0.029494,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The deep feedforward network runs on a computer: the FPGA controller only sends data over the network, and the text says AI algorithms \\\"can only run on computer\\\". The paper also frames the work as converter fault diagnosis with no embedded or edge deployment, so C4 is NOT_MET. The paper does meet C1, C2, C3 and C5, though maintenance is framed mainly as fault diagnosis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (FPGA controller only acquires and sends data; a computer or micro industrial computer runs the AI)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Three-phase PWM voltage-source rectifier (IGBT open-circuit faults)\",\"sensors\":\"Phase current and DC output voltage measurements; 25 MHz oscilloscope used for data capture\",\"signals\":\"Three-phase currents (transient features) and output voltage\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

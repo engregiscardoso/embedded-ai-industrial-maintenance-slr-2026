@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The data come from a SIMPACK multi-body dynamics simulation, so validation used only simulated data (C5 NOT_MET). The network is lightweight and 'may be employed' in hand-held terminals, but no embedded or edge deployment or on-device inference is reported (C4 NR).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "High-speed train bogie second suspension (air springs, lateral dampers, antiyaw dampers)",
+  "sensors": "NR (58 simulated channels)",
+  "signals": "multi-channel dynamics signals (simulated, 243 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01574",
+  "title": "an extremely lightweight network with blueprint separable convolution and pruning for diagnosing high-speed train bogie faults",
+  "file": "S01574 - an extremely lightweight network with blueprint separable convolution and pruning for diagnosing high-speed train bogie faults.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. APPROACHES",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 12509,
+  "truncated": false,
+  "input_tokens": 6601,
+  "output_tokens": 327,
+  "usage": {
+    "input_tokens": 6601,
+    "output_tokens": 327,
+    "estimated_cost_usd": 0.016472,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The data come from a SIMPACK multi-body dynamics simulation, so validation used only simulated data (C5 NOT_MET). The network is lightweight and 'may be employed' in hand-held terminals, but no embedded or edge deployment or on-device inference is reported (C4 NR).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"High-speed train bogie second suspension (air springs, lateral dampers, antiyaw dampers)\",\"sensors\":\"NR (58 simulated channels)\",\"signals\":\"multi-channel dynamics signals (simulated, 243 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

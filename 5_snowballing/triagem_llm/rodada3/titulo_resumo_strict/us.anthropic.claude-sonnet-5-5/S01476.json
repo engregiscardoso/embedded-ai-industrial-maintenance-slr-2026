@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it applies KNN with FFT preprocessing to diagnose 12 induction motor fault types on a physical test setup. However, nothing in the title or abstract states that inference runs on embedded or edge hardware. 'Real-time fault diagnosis' and the reduced classification time are not enough to show on-device deployment. Under the strict rule, NR in C4 alone is not grounds for exclusion, so the exclusion rests on the review's embedded/edge focus not being visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor",
+  "sensors": "NR",
+  "signals": "NR (FFT-processed signals, likely vibration/current)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:14:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1945,
+  "output_tokens": 362,
+  "article_id": "S01476",
+  "doi": "10.1109/rasse64357.2024.10773831",
+  "title": "Implementation a Multi-Fault Diagnosis System for Three-Phase Induction Motors Using Machine Learning Techniques",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it applies KNN with FFT preprocessing to diagnose 12 induction motor fault types on a physical test setup. However, nothing in the title or abstract states that inference runs on embedded or edge hardware. 'Real-time fault diagnosis' and the reduced classification time are not enough to show on-device deployment. Under the strict rule, NR in C4 alone is not grounds for exclusion, so the exclusion rests on the review's embedded/edge focus not being visible.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor\",\"sensors\":\"NR\",\"signals\":\"NR (FFT-processed signals, likely vibration/current)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

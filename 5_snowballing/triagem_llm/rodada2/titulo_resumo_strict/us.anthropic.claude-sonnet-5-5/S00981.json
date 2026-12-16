@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements ML classifiers for induction motor fault diagnosis on real bench vibration data, which fits C1, C2, C3 and C5. However, the abstract never says the models run on embedded or edge hardware. It mentions only 'real-time' monitoring as a potential. Under a strict reading, the embedded/edge focus of the review is not shown, but NR in C4 alone does not formally exclude. By the decision rule it should be INCLUDE, so the result is borderline. Because C1 (industrial context) is only weakly supported (EV powertrain on bench-mounted motors), I mark it as uncertain and exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (EV traction motor) with bearing fault and static eccentricity",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:32:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2024,
+  "output_tokens": 402,
+  "article_id": "S00981",
+  "doi": "10.1016/j.rineng.2025.106157",
+  "title": "AI-driven diagnosis and health management of autonomous electric vehicle powertrains: An empirical data-driven approach",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements ML classifiers for induction motor fault diagnosis on real bench vibration data, which fits C1, C2, C3 and C5. However, the abstract never says the models run on embedded or edge hardware. It mentions only 'real-time' monitoring as a potential. Under a strict reading, the embedded/edge focus of the review is not shown, but NR in C4 alone does not formally exclude. By the decision rule it should be INCLUDE, so the result is borderline. Because C1 (industrial context) is only weakly supported (EV powertrain on bench-mounted motors), I mark it as uncertain and exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (EV traction motor) with bearing fault and static eccentricity\",\"sensors\":\"accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The work uses real industrial motor data and implements PCA plus K-Means for state classification (idle/normal/overheating) aimed at predictive maintenance, satisfying C1–C3 and C5. However the architecture explicitly forwards all sensor streams through ZigBee/NB-IoT gateways to an IoT/cloud server on which the ML software then runs; edge hardware performs only acquisition and edge inference is mentioned solely as a possible future option.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "rubber latex stirrer motors (three-phase induction)",
+  "sensors": "current transformers (CTs), thermocouples, ZigBee current meters and temperature nodes",
+  "signals": "current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:58:25-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1544",
+  "title": "Integration of IoT and Machine Learning for Monitoring Rubber Latex Stirrer Motor Systems Using PCA and K-Means Techniques",
+  "file": "integration of iot and machine learning for monitoring rubber latex stirrer motor systems using pca and k-means techniqu.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17622,
+  "truncated": false,
+  "input_tokens": 4899,
+  "output_tokens": 5756,
+  "usage": {
+    "input_tokens": 4899,
+    "output_tokens": 5756,
+    "estimated_cost_usd": 0.048767,
+    "latency_s": 39.6
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The work uses real industrial motor data and implements PCA plus K-Means for state classification (idle/normal/overheating) aimed at predictive maintenance, satisfying C1–C3 and C5. However the architecture explicitly forwards all sensor streams through ZigBee/NB-IoT gateways to an IoT/cloud server on which the ML software then runs; edge hardware performs only acquisition and edge inference is mentioned solely as a possible future option.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"rubber latex stirrer motors (three-phase induction)\",\n  \"sensors\": \"current transformers (CTs), thermocouples, ZigBee current meters and temperature nodes\",\n  \"signals\": \"current, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The study detects drift faults in a DHT22 temperature/humidity sensor, with faults injected via Arduino, running ML on a Raspberry Pi. The context is generic (smart industries/cities) and not tied to industrial machine maintenance. The focus is sensor fault detection, not equipment maintenance or health monitoring, so C1 and C2 are not clearly met.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (Arduino Uno used for fault injection)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "DHT22 temperature/humidity sensor",
+  "sensors": "DHT22",
+  "signals": "temperature/humidity sensor output (time-domain statistical features)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:08:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1838,
+  "output_tokens": 352,
+  "article_id": "S00063",
+  "doi": "10.1109/iceic49074.2020.9102342",
+  "title": "Machine Learning-based Real-Time Sensor Drift Fault Detection using Raspberry Pi",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The study detects drift faults in a DHT22 temperature/humidity sensor, with faults injected via Arduino, running ML on a Raspberry Pi. The context is generic (smart industries/cities) and not tied to industrial machine maintenance. The focus is sensor fault detection, not equipment maintenance or health monitoring, so C1 and C2 are not clearly met.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi (Arduino Uno used for fault injection)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DHT22 temperature/humidity sensor\",\"sensors\":\"DHT22\",\"signals\":\"temperature/humidity sensor output (time-domain statistical features)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

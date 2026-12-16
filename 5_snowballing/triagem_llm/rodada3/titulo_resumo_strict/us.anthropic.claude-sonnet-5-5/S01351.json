@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in a manufacturing setting (micro-milling), focuses on tool wear and RUL prediction, and implements ANN and DBN models validated on experimental data. However, nothing in the abstract indicates embedded or edge inference, so C4 is NR. A strict reading of the review's scope (Embedded/Edge AI) leads to exclusion, even though the stated decision rule alone would permit INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "micro-milling cutting tool",
+  "sensors": "in-situ tool imaging (camera)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:09:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1988,
+  "output_tokens": 324,
+  "article_id": "S01351",
+  "doi": "10.1016/j.jmapro.2021.09.055",
+  "title": "Tool wear and remaining useful life prediction in micro-milling along complex tool paths using neural networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in a manufacturing setting (micro-milling), focuses on tool wear and RUL prediction, and implements ANN and DBN models validated on experimental data. However, nothing in the abstract indicates embedded or edge inference, so C4 is NR. A strict reading of the review's scope (Embedded/Edge AI) leads to exclusion, even though the stated decision rule alone would permit INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"micro-milling cutting tool\",\"sensors\":\"in-situ tool imaging (camera)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

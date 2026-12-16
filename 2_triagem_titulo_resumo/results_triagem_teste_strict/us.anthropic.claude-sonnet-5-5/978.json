@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Predictive maintenance (RUL and wear-state classification) of ball screw drives, tested on an accelerated-degradation bench with a 3D accelerometer, using random forest and gradient boosting. The pipeline integrates local pre-processing and edge computing with cloud-based training. Edge inference is not explicit, but the abstract does not show it is cloud-only, so C4 is not NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball screw drive",
+  "sensors": "three-dimensional accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:24:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1953,
+  "output_tokens": 320,
+  "article_id": "978",
+  "doi": "10.36897/jme/192681",
+  "title": "machine learning-driven rul prediction and uncertainty quantification for ball screw drives in a cloud-ready maintenance framework",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Predictive maintenance (RUL and wear-state classification) of ball screw drives, tested on an accelerated-degradation bench with a 3D accelerometer, using random forest and gradient boosting. The pipeline integrates local pre-processing and edge computing with cloud-based training. Edge inference is not explicit, but the abstract does not show it is cloud-only, so C4 is not NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball screw drive\",\"sensors\":\"three-dimensional accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

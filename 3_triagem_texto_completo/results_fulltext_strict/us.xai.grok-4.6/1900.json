@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates an LSTM model for predictive maintenance (RUL/abnormality prediction on vibration axes) of the Jaibot construction drilling robot, using a Raspberry Pi with AWS Greengrass as the experimental edge platform plus physical tests of the overall IoT system. Construction robotics and IIoT monitoring of industrial equipment satisfy the industrial-maintenance scope; C4/C5 details are incomplete but not contradicted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "Jaibot drilling robot (drill bit)",
+  "sensors": "ultrasonic sensor, camera",
+  "signals": "vibration (X/Y/Z), video, ultrasonic distance",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:31:31-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1900",
+  "title": "Enhancement of Jaibot: Developing Safety and Monitoring Features for Jaibot Using IoT Technologies",
+  "file": "enhancement of jaibot developing safety and monitoring features for jaibot using iot technologies.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Research Problem",
+    "method: 4. Methodology",
+    "results: 5. Testing and Evaluation",
+    "conclusion: 6. Conclusion and Future Works"
+  ],
+  "chars_sent": 22297,
+  "truncated": false,
+  "input_tokens": 6552,
+  "output_tokens": 5563,
+  "usage": {
+    "input_tokens": 6552,
+    "output_tokens": 5563,
+    "estimated_cost_usd": 0.05113,
+    "latency_s": 40.0
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates an LSTM model for predictive maintenance (RUL/abnormality prediction on vibration axes) of the Jaibot construction drilling robot, using a Raspberry Pi with AWS Greengrass as the experimental edge platform plus physical tests of the overall IoT system. Construction robotics and IIoT monitoring of industrial equipment satisfy the industrial-maintenance scope; C4/C5 details are incomplete but not contradicted.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NR\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"Jaibot drilling robot (drill bit)\",\n  \"sensors\": \"ultrasonic sensor, camera\",\n  \"signals\": \"vibration (X/Y/Z), video, ultrasonic distance\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

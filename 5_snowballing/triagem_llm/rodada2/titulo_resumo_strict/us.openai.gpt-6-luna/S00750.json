@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The abstract describes a fault-diagnosis model for rotary-machine gearboxes and reports training in the cloud and retraining the small network at edge nodes. However, validation is explicitly conducted by simulation on the Drivetrain Prognostics Simulator, so real-data validation is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge nodes; hardware type NR",
+  "inference_location": "edge",
+  "training_location": "cloud + edge",
+  "data_origin": "simulated",
+  "monitored_equipment": "Rotary-machine gearbox",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:29:45-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 992,
+  "output_tokens": 688,
+  "article_id": "S00750",
+  "doi": "10.1109/tcsii.2023.3260834",
+  "title": "Fault Diagnosis Scheme for the Rotary Machine Group: A Deep Mutual Learning-Based Approach With Cloud-Edge-End Collaboration",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The abstract describes a fault-diagnosis model for rotary-machine gearboxes and reports training in the cloud and retraining the small network at edge nodes. However, validation is explicitly conducted by simulation on the Drivetrain Prognostics Simulator, so real-data validation is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge nodes; hardware type NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud + edge\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Rotary-machine gearbox\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

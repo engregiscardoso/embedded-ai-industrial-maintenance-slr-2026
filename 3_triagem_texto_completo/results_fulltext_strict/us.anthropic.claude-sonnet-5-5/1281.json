@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive maintenance application with ML (RUL regression) on real IoT data from a diaper manufacturing plant. However, the text states that all computation runs on on-premise servers and the models are deployed via a Flask REST API. Inference is therefore server-side, not on an embedded or edge device, which violates C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "diaper assembly production lines (injection/material feeding system)",
+  "sensors": "IoT sensors for motion, speed, weight, temperature, electrical current, vacuum and air pressure (models NR)",
+  "signals": "motion, speed, weight, temperature, current, vacuum, air pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1281",
+  "title": "predictive maintenance system for production lines in manufacturing: a machine learning approach using iot data in real-time",
+  "file": "predictive maintenance system for production lines in manufacturing a machine learning approach using iot data in real-t.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed predictive maintenance system",
+    "method: 4. Implementing proposed system in a consumer goods manufacturing plant",
+    "results: 5. Results",
+    "results: 6. Discussion",
+    "conclusion: 7. Conclusion"
+  ],
+  "chars_sent": 36268,
+  "truncated": false,
+  "input_tokens": 12806,
+  "output_tokens": 354,
+  "usage": {
+    "input_tokens": 12806,
+    "output_tokens": 354,
+    "estimated_cost_usd": 0.029152,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive maintenance application with ML (RUL regression) on real IoT data from a diaper manufacturing plant. However, the text states that all computation runs on on-premise servers and the models are deployed via a Flask REST API. Inference is therefore server-side, not on an embedded or edge device, which violates C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"diaper assembly production lines (injection/material feeding system)\",\"sensors\":\"IoT sensors for motion, speed, weight, temperature, electrical current, vacuum and air pressure (models NR)\",\"signals\":\"motion, speed, weight, temperature, current, vacuum, air pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

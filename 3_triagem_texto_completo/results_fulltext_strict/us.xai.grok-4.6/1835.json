@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates ResNet-based models with knowledge distillation and quantization for cross-domain fault diagnosis of rolling bearings using vibration data from physical test benches (PU, CWRU) and wheelset bearings. C1–C3 are explicitly met; C4 is not stated (lightweight models are motivated for limited resources but no on-device/edge execution is reported).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench | real public",
+  "monitored_equipment": "rolling bearings (PU, CWRU, wheelset)",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:24:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1835",
+  "title": "A lightweight residual network based on improved knowledge transfer and quantized distillation for cross-domain fault diagnosis of rolling bearings",
+  "file": "a lightweight residual network based on improved knowledge transfer and quantized distillation for cross-domain fault di.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Probability-based knowledge distillation",
+    "method: 3. Methodology",
+    "method: 4. Experiments and analyses",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 46155,
+  "truncated": false,
+  "input_tokens": 12591,
+  "output_tokens": 2964,
+  "usage": {
+    "input_tokens": 12591,
+    "output_tokens": 2964,
+    "estimated_cost_usd": 0.047263,
+    "latency_s": 21.0
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates ResNet-based models with knowledge distillation and quantization for cross-domain fault diagnosis of rolling bearings using vibration data from physical test benches (PU, CWRU) and wheelset bearings. C1–C3 are explicitly met; C4 is not stated (lightweight models are motivated for limited resources but no on-device/edge execution is reported).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench | real public\",\n  \"monitored_equipment\": \"rolling bearings (PU, CWRU, wheelset)\",\n  \"sensors\": \"accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

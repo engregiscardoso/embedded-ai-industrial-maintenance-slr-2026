@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NOT_MET)",
+  "justification": "The system monitors industrial CNC motors and detects threshold violations, but the abstract describes sensor collection, threshold-based alerts, and energy calculations; it does not report implementing an AI or machine-learning model. The location of any fault-detection processing and the data used for validation are not specified.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno and NodeMCU with ESP8266",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC motors",
+  "sensors": "Temperature, vibration, current, voltage, and speed sensors; models not specified",
+  "signals": "Temperature, vibration, current, voltage, and speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:18:31-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1101,
+  "output_tokens": 889,
+  "article_id": "1626",
+  "doi": "10.1109/MEDCOM67532.2025.11405396",
+  "title": "Real-Time Preventive Monitoring and Energy Optimization of CNC Motors",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NOT_MET)\",\"justification\":\"The system monitors industrial CNC motors and detects threshold violations, but the abstract describes sensor collection, threshold-based alerts, and energy calculations; it does not report implementing an AI or machine-learning model. The location of any fault-detection processing and the data used for validation are not specified.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno and NodeMCU with ESP8266\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"CNC motors\",\"sensors\":\"Temperature, vibration, current, voltage, and speed sensors; models not specified\",\"signals\":\"Temperature, vibration, current, voltage, and speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

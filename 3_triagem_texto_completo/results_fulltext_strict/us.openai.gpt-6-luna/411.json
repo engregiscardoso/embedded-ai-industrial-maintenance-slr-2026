@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5 MET; C6 NR",
+  "justification": "The study evaluates fault detection for predictive maintenance on a physical electric-motor test bench, implements decision-tree/Random-Forest models, and runs inference locally in the ISM330DHCX sensor’s MLC. The text identifies a 2025 international conference paper but does not explicitly report peer review, so C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STWIN development board with ARM microcontroller and ISM330DHCX sensor MLC",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Electric motor in the RHODAS Connected Electric Truck powertrain; rotor imbalance",
+  "sensors": "ISM330DHCX 3D accelerometer and 3D gyroscope",
+  "signals": "Vibration-derived accelerometer and gyroscope signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:16-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "411",
+  "title": "connected electric truck powertrain: non-invasive fault detection using ultra-low power edge ai sensor network",
+  "file": "Connected_Electric_Truck_Powertrain_Non-Invasive_Fault_Detection_using_Ultra-Low_Power_Edge_AI_Sensor_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSIONS"
+  ],
+  "chars_sent": 20935,
+  "truncated": false,
+  "input_tokens": 5985,
+  "output_tokens": 753,
+  "usage": {
+    "input_tokens": 5985,
+    "output_tokens": 753,
+    "estimated_cost_usd": 0.000975,
+    "latency_s": 6.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5 MET; C6 NR\",\"justification\":\"The study evaluates fault detection for predictive maintenance on a physical electric-motor test bench, implements decision-tree/Random-Forest models, and runs inference locally in the ISM330DHCX sensor’s MLC. The text identifies a 2025 international conference paper but does not explicitly report peer review, so C6 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STWIN development board with ARM microcontroller and ISM330DHCX sensor MLC\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Electric motor in the RHODAS Connected Electric Truck powertrain; rotor imbalance\",\"sensors\":\"ISM330DHCX 3D accelerometer and 3D gyroscope\",\"signals\":\"Vibration-derived accelerometer and gyroscope signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

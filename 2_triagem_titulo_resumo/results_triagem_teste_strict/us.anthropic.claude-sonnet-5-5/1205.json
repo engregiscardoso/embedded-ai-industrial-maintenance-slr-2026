@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper presents an industrial use case predicting remaining useful life with a machine learning model and a digital twin dashboard, so C1-C3 appear met. However, nothing indicates that inference runs on embedded or edge hardware. 'Embedded software' appears only in a generic Industry 4.0 description, so C4 is NR. The strict reading is that the edge focus of the review is not evidenced, but under the stated rule NR in C4 alone would not exclude. Because the ML implementation is only loosely described (the dashboard 'will be presented'), C3 is doubtful and the study is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machine (unspecified)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:33:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1724,
+  "output_tokens": 371,
+  "article_id": "1205",
+  "doi": "10.1007/978-3-031-08337-2_21",
+  "title": "predictive maintenance based on machine learning model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper presents an industrial use case predicting remaining useful life with a machine learning model and a digital twin dashboard, so C1-C3 appear met. However, nothing indicates that inference runs on embedded or edge hardware. 'Embedded software' appears only in a generic Industry 4.0 description, so C4 is NR. The strict reading is that the edge focus of the review is not evidenced, but under the stated rule NR in C4 alone would not exclude. Because the ML implementation is only loosely described (the dashboard 'will be presented'), C3 is doubtful and the study is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machine (unspecified)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

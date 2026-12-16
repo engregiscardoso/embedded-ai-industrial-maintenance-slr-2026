@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET/NR), C2, C1",
+  "justification": "The CNN-BiGRU-Attention model is evaluated on the Kaggle Environmental Sensor Telemetry dataset, an indoor environmental dataset used as a 'proxy' for industrial sensors. It does not involve industrial equipment or equipment health monitoring, so maintenance is not the central, evaluated focus. No embedded or edge hardware deployment is described; the model runs in Python/TensorFlow, and the paper itself flags constrained environments as a limitation and leaves them to future work.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "NR (indoor environmental sensors used as a proxy for industrial sensors)",
+  "sensors": "environmental sensors (CO2/gas, temperature, humidity, light, pressure); no models given",
+  "signals": "temperature, humidity, gas/CO/LPG/smoke, light, pressure (the paper also mentions vibration, but the dataset has none)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "754",
+  "title": "neurofusionnet adaptive deep learning for intelligent real-time industrial iot decisions",
+  "file": "neurofusionnet adaptive deep learning for intelligent real-time industrial iot decisions.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 51085,
+  "truncated": false,
+  "input_tokens": 19382,
+  "output_tokens": 458,
+  "usage": {
+    "input_tokens": 19382,
+    "output_tokens": 458,
+    "estimated_cost_usd": 0.043344,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET/NR), C2, C1\",\"justification\":\"The CNN-BiGRU-Attention model is evaluated on the Kaggle Environmental Sensor Telemetry dataset, an indoor environmental dataset used as a 'proxy' for industrial sensors. It does not involve industrial equipment or equipment health monitoring, so maintenance is not the central, evaluated focus. No embedded or edge hardware deployment is described; the model runs in Python/TensorFlow, and the paper itself flags constrained environments as a limitation and leaves them to future work.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR (indoor environmental sensors used as a proxy for industrial sensors)\",\"sensors\":\"environmental sensors (CO2/gas, temperature, humidity, light, pressure); no models given\",\"signals\":\"temperature, humidity, gas/CO/LPG/smoke, light, pressure (the paper also mentions vibration, but the dataset has none)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

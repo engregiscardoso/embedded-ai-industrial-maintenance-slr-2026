@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C3,C5",
+  "justification": "The paper is a latency and bandwidth comparison of edge-cloud and full-cloud architectures. It does not evaluate anomaly detection or fault detection performance on equipment, and no real maintenance data or trained-model results are reported. LSTM networks are used only as a computational load for timing, and the text does not say whether they were trained or what data they processed. The edge computer is a full x86 server (HP Proliant Microserver) rather than constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "HP Proliant Microserver Gen8 edge computer (Xeon E3-1260L); Siemens IPC627D soft PLC",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (generic production machine with soft PLC)",
+  "sensors": "NR",
+  "signals": "NR (generic time series)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01282",
+  "title": "performance evaluation of full-cloud and edge-cloud architectures for industrial iot anomaly detection based on deep learning",
+  "file": "S01282 - performance evaluation of full-cloud and edge-cloud architectures for industrial iot anomaly detection based on deep learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DEEP LEARNING ALGORITHM FOR ANOMALY DETECTION",
+    "method: IV. THE CONSIDERED USE CASE",
+    "results: III. THE PROPOSED METHODOLOGY FOR PERFORMANCE COMPARISON",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 25290,
+  "truncated": false,
+  "input_tokens": 10113,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 10113,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.024086,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C3,C5\",\"justification\":\"The paper is a latency and bandwidth comparison of edge-cloud and full-cloud architectures. It does not evaluate anomaly detection or fault detection performance on equipment, and no real maintenance data or trained-model results are reported. LSTM networks are used only as a computational load for timing, and the text does not say whether they were trained or what data they processed. The edge computer is a full x86 server (HP Proliant Microserver) rather than constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"NR\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"HP Proliant Microserver Gen8 edge computer (Xeon E3-1260L); Siemens IPC627D soft PLC\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (generic production machine with soft PLC)\",\"sensors\":\"NR\",\"signals\":\"NR (generic time series)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

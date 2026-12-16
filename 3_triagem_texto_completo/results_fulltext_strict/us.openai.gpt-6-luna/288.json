@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study addresses predictive maintenance in IoT-based manufacturing, describes a trained and evaluated failure-classification model, and reports data collected from a company's device fleet. Edge preprocessing and anomaly detection are described, but the text does not clearly establish that the evaluated failure-classification model itself runs on edge hardware; this is NR rather than a demonstrated violation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge computing devices are described, but no specific device is identified or confirmed as running the evaluated model",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Company fleet devices; equipment type not specified",
+  "sensors": "Daily operational sensors; types and models not specified",
+  "signals": "Operational metrics; examples include temperature, vibration, and voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:39-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "288",
+  "title": "elevating iot-driven manufacturing with edge computing redefining network architectures and empowering ai-driven predictive maintenance with digital twin technology",
+  "file": "Elevating_IoT-Driven_Manufacturing_with_Edge_Computing_Redefining_Network_Architectures_and_Empowering_AI-Driven_Predictive_Maintenance_with_Digital_Twin_Technology.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. RESEARCH METHODOLOGY",
+    "results: IV. RESULT AND ANALYSIS",
+    "results: V. ERROR ANALYSIS AND LIMITATIONS",
+    "conclusion: VI. CONCLUSION AND DISCUSSION"
+  ],
+  "chars_sent": 21008,
+  "truncated": false,
+  "input_tokens": 4742,
+  "output_tokens": 1076,
+  "usage": {
+    "input_tokens": 4742,
+    "output_tokens": 1076,
+    "estimated_cost_usd": 0.001012,
+    "latency_s": 9.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study addresses predictive maintenance in IoT-based manufacturing, describes a trained and evaluated failure-classification model, and reports data collected from a company's device fleet. Edge preprocessing and anomaly detection are described, but the text does not clearly establish that the evaluated failure-classification model itself runs on edge hardware; this is NR rather than a demonstrated violation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge computing devices are described, but no specific device is identified or confirmed as running the evaluated model\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Company fleet devices; equipment type not specified\",\"sensors\":\"Daily operational sensors; types and models not specified\",\"signals\":\"Operational metrics; examples include temperature, vibration, and voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

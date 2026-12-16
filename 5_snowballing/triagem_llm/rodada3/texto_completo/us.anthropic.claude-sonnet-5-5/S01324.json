@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses partial discharge interference recognition for GIS risk assessment and fault detection, using mean shift clustering (unsupervised ML) on an edge platform (Atlas 200 DK) with data from a GIS experimental test bench. Peer-reviewed conference paper (J. Phys.: Conf. Ser.). The experiment ran offline on the edge platform, but the processing is local.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Atlas 200 DK",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Gas insulated switchgear (GIS)",
+  "sensors": "UHF partial discharge sensors (one inside, one outside GIS)",
+  "signals": "UHF PRPS/PRPD partial discharge signals, RSSI",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01324",
+  "title": "an edge computing method for partial discharge under the power internet of things",
+  "file": "S01324 - an edge computing method for partial discharge under the power internet of things.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. The edge computing flow and algorithm for partial discharge",
+    "method: 3. Experimental verification",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 19941,
+  "truncated": false,
+  "input_tokens": 7767,
+  "output_tokens": 365,
+  "usage": {
+    "input_tokens": 7767,
+    "output_tokens": 365,
+    "estimated_cost_usd": 0.019184,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses partial discharge interference recognition for GIS risk assessment and fault detection, using mean shift clustering (unsupervised ML) on an edge platform (Atlas 200 DK) with data from a GIS experimental test bench. Peer-reviewed conference paper (J. Phys.: Conf. Ser.). The experiment ran offline on the edge platform, but the processing is local.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Atlas 200 DK\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Gas insulated switchgear (GIS)\",\"sensors\":\"UHF partial discharge sensors (one inside, one outside GIS)\",\"signals\":\"UHF PRPS/PRPD partial discharge signals, RSSI\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

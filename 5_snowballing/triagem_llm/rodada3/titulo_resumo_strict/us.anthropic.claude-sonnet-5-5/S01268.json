@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies NN, RST-NN and SVM to fault diagnosis of the on-board BTM unit of a train control system, which is a railway equipment context with ML actually implemented. However, nothing in the abstract indicates embedded or edge inference. The decision rule says NR on C4 is not a reason to exclude, but the industrial context (C1) is questionable: the equipment is railway signalling, not clearly industrial or manufacturing, and the data origin is not stated. Under a strict reading, C1 is not clearly met.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Balise Transmission Module (BTM) of on-board train control equipment",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1827,
+  "output_tokens": 363,
+  "article_id": "S01268",
+  "doi": "10.1109/itsc.2017.8317955",
+  "title": "Fault diagnosis method of the on-board equipment of train control system based on rough set theory",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies NN, RST-NN and SVM to fault diagnosis of the on-board BTM unit of a train control system, which is a railway equipment context with ML actually implemented. However, nothing in the abstract indicates embedded or edge inference. The decision rule says NR on C4 is not a reason to exclude, but the industrial context (C1) is questionable: the equipment is railway signalling, not clearly industrial or manufacturing, and the data origin is not stated. Under a strict reading, C1 is not clearly met.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Balise Transmission Module (BTM) of on-board train control equipment\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

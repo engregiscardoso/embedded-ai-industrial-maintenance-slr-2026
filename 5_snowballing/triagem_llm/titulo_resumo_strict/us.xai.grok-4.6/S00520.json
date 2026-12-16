@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation is performed on NASA C-MAPSS FD001 replayed through an HIL real-time simulator, which is exclusively simulated/synthetic turbofan data rather than measurements from physical equipment or a real-data public dataset. The abstract itself frames live test-rig deployment as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "unspecified Edge AI device with custom ADC board (4x ADS1115)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "fourteen analog channels including pressure Ps30, core speed Nc, temperature T50 (ADS1115)",
+  "signals": "pressure, shaft speed, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:55:37-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1373,
+  "output_tokens": 3340,
+  "article_id": "S00520",
+  "doi": "10.2118/235891-ms",
+  "title": "Real-Time Hardware-In-The-Loop Data Streaming with Dynamic Fault Injection for Edge AI-Based Prognostics Using Ensemble Machine Learning",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"Validation is performed on NASA C-MAPSS FD001 replayed through an HIL real-time simulator, which is exclusively simulated/synthetic turbofan data rather than measurements from physical equipment or a real-data public dataset. The abstract itself frames live test-rig deployment as future work.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"unspecified Edge AI device with custom ADC board (4x ADS1115)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"turbofan engine\",\n \"sensors\": \"fourteen analog channels including pressure Ps30, core speed Nc, temperature T50 (ADS1115)\",\n \"signals\": \"pressure, shaft speed, temperature\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

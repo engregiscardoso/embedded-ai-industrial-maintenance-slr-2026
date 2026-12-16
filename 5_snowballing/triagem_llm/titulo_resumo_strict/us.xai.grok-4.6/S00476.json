@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The work is IIoT predictive maintenance with an implemented Conditional Autoencoder and prototype validation, but inference is explicitly not on-device: computational limits of edge devices are addressed via a cloud-assisted/remote processing framework (Kafka streaming), and experiments use remote processing rather than local/edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:39:01-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1177,
+  "output_tokens": 1974,
+  "article_id": "S00476",
+  "doi": "10.22214/ijraset.2026.84759",
+  "title": "Adaptive Transfer Learning Based Anomaly Detection for Industrial IoT System",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The work is IIoT predictive maintenance with an implemented Conditional Autoencoder and prototype validation, but inference is explicitly not on-device: computational limits of edge devices are addressed via a cloud-assisted/remote processing framework (Kafka streaming), and experiments use remote processing rather than local/edge inference.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets RUL prediction (predictive maintenance) for machinery in an Industry 4.0/IIoT setting. It implements BSCNN deep models, with Edge-PE inference running on an edge server (i7 CPU, Quadro P400 GPU). It is validated on the public C-MAPSS dataset, which is simulated, but the criteria only exclude data that are explicitly synthetic. C-MAPSS is a NASA public benchmark, so C5 is judged met, though it is borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge server: Intel i7-8700, 8GB RAM, NVIDIA Quadro P400 GPU",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "Turbofan engines (NASA C-MAPSS)",
+  "sensors": "21 turbofan sensors in C-MAPSS (14 selected as inputs)",
+  "signals": "multivariate sensor time series (temperature, pressure, speed, etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00101",
+  "title": "deep learning-based cloud–edge collaboration framework for remaining useful life prediction of machinery",
+  "file": "S00101 - deep learning-based cloud-edge collaboration framework for remaining useful life prediction of machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM ARCHITECTURE",
+    "method: III. PREDICTION ENGINE",
+    "results: IV. EXPERIMENTS AND RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 43462,
+  "truncated": false,
+  "input_tokens": 17782,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 17782,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.039994,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper targets RUL prediction (predictive maintenance) for machinery in an Industry 4.0/IIoT setting. It implements BSCNN deep models, with Edge-PE inference running on an edge server (i7 CPU, Quadro P400 GPU). It is validated on the public C-MAPSS dataset, which is simulated, but the criteria only exclude data that are explicitly synthetic. C-MAPSS is a NASA public benchmark, so C5 is judged met, though it is borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge server: Intel i7-8700, 8GB RAM, NVIDIA Quadro P400 GPU\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Turbofan engines (NASA C-MAPSS)\",\"sensors\":\"21 turbofan sensors in C-MAPSS (14 selected as inputs)\",\"signals\":\"multivariate sensor time series (temperature, pressure, speed, etc.)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "Industrial predictive maintenance with implemented deep learning (CNN, LSTM, Autoencoder) is shown. Data come from real sources (NASA Bearing, SECOM, CNC spindles, robotic arms). However, the abstract only describes federated training across plants and never says where inference runs or that it runs on edge or embedded hardware. Federated learning alone does not establish edge inference, but C4 is NR, which is not a reason to exclude on its own. Under a strict reading, edge deployment is not evidenced, and the review is specifically about embedded/edge AI. The decision rule would still allow INCLUDE with C4 NR, so this exclusion rests on the strict reading rather than the rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC spindles, robotic arms, bearings, automotive manufacturing parts",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:21:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1968,
+  "output_tokens": 427,
+  "article_id": "S00375",
+  "doi": "10.53759/7669/jmc202606023",
+  "title": "Federated Deep Learning Approach for Predictive Failure Detection in Distributed Automotive Manufacturing Parts",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"Industrial predictive maintenance with implemented deep learning (CNN, LSTM, Autoencoder) is shown. Data come from real sources (NASA Bearing, SECOM, CNC spindles, robotic arms). However, the abstract only describes federated training across plants and never says where inference runs or that it runs on edge or embedded hardware. Federated learning alone does not establish edge inference, but C4 is NR, which is not a reason to exclude on its own. Under a strict reading, edge deployment is not evidenced, and the review is specifically about embedded/edge AI. The decision rule would still allow INCLUDE with C4 NR, so this exclusion rests on the strict reading rather than the rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC spindles, robotic arms, bearings, automotive manufacturing parts\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

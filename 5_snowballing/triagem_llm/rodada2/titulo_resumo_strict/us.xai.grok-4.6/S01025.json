@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work targets fault detection and health monitoring of single-phase induction motors (equipment) via an experimental multi-sensor setup. Multiple ML classifiers are trained and evaluated on real motor data collected under five fault conditions, and the system is realized on a Raspberry Pi 4 embedded platform.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "single-phase induction motor",
+  "sensors": "ADXL335 accelerometer, SCT-013-030 current sensor, DS18B20 temperature sensor, AC voltage sensor",
+  "signals": "vibration, current, temperature, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:04:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1172,
+  "output_tokens": 3307,
+  "article_id": "S01025",
+  "doi": "10.1007/s44163-025-00509-0",
+  "title": "Intelligent automated fault detection framework for single phase motors using real time monitoring and machine learning",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work targets fault detection and health monitoring of single-phase induction motors (equipment) via an experimental multi-sensor setup. Multiple ML classifiers are trained and evaluated on real motor data collected under five fault conditions, and the system is realized on a Raspberry Pi 4 embedded platform.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 4\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"single-phase induction motor\",\n  \"sensors\": \"ADXL335 accelerometer, SCT-013-030 current sensor, DS18B20 temperature sensor, AC voltage sensor\",\n  \"signals\": \"vibration, current, temperature, voltage\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

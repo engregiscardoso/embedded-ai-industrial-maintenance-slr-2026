@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies CNN-based bearing fault diagnosis (condition monitoring of rotating machinery) with inference on an NVIDIA Jetson Orin Nano via TensorRT. It uses the real CWRU bench data in a DE-to-FE cross-sensor setting, and latency and energy were measured on the device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin Nano (JetPack 6.1, TensorRT 10.4, ONNX)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU test rig motor)",
+  "sensors": "accelerometers (drive-end and fan-end)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01176",
+  "title": "edge deployment of cross-sensor bearing fault diagnosis: accuracy–cost trade-offs in signal representation",
+  "file": "S01176 - edge deployment of cross-sensor bearing fault diagnosis accuracy–cost trade-offs in signal representation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. EXPERIMENTAL SETUP",
+    "results: IV. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: V. CONCLUSIONS AND FUTURE WORK"
+  ],
+  "chars_sent": 28747,
+  "truncated": false,
+  "input_tokens": 13168,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 13168,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.029836,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies CNN-based bearing fault diagnosis (condition monitoring of rotating machinery) with inference on an NVIDIA Jetson Orin Nano via TensorRT. It uses the real CWRU bench data in a DE-to-FE cross-sensor setting, and latency and energy were measured on the device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Orin Nano (JetPack 6.1, TensorRT 10.4, ONNX)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU test rig motor)\",\"sensors\":\"accelerometers (drive-end and fan-end)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

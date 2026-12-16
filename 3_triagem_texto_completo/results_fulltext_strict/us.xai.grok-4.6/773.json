@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper implements KNN/RF/SVM for predictive fault classification on AC industrial motors using real multi-sensor data, but NodeMCU is used only for acquisition and transmission; inference and processing occur on a cloud-based platform, with edge computing listed solely as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NodeMCU (acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "AC industrial motors",
+  "sensors": "voltage, current, temperature, vibration, frequency; NodeMCU",
+  "signals": "voltage, current, temperature, vibration, frequency",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:11:40-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "773",
+  "title": "ai–driven predictive maintenance of ac industrial motors",
+  "file": "AIDriven_Predictive_Maintenance_of_AC_Industrial_Motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED MODEL",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI .CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 15957,
+  "truncated": false,
+  "input_tokens": 4385,
+  "output_tokens": 2132,
+  "usage": {
+    "input_tokens": 4385,
+    "output_tokens": 2132,
+    "estimated_cost_usd": 0.023718,
+    "latency_s": 16.2
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The paper implements KNN/RF/SVM for predictive fault classification on AC industrial motors using real multi-sensor data, but NodeMCU is used only for acquisition and transmission; inference and processing occur on a cloud-based platform, with edge computing listed solely as future work.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NodeMCU (acquisition only)\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"AC industrial motors\",\n  \"sensors\": \"voltage, current, temperature, vibration, frequency; NodeMCU\",\n  \"signals\": \"voltage, current, temperature, vibration, frequency\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

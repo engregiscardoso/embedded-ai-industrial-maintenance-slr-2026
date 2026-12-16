@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract is about real-time diagnosis of induction traction motors with K-means and ELM, in an IoT setting. It does not say that inference runs on an edge or embedded device, only that the system uses IoT and can integrate with SCADA. Data origin is also not stated. Under the decision rule, NR on C4 or C5 is not by itself a reason to exclude, so this is a borderline case. Edge inference is not shown, though, and the paper may be a cloud or IoT-platform design. I lean toward exclusion because the abstract does not indicate embedded or edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction (asynchronous) traction motor",
+  "sensors": "NR (temperature, noise, vibration sensors)",
+  "signals": "temperature, noise, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:22:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2097,
+  "output_tokens": 390,
+  "article_id": "S01664",
+  "doi": "10.15802/stp2025/331096",
+  "title": "Real-Time Assessment of the Technical Condition of Traction Motors Using Machine Learning and IoT Technologies",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract is about real-time diagnosis of induction traction motors with K-means and ELM, in an IoT setting. It does not say that inference runs on an edge or embedded device, only that the system uses IoT and can integrate with SCADA. Data origin is also not stated. Under the decision rule, NR on C4 or C5 is not by itself a reason to exclude, so this is a borderline case. Edge inference is not shown, though, and the paper may be a cloud or IoT-platform design. I lean toward exclusion because the abstract does not indicate embedded or edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction (asynchronous) traction motor\",\"sensors\":\"NR (temperature, noise, vibration sensors)\",\"signals\":\"temperature, noise, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

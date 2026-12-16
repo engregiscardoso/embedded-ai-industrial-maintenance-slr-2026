@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET), C2 (NR)",
+  "justification": "The paper forecasts AGV momentary power consumption with LSTM, GRU and SCINet on real CoBotAGV data. Anomaly detection and failure prediction are only the stated motivation and are not evaluated, so maintenance is not the central focus. All experiments ran on a desktop PC with a GTX 1080 Ti GPU. Embedded deployment is only discussed, and prediction time is only measured on the workstation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (experiments on AMD Ryzen 5 + GTX 1080 Ti workstation)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Automated Guided Vehicle (CoBotAGV)",
+  "sensors": "NR (PLC telemetry: battery voltage/current, odometry, status flags)",
+  "signals": "momentary power consumption, battery voltage, current, odometry, status flags, payload weight",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1914",
+  "title": "Effective Prediction of Energy Consumption in Automated Guided Vehicles with Recurrent and Convolutional Neural Networks",
+  "file": "effective prediction of energy consumption in automated guided vehicles with recurrent and convolutional neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. OVERVIEW OF EVALUATED METHODS",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 20670,
+  "truncated": false,
+  "input_tokens": 9736,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 9736,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.023772,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET), C2 (NR)\",\"justification\":\"The paper forecasts AGV momentary power consumption with LSTM, GRU and SCINet on real CoBotAGV data. Anomaly detection and failure prediction are only the stated motivation and are not evaluated, so maintenance is not the central focus. All experiments ran on a desktop PC with a GTX 1080 Ti GPU. Embedded deployment is only discussed, and prediction time is only measured on the workstation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (experiments on AMD Ryzen 5 + GTX 1080 Ti workstation)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Automated Guided Vehicle (CoBotAGV)\",\"sensors\":\"NR (PLC telemetry: battery voltage/current, odometry, status flags)\",\"signals\":\"momentary power consumption, battery voltage, current, odometry, status flags, payload weight\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements DL models for fault diagnosis and RUL prediction on a real industrial semiconductor etching dataset, but the best model is explicitly deployed only as a web application on Streamlit Community Cloud with no mention of on-device, microcontroller, TinyML or other constrained-hardware inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "ion mill etching system",
+  "sensors": "NR",
+  "signals": "sensor measurements, operational data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:03:28-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "633",
+  "title": "fault diagnosis and remaining useful life prediction in manufacturing using deep learning approaches",
+  "file": "fault diagnosis and remaining useful life prediction in manufacturing using deep learning approaches.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL STUDY",
+    "results: V. RESULTS AND DISCUSSIONS",
+    "conclusion: VI. CONCLUSION AND FUTURE ENHANCEMENTS"
+  ],
+  "chars_sent": 31460,
+  "truncated": false,
+  "input_tokens": 7199,
+  "output_tokens": 1623,
+  "usage": {
+    "input_tokens": 7199,
+    "output_tokens": 1623,
+    "estimated_cost_usd": 0.02655,
+    "latency_s": 12.7
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The study implements DL models for fault diagnosis and RUL prediction on a real industrial semiconductor etching dataset, but the best model is explicitly deployed only as a web application on Streamlit Community Cloud with no mention of on-device, microcontroller, TinyML or other constrained-hardware inference.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"ion mill etching system\",\n  \"sensors\": \"NR\",\n  \"signals\": \"sensor measurements, operational data\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

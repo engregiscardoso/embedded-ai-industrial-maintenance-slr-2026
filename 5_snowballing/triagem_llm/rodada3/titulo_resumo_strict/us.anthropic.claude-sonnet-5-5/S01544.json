@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1",
+  "justification": "The paper implements an RVM for RUL prognosis on an FPGA, which satisfies C2, C3 and C4. However, the application is lithium-ion batteries in general (safety-critical, embedded/mobile use), and the abstract describes no industrial, manufacturing, IIoT or industrial-equipment context. C1 is therefore not demonstrated, and a core criterion that is NR means exclusion.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (run-time dynamic partial reconfiguration)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "lithium-ion battery",
+  "sensors": "NR",
+  "signals": "battery capacity/degradation data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:17:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1890,
+  "output_tokens": 329,
+  "article_id": "S01544",
+  "doi": "10.3390/en9080572",
+  "title": "A Run-Time Dynamic Reconfigurable Computing System for Lithium-Ion Battery Prognosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1\",\"justification\":\"The paper implements an RVM for RUL prognosis on an FPGA, which satisfies C2, C3 and C4. However, the application is lithium-ion batteries in general (safety-critical, embedded/mobile use), and the abstract describes no industrial, manufacturing, IIoT or industrial-equipment context. C1 is therefore not demonstrated, and a core criterion that is NR means exclusion.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA (run-time dynamic partial reconfiguration)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"lithium-ion battery\",\"sensors\":\"NR\",\"signals\":\"battery capacity/degradation data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

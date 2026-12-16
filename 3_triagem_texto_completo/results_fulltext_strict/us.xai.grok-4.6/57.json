@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements a lightweight CNN-GRU student model with knowledge distillation for bearing RUL prediction, deploys inference on a Jetson Nano with optional cloud offload, and validates on the real XJTU-SY run-to-failure vibration dataset in an industrial rotating-machinery / IIoT setting.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (4GB, 128-core Maxwell GPU)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "two perpendicular accelerometers on bearing housing",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:00-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "57",
+  "title": "a lightweight digital twin model for bearing remaining useful life prediction with edge-cloud task offloading",
+  "file": "A_Lightweight_Digital_Twin_Model_for_Bearing_Remaining_Useful_Life_Prediction_with_Edge-Cloud_Task_Offloading.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17643,
+  "truncated": false,
+  "input_tokens": 4489,
+  "output_tokens": 1702,
+  "usage": {
+    "input_tokens": 4489,
+    "output_tokens": 1702,
+    "estimated_cost_usd": 0.021109,
+    "latency_s": 13.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper implements a lightweight CNN-GRU student model with knowledge distillation for bearing RUL prediction, deploys inference on a Jetson Nano with optional cloud offload, and validates on the real XJTU-SY run-to-failure vibration dataset in an industrial rotating-machinery / IIoT setting.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NVIDIA Jetson Nano (4GB, 128-core Maxwell GPU)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"rolling bearing\",\n \"sensors\": \"two perpendicular accelerometers on bearing housing\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

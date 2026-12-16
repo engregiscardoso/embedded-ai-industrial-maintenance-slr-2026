@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A noise-enhanced 2DCNN identifies six current sensor fault types in PMSM drives. It is quantized with TensorRT for edge deployment on Jetson platforms, and the abstract reports experimental results. Sensor fault identification in a drive system counts as fault diagnosis, and C5 and C6 are not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson platform (TensorRT-optimized)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "PMSM drive system (current sensors)",
+  "sensors": "current sensors (other electromechanical signals, models NR)",
+  "signals": "current and other electromechanical signals, structured as 2D feature maps",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1914,
+  "output_tokens": 354,
+  "article_id": "S01165",
+  "doi": "10.1109/tim.2026.3723543",
+  "title": "Robust Online Identification of Multimode Current Sensor Faults in PMSM Drives Based on Lightweight Noise-Enhanced 2DCNN",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A noise-enhanced 2DCNN identifies six current sensor fault types in PMSM drives. It is quantized with TensorRT for edge deployment on Jetson platforms, and the abstract reports experimental results. Sensor fault identification in a drive system counts as fault diagnosis, and C5 and C6 are not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson platform (TensorRT-optimized)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"PMSM drive system (current sensors)\",\"sensors\":\"current sensors (other electromechanical signals, models NR)\",\"signals\":\"current and other electromechanical signals, structured as 2D feature maps\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

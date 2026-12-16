@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The paper implements TCN/LSTM models for RUL-based PdM exclusively on the C-MAPSS dataset (explicitly generated from physical simulation models) inside Google Colab; no embedded/edge device, on-device inference or real physical data is used or mentioned.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "21 sensors (unspecified types)",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:35:44-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1944",
+  "title": "Data driven predictive maintenance applications for industrial systems with temporal convolutional networks",
+  "file": "data driven predictive maintenance applications for industrial systems with temporal convolutional networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction:",
+    "method: 3. Proposed approach",
+    "results: 4. Results and analysis",
+    "conclusion: 5. Conclusion and future work"
+  ],
+  "chars_sent": 34280,
+  "truncated": false,
+  "input_tokens": 8585,
+  "output_tokens": 2115,
+  "usage": {
+    "input_tokens": 8585,
+    "output_tokens": 2115,
+    "estimated_cost_usd": 0.032846,
+    "latency_s": 15.1
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4,C5\",\n \"justification\": \"The paper implements TCN/LSTM models for RUL-based PdM exclusively on the C-MAPSS dataset (explicitly generated from physical simulation models) inside Google Colab; no embedded/edge device, on-device inference or real physical data is used or mentioned.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"turbofan engine\",\n \"sensors\": \"21 sensors (unspecified types)\",\n \"signals\": \"multivariate sensor time series\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

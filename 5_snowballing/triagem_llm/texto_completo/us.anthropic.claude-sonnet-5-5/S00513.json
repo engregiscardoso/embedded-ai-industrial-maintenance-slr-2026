@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A centrifugal pump test bench with an INMP441 microphone detects cavitation using a 2D CNN (TinyML, INT8) that runs on-device on an ESP32-S3, with real acoustic data from the bench and an automatic interlock. The work is fault detection and condition monitoring, so it meets the maintenance focus. It is a journal paper (ELECTRICES 2026) with an English abstract, but the full text is in Indonesian, so C6 is only partially verifiable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "small peripheral centrifugal pump (33 L/min), cavitation",
+  "sensors": "INMP441 digital MEMS microphone (16 kHz); vacuum and pressure gauges, flow rate",
+  "signals": "acoustic (audio, MFE spectrogram)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00513",
+  "title": "deteksi kavitasi pada pompa sentrifugal berbasis analisis sinyal akustik menggunakan metode tinyml",
+  "file": "S00513 - Deteksi Kavitasi Pada Pompa Sentrifugal Berbasis Analisis Sinyal Akustik Menggunakan Metode TinyML.pdf",
+  "sections_status": "partial_no_intro_conclusion",
+  "sections_used": [
+    "abstract",
+    "method: 1. PENDAHULUAN",
+    "method: 2. METODE PENELITIAN",
+    "method: 3. HASIL DAN PEMBAHASAN",
+    "method: 4. SIMPULAN",
+    "results: Cavitation Detection in Centrifugal Pumps Based on Acoustic Signal Analysis Using TinyML"
+  ],
+  "chars_sent": 31846,
+  "truncated": false,
+  "input_tokens": 17289,
+  "output_tokens": 416,
+  "usage": {
+    "input_tokens": 17289,
+    "output_tokens": 416,
+    "estimated_cost_usd": 0.038738,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A centrifugal pump test bench with an INMP441 microphone detects cavitation using a 2D CNN (TinyML, INT8) that runs on-device on an ESP32-S3, with real acoustic data from the bench and an automatic interlock. The work is fault detection and condition monitoring, so it meets the maintenance focus. It is a journal paper (ELECTRICES 2026) with an English abstract, but the full text is in Indonesian, so C6 is only partially verifiable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"small peripheral centrifugal pump (33 L/min), cavitation\",\"sensors\":\"INMP441 digital MEMS microphone (16 kHz); vacuum and pressure gauges, flow rate\",\"signals\":\"acoustic (audio, MFE spectrogram)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

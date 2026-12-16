@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (C1), centers on bearing fault diagnosis (C2) and implements a lightweight neural network (C3). It validates on the real Paderborn dataset (C5). Nothing in the abstract says the model runs on embedded or edge hardware; it only claims low complexity and reduced inference time. C4 is NR, which alone would not exclude, but the model is not shown to be deployed on constrained hardware, so under strict review it is borderline. Strictly following the decision rule (C1-C3 MET, none NOT_MET) this would be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings in electric motors",
+  "sensors": "motor current sensor",
+  "signals": "current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:28:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1912,
+  "output_tokens": 640,
+  "article_id": "S00890",
+  "doi": "10.1109/access.2024.3430512",
+  "title": "LiteFDNet: A Lightweight Network for Current Sensor-Based Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (C1), centers on bearing fault diagnosis (C2) and implements a lightweight neural network (C3). It validates on the real Paderborn dataset (C5). Nothing in the abstract says the model runs on embedded or edge hardware; it only claims low complexity and reduced inference time. C4 is NR, which alone would not exclude, but the model is not shown to be deployed on constrained hardware, so under strict review it is borderline. Strictly following the decision rule (C1-C3 MET, none NOT_MET) this would be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings in electric motors\",\"sensors\":\"motor current sensor\",\"signals\":\"current\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, the final decision should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Industrial motor bearing fault diagnosis using a lightweight neural network on the real Paderborn dataset. Edge deployment is not stated (C4 NR), and NR in C4 is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings in electric motors\",\"sensors\":\"motor current sensor\",\"signals\":\"current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

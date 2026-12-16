@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; C4 and C6 are NR",
+  "justification": "The study applies PCA and K-Means to real sensor data from industrial rubber-latex stirrer motors to identify idle, normal, and overheating states for proactive maintenance. The text describes edge processing as a possible deployment, but does not establish that inference was actually performed on edge or embedded hardware; peer-review status is also not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Three-phase induction stirrer motors in a rubber latex production system",
+  "sensors": "Current transformers/current meters; thermocouples",
+  "signals": "Motor phase currents, motor temperatures, ambient temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:27:59-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1544",
+  "title": "Integration of IoT and Machine Learning for Monitoring Rubber Latex Stirrer Motor Systems Using PCA and K-Means Techniques",
+  "file": "integration of iot and machine learning for monitoring rubber latex stirrer motor systems using pca and k-means techniqu.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17622,
+  "truncated": false,
+  "input_tokens": 4877,
+  "output_tokens": 898,
+  "usage": {
+    "input_tokens": 4877,
+    "output_tokens": 898,
+    "estimated_cost_usd": 0.000937,
+    "latency_s": 7.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; C4 and C6 are NR\",\"justification\":\"The study applies PCA and K-Means to real sensor data from industrial rubber-latex stirrer motors to identify idle, normal, and overheating states for proactive maintenance. The text describes edge processing as a possible deployment, but does not establish that inference was actually performed on edge or embedded hardware; peer-review status is also not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Three-phase induction stirrer motors in a rubber latex production system\",\"sensors\":\"Current transformers/current meters; thermocouples\",\"signals\":\"Motor phase currents, motor temperatures, ambient temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

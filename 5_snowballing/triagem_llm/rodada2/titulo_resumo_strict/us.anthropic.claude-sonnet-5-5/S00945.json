@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it detects broken rotor bars in induction motors from current signals using a merged CNN, under industrial maintenance framing. However, the abstract only claims 'computationally efficient' and 'real-time performance' and never mentions edge, embedded or on-device deployment. C4 is therefore NR. By the stated rule, NR in C4 does not by itself exclude, so the decision turns on whether the review treats this as a pass; under strict reading, embedded inference is not shown, and the abstract is ambiguous on data origin.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor (broken rotor bars)",
+  "sensors": "NR",
+  "signals": "motor current (HHT and Park's Vector Modulus preprocessing)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:30:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1901,
+  "output_tokens": 739,
+  "article_id": "S00945",
+  "doi": "10.3390/act14030113",
+  "title": "Multi-Signal Induction Motor Broken Rotor Bar Detection Based on Merged Convolutional Neural Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it detects broken rotor bars in induction motors from current signals using a merged CNN, under industrial maintenance framing. However, the abstract only claims 'computationally efficient' and 'real-time performance' and never mentions edge, embedded or on-device deployment. C4 is therefore NR. By the stated rule, NR in C4 does not by itself exclude, so the decision turns on whether the review treats this as a pass; under strict reading, embedded inference is not shown, and the abstract is ambiguous on data origin.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor (broken rotor bars)\",\"sensors\":\"NR\",\"signals\":\"motor current (HHT and Park's Vector Modulus preprocessing)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the decision rule, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so the correct decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Motor broken rotor bar fault detection is performed on induction motors under different loads, using a merged CNN on HHT and PVM preprocessed currents. C4, C5 and C6 are NR, and none is NOT_MET, so the study is included, though the embedded deployment should be checked in full text.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor (broken rotor bars)\",\"sensors\":\"NR\",\"signals\":\"motor current (HHT and Park's Vector Modulus preprocessing)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

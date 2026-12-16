@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it applies a self-supervised hypergraph neural network to insulation condition assessment of EMU vehicle cable terminals, validated on HFCT experimental data. The text never mentions embedded, edge or on-device deployment; it reports only model complexity and training or evaluation on lab and on-site data. Because C4 is not shown, there is no evidence of the embedded/edge AI focus the review requires.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "High-speed EMU vehicle cable terminals (insulation)",
+  "sensors": "High-frequency current transformer (HFCT, 3-30 MHz), high-frequency oscilloscope, voltage probe, phase synchronizer",
+  "signals": "HFCT partial discharge current signals (sampled at 100 MHz, 20 ms, downsampled), spectral differentiation",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00252",
+  "title": "a self-supervised evaluation approach of insulation condition for vehicle cable terminals using hypergraph neural network with dynamic features",
+  "file": "S00252 - a self-supervised evaluation approach of insulation condition for vehicle cable terminals using hypergraph neural network with dynamic featur.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. EXPERIMENTAL APPARATUSES AND DATA ACQUISITION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 40862,
+  "truncated": false,
+  "input_tokens": 16110,
+  "output_tokens": 419,
+  "usage": {
+    "input_tokens": 16110,
+    "output_tokens": 419,
+    "estimated_cost_usd": 0.03641,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it applies a self-supervised hypergraph neural network to insulation condition assessment of EMU vehicle cable terminals, validated on HFCT experimental data. The text never mentions embedded, edge or on-device deployment; it reports only model complexity and training or evaluation on lab and on-site data. Because C4 is not shown, there is no evidence of the embedded/edge AI focus the review requires.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"High-speed EMU vehicle cable terminals (insulation)\",\"sensors\":\"High-frequency current transformer (HFCT, 3-30 MHz), high-frequency oscilloscope, voltage probe, phase synchronizer\",\"signals\":\"HFCT partial discharge current signals (sampled at 100 MHz, 20 ms, downsampled), spectral differentiation\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The work targets condition monitoring of electric motors in manufacturing workshops, implements a TinyML INT8 autoencoder anomaly detector, and reports on-device inference on an ESP32. Measurements come from physical workshop/lathe motors; C6 is not stated in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electric motors (workshop motors, lathe motor, portable drill)",
+  "sensors": "MPU6050 accelerometer, DS18B20 temperature sensor",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T23:22:05-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1326,
+  "output_tokens": 2240,
+  "article_id": "S01232",
+  "doi": "10.47772/ijriss.2026.102500007",
+  "title": "Design and Preliminary Experimental Characterization of a LowCost ESP32-Based System for Electric Motor Condition Monitoring",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4\",\n  \"justification\": \"The work targets condition monitoring of electric motors in manufacturing workshops, implements a TinyML INT8 autoencoder anomaly detector, and reports on-device inference on an ESP32. Measurements come from physical workshop/lathe motors; C6 is not stated in the abstract.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"ESP32\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"electric motors (workshop motors, lathe motor, portable drill)\",\n  \"sensors\": \"MPU6050 accelerometer, DS18B20 temperature sensor\",\n  \"signals\": \"vibration, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

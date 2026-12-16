@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ML models run in the cloud, and the embedded IoT sensors only acquire and transmit data, so inference is not on edge or embedded hardware (C4 NOT_MET). The industrial context is also weak, since the abstract mentions residential, commercial and industrial use, and there is no evidence of validation on real data.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "miniature circuit breaker (MCB)",
+  "sensors": "embedded IoT electrical parameter sensors (models NR)",
+  "signals": "electrical parameters (current/voltage)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:00:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1871,
+  "output_tokens": 313,
+  "article_id": "390",
+  "doi": "10.1109/ICICV64824.2025.11086020",
+  "title": "cloud mcb trip monitor: iot & ml prediction using flutter",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ML models run in the cloud, and the embedded IoT sensors only acquire and transmit data, so inference is not on edge or embedded hardware (C4 NOT_MET). The industrial context is also weak, since the abstract mentions residential, commercial and industrial use, and there is no evidence of validation on real data.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"miniature circuit breaker (MCB)\",\"sensors\":\"embedded IoT electrical parameter sensors (models NR)\",\"signals\":\"electrical parameters (current/voltage)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

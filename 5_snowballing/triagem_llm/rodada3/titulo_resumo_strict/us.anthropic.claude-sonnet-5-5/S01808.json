@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial predictive maintenance on a hydraulic test rig dataset, and a CNN-LSTM was actually implemented. The abstract never says where inference runs: it mentions 'real-time' and 'industrial sensor networks' but not edge, embedded or on-device deployment. Strictly, C4 is NR, which on its own would not force exclusion. I exclude because the edge/embedded focus of the review is not visible in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "hydraulic system (cooler, valve, pump, accumulator)",
+  "sensors": "pressure, flow, temperature, vibration, motor power sensors",
+  "signals": "pressure, flow, temperature, vibration, motor power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1906,
+  "output_tokens": 369,
+  "article_id": "S01808",
+  "doi": "10.51483/ijaiml.2785",
+  "title": "Machine Learning–Enabled Predictive Maintenance for Industrial Sensor Networks: A Hybrid Deep Learning Approach for Real-Time Anomaly Detection and Asset Health Management",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial predictive maintenance on a hydraulic test rig dataset, and a CNN-LSTM was actually implemented. The abstract never says where inference runs: it mentions 'real-time' and 'industrial sensor networks' but not edge, embedded or on-device deployment. Strictly, C4 is NR, which on its own would not force exclusion. I exclude because the edge/embedded focus of the review is not visible in the abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"hydraulic system (cooler, valve, pump, accumulator)\",\"sensors\":\"pressure, flow, temperature, vibration, motor power sensors\",\"signals\":\"pressure, flow, temperature, vibration, motor power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

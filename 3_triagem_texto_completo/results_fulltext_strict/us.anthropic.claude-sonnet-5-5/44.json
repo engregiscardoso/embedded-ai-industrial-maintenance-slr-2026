@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study deploys an autoencoder for anomaly detection and on-device federated training on ESP32-S3 nodes installed on real construction machinery (Manitou, jaw crusher, wheel loader), framed as predictive maintenance in IIoT. Real data were collected over 12 months, and inference and training run on the microcontroller; this is a full IEEE IoT Journal paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 (dual-core Xtensa LX7 240 MHz, 512 KB SRAM, 8 MB PSRAM)",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real industrial",
+  "monitored_equipment": "construction machinery: multifunction Manitou vehicle, Terex J-1175 jaw crusher, Doosan DL200 wheel loader",
+  "sensors": "CAN bus J1939 data plus analog/digital inputs (engine sensors); specific sensor models NR",
+  "signals": "engine speed, oil pressure, battery voltage, engine temperature, fuel consumption, engine load, exhaust gas temperature and pressure, ambient pressure (12 features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "44",
+  "title": "a framework for tiny federated learning in resource-constrained iiot environments: a case study",
+  "file": "a framework for tiny federated learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED TINYFL FRAMEWORK",
+    "method: V. WEEKLY MODEL UPDATE STRATEGY FOR TINYFL",
+    "results: IV. EXPERIMENTAL SETUP AND EVALUATION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 54187,
+  "truncated": false,
+  "input_tokens": 19926,
+  "output_tokens": 481,
+  "usage": {
+    "input_tokens": 19926,
+    "output_tokens": 481,
+    "estimated_cost_usd": 0.044662,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study deploys an autoencoder for anomaly detection and on-device federated training on ESP32-S3 nodes installed on real construction machinery (Manitou, jaw crusher, wheel loader), framed as predictive maintenance in IIoT. Real data were collected over 12 months, and inference and training run on the microcontroller; this is a full IEEE IoT Journal paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 (dual-core Xtensa LX7 240 MHz, 512 KB SRAM, 8 MB PSRAM)\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"construction machinery: multifunction Manitou vehicle, Terex J-1175 jaw crusher, Doosan DL200 wheel loader\",\"sensors\":\"CAN bus J1939 data plus analog/digital inputs (engine sensors); specific sensor models NR\",\"signals\":\"engine speed, oil pressure, battery voltage, engine temperature, fuel consumption, engine load, exhaust gas temperature and pressure, ambient pressure (12 features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

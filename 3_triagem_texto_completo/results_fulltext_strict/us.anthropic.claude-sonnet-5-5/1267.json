@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper evaluates an LSTM-based predictive maintenance forecaster trained on real production machine data. It is described as an on-edge solution hosted in the local network, so C4 is met only weakly, because no embedded hardware is specified. The central focus is the adversarial robustness of the model, but the PdM model is implemented and evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial production machine component (unspecified)",
+  "sensors": "19 existing machine sensors (unspecified), data transmitted via OPC UA",
+  "signals": "multivariate time series of 19 machine signals, including a health-state sensor",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1267",
+  "title": "machine learning use case in manufacturing - an evaluation of the model's reliability from an it security perspective",
+  "file": "machine learning use case in manufacturing - an evaluation of the models reliability from an it security perspective.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Predictive Maintenance Use Case",
+    "results: 4. Experiments and Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Summary and Conclusions"
+  ],
+  "chars_sent": 17704,
+  "truncated": false,
+  "input_tokens": 7011,
+  "output_tokens": 339,
+  "usage": {
+    "input_tokens": 7011,
+    "output_tokens": 339,
+    "estimated_cost_usd": 0.017412,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper evaluates an LSTM-based predictive maintenance forecaster trained on real production machine data. It is described as an on-edge solution hosted in the local network, so C4 is met only weakly, because no embedded hardware is specified. The central focus is the adversarial robustness of the model, but the PdM model is implemented and evaluated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial production machine component (unspecified)\",\"sensors\":\"19 existing machine sensors (unspecified), data transmitted via OPC UA\",\"signals\":\"multivariate time series of 19 machine signals, including a health-state sensor\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

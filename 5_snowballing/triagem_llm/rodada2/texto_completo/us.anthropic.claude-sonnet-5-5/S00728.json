@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study trains an ANN on real vibration data from an experimental induction motor bench to detect broken rotor bars. The model is deployed on an Arduino Nano 33 BLE (nRF52840), with RAM, flash and latency measured on the microcontroller. The work is a peer-reviewed IEEE LCIoT 2025 paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE (Nordic nRF52840, Cortex-M4 64 MHz, 1 MB flash, 256 KB RAM)",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "three-phase squirrel cage induction motor (broken rotor bars)",
+  "sensors": "accelerometer on motor casing (tangential vibration), model NR",
+  "signals": "vibration (7600 Hz original, FFT/Wavelet features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:44:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00728",
+  "title": "real-time fault detection in induction motors using tinyml: an evaluation of the edge impulse platform",
+  "file": "S00728 - real-time fault detection in induction motors using tinyml an evaluation of the edge impulse platform.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: II. EVALUATION OF EDGE IMPULSE FOR FAULT DETECTION",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 19335,
+  "truncated": false,
+  "input_tokens": 7910,
+  "output_tokens": 403,
+  "usage": {
+    "input_tokens": 7910,
+    "output_tokens": 403,
+    "estimated_cost_usd": 0.01985,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study trains an ANN on real vibration data from an experimental induction motor bench to detect broken rotor bars. The model is deployed on an Arduino Nano 33 BLE (nRF52840), with RAM, flash and latency measured on the microcontroller. The work is a peer-reviewed IEEE LCIoT 2025 paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Nano 33 BLE (Nordic nRF52840, Cortex-M4 64 MHz, 1 MB flash, 256 KB RAM)\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"three-phase squirrel cage induction motor (broken rotor bars)\",\"sensors\":\"accelerometer on motor casing (tangential vibration), model NR\",\"signals\":\"vibration (7600 Hz original, FFT/Wavelet features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

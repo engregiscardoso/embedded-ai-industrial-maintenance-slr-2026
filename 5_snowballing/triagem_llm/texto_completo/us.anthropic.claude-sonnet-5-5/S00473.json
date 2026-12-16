@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper explicitly states that CEEMDAN preprocessing and MS-ACDAN inference run on a host PC (RTX 4050 laptop GPU), and that no embedded inference is performed on the FPGA, which only handles data acquisition. Embedded deployment is only listed as future work, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Zynq-7000 FPGA board used only for data acquisition; AI runs on a host PC with an NVIDIA RTX 4050 laptop GPU",
+  "inference_location": "workstation (host PC)",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Electric control valve (PN40 DN50 single-seat ECV)",
+  "sensors": "Tri-axial accelerometer (100 mV/g, 1 Hz-16 kHz range) with AD9238 ADC",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00473",
+  "title": "multi-scale attention conditional domain adaptation for electric control valve fault diagnosis under variable working conditions",
+  "file": "S00473 - multi-scale attention conditional domain adaptation for electric control valve fault diagnosis under variable working conditions.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed MS-ACDAN Methodology",
+    "method: 4. Experimental Setup and Data Acquisition System",
+    "results: 5. Experimental Validation and Result Analysis",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 59425,
+  "truncated": false,
+  "input_tokens": 23101,
+  "output_tokens": 396,
+  "usage": {
+    "input_tokens": 23101,
+    "output_tokens": 396,
+    "estimated_cost_usd": 0.050162,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper explicitly states that CEEMDAN preprocessing and MS-ACDAN inference run on a host PC (RTX 4050 laptop GPU), and that no embedded inference is performed on the FPGA, which only handles data acquisition. Embedded deployment is only listed as future work, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Zynq-7000 FPGA board used only for data acquisition; AI runs on a host PC with an NVIDIA RTX 4050 laptop GPU\",\"inference_location\":\"workstation (host PC)\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Electric control valve (PN40 DN50 single-seat ECV)\",\"sensors\":\"Tri-axial accelerometer (100 mV/g, 1 Hz-16 kHz range) with AD9238 ADC\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

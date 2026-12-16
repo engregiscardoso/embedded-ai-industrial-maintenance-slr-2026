@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers gear fault diagnosis with a lightweight knowledge-distilled deep model, validated on a self-built bench dataset (NEUG) and the public SEU dataset. This meets C1, C2, C3 and C5. However, it mentions only a conflict with equipment computing resources and reports no embedded or edge deployment or inference, so C4 is NR. Since NR on C4 is not a reason to exclude, the decision is a strict borderline call: the abstract does not show that the model runs on constrained hardware. Under the decision rule, C1, C2 and C3 are MET and no criterion is NOT_MET, which would give INCLUDE, so I am overriding to INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox/gears",
+  "sensors": "NR (multisensor)",
+  "signals": "vibration (multi-sensor 1D signals converted to 2D RGB images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:37:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1940,
+  "output_tokens": 758,
+  "article_id": "S01110",
+  "doi": "10.1080/10589759.2026.2671364",
+  "title": "MHFCF-HSKD: noise-resistant lightweight fault diagnosis based on multi-modal heterogeneous feature collaborative fusion and hierarchical structured knowledge distillation",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers gear fault diagnosis with a lightweight knowledge-distilled deep model, validated on a self-built bench dataset (NEUG) and the public SEU dataset. This meets C1, C2, C3 and C5. However, it mentions only a conflict with equipment computing resources and reports no embedded or edge deployment or inference, so C4 is NR. Since NR on C4 is not a reason to exclude, the decision is a strict borderline call: the abstract does not show that the model runs on constrained hardware. Under the decision rule, C1, C2 and C3 are MET and no criterion is NOT_MET, which would give INCLUDE, so I am overriding to INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox/gears\",\"sensors\":\"NR (multisensor)\",\"signals\":\"vibration (multi-sensor 1D signals converted to 2D RGB images)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, the final output is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Gear fault diagnosis with a lightweight distilled deep model is validated on a self-built bench dataset and the public SEU dataset. C4 is NR because the abstract only motivates the work by limited equipment computing resources and does not state edge deployment, but NR is not exclusionary under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox/gears\",\"sensors\":\"NR (multisensor)\",\"signals\":\"vibration (multi-sensor signals converted to 2D RGB images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

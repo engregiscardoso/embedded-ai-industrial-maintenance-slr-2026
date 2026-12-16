@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers industrial induction motor drive fault diagnosis from vibration signals using complex wavelet features with SVM and k-NN classifiers, so C1, C2 and C3 are met. However, 'embedded' only describes the drives, and the abstract never says the AI runs on edge or embedded hardware. C4 is therefore NR, and under the decision rule this does not by itself justify EXCLUDE, but the work shows no embedded or edge inference. Strict review: the embedded-AI focus is not evidenced, so EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "vector controlled induction motor drives (interturn fault, bearing damage)",
+  "sensors": "NR (vibration sensors, radial/axial/tangential)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1903,
+  "output_tokens": 388,
+  "article_id": "S01246",
+  "doi": "10.1109/tpel.2013.2257869",
+  "title": "Investigation of Vibration Signatures for Multiple Fault Diagnosis in Variable Frequency Drives Using Complex Wavelets",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers industrial induction motor drive fault diagnosis from vibration signals using complex wavelet features with SVM and k-NN classifiers, so C1, C2 and C3 are met. However, 'embedded' only describes the drives, and the abstract never says the AI runs on edge or embedded hardware. C4 is therefore NR, and under the decision rule this does not by itself justify EXCLUDE, but the work shows no embedded or edge inference. Strict review: the embedded-AI focus is not evidenced, so EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"vector controlled induction motor drives (interturn fault, bearing damage)\",\"sensors\":\"NR (vibration sensors, radial/axial/tangential)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

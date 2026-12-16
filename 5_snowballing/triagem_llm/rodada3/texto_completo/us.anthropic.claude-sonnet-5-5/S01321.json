@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The 1-D CNN is trained and tested offline on the public MFPT bearing dataset. The text only claims low computational complexity and says an 'ordinary hardware' could be used. No embedded, edge or constrained device is implemented or evaluated, and real-time use is only suggested as future work. C4 is therefore NOT_MET, since the AI is evidently run on a workstation rather than on embedded hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "ball bearing (outer/inner race faults) on test rig",
+  "sensors": "accelerometer (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01321",
+  "title": "vibration signal-based diagnosis of defect embedded in outer race of ball bearing using 1-d cnn",
+  "file": "S01321 - vibration signal-based diagnosis of defect embedded in outer race of ball bearing using 1-d cnn.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. 1D CNN",
+    "method: III. MFPT DATASET",
+    "results: IV. RESULT",
+    "results: The evaluation matrices are computed as follows:",
+    "conclusion: CONCLUSION"
+  ],
+  "chars_sent": 15032,
+  "truncated": false,
+  "input_tokens": 6610,
+  "output_tokens": 328,
+  "usage": {
+    "input_tokens": 6610,
+    "output_tokens": 328,
+    "estimated_cost_usd": 0.0165,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The 1-D CNN is trained and tested offline on the public MFPT bearing dataset. The text only claims low computational complexity and says an 'ordinary hardware' could be used. No embedded, edge or constrained device is implemented or evaluated, and real-time use is only suggested as future work. C4 is therefore NOT_MET, since the AI is evidently run on a workstation rather than on embedded hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"ball bearing (outer/inner race faults) on test rig\",\"sensors\":\"accelerometer (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

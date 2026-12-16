@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1 (NOT_MET), C3 (NR), C4 (NOT_MET)",
+  "justification": "The abstract describes a cloud-based predictive maintenance system for legacy automotive vehicles using OBD-II telemetry data sent for cloud analysis and anomaly detection, with only simple temperature alerts validated. Industrial context is absent (explicitly separates industry from automotive sector for consumer cars). No evidence of actual AI/ML model implementation or edge/embedded inference (processing explicitly directed to cloud to minimize onboard complexity).",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Legacy IoV onboard device",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "vehicle engine",
+  "sensors": "NR",
+  "signals": "temperature, telemetry data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T22:16:24-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1280,
+  "output_tokens": 248,
+  "article_id": "1525",
+  "doi": "10.1109/ETFA65518.2025.11205787",
+  "title": "Intelligent Maintenance System for Legacy Vehicles",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1 (NOT_MET), C3 (NR), C4 (NOT_MET)\",\n  \"justification\": \"The abstract describes a cloud-based predictive maintenance system for legacy automotive vehicles using OBD-II telemetry data sent for cloud analysis and anomaly detection, with only simple temperature alerts validated. Industrial context is absent (explicitly separates industry from automotive sector for consumer cars). No evidence of actual AI/ML model implementation or edge/embedded inference (processing explicitly directed to cloud to minimize onboard complexity).\",\n  \"criteria_status\": {\n    \"C1\": \"NOT_MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"NR\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Legacy IoV onboard device\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"vehicle engine\",\n  \"sensors\": \"NR\",\n  \"signals\": \"temperature, telemetry data\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

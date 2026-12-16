@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The abstract presents a proposed (future-tense) system that would use an LSTM for conveyor-belt jam prediction, with no evidence the model was actually trained, run or evaluated. The Arduino Uno/ESP8266 hardware is described only as a sensor-to-ThingSpeak (cloud) acquisition pipeline, making it clear that LSTM inference does not occur on the embedded devices.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno, NodeMCU ESP8266",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "conveyor belt",
+  "sensors": "LJ12A3-4-Z/BX inductive proximity sensor",
+  "signals": "metal-object counts",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:29:25-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1273,
+  "output_tokens": 5151,
+  "article_id": "S01096",
+  "doi": "10.1109/stepcon66008.2025.11473719",
+  "title": "Predictive Maintenance for Conveyor Belt Metal Jams Using LJ12A3-4-Z/BX Inductive Proximity Sensors and LSTM Neural Network",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C3,C4\",\n  \"justification\": \"The abstract presents a proposed (future-tense) system that would use an LSTM for conveyor-belt jam prediction, with no evidence the model was actually trained, run or evaluated. The Arduino Uno/ESP8266 hardware is described only as a sensor-to-ThingSpeak (cloud) acquisition pipeline, making it clear that LSTM inference does not occur on the embedded devices.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"NOT_MET\", \"C4\": \"NOT_MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Arduino Uno, NodeMCU ESP8266\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"conveyor belt\",\n  \"sensors\": \"LJ12A3-4-Z/BX inductive proximity sensor\",\n  \"signals\": \"metal-object counts\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

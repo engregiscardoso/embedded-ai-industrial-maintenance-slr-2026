@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The prognostics evaluation streams dataset-derived signals through an HIL simulator and applies injected faults; the abstract does not report validation on data measured from physical equipment or a live test rig. The stated validation is therefore simulator-based rather than validation with real equipment data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge AI device (model unspecified) interfaced with a fabricated ADC board containing four ADS1115 converters",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "Fourteen analog sensor channels; named channels include pressure Ps30, core speed Nc, and temperature T50",
+  "signals": "Sensor signals including Ps30 pressure, Nc core speed, and T50 temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T13:27:42-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1318,
+  "output_tokens": 1315,
+  "article_id": "S00520",
+  "doi": "10.2118/235891-ms",
+  "title": "Real-Time Hardware-In-The-Loop Data Streaming with Dynamic Fault Injection for Edge AI-Based Prognostics Using Ensemble Machine Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The prognostics evaluation streams dataset-derived signals through an HIL simulator and applies injected faults; the abstract does not report validation on data measured from physical equipment or a live test rig. The stated validation is therefore simulator-based rather than validation with real equipment data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge AI device (model unspecified) interfaced with a fabricated ADC board containing four ADS1115 converters\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engine\",\"sensors\":\"Fourteen analog sensor channels; named channels include pressure Ps30, core speed Nc, and temperature T50\",\"signals\":\"Sensor signals including Ps30 pressure, Nc core speed, and T50 temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

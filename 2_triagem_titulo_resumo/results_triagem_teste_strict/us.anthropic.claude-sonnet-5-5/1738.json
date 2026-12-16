@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an IIoT setting and uses AI for predictive tasks (RUL RMSE, AUROC) on public multimodal data including maintenance records. The abstract does not state that inference runs on embedded or edge hardware. Efficiency is reported in GPU-hours and CO2, which points to server-side computation. Maintenance is only one part of a broader focus on blockchain-based data trust and accounting, so C2 is not clearly central.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "acoustic, images, time-series sensor data, maintenance records",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:37:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2085,
+  "output_tokens": 332,
+  "article_id": "1738",
+  "doi": "10.1109/RCSM67767.2025.11507657",
+  "title": "Blockchain and AIML Integration for Scalable IIoT Accounting and Data Trust Management",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an IIoT setting and uses AI for predictive tasks (RUL RMSE, AUROC) on public multimodal data including maintenance records. The abstract does not state that inference runs on embedded or edge hardware. Efficiency is reported in GPU-hours and CO2, which points to server-side computation. Maintenance is only one part of a broader focus on blockchain-based data trust and accounting, so C2 is not clearly central.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"acoustic, images, time-series sensor data, maintenance records\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

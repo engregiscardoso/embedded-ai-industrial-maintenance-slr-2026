@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4,C5",
+  "justification": "Abstract centers on IoT-based quality control and waste reduction in notebook manufacturing with ML for anomaly detection in cutting/binding/ink processes. Maintenance is only secondary ('also saves 12% downtime by predicting machine maintenance'). ML processes data 'on a cloud platform' (not embedded/edge) and validation uses a 'simulated notebook production environment'.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "notebook manufacturing machines (cutting, binding, printing, packing)",
+  "sensors": "IoT sensors for cut accuracy, bond alignment, ink distribution, machine performance",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:39:08-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1263,
+  "output_tokens": 251,
+  "article_id": "165",
+  "doi": "10.1109/ICSES66558.2026.11478988",
+  "title": "iot-enabled quality control and waste reduction in notebook manufacturing industry",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2,C4,C5\",\n  \"justification\": \"Abstract centers on IoT-based quality control and waste reduction in notebook manufacturing with ML for anomaly detection in cutting/binding/ink processes. Maintenance is only secondary ('also saves 12% downtime by predicting machine maintenance'). ML processes data 'on a cloud platform' (not embedded/edge) and validation uses a 'simulated notebook production environment'.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"NOT_MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"notebook manufacturing machines (cutting, binding, printing, packing)\",\n  \"sensors\": \"IoT sensors for cut accuracy, bond alignment, ink distribution, machine performance\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

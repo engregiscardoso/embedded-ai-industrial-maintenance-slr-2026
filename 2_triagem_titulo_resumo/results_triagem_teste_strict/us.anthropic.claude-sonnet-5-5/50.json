@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper describes an industrial predictive maintenance and condition monitoring system with an Arduino Uno microcontroller, multiple sensors and a hardware prototype. It reports AI-based analysis and prediction, though the model and where it runs are not specified, so C4 is NR and not a reason to exclude. C3 is judged MET because the abstract states AI-based fault detection and failure prediction were evaluated on the prototype.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno (ATmega328P) with ESP8266 NodeMCU",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "generic industrial machines",
+  "sensors": "voltage, current, LM35 temperature, vibration, proximity, MPU6050",
+  "signals": "voltage, current, temperature, vibration, proximity, motion/acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:16:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1833,
+  "output_tokens": 387,
+  "article_id": "50",
+  "doi": "10.1109/ICCPCT70290.2026.11654868",
+  "title": "smart ai-integrated system for predictive maintenance and condition monitoring in industries",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper describes an industrial predictive maintenance and condition monitoring system with an Arduino Uno microcontroller, multiple sensors and a hardware prototype. It reports AI-based analysis and prediction, though the model and where it runs are not specified, so C4 is NR and not a reason to exclude. C3 is judged MET because the abstract states AI-based fault detection and failure prediction were evaluated on the prototype.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Uno (ATmega328P) with ESP8266 NodeMCU\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"generic industrial machines\",\"sensors\":\"voltage, current, LM35 temperature, vibration, proximity, MPU6050\",\"signals\":\"voltage, current, temperature, vibration, proximity, motion/acceleration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

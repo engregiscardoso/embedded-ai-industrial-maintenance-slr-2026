@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets health monitoring and fault detection of conveyor bearings in smart manufacturing (Industry 4.0), implements AE/VAE/RF/LSTM models with reported accuracies, and validates on a Festo conveyor testbed plus the NASA IMS bearing dataset. Edge platforms (Raspberry Pi 4) and edge inference latency are explicitly indicated, with no evidence that inference is cloud-only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "conveyor bearings (deep groove ball, cylindrical roller, linear ball)",
+  "sensors": "Wilcoxon 786A, ADXL345 accelerometers; Omega K-type, DS18B20 thermocouples; ICP, MAX4466 microphones; Keyence IL-1000, Sharp IR displacement sensors",
+  "signals": "vibration, temperature, acoustic, displacement",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:05:20-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "802",
+  "title": "intelligent bearing system health monitoring for smart manufacturing conveyors",
+  "file": "Intelligent_Bearing_System_Health_Monitoring_for_Smart_Manufacturing_Conveyors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. DATA VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 11701,
+  "truncated": false,
+  "input_tokens": 3288,
+  "output_tokens": 2961,
+  "usage": {
+    "input_tokens": 3288,
+    "output_tokens": 2961,
+    "estimated_cost_usd": 0.026776,
+    "latency_s": 26.8
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper targets health monitoring and fault detection of conveyor bearings in smart manufacturing (Industry 4.0), implements AE/VAE/RF/LSTM models with reported accuracies, and validates on a Festo conveyor testbed plus the NASA IMS bearing dataset. Edge platforms (Raspberry Pi 4) and edge inference latency are explicitly indicated, with no evidence that inference is cloud-only.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 4\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"conveyor bearings (deep groove ball, cylindrical roller, linear ball)\",\n  \"sensors\": \"Wilcoxon 786A, ADXL345 accelerometers; Omega K-type, DS18B20 thermocouples; ICP, MAX4466 microphones; Keyence IL-1000, Sharp IR displacement sensors\",\n  \"signals\": \"vibration, temperature, acoustic, displacement\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes an edge/cloud predictive maintenance framework for injection molding, with a real experimental case study using in-mold and machine sensors. However, the only implemented ML model (XGBoost via IBM Watson AutoAI) was trained and run on a cloud platform. The \"edge\" part is only PCA analysis done offline, with no deployment on embedded or edge hardware, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Injection molding machine (Engel VC 200/30) cooling system and mold temperature control",
+  "sensors": "In-mold cavity pressure and temperature sensors at post-gate, micro strain gauge on tool surface, machine barrel pressure, clamp force and screw position",
+  "signals": "Pressure, temperature, strain, clamp force, screw position (per-cycle profiles and extracted features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1952",
+  "title": "A data-driven predictive maintenance framework for injection molding process",
+  "file": "a data-driven predictive maintenance framework for injection molding process.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Proposed predictive maintenance framework",
+    "method: 3. Case study",
+    "conclusion: 4. Concluding remarks and outlook"
+  ],
+  "chars_sent": 39014,
+  "truncated": false,
+  "input_tokens": 13572,
+  "output_tokens": 416,
+  "usage": {
+    "input_tokens": 13572,
+    "output_tokens": 416,
+    "estimated_cost_usd": 0.031304,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes an edge/cloud predictive maintenance framework for injection molding, with a real experimental case study using in-mold and machine sensors. However, the only implemented ML model (XGBoost via IBM Watson AutoAI) was trained and run on a cloud platform. The \\\"edge\\\" part is only PCA analysis done offline, with no deployment on embedded or edge hardware, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Injection molding machine (Engel VC 200/30) cooling system and mold temperature control\",\"sensors\":\"In-mold cavity pressure and temperature sensors at post-gate, micro strain gauge on tool surface, machine barrel pressure, clamp force and screw position\",\"signals\":\"Pressure, temperature, strain, clamp force, screw position (per-cycle profiles and extracted features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

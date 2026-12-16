@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET), C5 (NOT_MET)",
+  "justification": "The abstract describes an IoT/ML system for environmental monitoring (temperature, humidity, CO2) in agricultural warehouses to reduce product spoilage via predictive analytics in an Industry 4.0 context; this is not centered on predictive maintenance, fault detection, diagnosis, prognosis or equipment health monitoring of industrial machines (C2 violated). It reports simulated pilot deployments, indicating validation with simulated rather than real physical equipment data (C5 violated). Edge computing modules are noted but do not change the mismatch with the review's maintenance focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "NR",
+  "sensors": "LoRaWAN-enabled sensors (temperature, humidity, CO2)",
+  "signals": "temperature, humidity, CO2",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T22:28:13-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1244,
+  "output_tokens": 280,
+  "article_id": "1574",
+  "doi": "10.1109/SIST61657.2025.11139273",
+  "title": "IoT and Machine Learning Driven Intelligent Warehouse Monitoring: An Expanded Case Study",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2 (NOT_MET), C5 (NOT_MET)\",\n  \"justification\": \"The abstract describes an IoT/ML system for environmental monitoring (temperature, humidity, CO2) in agricultural warehouses to reduce product spoilage via predictive analytics in an Industry 4.0 context; this is not centered on predictive maintenance, fault detection, diagnosis, prognosis or equipment health monitoring of industrial machines (C2 violated). It reports simulated pilot deployments, indicating validation with simulated rather than real physical equipment data (C5 violated). Edge computing modules are noted but do not change the mismatch with the review's maintenance focus.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"NOT_MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"LoRaWAN-enabled sensors (temperature, humidity, CO2)\",\n  \"signals\": \"temperature, humidity, CO2\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

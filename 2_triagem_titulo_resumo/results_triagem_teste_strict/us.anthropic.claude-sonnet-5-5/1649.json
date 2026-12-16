@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A CNN is deployed on the Finder Opta PLC, a resource-constrained edge device, for real-time inference on acoustic data from a mechanical test bench, framed within predictive maintenance. The task is inferring rotational speed, with anomaly detection left for future work, so C2 is borderline. The industrial context, implemented ML and edge inference are all evident, and no criterion is clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Finder Opta PLC",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "mechanical test bench (rotating machinery)",
+  "sensors": "NR (acoustic sensor/microphone)",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:33:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1842,
+  "output_tokens": 337,
+  "article_id": "1649",
+  "doi": "10.3390/s25020537",
+  "title": "Integrating Machine Learning for Predictive Maintenance on Resource-Constrained PLCs: A Feasibility Study",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A CNN is deployed on the Finder Opta PLC, a resource-constrained edge device, for real-time inference on acoustic data from a mechanical test bench, framed within predictive maintenance. The task is inferring rotational speed, with anomaly detection left for future work, so C2 is borderline. The industrial context, implemented ML and edge inference are all evident, and no criterion is clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Finder Opta PLC\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"mechanical test bench (rotating machinery)\",\"sensors\":\"NR (acoustic sensor/microphone)\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

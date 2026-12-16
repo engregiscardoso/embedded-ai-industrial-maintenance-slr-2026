@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers predictive maintenance of CNC tools with a bi-directional LSTM trained on real spindle load data from a manufacturing site (C1, C2, C3 and C5 met). However, the abstract describes an IIoT middleware and big data DB system and never states that inference runs on an edge or embedded device. C4 is NR, and an edge deployment is not evident, so the paper falls short of the embedded/edge AI focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine spindle / cutting tool",
+  "sensors": "NR",
+  "signals": "spindle load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:44:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1832,
+  "output_tokens": 325,
+  "article_id": "1926",
+  "doi": "10.24507/icicel.16.03.265",
+  "title": "A STUDY ON THE PREDICTIVE MAINTENANCE SYSTEM FOR CNC FACILITIES BASED ON INTELLIGENT CUTTING TOOL LOAD PREDICTION",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers predictive maintenance of CNC tools with a bi-directional LSTM trained on real spindle load data from a manufacturing site (C1, C2, C3 and C5 met). However, the abstract describes an IIoT middleware and big data DB system and never states that inference runs on an edge or embedded device. C4 is NR, and an edge deployment is not evident, so the paper falls short of the embedded/edge AI focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine spindle / cutting tool\",\"sensors\":\"NR\",\"signals\":\"spindle load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

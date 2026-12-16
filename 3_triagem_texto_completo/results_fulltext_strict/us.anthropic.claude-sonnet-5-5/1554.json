@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper performs acoustic condition monitoring (fault detection and isolation) of electric motors in an IIoT context. It trains a neural network with XAI feature selection and a Viterbi/HMM stage, and runs the full pipeline on an ESP32 microcontroller. It uses the public IDMT-ISA-ELECTRIC-ENGINE dataset, which was recorded on physical DC engines, so real data is used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino ESP32-WROOM-32U (dual-core Xtensa LX6, 240 MHz, 520KB SRAM, 4MB flash)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "DC electric engines (good, broken, heavy load states)",
+  "sensors": "omnidirectional condenser microphone (50 Hz-20 kHz)",
+  "signals": "acoustic (audio, FFT features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1554",
+  "title": "Hybrid Condition Monitoring for IIoT Applications",
+  "file": "Hybrid_Condition_Monitoring_for_IIoT_Applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. Introduction",
+    "method: II. Dataset description",
+    "method: III. Method",
+    "method: IV. Implementation",
+    "results: V. Results",
+    "conclusion: VI. Conclusion"
+  ],
+  "chars_sent": 22950,
+  "truncated": false,
+  "input_tokens": 8837,
+  "output_tokens": 412,
+  "usage": {
+    "input_tokens": 8837,
+    "output_tokens": 412,
+    "estimated_cost_usd": 0.021794,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper performs acoustic condition monitoring (fault detection and isolation) of electric motors in an IIoT context. It trains a neural network with XAI feature selection and a Viterbi/HMM stage, and runs the full pipeline on an ESP32 microcontroller. It uses the public IDMT-ISA-ELECTRIC-ENGINE dataset, which was recorded on physical DC engines, so real data is used.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino ESP32-WROOM-32U (dual-core Xtensa LX6, 240 MHz, 520KB SRAM, 4MB flash)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"DC electric engines (good, broken, heavy load states)\",\"sensors\":\"omnidirectional condenser microphone (50 Hz-20 kHz)\",\"signals\":\"acoustic (audio, FFT features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

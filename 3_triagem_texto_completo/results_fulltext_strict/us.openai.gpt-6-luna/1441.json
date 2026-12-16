@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies implemented autoencoder-based anomaly detection and health scoring to silicon monitors in a semiconductor manufacturing and in-field reliability context. It reports inference characterization on a Raspberry Pi 4B and uses test-chip measurements and HTOL data, although part of the fleet evaluation is synthetic; publication venue and date are not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (inference characterization); on-chip deployment is also described",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Test-chip silicon and devices with on-chip process, voltage, and temperature monitors",
+  "sensors": "Ring oscillators (ROs); on-chip PVT monitors",
+  "signals": "RO frequency, voltage, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:25:38-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1441",
+  "title": "Unified Compact Health and Aging Models for Manufacturing to In-Field Silicon Quality and Reliability Management",
+  "file": "Unified_Compact_Health_and_Aging_Models_for_Manufacturing_to_In-Field_Silicon_Quality_and_Reliability_Management.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. FROM NEW PRODUCT INTRODUCTION (NPI) TO IN-FIELD ANALYTICS",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 18514,
+  "truncated": false,
+  "input_tokens": 4285,
+  "output_tokens": 736,
+  "usage": {
+    "input_tokens": 4285,
+    "output_tokens": 736,
+    "estimated_cost_usd": 0.000797,
+    "latency_s": 6.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies implemented autoencoder-based anomaly detection and health scoring to silicon monitors in a semiconductor manufacturing and in-field reliability context. It reports inference characterization on a Raspberry Pi 4B and uses test-chip measurements and HTOL data, although part of the fleet evaluation is synthetic; publication venue and date are not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4B (inference characterization); on-chip deployment is also described\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Test-chip silicon and devices with on-chip process, voltage, and temperature monitors\",\"sensors\":\"Ring oscillators (ROs); on-chip PVT monitors\",\"signals\":\"RO frequency, voltage, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

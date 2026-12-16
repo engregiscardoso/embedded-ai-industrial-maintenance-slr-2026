@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The FPGA system performs hardware FFT and anomaly detection through 'logical analysis' with a self-adjusting speed control. The abstract does not describe any AI or machine learning model, so C3 is not met. It is an embedded, real-time bearing/motor vibration system, so C1, C2 and C4 are satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA controller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "motor / bearing",
+  "sensors": "vibration sensor (model NR)",
+  "signals": "vibration, speed",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:12:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1716,
+  "output_tokens": 298,
+  "article_id": "S01432",
+  "doi": "10.1109/tim.2023.3331405",
+  "title": "Real-Time Monitor and Control System for Abnormal Motor Vibrations",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The FPGA system performs hardware FFT and anomaly detection through 'logical analysis' with a self-adjusting speed control. The abstract does not describe any AI or machine learning model, so C3 is not met. It is an embedded, real-time bearing/motor vibration system, so C1, C2 and C4 are satisfied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA controller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motor / bearing\",\"sensors\":\"vibration sensor (model NR)\",\"signals\":\"vibration, speed\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

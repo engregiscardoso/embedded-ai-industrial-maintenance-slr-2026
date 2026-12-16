@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes a cloud-edge collaborative HCM/PHM architecture with MLP/CNN models trained via knowledge distillation. The small Edge-NN runs inference on an industrial PC edge device (Intel i5, KubeEdge) and escalates uncertain samples to the cloud. It is validated on the real CWRU bearing test-bench dataset for fault diagnosis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Industrial PC (Intel Core i5 2.3GHz, 8GB RAM) managed with KubeEdge",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (CWRU test rig with induction motor)",
+  "sensors": "accelerometers at drive end and fan end",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00096",
+  "title": "a cloud-edge collaborative architecture for data-driven health condition monitoring of machines",
+  "file": "S00096 - a cloud-edge collaborative architecture for data-driven health condition monitoring of machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Architecture Overview",
+    "method: 4. Methodology",
+    "results: 5. Experiment and Evaluation",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 32138,
+  "truncated": false,
+  "input_tokens": 13201,
+  "output_tokens": 370,
+  "usage": {
+    "input_tokens": 13201,
+    "output_tokens": 370,
+    "estimated_cost_usd": 0.030102,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper proposes a cloud-edge collaborative HCM/PHM architecture with MLP/CNN models trained via knowledge distillation. The small Edge-NN runs inference on an industrial PC edge device (Intel i5, KubeEdge) and escalates uncertain samples to the cloud. It is validated on the real CWRU bearing test-bench dataset for fault diagnosis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Industrial PC (Intel Core i5 2.3GHz, 8GB RAM) managed with KubeEdge\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (CWRU test rig with induction motor)\",\"sensors\":\"accelerometers at drive end and fan end\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

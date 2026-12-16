@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper designs and prototypes an Edge AI TCM system for milling on a CNC machine, implements and evaluates k-NN, SVM, RF, stacked and 1D-CNN models for real-time tool-state classification, and validates them with physical wear measurements and piezo signals collected on the bench. Inference runs on a Raspberry Pi 4; the work is a 2024 peer-reviewed English conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B 4GB",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "HSS Co 8 end mill on 3-axis CNC milling machine",
+  "sensors": "DuraAct P876.SP1 piezoelectric surface transducer, MCP3008 ADC",
+  "signals": "voltage (mechanical deformation / vibration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:46:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "958",
+  "title": "resource-efficient edge ai solution for predictive maintenance",
+  "file": "Resource-efficient Edge AI solution for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Material and methods",
+    "results: 3. Results and discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 22862,
+  "truncated": false,
+  "input_tokens": 5664,
+  "output_tokens": 1585,
+  "usage": {
+    "input_tokens": 5664,
+    "output_tokens": 1585,
+    "estimated_cost_usd": 0.022922,
+    "latency_s": 9.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper designs and prototypes an Edge AI TCM system for milling on a CNC machine, implements and evaluates k-NN, SVM, RF, stacked and 1D-CNN models for real-time tool-state classification, and validates them with physical wear measurements and piezo signals collected on the bench. Inference runs on a Raspberry Pi 4; the work is a 2024 peer-reviewed English conference paper.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi 4 Model B 4GB\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"HSS Co 8 end mill on 3-axis CNC milling machine\",\n  \"sensors\": \"DuraAct P876.SP1 piezoelectric surface transducer, MCP3008 ADC\",\n  \"signals\": \"voltage (mechanical deformation / vibration)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

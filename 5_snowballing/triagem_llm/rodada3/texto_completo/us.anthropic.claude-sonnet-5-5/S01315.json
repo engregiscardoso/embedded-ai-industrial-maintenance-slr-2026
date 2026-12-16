@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is an industrial powertrain fault diagnosis study using one-class SVM and CNN on real experimental bench data, so C1, C2, C3 and C5 are met. However, all training and processing run on a workstation (Xeon, GTX 1080 Ti) with data stored in cloud storage. The authors state that processing time is not a problem because powerful computers are cheap, so no embedded or edge deployment is evidenced. Inference location is unclear, and the text points to a workstation/cloud setup rather than constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (workstation: Intel Xeon 3.6 GHz, Nvidia 1080 Ti GPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric powertrain: induction motor, two-stage gearbox, PMSG generator (gear, bearing, stator winding faults)",
+  "sensors": "vibration sensor, current sensor (models not given); speed estimated from PMSG current",
+  "signals": "vibration, motor current, rotor speed; order-normalized spectrograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01315",
+  "title": "toward self-supervised feature learning for online diagnosis of multiple faults in electric powertrains",
+  "file": "S01315 - toward self-supervised feature learning for online diagnosis of multiple faults in electric powertrains.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED ONLINE FAULT DIAGNOSIS SCHEME",
+    "results: III. EXPERIMENTAL DATA AND RESULTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 36146,
+  "truncated": false,
+  "input_tokens": 13960,
+  "output_tokens": 467,
+  "usage": {
+    "input_tokens": 13960,
+    "output_tokens": 467,
+    "estimated_cost_usd": 0.03259,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is an industrial powertrain fault diagnosis study using one-class SVM and CNN on real experimental bench data, so C1, C2, C3 and C5 are met. However, all training and processing run on a workstation (Xeon, GTX 1080 Ti) with data stored in cloud storage. The authors state that processing time is not a problem because powerful computers are cheap, so no embedded or edge deployment is evidenced. Inference location is unclear, and the text points to a workstation/cloud setup rather than constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (workstation: Intel Xeon 3.6 GHz, Nvidia 1080 Ti GPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric powertrain: induction motor, two-stage gearbox, PMSG generator (gear, bearing, stator winding faults)\",\"sensors\":\"vibration sensor, current sensor (models not given); speed estimated from PMSG current\",\"signals\":\"vibration, motor current, rotor speed; order-normalized spectrograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

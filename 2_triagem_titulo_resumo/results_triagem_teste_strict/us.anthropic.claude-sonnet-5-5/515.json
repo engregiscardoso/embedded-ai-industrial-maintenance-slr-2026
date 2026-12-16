@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The context is industrial (CNC brake disc machining) and the work covers anomaly detection, predictive maintenance and RUL, so C1 and C2 are met. However, the abstract proposes 'deterministic modeling approaches' and a data lake 'for the development of ai models', so it does not show that AI/ML models were actually implemented (C3 is NR). Edge-server collaboration is mentioned, but the abstract does not say that AI inference runs on the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine (brake disc machining), cutting tool, spindle and feed-drive motors",
+  "sensors": "vibration, pressure, temperature, electrical power sensors; servo motor parameters",
+  "signals": "spindle and feed-drive motor current, load, positional errors, vibration, pressure, temperature, power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:05:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1984,
+  "output_tokens": 400,
+  "article_id": "515",
+  "doi": "10.1016/j.procir.2025.02.070",
+  "title": "seamless edge-server collaboration for real-time digital twin in machining process",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The context is industrial (CNC brake disc machining) and the work covers anomaly detection, predictive maintenance and RUL, so C1 and C2 are met. However, the abstract proposes 'deterministic modeling approaches' and a data lake 'for the development of ai models', so it does not show that AI/ML models were actually implemented (C3 is NR). Edge-server collaboration is mentioned, but the abstract does not say that AI inference runs on the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine (brake disc machining), cutting tool, spindle and feed-drive motors\",\"sensors\":\"vibration, pressure, temperature, electrical power sensors; servo motor parameters\",\"signals\":\"spindle and feed-drive motor current, load, positional errors, vibration, pressure, temperature, power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

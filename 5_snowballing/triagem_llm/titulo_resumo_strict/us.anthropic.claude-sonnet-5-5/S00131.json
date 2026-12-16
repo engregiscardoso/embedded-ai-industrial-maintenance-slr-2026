@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is on rolling bearing fault diagnosis (C1, C2 met) with a lightweight CNN trained and tested on CWRU and YSU data (C3, C5 met). However, no embedded or edge deployment is reported: it only reports reduced parameters and FLOPs and mentions engineering deployment as motivation. Under the strict rule, the C4 evidence is too weak to confirm an embedded/edge implementation, and the C4 NR does not exclude by itself, so the decision rests on the core being only partially evidenced. I therefore lean towards exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:11:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1870,
+  "output_tokens": 364,
+  "article_id": "S00131",
+  "doi": "10.1109/jsen.2023.3270880",
+  "title": "Research on Fault Diagnosis of Rolling Bearing Based on Lightweight Model With Multiscale Features",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is on rolling bearing fault diagnosis (C1, C2 met) with a lightweight CNN trained and tested on CWRU and YSU data (C3, C5 met). However, no embedded or edge deployment is reported: it only reports reduced parameters and FLOPs and mentions engineering deployment as motivation. Under the strict rule, the C4 evidence is too weak to confirm an embedded/edge implementation, and the C4 NR does not exclude by itself, so the decision rests on the core being only partially evidenced. I therefore lean towards exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

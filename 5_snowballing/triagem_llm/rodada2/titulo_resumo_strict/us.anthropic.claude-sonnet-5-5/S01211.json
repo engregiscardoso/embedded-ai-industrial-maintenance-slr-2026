@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Vibration-based bearing anomaly detection for predictive maintenance in manufacturing, using a LightGBM model deployed and timed on three microcontrollers (Metro M4, ESP32, M5StampC3). It is validated on the real CWRU bearing dataset, a public bench dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Metro M4 Grand Central, ESP32-WROOM-32, M5StampC3",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (CWRU bearing dataset)",
+  "sensors": "NR (inexpensive vibration sensors; CWRU accelerometer data downsampled to 500/1000 Hz)",
+  "signals": "vibration (FFT frequency-domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2046,
+  "output_tokens": 360,
+  "article_id": "S01211",
+  "doi": "10.1145/3841323.3841352",
+  "title": "Proposal and Implementation of an Industrial Equipment Anomaly Detection Method on Edge Devices Using Gradient Boosting Decision Trees",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Vibration-based bearing anomaly detection for predictive maintenance in manufacturing, using a LightGBM model deployed and timed on three microcontrollers (Metro M4, ESP32, M5StampC3). It is validated on the real CWRU bearing dataset, a public bench dataset.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Metro M4 Grand Central, ESP32-WROOM-32, M5StampC3\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing (CWRU bearing dataset)\",\"sensors\":\"NR (inexpensive vibration sensors; CWRU accelerometer data downsampled to 500/1000 Hz)\",\"signals\":\"vibration (FFT frequency-domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

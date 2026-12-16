@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5 (MET); C6 (NR)",
+  "justification": "The study evaluates predictive maintenance for a robotic manipulator using an implemented neural-network classifier, including belt-tension classification and remaining-useful-life estimation. It reports a physical RobotBox test bed and describes model execution on an edge gateway; peer-review status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge gateway; specific device not reported",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "COMAU robotic manipulator motor and belt (RobotBox)",
+  "sensors": "Robot controller; sensor models not reported",
+  "signals": "axis position and motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:51:45-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "2030",
+  "title": "A fog computing approach for predictive maintenance",
+  "file": "a fog computing approach for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Approach",
+    "method: 4 Use Case",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 12191,
+  "truncated": false,
+  "input_tokens": 3123,
+  "output_tokens": 715,
+  "usage": {
+    "input_tokens": 3123,
+    "output_tokens": 715,
+    "estimated_cost_usd": 0.00067,
+    "latency_s": 6.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5 (MET); C6 (NR)\",\"justification\":\"The study evaluates predictive maintenance for a robotic manipulator using an implemented neural-network classifier, including belt-tension classification and remaining-useful-life estimation. It reports a physical RobotBox test bed and describes model execution on an edge gateway; peer-review status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge gateway; specific device not reported\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"COMAU robotic manipulator motor and belt (RobotBox)\",\"sensors\":\"Robot controller; sensor models not reported\",\"signals\":\"axis position and motor current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

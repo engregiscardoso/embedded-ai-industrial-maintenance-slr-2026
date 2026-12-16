@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper proposes and evaluates a federated CNN with temporal attention (FedCNN-TAM) for predictive maintenance in industrial IoT, tested on the C-MAPSS dataset. Federated learning on edge devices implies local processing, but embedded or edge inference is not explicitly stated (C4 NR). C-MAPSS is a public dataset, but it is simulated turbofan data, so C5 is uncertain.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:27:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1748,
+  "output_tokens": 330,
+  "article_id": "1060",
+  "doi": "10.1109/ASIANCON62057.2024.10838193",
+  "title": "predictive maintenance in iot networks using a temporal attention mechanism based federated convolutional neural network",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper proposes and evaluates a federated CNN with temporal attention (FedCNN-TAM) for predictive maintenance in industrial IoT, tested on the C-MAPSS dataset. Federated learning on edge devices implies local processing, but embedded or edge inference is not explicitly stated (C4 NR). C-MAPSS is a public dataset, but it is simulated turbofan data, so C5 is uncertain.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

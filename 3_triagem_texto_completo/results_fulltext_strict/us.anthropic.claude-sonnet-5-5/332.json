@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The system runs on a 5-axis CNC machining testbed and performs equipment condition monitoring through unsupervised anomaly detection for predictive maintenance. Inference executes locally on an NPU edge device, and evaluation used real machining data (420 ms latency, 83.6% quality prediction accuracy). Maintenance is only one of three functions alongside quality prediction and parameter optimization, so C2 is only partly central, but it is evaluated as a function. Peer-review status is not explicit (ICUFN 2026 conference), so C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NPU-based edge device (model not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "5-axis CNC machining center (spindle, machine tool)",
+  "sensors": "vibration, temperature and spindle current sensors (models NR); CNC controller data via OPC-UA/MTConnect",
+  "signals": "vibration, temperature, spindle/servo current and load, CNC operational data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "332",
+  "title": "design of an on-device ai-based autonomous manufacturing system for machining processes",
+  "file": "Design_of_an_On-Device_AI-Based_Autonomous_Manufacturing_System_for_Machining_Processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. ON-DEVICE AI MODEL DESIGN",
+    "results: V. EXPERIMENTAL EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 9420,
+  "truncated": false,
+  "input_tokens": 4450,
+  "output_tokens": 447,
+  "usage": {
+    "input_tokens": 4450,
+    "output_tokens": 447,
+    "estimated_cost_usd": 0.01337,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The system runs on a 5-axis CNC machining testbed and performs equipment condition monitoring through unsupervised anomaly detection for predictive maintenance. Inference executes locally on an NPU edge device, and evaluation used real machining data (420 ms latency, 83.6% quality prediction accuracy). Maintenance is only one of three functions alongside quality prediction and parameter optimization, so C2 is only partly central, but it is evaluated as a function. Peer-review status is not explicit (ICUFN 2026 conference), so C6 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NPU-based edge device (model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"5-axis CNC machining center (spindle, machine tool)\",\"sensors\":\"vibration, temperature and spindle current sensors (models NR); CNC controller data via OPC-UA/MTConnect\",\"signals\":\"vibration, temperature, spindle/servo current and load, CNC operational data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

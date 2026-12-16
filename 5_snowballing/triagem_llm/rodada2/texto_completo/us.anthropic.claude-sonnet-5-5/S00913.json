@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Industrial motor fault diagnosis with a CAE+DNN trained on real data from a TG-55L motor test bench and industrial presses. The embedded power analyzer only acquires and preprocesses the data, then sends it over Ethernet to a PC for monitoring and model inference. The AI therefore runs on a PC, not on embedded or edge hardware, and no edge deployment is described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (a custom digital power analyzer with an ADS1256 ADC does acquisition only; inference runs on a PC)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "TG-55L electric motor (bearing failure, misalignment, shaft imbalance); 110-ton and 80-ton mechanical press motors",
+  "sensors": "LEM CTSR 0.3-P current transformer; ADS1256 24-bit ADC",
+  "signals": "three-phase voltage and current (R, S, T); derived THD, unbalance, RMS, power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00913",
+  "title": "motor fault diagnosis and detection with convolutional autoencoder (cae) based on analysis of electrical energy data",
+  "file": "S00913 - motor fault diagnosis and detection with convolutional autoencoder (cae) based on analysis of electrical energy data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Research Methodology",
+    "results: 4. Experiments and Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 52601,
+  "truncated": false,
+  "input_tokens": 20498,
+  "output_tokens": 446,
+  "usage": {
+    "input_tokens": 20498,
+    "output_tokens": 446,
+    "estimated_cost_usd": 0.045456,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"Industrial motor fault diagnosis with a CAE+DNN trained on real data from a TG-55L motor test bench and industrial presses. The embedded power analyzer only acquires and preprocesses the data, then sends it over Ethernet to a PC for monitoring and model inference. The AI therefore runs on a PC, not on embedded or edge hardware, and no edge deployment is described.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (a custom digital power analyzer with an ADS1256 ADC does acquisition only; inference runs on a PC)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"TG-55L electric motor (bearing failure, misalignment, shaft imbalance); 110-ton and 80-ton mechanical press motors\",\"sensors\":\"LEM CTSR 0.3-P current transformer; ADS1256 24-bit ADC\",\"signals\":\"three-phase voltage and current (R, S, T); derived THD, unbalance, RMS, power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

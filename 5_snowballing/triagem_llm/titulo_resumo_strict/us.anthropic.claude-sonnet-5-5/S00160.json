@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study detects oil spills from pipeline leakage using drone images and deep learning (HED, Xception). The Raspberry Pi only captures images and sends them over MQTT, and the deep learning runs at the base station. Edge inference is therefore NOT_MET. The work is also leak/spill detection rather than clearly equipment-health maintenance, so C2 is doubtful.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi with Pi camera (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "oil pipeline",
+  "sensors": "Pi camera, GPS",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:13:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1964,
+  "output_tokens": 326,
+  "article_id": "S00160",
+  "doi": "10.37917/ijeee.20.1.14",
+  "title": "Internet of Things Based Oil Pipeline Spill Detection System Using Deep Learning and LAB Colour Algorithm",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study detects oil spills from pipeline leakage using drone images and deep learning (HED, Xception). The Raspberry Pi only captures images and sends them over MQTT, and the deep learning runs at the base station. Edge inference is therefore NOT_MET. The work is also leak/spill detection rather than clearly equipment-health maintenance, so C2 is doubtful.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi with Pi camera (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"oil pipeline\",\"sensors\":\"Pi camera, GPS\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

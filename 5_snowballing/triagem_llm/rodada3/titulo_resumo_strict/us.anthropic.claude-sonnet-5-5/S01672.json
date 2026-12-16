@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "Industrial-type context (vehicle control motors tested on an NVH test rig), fault diagnosis, and a trained enhanced MobileNetV2 meet C1-C3. However, the abstract describes offline inspection with processing under 30 s and never states edge or embedded deployment. Under the strict reading, the embedded inference requirement is not shown, and the C1 industrial context is borderline. The rule says NR in C4 alone is not a reason to exclude, but the abstract positions the system as an offline inspection setup, so I lean toward exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "vehicle control motor",
+  "sensors": "microphone (sound) and vibration sensors on NVH test rig",
+  "signals": "acoustic and vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:23:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1893,
+  "output_tokens": 383,
+  "article_id": "S01672",
+  "doi": "10.1088/1361-6501/adf659",
+  "title": "Real-time fault diagnosis of vehicle control motors for variable operating conditions based on acoustic vibration fusion",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"Industrial-type context (vehicle control motors tested on an NVH test rig), fault diagnosis, and a trained enhanced MobileNetV2 meet C1-C3. However, the abstract describes offline inspection with processing under 30 s and never states edge or embedded deployment. Under the strict reading, the embedded inference requirement is not shown, and the C1 industrial context is borderline. The rule says NR in C4 alone is not a reason to exclude, but the abstract positions the system as an offline inspection setup, so I lean toward exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"vehicle control motor\",\"sensors\":\"microphone (sound) and vibration sensors on NVH test rig\",\"signals\":\"acoustic and vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

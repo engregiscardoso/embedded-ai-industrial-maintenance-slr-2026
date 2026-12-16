@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes a DT-based predictive maintenance framework for military vehicles and equipment. It implements a QP-inspired classifier that runs on Raspberry Pi 4 dew nodes, plus a CNN-MGRU in the cloud. Validation uses public UCI datasets, which are real data, although the text also mentions simulated degradation profiles and augmentation. Because the data is not clearly exclusively synthetic, C5 is not marked NOT_MET. Military equipment is accepted as an industrial/maintenance context, but this is borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 (Quad-core ARM Cortex-A72, 4 GB RAM) as dew nodes",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "military vehicles and defense assets (engines, propulsion, electronics, chassis)",
+  "sensors": "MEMS vibration sensors, strain gauges, acoustic emission, thermocouples, IR and humidity sensors, GPS, accelerometers, gyroscopes (no models given)",
+  "signals": "vibration, strain, acoustic, temperature, oil pressure, fuel flow, acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1489",
+  "title": "Intelligent defense industry-based predictive maintenance framework: Digital Twin perspective",
+  "file": "intelligent defense industry-based predictive maintenance framework digital twin perspective.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed model",
+    "method: i =1",
+    "results: 4. Performance evaluation",
+    "conclusion: 5. Conclusion and future directions"
+  ],
+  "chars_sent": 70046,
+  "truncated": false,
+  "input_tokens": 29856,
+  "output_tokens": 510,
+  "usage": {
+    "input_tokens": 29856,
+    "output_tokens": 510,
+    "estimated_cost_usd": 0.064812,
+    "latency_s": 4.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper proposes a DT-based predictive maintenance framework for military vehicles and equipment. It implements a QP-inspired classifier that runs on Raspberry Pi 4 dew nodes, plus a CNN-MGRU in the cloud. Validation uses public UCI datasets, which are real data, although the text also mentions simulated degradation profiles and augmentation. Because the data is not clearly exclusively synthetic, C5 is not marked NOT_MET. Military equipment is accepted as an industrial/maintenance context, but this is borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 (Quad-core ARM Cortex-A72, 4 GB RAM) as dew nodes\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"military vehicles and defense assets (engines, propulsion, electronics, chassis)\",\"sensors\":\"MEMS vibration sensors, strain gauges, acoustic emission, thermocouples, IR and humidity sensors, GPS, accelerometers, gyroscopes (no models given)\",\"signals\":\"vibration, strain, acoustic, temperature, oil pressure, fuel flow, acceleration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

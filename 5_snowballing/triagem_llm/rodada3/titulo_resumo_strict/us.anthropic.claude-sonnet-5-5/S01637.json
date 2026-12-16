@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "An auto-encoder anomaly detector diagnoses faults in reciprocating compressors of commercial refrigerators. It is verified on a compressor system with an STM32G431RBT6 microcontroller/DSP, which indicates embedded deployment. Experimental results on a physical system indicate real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32G431RBT6 DSP/microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "reciprocating compressor (commercial refrigerator)",
+  "sensors": "No additional sensors; torque harmonics derived from existing drive signals",
+  "signals": "torque harmonics (via heterodyning method)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:21:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1781,
+  "output_tokens": 336,
+  "article_id": "S01637",
+  "doi": "10.1109/ecce55643.2024.10861618",
+  "title": "Unsupervised Anomaly Detection of Reciprocating Compressors using Auto-Encoder",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"An auto-encoder anomaly detector diagnoses faults in reciprocating compressors of commercial refrigerators. It is verified on a compressor system with an STM32G431RBT6 microcontroller/DSP, which indicates embedded deployment. Experimental results on a physical system indicate real data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32G431RBT6 DSP/microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"reciprocating compressor (commercial refrigerator)\",\"sensors\":\"No additional sensors; torque harmonics derived from existing drive signals\",\"signals\":\"torque harmonics (via heterodyning method)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

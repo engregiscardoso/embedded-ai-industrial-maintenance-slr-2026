@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a federated, model-slimming approach for motor fault diagnosis, implemented with 1D-CNNs on public CWRU and HUST data. However, inference was measured only on an RTX 3060Ti GPU and an Intel i7 CPU workstation, and edge deployment is only claimed as 'potential'. No embedded or edge device was used, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only RTX 3060Ti GPU and Intel i7 CPU workstation used)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearings (CWRU) and motor system with rotor/voltage faults (HUST)",
+  "sensors": "NR",
+  "signals": "vibration, acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01127",
+  "title": "relation knowledge-guided federated model compression for rare-fault preservation in motor fault diagnosis",
+  "file": "S01127 - relation knowledge-guided federated model compression for rare-fault preservation in motor fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Federated Dynamic Slimming Algorithms with Relation Knowledge for Rare-Fault Preservation",
+    "results: 4. Experimental Results and Analysis",
+    "conclusion: 5. Conclusions and Future Works"
+  ],
+  "chars_sent": 68047,
+  "truncated": false,
+  "input_tokens": 27169,
+  "output_tokens": 358,
+  "usage": {
+    "input_tokens": 27169,
+    "output_tokens": 358,
+    "estimated_cost_usd": 0.057918,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a federated, model-slimming approach for motor fault diagnosis, implemented with 1D-CNNs on public CWRU and HUST data. However, inference was measured only on an RTX 3060Ti GPU and an Intel i7 CPU workstation, and edge deployment is only claimed as 'potential'. No embedded or edge device was used, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only RTX 3060Ti GPU and Intel i7 CPU workstation used)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"motor bearings (CWRU) and motor system with rotor/voltage faults (HUST)\",\"sensors\":\"NR\",\"signals\":\"vibration, acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

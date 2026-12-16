@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A 1-D binary CNN for bearing fault diagnosis from vibration signals is implemented on a PYNQ-Z1 FPGA (SoC) with 0.42 ms inference and 98.5% accuracy, validated on the real CWRU bench dataset. Industrial rotating-machinery bearing diagnosis is the central focus. Peer-reviewed IEEE Sensors Journal 2024. Data was fed from a PC rather than live sensors, but inference runs on the FPGA.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "PYNQ-Z1 (Xilinx Zynq-7000 FPGA SoC, ARM Cortex-A9 + PL)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU test bench)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01434",
+  "title": "one-dimensional binary convolutional neural network accelerator design for bearing fault diagnosis",
+  "file": "S01434 - one-dimensional binary convolutional neural network accelerator design for bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. ACCELERATOR DESIGN PROCESS",
+    "conclusion: V. CONCLUSION AND FUTURE WORKS"
+  ],
+  "chars_sent": 37280,
+  "truncated": false,
+  "input_tokens": 14138,
+  "output_tokens": 399,
+  "usage": {
+    "input_tokens": 14138,
+    "output_tokens": 399,
+    "estimated_cost_usd": 0.032266,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A 1-D binary CNN for bearing fault diagnosis from vibration signals is implemented on a PYNQ-Z1 FPGA (SoC) with 0.42 ms inference and 98.5% accuracy, validated on the real CWRU bench dataset. Industrial rotating-machinery bearing diagnosis is the central focus. Peer-reviewed IEEE Sensors Journal 2024. Data was fed from a PC rather than live sensors, but inference runs on the FPGA.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"PYNQ-Z1 (Xilinx Zynq-7000 FPGA SoC, ARM Cortex-A9 + PL)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU test bench)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

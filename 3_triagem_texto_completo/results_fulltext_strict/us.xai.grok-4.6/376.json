@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements an improved YOLOv12n detector for surface damage (cracks, erosion, delamination) on wind-turbine blades from real AAV imagery, explicitly framing the task as industrial inspection and fault detection to support maintenance. The architecture is repeatedly described as compact and suitable for edge/resource-constrained devices; experiments use a public real-image dataset and appear in a 2025 IEEE Access article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "wind turbine blades",
+  "sensors": "high-resolution cameras (AAV)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:22:58-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "376",
+  "title": "yolo-wtb: improved yolov12n model for detecting small damage of wind turbine blades from aerial imagery",
+  "file": "YOLO-WTB_Improved_YOLOv12n_Model_for_Detecting_Small_Damage_of_Wind_Turbine_Blades_From_Aerial_Imagery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: IV. CONCLUSION",
+    "results: III. DATA AND EXPERIMENTAL RESULTS",
+    "conclusion: FUTURE WORK"
+  ],
+  "chars_sent": 40339,
+  "truncated": false,
+  "input_tokens": 9474,
+  "output_tokens": 3538,
+  "usage": {
+    "input_tokens": 9474,
+    "output_tokens": 3538,
+    "estimated_cost_usd": 0.044194,
+    "latency_s": 28.8
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements an improved YOLOv12n detector for surface damage (cracks, erosion, delamination) on wind-turbine blades from real AAV imagery, explicitly framing the task as industrial inspection and fault detection to support maintenance. The architecture is repeatedly described as compact and suitable for edge/resource-constrained devices; experiments use a public real-image dataset and appear in a 2025 IEEE Access article.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"wind turbine blades\",\n  \"sensors\": \"high-resolution cameras (AAV)\",\n  \"signals\": \"images\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

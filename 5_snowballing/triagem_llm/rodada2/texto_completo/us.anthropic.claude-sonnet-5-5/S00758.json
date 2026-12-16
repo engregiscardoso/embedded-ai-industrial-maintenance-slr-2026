@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets industrial IoT fault detection and RUL prediction, using lightweight edge models (~100K parameters) and LSTM-Transformer cloud models, and it is evaluated on the real CWRU bearing dataset. Edge nodes with local inference are described, although they are simulated on a server; the text does not show that inference runs only in the cloud, so C4 is not NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (10 simulated edge nodes on a Xeon server with a P5000 GPU; edge servers in the factory are described only in general terms)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (motor-driven system, CWRU)",
+  "sensors": "accelerometers (drive end, fan end, base); framework also mentions temperature, sound, current, voltage and pressure sensors",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00758",
+  "title": "a cloud-edge collaborative framework for industrial iot device fault detection and prediction",
+  "file": "S00758 - a cloud-edge collaborative framework for industrial iot device fault detection and prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. FAULT DETECTION AND PREDICTION METHODOLOGY",
+    "method: V. IMPLEMENTATION AND EXPERIMENTAL SETUP",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 24024,
+  "truncated": false,
+  "input_tokens": 9816,
+  "output_tokens": 399,
+  "usage": {
+    "input_tokens": 9816,
+    "output_tokens": 399,
+    "estimated_cost_usd": 0.023622,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets industrial IoT fault detection and RUL prediction, using lightweight edge models (~100K parameters) and LSTM-Transformer cloud models, and it is evaluated on the real CWRU bearing dataset. Edge nodes with local inference are described, although they are simulated on a server; the text does not show that inference runs only in the cloud, so C4 is not NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (10 simulated edge nodes on a Xeon server with a P5000 GPU; edge servers in the factory are described only in general terms)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (motor-driven system, CWRU)\",\"sensors\":\"accelerometers (drive end, fan end, base); framework also mentions temperature, sound, current, voltage and pressure sensors\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The study covers IoT-based condition monitoring and predictive maintenance of diesel generators using experimental data. However, the analysis relies on mathematical regression models and a fuzzy-logic decision support system, not clearly ML/AI. No embedded or edge inference is stated, and the web-based integration suggests server-side processing. C3 is not demonstrated, so the core requirement fails.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "diesel generator (diesel engine and electric generator)",
+  "sensors": "NR (engine speed, voltage, current, power factor, coolant, fuel, battery health measured)",
+  "signals": "speed, voltage, current, power factor, coolant level, fuel consumption, battery health",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:43:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1958,
+  "output_tokens": 364,
+  "article_id": "1885",
+  "doi": "10.1016/j.aej.2023.06.026",
+  "title": "An Industry 4.0 implementation of a condition monitoring system and IoT-enabled predictive maintenance scheme for diesel generators",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The study covers IoT-based condition monitoring and predictive maintenance of diesel generators using experimental data. However, the analysis relies on mathematical regression models and a fuzzy-logic decision support system, not clearly ML/AI. No embedded or edge inference is stated, and the web-based integration suggests server-side processing. C3 is not demonstrated, so the core requirement fails.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"diesel generator (diesel engine and electric generator)\",\"sensors\":\"NR (engine speed, voltage, current, power factor, coolant, fuel, battery health measured)\",\"signals\":\"speed, voltage, current, power factor, coolant level, fuel consumption, battery health\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

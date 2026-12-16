@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 and C6 are NR and do not trigger exclusion",
+  "justification": "The study evaluates ANN-based diagnosis of ball-bearing faults on an experimental workbench and explicitly frames the system as predictive maintenance for manufacturing. An embedded PSoC controller is mentioned, but the abstract does not establish that ANN inference runs on it; peer-review status is also not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "PSoC controller is used in the workbench; ANN deployment on it is unspecified",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Ball bearings",
+  "sensors": "High-sensitivity MEMS accelerometer; model unspecified",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:33:24-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "49",
+  "doi": "10.1051/epjconf/202635402004",
+  "title": "smart bearing diagnosis system using mems accelerometer and neural network analysis"
+}

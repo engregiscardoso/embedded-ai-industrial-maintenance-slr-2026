@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is a vision-based fault detection system for freight train components, using a CNN trained on real freight train images. However, images are transmitted to remote servers for analysis, and experiments run on a PC with a GTX1080Ti GPU. Although the model is lightweight, no embedded or edge deployment is shown, so inference location is server-side and C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (PC with Intel i7-7700 and GTX1080Ti GPU)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "freight train brake and steering components (angle cock, bogie block key, cut-out cock, dust collector, fastening bolt)",
+  "sensors": "high-speed CCD cameras with xenon auxiliary lighting",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01288",
+  "title": "real-time vision-based system of fault detection for freight trains",
+  "file": "S01288 - real-time vision-based system of fault detection for freight trains.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM OVERVIEW",
+    "method: IV. DETECTION ALGORITHM",
+    "method: V. EXPERIMENTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 36903,
+  "truncated": false,
+  "input_tokens": 14632,
+  "output_tokens": 374,
+  "usage": {
+    "input_tokens": 14632,
+    "output_tokens": 374,
+    "estimated_cost_usd": 0.033004,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is a vision-based fault detection system for freight train components, using a CNN trained on real freight train images. However, images are transmitted to remote servers for analysis, and experiments run on a PC with a GTX1080Ti GPU. Although the model is lightweight, no embedded or edge deployment is shown, so inference location is server-side and C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (PC with Intel i7-7700 and GTX1080Ti GPU)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"freight train brake and steering components (angle cock, bogie block key, cut-out cock, dust collector, fastening bolt)\",\"sensors\":\"high-speed CCD cameras with xenon auxiliary lighting\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

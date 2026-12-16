@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A 1D CNN is implemented for stator inter-turn fault diagnosis in induction motors (industrial, fault diagnosis/predictive maintenance) using raw three-phase currents from a public benchmark. A quantized 4.05 MB model with ~4.3 ms inference is said to suit edge devices, but no edge deployment is shown, so C4 is only weakly supported. Nothing in the abstract is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "induction motor (stator inter-turn short-circuit)",
+  "sensors": "NR (three-phase current sensors)",
+  "signals": "three-phase current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:27:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "67",
+  "doi": "10.1007/978-3-032-21585-7_22",
+  "title": "robust 1d cnn-based approach with data augmentation for incipient and severe stator fault classification in induction motors"
+}

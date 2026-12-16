@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about bearing fault diagnosis for high-speed trains. It is a lightweight model, but all experiments ran on a workstation (AMD EPYC CPU, RTX 3090 Ti GPU). No embedded or edge deployment was tested, and the introduction only names onboard deployment as motivation. The lightweight design alone does not show that inference runs on constrained hardware, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "high-speed train bogie axle box bearings",
+  "sensors": "three-axis accelerometers (HD9200 acquisition system)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00755",
+  "title": "a lightweight dual-compression fault diagnosis framework for high-speed train bogie bearing",
+  "file": "S00755 - a lightweight dual-compression fault diagnosis framework for high-speed train bogie bearing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHODS",
+    "method: III. DATASETS PRESENTATION",
+    "method: IV. METHOD VERIFICATION AND COMPARISON",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 47385,
+  "truncated": false,
+  "input_tokens": 18525,
+  "output_tokens": 335,
+  "usage": {
+    "input_tokens": 18525,
+    "output_tokens": 335,
+    "estimated_cost_usd": 0.0404,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about bearing fault diagnosis for high-speed trains. It is a lightweight model, but all experiments ran on a workstation (AMD EPYC CPU, RTX 3090 Ti GPU). No embedded or edge deployment was tested, and the introduction only names onboard deployment as motivation. The lightweight design alone does not show that inference runs on constrained hardware, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"high-speed train bogie axle box bearings\",\"sensors\":\"three-axis accelerometers (HD9200 acquisition system)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

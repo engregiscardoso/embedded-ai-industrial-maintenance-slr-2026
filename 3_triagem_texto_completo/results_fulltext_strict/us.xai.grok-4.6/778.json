@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The deployment section and latency equation explicitly place LSTM model inference and decision-making in the cloud, with edge devices limited to preprocessing and feature extraction. Therefore the AI model does not run on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:24:33-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "778",
+  "title": "multivariate time series prediction of engineering systems based on long short-term memory networks",
+  "file": "Multivariate_Time_Series_Prediction_of_Engineering_Systems_Based_on_Long_Short-Term_Memory_Networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: IV. ENGINEERING FRAMEWORK DEPLOYMENT",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20368,
+  "truncated": false,
+  "input_tokens": 4559,
+  "output_tokens": 3262,
+  "usage": {
+    "input_tokens": 4559,
+    "output_tokens": 3262,
+    "estimated_cost_usd": 0.031559,
+    "latency_s": 21.2
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The deployment section and latency equation explicitly place LSTM model inference and decision-making in the cloud, with edge devices limited to preprocessing and feature extraction. Therefore the AI model does not run on embedded or edge hardware.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"turbofan engine\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

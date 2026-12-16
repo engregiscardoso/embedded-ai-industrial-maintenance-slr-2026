@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET)",
+  "justification": "The study trains and evaluates neural networks to forecast AGV energy consumption, intending the forecasts to support a later anomaly-detection scheme. It does not evaluate fault detection, diagnosis, prognosis, equipment-health monitoring, or a maintenance outcome; maintenance-related use is therefore secondary to the evaluated task.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Automated Guided Vehicle (CoBotAGV)",
+  "sensors": "NR (PLC/AGV telemetry is reported; sensor models are not specified)",
+  "signals": "Momentary power consumption, battery voltage and current, wheel odometry, navigation, subsystem status flags, and derived acceleration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:47:41-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1914",
+  "title": "Effective Prediction of Energy Consumption in Automated Guided Vehicles with Recurrent and Convolutional Neural Networks",
+  "file": "effective prediction of energy consumption in automated guided vehicles with recurrent and convolutional neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. OVERVIEW OF EVALUATED METHODS",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 20670,
+  "truncated": false,
+  "input_tokens": 6356,
+  "output_tokens": 1190,
+  "usage": {
+    "input_tokens": 6356,
+    "output_tokens": 1190,
+    "estimated_cost_usd": 0.001231,
+    "latency_s": 10.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NOT_MET)\",\"justification\":\"The study trains and evaluates neural networks to forecast AGV energy consumption, intending the forecasts to support a later anomaly-detection scheme. It does not evaluate fault detection, diagnosis, prognosis, equipment-health monitoring, or a maintenance outcome; maintenance-related use is therefore secondary to the evaluated task.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Automated Guided Vehicle (CoBotAGV)\",\"sensors\":\"NR (PLC/AGV telemetry is reported; sensor models are not specified)\",\"signals\":\"Momentary power consumption, battery voltage and current, wheel odometry, navigation, subsystem status flags, and derived acceleration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

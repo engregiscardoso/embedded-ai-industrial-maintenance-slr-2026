@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The study classifies thread (product) quality from tapping torque and speed in a manufacturing setting, using regression trees and a 1-D CNN. The focus is product quality inspection and process parameter tuning, not maintenance, diagnosis or equipment health monitoring, so C2 is not met. Real-time prediction is mentioned, but no embedded or edge deployment is reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "tapping machine (thread quality of nuts)",
+  "sensors": "torque and speed measurement (models NR)",
+  "signals": "torque, speed",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1819,
+  "output_tokens": 324,
+  "article_id": "S00791",
+  "doi": "10.1109/tim.2021.3067216",
+  "title": "Thread Quality Classification of a Tapping Machine Based on Machine Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The study classifies thread (product) quality from tapping torque and speed in a manufacturing setting, using regression trees and a 1-D CNN. The focus is product quality inspection and process parameter tuning, not maintenance, diagnosis or equipment health monitoring, so C2 is not met. Real-time prediction is mentioned, but no embedded or edge deployment is reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"tapping machine (thread quality of nuts)\",\"sensors\":\"torque and speed measurement (models NR)\",\"signals\":\"torque, speed\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

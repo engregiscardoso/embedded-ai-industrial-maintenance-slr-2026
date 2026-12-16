@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements ML (MAML plus knowledge distillation) for bearing fault diagnosis on real public and laboratory data. It mentions lightweight and resource-constrained deployment but never states that inference runs on an embedded or edge device. Under the strict rule, C4 is NR, which on its own does not trigger exclusion. However, the abstract only claims the model is 'deployable', so the case is borderline. I mark C4 as NR and the decision follows the rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:29:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1940,
+  "output_tokens": 673,
+  "article_id": "S00930",
+  "doi": "10.3390/s24248157",
+  "title": "A Lightweight and Small Sample Bearing Fault Diagnosis Algorithm Based on Probabilistic Decoupling Knowledge Distillation and Meta-Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements ML (MAML plus knowledge distillation) for bearing fault diagnosis on real public and laboratory data. It mentions lightweight and resource-constrained deployment but never states that inference runs on an embedded or edge device. Under the strict rule, C4 is NR, which on its own does not trigger exclusion. However, the abstract only claims the model is 'deployable', so the case is borderline. I mark C4 as NR and the decision follows the rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the decision rule, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so the decision should be INCLUDE. The final answer is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (C4 NR)\",\"justification\":\"Bearing fault diagnosis in industrial equipment using meta-learning and knowledge distillation, validated on CWRU, Paderborn and laboratory data. The abstract describes a lightweight model for resource-constrained deployment but does not name the hardware, so C4 is NR, which is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

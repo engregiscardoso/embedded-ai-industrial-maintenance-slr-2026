@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "Acoustic anomaly detection on industrial machines (fans, sliders in MIMII) is framed for predictive maintenance. Convolutional autoencoders were trained and deployed on an ARM Cortex A72 embedded CPU and an Intel i5, with latency measured. Validation used the real public MIMII dataset, and the paper is a peer-reviewed Sensors 2021 article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ARM Cortex A72 embedded CPU (4 GB RAM); Intel Core i5-7600K with OpenVINO as baseline",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial fans and slider machines (MIMII dataset; valves and pumps also in dataset but not used)",
+  "sensors": "microphones (MIMII recordings, model not specified in text)",
+  "signals": "acoustic (Mel-spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:41:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00620",
+  "title": "outliernets: highly compact deep autoencoder network architectures for on-device acoustic anomaly detection",
+  "file": "S00620 - outliernets highly compact deep autoencoder network architectures for on-device acoustic anomaly detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methods",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 33690,
+  "truncated": false,
+  "input_tokens": 15309,
+  "output_tokens": 414,
+  "usage": {
+    "input_tokens": 15309,
+    "output_tokens": 414,
+    "estimated_cost_usd": 0.034758,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"Acoustic anomaly detection on industrial machines (fans, sliders in MIMII) is framed for predictive maintenance. Convolutional autoencoders were trained and deployed on an ARM Cortex A72 embedded CPU and an Intel i5, with latency measured. Validation used the real public MIMII dataset, and the paper is a peer-reviewed Sensors 2021 article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ARM Cortex A72 embedded CPU (4 GB RAM); Intel Core i5-7600K with OpenVINO as baseline\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial fans and slider machines (MIMII dataset; valves and pumps also in dataset but not used)\",\"sensors\":\"microphones (MIMII recordings, model not specified in text)\",\"signals\":\"acoustic (Mel-spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

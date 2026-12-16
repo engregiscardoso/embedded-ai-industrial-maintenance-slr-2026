@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies a random forest to real industrial data for predictive maintenance of electric motors (C1, C2 and C3 met). However, the data are made available to an analysis tool on the Azure cloud architecture, so the abstract shows inference running in the cloud and no edge or embedded deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electric motors and other industrial machines",
+  "sensors": "various sensors, machine PLCs",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:39:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1666,
+  "output_tokens": 283,
+  "article_id": "1334",
+  "doi": "10.1109/MESA.2018.8449150",
+  "title": "machine learning approach for predictive maintenance in industry 4.0",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies a random forest to real industrial data for predictive maintenance of electric motors (C1, C2 and C3 met). However, the data are made available to an analysis tool on the Azure cloud architecture, so the abstract shows inference running in the cloud and no edge or embedded deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"electric motors and other industrial machines\",\"sensors\":\"various sensors, machine PLCs\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study trains RF, ANN, k-NN and DT models on data from four real 3-phase induction motors for fault prediction (C1, C2, C3 met). The abstract mentions IoT only in general terms and does not say the models run on embedded or edge hardware. The core criteria are met, but there is no evidence of embedded or edge inference, so this is borderline. Under the stated rule, NR on C4 is not a reason to exclude, so the strict outcome should be INCLUDE. Because the abstract gives no edge evidence at all, the review team should verify C4 in the full text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "3-phase induction motors",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:14:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2014,
+  "output_tokens": 701,
+  "article_id": "S01480",
+  "doi": "10.1016/j.heliyon.2024.e41493",
+  "title": "Prediction of induction motor faults using machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study trains RF, ANN, k-NN and DT models on data from four real 3-phase induction motors for fault prediction (C1, C2, C3 met). The abstract mentions IoT only in general terms and does not say the models run on embedded or edge hardware. The core criteria are met, but there is no evidence of embedded or edge inference, so this is borderline. Under the stated rule, NR on C4 is not a reason to exclude, so the strict outcome should be INCLUDE. Because the abstract gives no edge evidence at all, the review team should verify C4 in the full text.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3-phase induction motors\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: the decision rule says to INCLUDE when C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET. C4 is NR, not NOT_MET, so the decision should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Induction motor fault prediction with RF, ANN, k-NN and DT models trained on data from four real motors meets C1, C2 and C3. C4 is not reported, but NR is not a ground for exclusion. The full text should be checked for edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3-phase induction motors\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

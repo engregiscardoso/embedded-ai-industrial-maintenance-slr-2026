@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies XGBoost/LSTM to CNC machine predictive maintenance in manufacturing. The results state that models were deployed at edge nodes (Raspberry Pi/Jetson) for local control actions without cloud dependence. The data origin is unclear, but no criterion is clearly NOT_MET. The model layer is described mostly as cloud microservices, so the edge claim is only moderately supported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi / NVIDIA Jetson (edge gateways)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC machine (spindle, motor, components)",
+  "sensors": "MEMS vibration accelerometers, thermocouples, acoustic sensors, cutting force sensors (models NR)",
+  "signals": "vibration, temperature, acoustic, spindle speed, cutting force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "310",
+  "title": "autonomous cnc machine tools powered by ai for proactive maintenance and self-restoration",
+  "file": "autonomous cnc machine tools powered by ai for proactive maintenance and self-restoration.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. METHEDOLOGY",
+    "results: V. RESULTS"
+  ],
+  "chars_sent": 14905,
+  "truncated": false,
+  "input_tokens": 6450,
+  "output_tokens": 402,
+  "usage": {
+    "input_tokens": 6450,
+    "output_tokens": 402,
+    "estimated_cost_usd": 0.01692,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies XGBoost/LSTM to CNC machine predictive maintenance in manufacturing. The results state that models were deployed at edge nodes (Raspberry Pi/Jetson) for local control actions without cloud dependence. The data origin is unclear, but no criterion is clearly NOT_MET. The model layer is described mostly as cloud microservices, so the edge claim is only moderately supported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi / NVIDIA Jetson (edge gateways)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"CNC machine (spindle, motor, components)\",\"sensors\":\"MEMS vibration accelerometers, thermocouples, acoustic sensors, cutting force sensors (models NR)\",\"signals\":\"vibration, temperature, acoustic, spindle speed, cutting force\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Rotating-machinery (rolling bearing) fault diagnosis in an industrial cloud-edge framework, using a DQN with a Transformer backbone. Inference runs on the edge model after the cloud trains it and deploys it by slicing. Validation uses the real Paderborn bench dataset. No edge hardware is specified, but C4 is met by the stated edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing (rotating machinery), Paderborn University test rig",
+  "sensors": "accelerometer (vertical direction on bearing seat, 64 kHz)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00943",
+  "title": "cloud-edge collaborative fault diagnosis method based on deep q-network for rotating machinery",
+  "file": "S00943 - cloud-edge collaborative fault diagnosis method based on deep q-network for rotating machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. EXPERIMENT STUDY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 24650,
+  "truncated": false,
+  "input_tokens": 11003,
+  "output_tokens": 341,
+  "usage": {
+    "input_tokens": 11003,
+    "output_tokens": 341,
+    "estimated_cost_usd": 0.025416,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Rotating-machinery (rolling bearing) fault diagnosis in an industrial cloud-edge framework, using a DQN with a Transformer backbone. Inference runs on the edge model after the cloud trains it and deploys it by slicing. Validation uses the real Paderborn bench dataset. No edge hardware is specified, but C4 is met by the stated edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing (rotating machinery), Paderborn University test rig\",\"sensors\":\"accelerometer (vertical direction on bearing seat, 64 kHz)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The implemented CNN only infers the rotational speed of a test bench from acoustic data. Fault detection, diagnosis and prognosis are not evaluated; anomaly detection and predictive maintenance are stated only as future work. The paper is therefore a generic edge-AI feasibility study and maintenance is not its central evaluated focus. C1, C3, C4 and C5 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Finder Opta PLC (dual-core ARM Cortex-M, STM32H747XI), TensorFlow Lite int8 quantized model",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Rotating shaft with radial ball bearings driven by an asynchronous motor (lubrication test bench)",
+  "sensors": "ARCELI GY-MAX4466 electret microphone; inductive proximity sensor (speed labels)",
+  "signals": "acoustic (spectrograms via FFT)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1649",
+  "title": "Integrating Machine Learning for Predictive Maintenance on Resource-Constrained PLCs: A Feasibility Study",
+  "file": "Integrating-Machine-Learning-for-Predictive-Maintenance-on-ResourceConstrained-PLCs-A-Feasibility-Study_2025_Multidisciplinary-Digital-Publishing-Institute-MDPI.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Experiment Setup",
+    "method: 3. Methods and Case Study",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 29121,
+  "truncated": false,
+  "input_tokens": 11072,
+  "output_tokens": 422,
+  "usage": {
+    "input_tokens": 11072,
+    "output_tokens": 422,
+    "estimated_cost_usd": 0.026364,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The implemented CNN only infers the rotational speed of a test bench from acoustic data. Fault detection, diagnosis and prognosis are not evaluated; anomaly detection and predictive maintenance are stated only as future work. The paper is therefore a generic edge-AI feasibility study and maintenance is not its central evaluated focus. C1, C3, C4 and C5 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Finder Opta PLC (dual-core ARM Cortex-M, STM32H747XI), TensorFlow Lite int8 quantized model\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Rotating shaft with radial ball bearings driven by an asynchronous motor (lubrication test bench)\",\"sensors\":\"ARCELI GY-MAX4466 electret microphone; inductive proximity sensor (speed labels)\",\"signals\":\"acoustic (spectrograms via FFT)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

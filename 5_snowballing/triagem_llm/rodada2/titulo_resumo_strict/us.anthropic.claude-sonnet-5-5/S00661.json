@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (nuclear circulating water pump bearings) and centers on RUL prognosis with an implemented hybrid GRU/Wiener model, so C1-C3 are met. However, nothing in the title or abstract indicates edge or embedded inference, so C4 is NR. Under the strict rule, NR in C4 alone is not a reason to exclude, yet the decision should follow the rule: C1-C3 are MET and no criterion is NOT_MET, which means INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "journal bearing of nuclear circulating water pump; PHM 2012 bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:18:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1971,
+  "output_tokens": 673,
+  "article_id": "S00661",
+  "doi": "10.1109/tii.2023.3288225",
+  "title": "Interactive Hybrid Model for Remaining Useful Life Prediction With Uncertainty Quantification of Bearing in Nuclear Circulating Water Pump",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (nuclear circulating water pump bearings) and centers on RUL prognosis with an implemented hybrid GRU/Wiener model, so C1-C3 are met. However, nothing in the title or abstract indicates edge or embedded inference, so C4 is NR. Under the strict rule, NR in C4 alone is not a reason to exclude, yet the decision should follow the rule: C1-C3 are MET and no criterion is NOT_MET, which means INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"journal bearing of nuclear circulating water pump; PHM 2012 bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule, the final decision is INCLUDE.\n\n```json\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Industrial bearing RUL prognosis in a nuclear circulating water pump, with an implemented CGRU and Wiener hybrid model validated on PHM 2012 and real NCWP data. C4 and C6 are not reported, which is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"journal bearing of nuclear circulating water pump; PHM 2012 bearings\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n```"
+}

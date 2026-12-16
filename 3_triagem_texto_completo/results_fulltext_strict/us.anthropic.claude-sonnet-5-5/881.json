@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies XGBoost and Random Forest to predictive maintenance on AI4I 2020 and NASA C-MAPSS, with an edge-oriented design that includes on-device incremental adaptation. Edge inference was emulated on a MacBook (not real embedded hardware), but the text frames it as edge deployment, and C4 is MET under the lenient rule. The datasets are public benchmarks, so C5 is accepted. AI4I 2020 is itself a synthetic dataset, but the text does not say validation was exclusively synthetic.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "MacBook (8-core CPU, 8 GB RAM) used to emulate an edge device; Raspberry Pi and Jetson mentioned only as future deployment targets",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial process machines (AI4I 2020) and NASA turbofan engines (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "process variables (temperature, rotational speed, torque) and 21 turbofan sensor channels",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "881",
+  "title": "lightweight edge-oriented predictive maintenance with xgboost and random forest across industrial and aerospace systems",
+  "file": "Lightweight_Edge-Oriented_Predictive_Maintenance_with_XGBoost_and_Random_Forest_Across_Industrial_and_Aerospace_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTS AND RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 13938,
+  "truncated": false,
+  "input_tokens": 7443,
+  "output_tokens": 466,
+  "usage": {
+    "input_tokens": 7443,
+    "output_tokens": 466,
+    "estimated_cost_usd": 0.019546,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies XGBoost and Random Forest to predictive maintenance on AI4I 2020 and NASA C-MAPSS, with an edge-oriented design that includes on-device incremental adaptation. Edge inference was emulated on a MacBook (not real embedded hardware), but the text frames it as edge deployment, and C4 is MET under the lenient rule. The datasets are public benchmarks, so C5 is accepted. AI4I 2020 is itself a synthetic dataset, but the text does not say validation was exclusively synthetic.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"MacBook (8-core CPU, 8 GB RAM) used to emulate an edge device; Raspberry Pi and Jetson mentioned only as future deployment targets\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial process machines (AI4I 2020) and NASA turbofan engines (C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"process variables (temperature, rotational speed, torque) and 21 turbofan sensor channels\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

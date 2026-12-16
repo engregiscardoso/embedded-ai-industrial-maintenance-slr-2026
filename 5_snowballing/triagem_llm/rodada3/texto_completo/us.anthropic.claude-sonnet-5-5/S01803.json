@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial acoustic anomaly detection (MIMII DG, real data) with implemented ML models, but inference was only benchmarked on a host CPU/GPU and ONNX export was checked. The limitations section states that physical edge-device latency was not measured and no deployment on embedded hardware was done. Edge is an aspiration, not a tested deployment, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only host CPU/GPU benchmarking; no edge device used)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "fan, gearbox, bearing, slide rail, valve (MIMII DG)",
+  "sensors": "microphone (dataset recordings)",
+  "signals": "acoustic (log-Mel spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:43:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01803",
+  "title": "ldiaad: a lightweight domain-invariant acoustic anomaly detector for industrial machine condition monitoring under operating condition shifts",
+  "file": "S01803 - ldiaad a lightweight domain-invariant acoustic anomaly detector for industrial machine condition monitoring under operating condition shifts.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. RESEARCH METHOD",
+    "results: 3. RESULTS AND DISCUSSION",
+    "conclusion: 4. CONCLUSION"
+  ],
+  "chars_sent": 23035,
+  "truncated": false,
+  "input_tokens": 10686,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 10686,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.025012,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial acoustic anomaly detection (MIMII DG, real data) with implemented ML models, but inference was only benchmarked on a host CPU/GPU and ONNX export was checked. The limitations section states that physical edge-device latency was not measured and no deployment on embedded hardware was done. Edge is an aspiration, not a tested deployment, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only host CPU/GPU benchmarking; no edge device used)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"fan, gearbox, bearing, slide rail, valve (MIMII DG)\",\"sensors\":\"microphone (dataset recordings)\",\"signals\":\"acoustic (log-Mel spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

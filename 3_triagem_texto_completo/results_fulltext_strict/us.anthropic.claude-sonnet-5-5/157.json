@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper deploys quantized and pruned 1D-CNN and LSTM models on Jetson Nano, Raspberry Pi 4 and an STM32F746 for IIoT predictive maintenance, using the AI4I 2020 predictive maintenance dataset. Industrial context, AI implementation and edge inference are all shown. Maintenance focus is somewhat weaker because SECOM is a quality dataset, but AI4I failure prediction is evaluated. The datasets are public and real, though AI4I 2020 is in fact synthetic, which the paper does not state.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano, Raspberry Pi 4, STM32F746 (ARM Cortex-M7; also called Cortex-M4 in the text)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Production machines/processes (AI4I milling-type machine data; SECOM semiconductor manufacturing)",
+  "sensors": "NR",
+  "signals": "Process temperatures, rotational speed, torque, tool wear; multivariate semiconductor process sensor features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "157",
+  "title": "lightweight edge-ai inference pipeline for multi-sensor industrial monitoring: architecture and empirical validation",
+  "file": "Lightweight_Edge-AI_Inference_Pipeline_for_Multi-Sensor_Industrial_Monitoring_Architecture_and_Empirical_Validation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROBLEM STATEMENTROBLEM STATEMENTSTATEMENTTATEMENT",
+    "results: VI. EXPERIMENTAL RESULTS",
+    "results: VII. DISCUSSION",
+    "conclusion: VIII. CONCLUSION"
+  ],
+  "chars_sent": 18041,
+  "truncated": false,
+  "input_tokens": 9553,
+  "output_tokens": 482,
+  "usage": {
+    "input_tokens": 9553,
+    "output_tokens": 482,
+    "estimated_cost_usd": 0.023926,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper deploys quantized and pruned 1D-CNN and LSTM models on Jetson Nano, Raspberry Pi 4 and an STM32F746 for IIoT predictive maintenance, using the AI4I 2020 predictive maintenance dataset. Industrial context, AI implementation and edge inference are all shown. Maintenance focus is somewhat weaker because SECOM is a quality dataset, but AI4I failure prediction is evaluated. The datasets are public and real, though AI4I 2020 is in fact synthetic, which the paper does not state.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano, Raspberry Pi 4, STM32F746 (ARM Cortex-M7; also called Cortex-M4 in the text)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Production machines/processes (AI4I milling-type machine data; SECOM semiconductor manufacturing)\",\"sensors\":\"NR\",\"signals\":\"Process temperatures, rotational speed, torque, tool wear; multivariate semiconductor process sensor features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

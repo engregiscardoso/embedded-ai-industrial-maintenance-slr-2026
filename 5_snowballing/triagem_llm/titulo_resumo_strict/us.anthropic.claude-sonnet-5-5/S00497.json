@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "CNNs for mechanical fault diagnosis (imbalance, misalignment, bearing faults) on rotating machinery were implemented and benchmarked on a Jetson Nano edge device. MaFaulDa is a real public vibration dataset from an experimental test bench.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery test bench (imbalance, misalignment, bearing faults)",
+  "sensors": "NR (vibration measurements from the MaFaulDa dataset)",
+  "signals": "vibration (raw temporal signals and FFT spectral features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:26:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1906,
+  "output_tokens": 334,
+  "article_id": "S00497",
+  "doi": "10.1109/sbcci69725.2026.11706753",
+  "title": "Edge AI for Fault Diagnosis: Evaluation and Optimization of CNNs on the Jetson Nano Using the MaFaulDa Database",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"CNNs for mechanical fault diagnosis (imbalance, misalignment, bearing faults) on rotating machinery were implemented and benchmarked on a Jetson Nano edge device. MaFaulDa is a real public vibration dataset from an experimental test bench.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Nano\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery test bench (imbalance, misalignment, bearing faults)\",\"sensors\":\"NR (vibration measurements from the MaFaulDa dataset)\",\"signals\":\"vibration (raw temporal signals and FFT spectral features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

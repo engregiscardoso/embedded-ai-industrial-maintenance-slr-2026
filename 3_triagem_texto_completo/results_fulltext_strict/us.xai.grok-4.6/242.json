@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The implemented pipeline runs on Google Colab with an NVIDIA Tesla T4 GPU and GPT-3.5-turbo; edge devices are only mentioned as a workshop need and future lightweight deployment, so inference is clearly cloud/server-only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "smart vehicles / automotive mechatronic systems",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:06:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "242",
+  "title": "hunarmandai: a bilingual intelligent diagnostic interface for smart vehicles and industrial mechatronic systems",
+  "file": "hunarmandai a bilingual intelligent diagnostic interface for smart vehicles and industrial mechatronic systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20721,
+  "truncated": false,
+  "input_tokens": 5097,
+  "output_tokens": 4635,
+  "usage": {
+    "input_tokens": 5097,
+    "output_tokens": 4635,
+    "estimated_cost_usd": 0.041804,
+    "latency_s": 31.5
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The implemented pipeline runs on Google Colab with an NVIDIA Tesla T4 GPU and GPT-3.5-turbo; edge devices are only mentioned as a workshop need and future lightweight deployment, so inference is clearly cloud/server-only.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"smart vehicles / automotive mechatronic systems\",\n \"sensors\": \"NR\",\n \"signals\": \"NR\",\n \"maintenance_type\": \"NOT IDENTIFIED\"}"
+}

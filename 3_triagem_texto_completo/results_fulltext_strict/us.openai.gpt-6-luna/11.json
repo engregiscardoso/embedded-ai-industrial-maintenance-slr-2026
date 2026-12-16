@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study predicts tool flank wear for CNC milling as its central maintenance task, implements and evaluates a multi-branch CNN, and reports post-training quantisation for edge-device deployment. It validates the model using a public dataset from physical machining experiments and is presented as a 2026 journal paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC milling tools (solid carbide end mills)",
+  "sensors": "Dynamometer force sensors; CNC machine-controller force/torque signals; sensor models NR",
+  "signals": "Force and torque along X, Y, and Z axes",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:28:30-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "11",
+  "title": "tool wear prediction using multi-domain features and quantised attention embedded cnn",
+  "file": "tool wear prediction using multi-domain features and quantised attention embedded cnn.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Proposed technique",
+    "method: 3. Feature engineering",
+    "results: 4. Experimental analysis",
+    "results: 5. Results and discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 64941,
+  "truncated": false,
+  "input_tokens": 15526,
+  "output_tokens": 632,
+  "usage": {
+    "input_tokens": 15526,
+    "output_tokens": 632,
+    "estimated_cost_usd": 0.001869,
+    "latency_s": 6.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study predicts tool flank wear for CNC milling as its central maintenance task, implements and evaluates a multi-branch CNN, and reports post-training quantisation for edge-device deployment. It validates the model using a public dataset from physical machining experiments and is presented as a 2026 journal paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC milling tools (solid carbide end mills)\",\"sensors\":\"Dynamometer force sensors; CNC machine-controller force/torque signals; sensor models NR\",\"signals\":\"Force and torque along X, Y, and Z axes\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

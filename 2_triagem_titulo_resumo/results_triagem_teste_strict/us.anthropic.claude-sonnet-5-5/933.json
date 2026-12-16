@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper proposes a federated learning algorithm for health prognostics (SOH and RUL) on Li-ion battery and turbofan data, which is maintenance-focused. The abstract refers to 'edge devices' and edge data but does not say the model is deployed or runs on constrained hardware; the edge appears only as a data-heterogeneity setting. The turbofan data is likely simulated (C-MAPSS), and this is not confirmed in the abstract. Because the edge deployment is not demonstrated, the study is excluded under strict judgment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "Li-ion batteries, turbofan engines",
+  "sensors": "NR",
+  "signals": "battery cyclic degradation data, turbofan degradation time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:22:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2263,
+  "output_tokens": 377,
+  "article_id": "933",
+  "doi": "10.1109/TASE.2023.3274648",
+  "title": "a federated learning-based industrial health prognostics for heterogeneous edge devices using matched feature extraction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper proposes a federated learning algorithm for health prognostics (SOH and RUL) on Li-ion battery and turbofan data, which is maintenance-focused. The abstract refers to 'edge devices' and edge data but does not say the model is deployed or runs on constrained hardware; the edge appears only as a data-heterogeneity setting. The turbofan data is likely simulated (C-MAPSS), and this is not confirmed in the abstract. Because the edge deployment is not demonstrated, the study is excluded under strict judgment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Li-ion batteries, turbofan engines\",\"sensors\":\"NR\",\"signals\":\"battery cyclic degradation data, turbofan degradation time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

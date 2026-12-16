@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements multi-modal ML (pruned ResNet18, PPE-CMA, XGBoost) for engine abnormal-sound fault diagnosis and PdM on physical automotive engine test benches, with inference explicitly timed on an NVIDIA Jetson Xavier NX edge platform and validation on real bench plus public real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench | real public",
+  "monitored_equipment": "automobile engine (1.5T gasoline, 2.0T diesel, 1.2T range extender)",
+  "sensors": "condenser microphone (Rode NT5), infrared thermal imager (FLIR E8), high-speed camera (Phantom V2512), industrial camera (Basler acA2040)",
+  "signals": "audio, thermal images, vibration visualization images, valve images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:54:03-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1480",
+  "title": "Research on the Diagnosis of Abnormal Sound Defects in Automobile Engines Based on Fusion of Multi-Modal Images and Audio",
+  "file": "research on the diagnosis of abnormal sound defects in automobile engines based on fusion of multi-modal images and audi.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 77135,
+  "truncated": false,
+  "input_tokens": 16937,
+  "output_tokens": 1791,
+  "usage": {
+    "input_tokens": 16937,
+    "output_tokens": 1791,
+    "estimated_cost_usd": 0.049082,
+    "latency_s": 11.3
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements multi-modal ML (pruned ResNet18, PPE-CMA, XGBoost) for engine abnormal-sound fault diagnosis and PdM on physical automotive engine test benches, with inference explicitly timed on an NVIDIA Jetson Xavier NX edge platform and validation on real bench plus public real data.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NVIDIA Jetson Xavier NX\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench | real public\",\n \"monitored_equipment\": \"automobile engine (1.5T gasoline, 2.0T diesel, 1.2T range extender)\",\n \"sensors\": \"condenser microphone (Rode NT5), infrared thermal imager (FLIR E8), high-speed camera (Phantom V2512), industrial camera (Basler acA2040)\",\n \"signals\": \"audio, thermal images, vibration visualization images, valve images\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

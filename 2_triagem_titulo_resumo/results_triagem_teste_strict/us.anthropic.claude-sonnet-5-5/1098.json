@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive maintenance system on milling machines with ML anomaly detection, so C1-C3 are met. However, NodeMCU only acquires and transmits data to the ThingSpeak cloud platform, where the ML analysis takes place. The edge part is therefore data acquisition only, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NodeMCU (data acquisition/transmission only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "milling machines",
+  "sensors": "temperature, sound, vibration sensors (models NR)",
+  "signals": "temperature, sound, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:29:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1915,
+  "output_tokens": 324,
+  "article_id": "1098",
+  "doi": "10.1109/IC3IoT60841.2024.10550333",
+  "title": "iot-enhanced predictive maintenance for industrial machinery with nodemcu integration",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive maintenance system on milling machines with ML anomaly detection, so C1-C3 are met. However, NodeMCU only acquires and transmits data to the ThingSpeak cloud platform, where the ML analysis takes place. The edge part is therefore data acquisition only, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NodeMCU (data acquisition/transmission only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"milling machines\",\"sensors\":\"temperature, sound, vibration sensors (models NR)\",\"signals\":\"temperature, sound, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

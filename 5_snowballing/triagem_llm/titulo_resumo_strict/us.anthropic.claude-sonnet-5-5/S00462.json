@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study is about motor fault detection with CNN/LSTM models running on a low-power SoC microcontroller, so C1-C4 are met. However, the abstract states that validation used only GEM-simulated data as a proxy for physical faults and is 'pending validation on physically measured fault data', so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "low-power SoC microcontroller (sensor tier), low-power single-board computer, cloud platform; ten-node test bench",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "electric motor (Gym-Electric-Motor simulated)",
+  "sensors": "NR",
+  "signals": "simulated motor operating trajectories (with injected noise)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:25:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2325,
+  "output_tokens": 345,
+  "article_id": "S00462",
+  "doi": "10.3390/electronics15153448",
+  "title": "An Energy-Efficient Hierarchical Federated Learning Protocol with Downward Feature Transfer: A Simulation-Based Feasibility Study for Low-Power Edge Nodes",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study is about motor fault detection with CNN/LSTM models running on a low-power SoC microcontroller, so C1-C4 are met. However, the abstract states that validation used only GEM-simulated data as a proxy for physical faults and is 'pending validation on physically measured fault data', so C5 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"low-power SoC microcontroller (sensor tier), low-power single-board computer, cloud platform; ten-node test bench\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"electric motor (Gym-Electric-Motor simulated)\",\"sensors\":\"NR\",\"signals\":\"simulated motor operating trajectories (with injected noise)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

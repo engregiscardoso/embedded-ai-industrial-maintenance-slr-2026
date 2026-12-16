@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies ML (DT, k-NN, SVM) to bearing fault diagnosis on the PU dataset and a real induction motor test bench, so C1, C2, C3 and C5 are met. However, all processing was run on a CPU or GPU workstation. Low memory and computation are claimed only as 'suitable for real-time implementation', and no embedded or edge deployment was done, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (CPU/GPU workstation only; CompactRIO used for data acquisition)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "PMSM bearings (Paderborn dataset) and squirrel cage induction motor bearings",
+  "sensors": "vibration sensor, phase current sensors (NI-9246 on CompactRIO for the test bench)",
+  "signals": "vibration, phase current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01444",
+  "title": "an efficient method for bearing fault diagnosis",
+  "file": "S01444 - an efficient method for bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "results: 3. RESULTS",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 31923,
+  "truncated": false,
+  "input_tokens": 13110,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 13110,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.03016,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies ML (DT, k-NN, SVM) to bearing fault diagnosis on the PU dataset and a real induction motor test bench, so C1, C2, C3 and C5 are met. However, all processing was run on a CPU or GPU workstation. Low memory and computation are claimed only as 'suitable for real-time implementation', and no embedded or edge deployment was done, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (CPU/GPU workstation only; CompactRIO used for data acquisition)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"PMSM bearings (Paderborn dataset) and squirrel cage induction motor bearings\",\"sensors\":\"vibration sensor, phase current sensors (NI-9246 on CompactRIO for the test bench)\",\"signals\":\"vibration, phase current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

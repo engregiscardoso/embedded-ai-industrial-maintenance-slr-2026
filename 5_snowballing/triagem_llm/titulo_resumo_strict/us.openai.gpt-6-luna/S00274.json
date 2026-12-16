@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4,C6 (NR)",
+  "justification": "The study evaluates supervised machine-learning models for vibration-based anomaly detection and predictive maintenance of rotating machines using data from a physical motor test bench. A Raspberry Pi is identified for signal acquisition, but the abstract does not state where model inference occurs; publication details are also not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (signal acquisition; inference use NR)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Three-phase induction motor",
+  "sensors": "MPU6050 vibration sensor",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:38:47-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1090,
+  "output_tokens": 420,
+  "article_id": "S00274",
+  "doi": "10.1109/etecte63967.2024.10824020",
+  "title": "Supervised Learning Approaches for Vibration Analysis and Anomaly Detection in Rotating Machines",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4,C6 (NR)\",\"justification\":\"The study evaluates supervised machine-learning models for vibration-based anomaly detection and predictive maintenance of rotating machines using data from a physical motor test bench. A Raspberry Pi is identified for signal acquisition, but the abstract does not state where model inference occurs; publication details are also not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi (signal acquisition; inference use NR)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Three-phase induction motor\",\"sensors\":\"MPU6050 vibration sensor\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

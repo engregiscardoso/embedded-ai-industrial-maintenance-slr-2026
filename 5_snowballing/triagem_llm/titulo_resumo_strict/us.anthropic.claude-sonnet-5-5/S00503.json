@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies ML classifiers (MLP, 1D-CNN, LSTM, RF) for fault detection in rotating machinery using vibration data from MAFAULDA. It assesses quantized models against microcontroller constraints (ESP32-S3, STM32F4, ESP32-WROOM), which indicates TinyML deployment. The real public dataset satisfies C5. Whether inference was actually run on the hardware is not clear, since the models were checked against platform requirements.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3, STM32F4, ESP32-WROOM (target platforms)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery (MAFAULDA test bench)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:27:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1919,
+  "output_tokens": 371,
+  "article_id": "S00503",
+  "doi": "10.5753/bresci.2026.249387",
+  "title": "TinyML for Fault Detection in Rotating Machinery: A Post-Training Quantization Assessment on the MAFAULDA Dataset",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies ML classifiers (MLP, 1D-CNN, LSTM, RF) for fault detection in rotating machinery using vibration data from MAFAULDA. It assesses quantized models against microcontroller constraints (ESP32-S3, STM32F4, ESP32-WROOM), which indicates TinyML deployment. The real public dataset satisfies C5. Whether inference was actually run on the hardware is not clear, since the models were checked against platform requirements.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3, STM32F4, ESP32-WROOM (target platforms)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery (MAFAULDA test bench)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

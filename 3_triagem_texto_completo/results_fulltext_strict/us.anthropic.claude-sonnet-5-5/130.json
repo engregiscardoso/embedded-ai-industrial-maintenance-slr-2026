@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The results state that the improved LSTM prediction model is deployed in the cloud and was run on an Nvidia 3060Ti GPU. No edge hardware is specified, so the edge inference claim is not supported by the experiments. The AI4I 2020 dataset is explicitly described as synthetic, so validation used only synthetic data (C5 NOT_MET). The results also center on cloud scheduling and manufacturing orders, not maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "NR (generic manufacturing machines in AI4I 2020 dataset)",
+  "sensors": "NR",
+  "signals": "temperature, torque, rotational speed, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "130",
+  "title": "next-generation digital twin analytics in smart manufacturing using cross-layered edge cloud deep learning",
+  "file": "Next-Generation_Digital_Twin_Analytics_in_Smart_Manufacturing_using_Cross-Layered_Edge_Cloud_Deep_Learning.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: V. CONNCLUSION",
+    "results: IV. RESULTS"
+  ],
+  "chars_sent": 20852,
+  "truncated": false,
+  "input_tokens": 8641,
+  "output_tokens": 360,
+  "usage": {
+    "input_tokens": 8641,
+    "output_tokens": 360,
+    "estimated_cost_usd": 0.020882,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The results state that the improved LSTM prediction model is deployed in the cloud and was run on an Nvidia 3060Ti GPU. No edge hardware is specified, so the edge inference claim is not supported by the experiments. The AI4I 2020 dataset is explicitly described as synthetic, so validation used only synthetic data (C5 NOT_MET). The results also center on cloud scheduling and manufacturing orders, not maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"NR (generic manufacturing machines in AI4I 2020 dataset)\",\"sensors\":\"NR\",\"signals\":\"temperature, torque, rotational speed, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

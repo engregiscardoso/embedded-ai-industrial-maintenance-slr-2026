@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes an edge-cloud framework in which GA-Att-LSTM is trained in the cloud and real-time fault detection runs on edge nodes, applied to IIoT facility fault detection. It was evaluated on a public real machine failure dataset (BigML). No edge hardware was actually tested and the dataset is generic, but no criterion is clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (edge gateway/computing nodes described generically)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "generic IIoT facilities/industrial equipment (BigML machine failure dataset)",
+  "sensors": "NR",
+  "signals": "multivariate sensor data (20 selected features from 28; generic)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00324",
+  "title": "real-time fault detection for iiot facilities using ga-att-lstm based on edge-cloud collaboration",
+  "file": "S00324 - Real-time fault detection for IIoT facilities using GA-Att-LSTM based on edge-cloud collaboration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 2 Architecture principle and design",
+    "method: 3 Methodology",
+    "method: 4 Fault detection principle and design",
+    "results: 5 Experiment validation and discussion",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 48630,
+  "truncated": false,
+  "input_tokens": 18297,
+  "output_tokens": 354,
+  "usage": {
+    "input_tokens": 18297,
+    "output_tokens": 354,
+    "estimated_cost_usd": 0.040134,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper proposes an edge-cloud framework in which GA-Att-LSTM is trained in the cloud and real-time fault detection runs on edge nodes, applied to IIoT facility fault detection. It was evaluated on a public real machine failure dataset (BigML). No edge hardware was actually tested and the dataset is generic, but no criterion is clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (edge gateway/computing nodes described generically)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"generic IIoT facilities/industrial equipment (BigML machine failure dataset)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor data (20 selected features from 28; generic)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

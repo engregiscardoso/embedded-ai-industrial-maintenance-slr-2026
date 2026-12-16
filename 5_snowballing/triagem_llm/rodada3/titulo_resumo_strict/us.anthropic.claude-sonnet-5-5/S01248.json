@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about prognosis of machine health (cracked carrier plate, faulty bearing) with neuro-fuzzy and particle-filter models, validated on experimental cases. However, the abstract never mentions embedded, edge or on-device inference; 'real time' refers to the online update algorithm only. Because C4 is NR, which is not grounds for exclusion on its own, the decision rests on the other criteria. C1 is only weakly supported, since the abstract names no industrial setting beyond the experimental machine cases, and under strict assessment the embedded/edge focus of the review is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "cracked carrier plate (planetary gearbox) and faulty bearing",
+  "sensors": "NR",
+  "signals": "machine condition data (vibration implied, not stated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1870,
+  "output_tokens": 397,
+  "article_id": "S01248",
+  "doi": "10.1109/tim.2011.2169182",
+  "title": "Prediction of Machine Health Condition Using Neuro-Fuzzy and Bayesian Algorithms",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about prognosis of machine health (cracked carrier plate, faulty bearing) with neuro-fuzzy and particle-filter models, validated on experimental cases. However, the abstract never mentions embedded, edge or on-device inference; 'real time' refers to the online update algorithm only. Because C4 is NR, which is not grounds for exclusion on its own, the decision rests on the other criteria. C1 is only weakly supported, since the abstract names no industrial setting beyond the experimental machine cases, and under strict assessment the embedded/edge focus of the review is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"cracked carrier plate (planetary gearbox) and faulty bearing\",\"sensors\":\"NR\",\"signals\":\"machine condition data (vibration implied, not stated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

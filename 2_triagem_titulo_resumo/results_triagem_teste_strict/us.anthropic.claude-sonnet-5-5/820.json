@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial motor predictive maintenance system that uses a Random Forest classifier on temperature, vibration and rpm data. However, the ESP32 only gathers and sends sensor data to a web server for further computation, so the edge part is data acquisition only and inference runs on the server.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller (data acquisition and transmission only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electric motor",
+  "sensors": "temperature, vibration, rpm sensors (models not given)",
+  "signals": "temperature, vibration, rpm",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:17:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1889,
+  "output_tokens": 309,
+  "article_id": "820",
+  "doi": "10.1109/ICOEI65986.2025.11013044",
+  "title": "intelligent predictive maintenance for motor health monitoring using iot sensors and machine learning algorithms",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial motor predictive maintenance system that uses a Random Forest classifier on temperature, vibration and rpm data. However, the ESP32 only gathers and sends sensor data to a web server for further computation, so the edge part is data acquisition only and inference runs on the server.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller (data acquisition and transmission only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electric motor\",\"sensors\":\"temperature, vibration, rpm sensors (models not given)\",\"signals\":\"temperature, vibration, rpm\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

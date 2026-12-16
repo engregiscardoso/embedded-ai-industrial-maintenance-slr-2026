@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system monitors and diagnoses faults in wind turbine blades (an industrial energy asset) from aerodynamic audio signals using deep CNNs. It uses an edge computing framework and compresses the CNNs for resource-constrained edge devices. Validation data origin is not clearly stated, so C5 is NR, which does not justify exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "wind turbine blades",
+  "sensors": "audio/microphone; PLC output signals",
+  "signals": "aerodynamic audio, spectrograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:14:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1885,
+  "output_tokens": 313,
+  "article_id": "S01477",
+  "doi": "10.1109/tr.2024.3509442",
+  "title": "Reliable Wind Turbine Blade Performance Monitoring System Using Aerodynamic Audio Signals and Deep Learning Approaches",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system monitors and diagnoses faults in wind turbine blades (an industrial energy asset) from aerodynamic audio signals using deep CNNs. It uses an edge computing framework and compresses the CNNs for resource-constrained edge devices. Validation data origin is not clearly stated, so C5 is NR, which does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"wind turbine blades\",\"sensors\":\"audio/microphone; PLC output signals\",\"signals\":\"aerodynamic audio, spectrograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

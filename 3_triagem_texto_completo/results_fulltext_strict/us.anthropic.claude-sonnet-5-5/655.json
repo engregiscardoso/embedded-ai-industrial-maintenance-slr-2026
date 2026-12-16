@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper describes predictive maintenance and logistics services for helicopters (real fleet data, ML-based prediction of un-scheduled removals). The services run on the HELIanalytics platform backed by the HPC DaVinci-1 cluster, so inference is server/HPC-based and not on embedded or edge hardware. No edge or embedded deployment is described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "helicopter fleet components (Part Number/Serial Number level)",
+  "sensors": "NR",
+  "signals": "in-flight data, transactional data, ground reliability data, As-Built/As-Maintained configuration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "655",
+  "title": "proactive fault detection and component planning to support helicopter logistic processes",
+  "file": "proactive fault detection and component planning to support helicopter logistic processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. SOLUTION PROPOSED",
+    "method: 4. PROCESSES AND BENEFITS",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 18712,
+  "truncated": false,
+  "input_tokens": 7172,
+  "output_tokens": 337,
+  "usage": {
+    "input_tokens": 7172,
+    "output_tokens": 337,
+    "estimated_cost_usd": 0.017714,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper describes predictive maintenance and logistics services for helicopters (real fleet data, ML-based prediction of un-scheduled removals). The services run on the HELIanalytics platform backed by the HPC DaVinci-1 cluster, so inference is server/HPC-based and not on embedded or edge hardware. No edge or embedded deployment is described.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"helicopter fleet components (Part Number/Serial Number level)\",\"sensors\":\"NR\",\"signals\":\"in-flight data, transactional data, ground reliability data, As-Built/As-Maintained configuration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

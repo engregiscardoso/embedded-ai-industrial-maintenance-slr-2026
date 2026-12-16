@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The paper describes an IoT current-monitoring system (Arduino, ACS-712, ESP-8266, ThingSpeak cloud) deployed in a steel mill. No AI/ML model is implemented, and the data is only stored and visualized in the cloud, so C3 is not met. Fault detection or diagnosis is not clearly evaluated either.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino UNO with ESP-8266 Wi-Fi module",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "three-phase motor",
+  "sensors": "ACS-712 current sensor",
+  "signals": "current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:08:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1801,
+  "output_tokens": 324,
+  "article_id": "S00060",
+  "doi": "10.1109/icsima47653.2019.9057343",
+  "title": "Real-Time Wireless Monitoring for Three Phase Motors in Industry: A Cost-Effective Solution using IoT",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The paper describes an IoT current-monitoring system (Arduino, ACS-712, ESP-8266, ThingSpeak cloud) deployed in a steel mill. No AI/ML model is implemented, and the data is only stored and visualized in the cloud, so C3 is not met. Fault detection or diagnosis is not clearly evaluated either.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino UNO with ESP-8266 Wi-Fi module\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"three-phase motor\",\"sensors\":\"ACS-712 current sensor\",\"signals\":\"current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

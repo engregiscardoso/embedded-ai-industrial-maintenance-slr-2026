@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial IoT predictive maintenance system that uses a DNN, so C1-C3 are met. However, the abstract states that IoT gateway data are processed by a cloud-based DNN, which means inference runs in the cloud and not on edge or embedded hardware (C4 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machines (unspecified)",
+  "sensors": "IoT sensors for vibration, temperature, pressure (models NR)",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:20:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1663,
+  "output_tokens": 308,
+  "article_id": "892",
+  "doi": "10.1109/IIPEM65914.2025.11548253",
+  "title": "iot-driven predictive maintenance in industrial systems using deep neural networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial IoT predictive maintenance system that uses a DNN, so C1-C3 are met. However, the abstract states that IoT gateway data are processed by a cloud-based DNN, which means inference runs in the cloud and not on edge or embedded hardware (C4 NOT_MET).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machines (unspecified)\",\"sensors\":\"IoT sensors for vibration, temperature, pressure (models NR)\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

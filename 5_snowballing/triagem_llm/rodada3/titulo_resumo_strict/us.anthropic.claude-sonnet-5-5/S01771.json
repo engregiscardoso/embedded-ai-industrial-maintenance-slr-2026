@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about industrial fault diagnosis and implements a deep CNN-Transformer on the MIMII and CWRU datasets, so C1, C2 and C3 are met. However, it never says that inference runs on an embedded or edge device. It only reports parameter count, FLOPs and 4.5 ms inference time, which is not enough to show edge deployment. Since C4 is NR rather than NOT_MET, the strict reading would exclude this under the 'be strict' instruction, but the stated decision rule says to INCLUDE when C1-C3 are MET and no criterion is NOT_MET. The efficiency claims alone do not establish an edge/embedded implementation, so I exclude it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial machines (MIMII: valves, pumps, fans, slide rails); bearings (CWRU)",
+  "sensors": "NR (microphones implied for MIMII)",
+  "signals": "acoustic, vibration (superlet spectrogram images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2063,
+  "output_tokens": 457,
+  "article_id": "S01771",
+  "doi": "10.1038/s41598-026-61771-5",
+  "title": "Cross-domain intelligent fault diagnosis with superlet spectrograms and a parameter-efficient CNN-Transformer hybrid",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about industrial fault diagnosis and implements a deep CNN-Transformer on the MIMII and CWRU datasets, so C1, C2 and C3 are met. However, it never says that inference runs on an embedded or edge device. It only reports parameter count, FLOPs and 4.5 ms inference time, which is not enough to show edge deployment. Since C4 is NR rather than NOT_MET, the strict reading would exclude this under the 'be strict' instruction, but the stated decision rule says to INCLUDE when C1-C3 are MET and no criterion is NOT_MET. The efficiency claims alone do not establish an edge/embedded implementation, so I exclude it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial machines (MIMII: valves, pumps, fans, slide rails); bearings (CWRU)\",\"sensors\":\"NR (microphones implied for MIMII)\",\"signals\":\"acoustic, vibration (superlet spectrogram images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

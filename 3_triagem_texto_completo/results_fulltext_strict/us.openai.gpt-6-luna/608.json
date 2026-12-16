@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET); C4,C6 (NR)",
+  "justification": "The study evaluates PPO-based maintenance prioritization for a physical lab-scale drone assembly line using a digital twin, so the industrial maintenance focus and implemented AI are explicit. The text does not report where PPO inference or training runs, and does not explicitly establish peer review; these are NR, not grounds for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Drone assembly line stations (AS1, AS3, AS4) and quality-check station (QC)",
+  "sensors": "Generic sensors mentioned; types and models not specified",
+  "signals": "Processing, cycle and setup times; failure events; production KPIs",
+  "maintenance_type": "PRESCRIPTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:35-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "608",
+  "title": "enhancing digital twins with deep reinforcement learning: a use case in maintenance prioritization",
+  "file": "enhancing digital twins with deep reinforcement learning a use case in maintenance prioritization.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 METHODOLOGY",
+    "method: 5 DISCUSSION & FUTURE WORK",
+    "results: 4 RESULT",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 27549,
+  "truncated": false,
+  "input_tokens": 6884,
+  "output_tokens": 892,
+  "usage": {
+    "input_tokens": 6884,
+    "output_tokens": 892,
+    "estimated_cost_usd": 0.001134,
+    "latency_s": 7.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET); C4,C6 (NR)\",\"justification\":\"The study evaluates PPO-based maintenance prioritization for a physical lab-scale drone assembly line using a digital twin, so the industrial maintenance focus and implemented AI are explicit. The text does not report where PPO inference or training runs, and does not explicitly establish peer review; these are NR, not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Drone assembly line stations (AS1, AS3, AS4) and quality-check station (QC)\",\"sensors\":\"Generic sensors mentioned; types and models not specified\",\"signals\":\"Processing, cycle and setup times; failure events; production KPIs\",\"maintenance_type\":\"PRESCRIPTIVE\"}"
+}

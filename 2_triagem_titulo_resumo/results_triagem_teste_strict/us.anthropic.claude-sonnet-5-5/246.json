@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ESP8266 microcontroller only acquires and transmits sensor data to Firebase, and the ML algorithms analyze the data afterwards, apparently in the cloud or on a server. The abstract therefore shows the 'edge' part is limited to data acquisition, which makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP8266 (data acquisition and transmission only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine spindle",
+  "sensors": "MPU6050 accelerometer, DHT11 temperature",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:55:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1753,
+  "output_tokens": 316,
+  "article_id": "246",
+  "doi": "10.1109/ICNTE66387.2026.11437451",
+  "title": "an iot-driven machine learning approach for predictive maintenance of cnc machines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ESP8266 microcontroller only acquires and transmits sensor data to Firebase, and the ML algorithms analyze the data afterwards, apparently in the cloud or on a server. The abstract therefore shows the 'edge' part is limited to data acquisition, which makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP8266 (data acquisition and transmission only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine spindle\",\"sensors\":\"MPU6050 accelerometer, DHT11 temperature\",\"signals\":\"vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Arduino Mega is used only for data acquisition; logging, processing and CNN-LSTM inference run on a Computer/Server via USB. Edge computing is described in the proposed architecture and listed as a future industrial requirement, not as the implemented inference location.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Mega (DAQ only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "small-scale CNC test bench (spindle, bearings, tools, coolant)",
+  "sensors": "SW420 vibration, DS18B20 temperature, ACS712 current",
+  "signals": "vibration, temperature, current",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:33:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "829",
+  "title": "machine learning-based predictive maintenance system for cnc machines: a deep learning approach to fault detection",
+  "file": "Machine_Learning-Based_Predictive_Maintenance_System_for_CNC_Machines_A_Deep_Learning_Approach_to_Fault_Detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EASE OF USE",
+    "method: III. PROPOSED SYSTEM ARCHITECTURE",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 24145,
+  "truncated": false,
+  "input_tokens": 5329,
+  "output_tokens": 4274,
+  "usage": {
+    "input_tokens": 5329,
+    "output_tokens": 4274,
+    "estimated_cost_usd": 0.039932,
+    "latency_s": 28.8
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Arduino Mega is used only for data acquisition; logging, processing and CNN-LSTM inference run on a Computer/Server via USB. Edge computing is described in the proposed architecture and listed as a future industrial requirement, not as the implemented inference location.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Arduino Mega (DAQ only)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"small-scale CNC test bench (spindle, bearings, tools, coolant)\",\n  \"sensors\": \"SW420 vibration, DS18B20 temperature, ACS712 current\",\n  \"signals\": \"vibration, temperature, current\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

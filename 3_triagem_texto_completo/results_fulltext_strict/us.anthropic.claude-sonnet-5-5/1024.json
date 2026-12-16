@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it applies a Random Forest to PdM on real IoT sensor data from manufacturing units. However, the text never says where inference runs. Sensors send data to a 'central processing unit' on the Siemens MindSphere platform, which is a cloud/central platform, and there is no mention of edge, embedded or on-device deployment. The review needs the embedded/edge dimension to be visible, so this is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "unspecified manufacturing machinery",
+  "sensors": "Siemens QFA3171 temperature, IMI 603C01 vibration accelerometer, Honeywell 40PC100G1A pressure, Honeywell HIH-4000 humidity, HBM PW15AH load cell, LEM HLSR 20-P current",
+  "signals": "temperature, vibration, pressure, humidity, load, current, machine utilization",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1024",
+  "title": "optimizing predictive maintenance in smart factories using random forests and internet of things sensors",
+  "file": "optimizing predictive maintenance in smart factories using random forests and internet of things sensors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULT & DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 23092,
+  "truncated": false,
+  "input_tokens": 9346,
+  "output_tokens": 434,
+  "usage": {
+    "input_tokens": 9346,
+    "output_tokens": 434,
+    "estimated_cost_usd": 0.023032,
+    "latency_s": 4.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it applies a Random Forest to PdM on real IoT sensor data from manufacturing units. However, the text never says where inference runs. Sensors send data to a 'central processing unit' on the Siemens MindSphere platform, which is a cloud/central platform, and there is no mention of edge, embedded or on-device deployment. The review needs the embedded/edge dimension to be visible, so this is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"unspecified manufacturing machinery\",\"sensors\":\"Siemens QFA3171 temperature, IMI 603C01 vibration accelerometer, Honeywell 40PC100G1A pressure, Honeywell HIH-4000 humidity, HBM PW15AH load cell, LEM HLSR 20-P current\",\"signals\":\"temperature, vibration, pressure, humidity, load, current, machine utilization\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

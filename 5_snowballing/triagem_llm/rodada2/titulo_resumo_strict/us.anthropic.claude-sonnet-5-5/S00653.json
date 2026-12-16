@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study uses an LSTM to predict EGT and track degradation of aircraft turbofan engines, which is health monitoring. Industrial context (C1) is arguably met via equipment health monitoring, but the abstract never mentions edge, embedded or on-device inference (C4 NR). Because C1 is uncertain and the LSTM appears to be run on a workstation with no constrained hardware, the paper does not meet the review's focus on embedded/edge AI.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "aircraft turbofan engine",
+  "sensors": "NR",
+  "signals": "exhaust gas temperature, engine health monitoring time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:17:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1786,
+  "output_tokens": 343,
+  "article_id": "S00653",
+  "doi": "10.1109/access.2023.3235619",
+  "title": "An Investigation of Exhaust Gas Temperature of Aircraft Engine Using LSTM",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study uses an LSTM to predict EGT and track degradation of aircraft turbofan engines, which is health monitoring. Industrial context (C1) is arguably met via equipment health monitoring, but the abstract never mentions edge, embedded or on-device inference (C4 NR). Because C1 is uncertain and the LSTM appears to be run on a workstation with no constrained hardware, the paper does not meet the review's focus on embedded/edge AI.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"aircraft turbofan engine\",\"sensors\":\"NR\",\"signals\":\"exhaust gas temperature, engine health monitoring time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

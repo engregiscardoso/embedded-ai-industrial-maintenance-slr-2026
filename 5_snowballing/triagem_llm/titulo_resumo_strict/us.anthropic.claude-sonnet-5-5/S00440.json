@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses predictive maintenance (RUL prediction, fault detection) of a UR10e collaborative robot in an industrial context. It uses a physics-informed neural network and DRL executed at the edge on a Jetson AGX Orin, validated by hardware-in-the-loop on the physical robot.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson AGX Orin",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "UR10e collaborative robotic arm",
+  "sensors": "torque, vibration and thermal sensors (models NR)",
+  "signals": "torque, vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:24:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1946,
+  "output_tokens": 321,
+  "article_id": "S00440",
+  "doi": "10.1007/s44291-026-00241-8",
+  "title": "Physics informed digital twin approach for real time predictive maintenance of collaborative robotic arms",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses predictive maintenance (RUL prediction, fault detection) of a UR10e collaborative robot in an industrial context. It uses a physics-informed neural network and DRL executed at the edge on a Jetson AGX Orin, validated by hardware-in-the-loop on the physical robot.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson AGX Orin\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"UR10e collaborative robotic arm\",\"sensors\":\"torque, vibration and thermal sensors (models NR)\",\"signals\":\"torque, vibration, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

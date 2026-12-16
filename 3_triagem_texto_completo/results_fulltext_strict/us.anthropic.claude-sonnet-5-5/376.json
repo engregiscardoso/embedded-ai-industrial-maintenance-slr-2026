@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements an improved YOLOv12n detector for wind turbine blade damage from real aerial images (C1, C2, C3 met). However, all training and inference were run on an RTX 4070 Ti Super GPU workstation. Deployment on edge devices is explicitly left as future work, so the AI does not run on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an RTX 4070 Ti Super GPU workstation was used)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "wind turbine blades",
+  "sensors": "UAV/aerial high-resolution camera",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "376",
+  "title": "yolo-wtb: improved yolov12n model for detecting small damage of wind turbine blades from aerial imagery",
+  "file": "YOLO-WTB_Improved_YOLOv12n_Model_for_Detecting_Small_Damage_of_Wind_Turbine_Blades_From_Aerial_Imagery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: IV. CONCLUSION",
+    "results: III. DATA AND EXPERIMENTAL RESULTS",
+    "conclusion: FUTURE WORK"
+  ],
+  "chars_sent": 40339,
+  "truncated": false,
+  "input_tokens": 15635,
+  "output_tokens": 320,
+  "usage": {
+    "input_tokens": 15635,
+    "output_tokens": 320,
+    "estimated_cost_usd": 0.03447,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements an improved YOLOv12n detector for wind turbine blade damage from real aerial images (C1, C2, C3 met). However, all training and inference were run on an RTX 4070 Ti Super GPU workstation. Deployment on edge devices is explicitly left as future work, so the AI does not run on embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an RTX 4070 Ti Super GPU workstation was used)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"wind turbine blades\",\"sensors\":\"UAV/aerial high-resolution camera\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

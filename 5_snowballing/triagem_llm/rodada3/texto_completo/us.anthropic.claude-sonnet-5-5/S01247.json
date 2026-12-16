@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "Induction motor fault diagnosis (loose feet, mass imbalance) on a physical lab test bench. A backpropagation neural network with offline-trained weights runs on JN5139 microcontroller sensor nodes, with Dempster-Shafer fusion on the coordinator. Validation uses real vibration data from the bench, and the paper is an IEEE conference paper from 2011.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jennic JN5139 microcontroller wireless sensor nodes (32-bit RISC, 96kB RAM) and JN5139 coordinator",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "single-phase induction motor (0.56 kW) with DC generator load",
+  "sensors": "ADXL335 MEMS accelerometer (x and y directions)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:27:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01247",
+  "title": "induction motor fault diagnosis using industrial wireless sensor networks and dempster-shafer classifier fusion",
+  "file": "S01247 - induction motor fault diagnosis using industrial wireless sensor networks and dempster-shafer classifier fusion.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: IV. EXPERIMENTAL VALIDATION",
+    "results: PART FAULT DIAGNOSIS RESULTS FOR LOCAL CLASSIFIER AND CLASSIFIER FUSION",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 25283,
+  "truncated": false,
+  "input_tokens": 10564,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 10564,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.025068,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"Induction motor fault diagnosis (loose feet, mass imbalance) on a physical lab test bench. A backpropagation neural network with offline-trained weights runs on JN5139 microcontroller sensor nodes, with Dempster-Shafer fusion on the coordinator. Validation uses real vibration data from the bench, and the paper is an IEEE conference paper from 2011.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Jennic JN5139 microcontroller wireless sensor nodes (32-bit RISC, 96kB RAM) and JN5139 coordinator\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"single-phase induction motor (0.56 kW) with DC generator load\",\"sensors\":\"ADXL335 MEMS accelerometer (x and y directions)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

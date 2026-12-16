@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper addresses federated predictive maintenance of heterogeneous manufacturing equipment in a social/resilient manufacturing setting, implements and evaluates stacking ensemble ML models (LGBM, ET, RF, LR) for remaining useful life classification, and runs distributed training plus inference on designated edge servers using real operational data from 10 industrial assembly machines.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Intel Core i5-10400F servers with NVIDIA GTX 1660 GPU (3 edge nodes)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "initiating explosive / pyrotechnic product assembly machines (10 units)",
+  "sensors": "NR (operation data collected via unspecified sensors)",
+  "signals": "servo speed, acceleration, pulses, motor torque, processing time, angular velocity, control parameters",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:44:40-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "936",
+  "title": "blockchain-of-things-based edge learning contracts for federated predictive maintenance toward resilient manufacturing",
+  "file": "Blockchain-of-Things-Based Edge Learning Contracts for Federated Predictive Maintenance Toward Resilient Manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. FRAMEWORK OF BOT MIDDLEWARE PLATFORM",
+    "method: IV. KEY ENABLERS",
+    "method: V. PROTOTYPE SYSTEM AND A CASE STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 54366,
+  "truncated": false,
+  "input_tokens": 11845,
+  "output_tokens": 2393,
+  "usage": {
+    "input_tokens": 11845,
+    "output_tokens": 2393,
+    "estimated_cost_usd": 0.041853,
+    "latency_s": 31.2
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper addresses federated predictive maintenance of heterogeneous manufacturing equipment in a social/resilient manufacturing setting, implements and evaluates stacking ensemble ML models (LGBM, ET, RF, LR) for remaining useful life classification, and runs distributed training plus inference on designated edge servers using real operational data from 10 industrial assembly machines.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Intel Core i5-10400F servers with NVIDIA GTX 1660 GPU (3 edge nodes)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"initiating explosive / pyrotechnic product assembly machines (10 units)\",\n \"sensors\": \"NR (operation data collected via unspecified sensors)\",\n \"signals\": \"servo speed, acceleration, pulses, motor torque, processing time, angular velocity, control parameters\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

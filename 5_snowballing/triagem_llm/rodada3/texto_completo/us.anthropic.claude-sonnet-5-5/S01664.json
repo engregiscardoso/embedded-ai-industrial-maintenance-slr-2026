@@ -1,0 +1,49 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Traction motors (bearing faults) are monitored with K-means and ELM classifiers; the better one (ELM) is implemented in Python on a Raspberry Pi with sensors and an ADC for real-time condition assessment, with 200 motors as data. Industrial/transport maintenance context, ML and edge inference are shown. The data origin is only implied as real, and the cloud IoT part is a secondary element.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi with PCF8591 ADC module",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Traction electric motors (asynchronous), bearings",
+  "sensors": "current sensor, voltage sensor, temperature sensor, vibration sensor, sound sensor (PCF8591 ADC)",
+  "signals": "current, voltage, temperature, vibration, noise",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01664",
+  "title": "real-time assessment of the technical condition of traction motors using machine learning and iot technologies",
+  "file": "S01664 - real-time assessment of the technical condition of traction motors using machine learning and iot technologies.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: Introduction",
+    "method: Methodology",
+    "conclusion: Conclusion"
+  ],
+  "chars_sent": 40143,
+  "truncated": false,
+  "input_tokens": 17426,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 17426,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.038762,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Traction motors (bearing faults) are monitored with K-means and ELM classifiers; the better one (ELM) is implemented in Python on a Raspberry Pi with sensors and an ADC for real-time condition assessment, with 200 motors as data. Industrial/transport maintenance context, ML and edge inference are shown. The data origin is only implied as real, and the cloud IoT part is a secondary element.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi with PCF8591 ADC module\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Traction electric motors (asynchronous), bearings\",\"sensors\":\"current sensor, voltage sensor, temperature sensor, vibration sensor, sound sensor (PCF8591 ADC)\",\"signals\":\"current, voltage, temperature, vibration, noise\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

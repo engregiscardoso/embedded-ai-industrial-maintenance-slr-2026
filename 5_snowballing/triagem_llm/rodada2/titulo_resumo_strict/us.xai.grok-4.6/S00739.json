@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The abstract states that the Random Forest model was trained on a Kaggle dataset that simulates industrial motor conditions, so validation used exclusively simulated data. C1–C3 are met (industrial motors, predictive maintenance, implemented RF classifier) but C5 is NOT_MET, which requires exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "DC electric motor",
+  "sensors": "voltage, current, temperature, vibration (dataset)",
+  "signals": "voltage, current, temperature, vibration, load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:26:54-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1070,
+  "output_tokens": 1246,
+  "article_id": "S00739",
+  "doi": "10.1109/icicis65613.2025.11371090",
+  "title": "Predictive Maintenance of Industrial Equipment Failure Using Random Forest Algorithm",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"The abstract states that the Random Forest model was trained on a Kaggle dataset that simulates industrial motor conditions, so validation used exclusively simulated data. C1–C3 are met (industrial motors, predictive maintenance, implemented RF classifier) but C5 is NOT_MET, which requires exclusion.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"DC electric motor\",\n \"sensors\": \"voltage, current, temperature, vibration (dataset)\",\n \"signals\": \"voltage, current, temperature, vibration, load\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

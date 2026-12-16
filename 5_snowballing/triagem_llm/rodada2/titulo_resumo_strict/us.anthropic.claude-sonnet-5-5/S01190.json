@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses predictive maintenance (RUL prediction) of wind turbines with a CNN-LSTM model. It uses an IoT-edge-cloud federated architecture with edge-layer real-time analytics, and is validated on the NASA Prognostics benchmark dataset, which is real public data, plus a simulated case study. The edge hardware is not specified, but C4 is accepted as MET because edge processing is indicated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "wind turbine (NASA prognostics benchmark dataset used for validation)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2064,
+  "output_tokens": 336,
+  "article_id": "S01190",
+  "doi": "10.18280/jesa.590809",
+  "title": "A Federated Hybrid Artificial Intelligence Framework for Predictive Maintenance of Wind Turbines: Integrating IoT, Edge, and Cloud Computing Architectures",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses predictive maintenance (RUL prediction) of wind turbines with a CNN-LSTM model. It uses an IoT-edge-cloud federated architecture with edge-layer real-time analytics, and is validated on the NASA Prognostics benchmark dataset, which is real public data, plus a simulated case study. The edge hardware is not specified, but C4 is accepted as MET because edge processing is indicated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"wind turbine (NASA prognostics benchmark dataset used for validation)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

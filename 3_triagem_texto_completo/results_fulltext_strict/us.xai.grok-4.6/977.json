@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The work addresses industrial RMS predictive/opportunistic maintenance with an implemented MHCNN for RUL, but experiments use exclusively simulated infrared image streams generated from a heat-transfer PDE and are executed on a workstation GPU (RTX 3060); IoT appears only as the sensing layer with no evidence of on-device or edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "spindle bearings (RMS machines)",
+  "sensors": "infrared thermography (IRT)",
+  "signals": "infrared image streams / thermographic patterns",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:48:43-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "977",
+  "title": "intelligent maintenance framework for reconfigurable manufacturing with deep-learning-based prognostics",
+  "file": "intelligent maintenance framework for reconfigurable manufacturing with deep-learning-based prognostics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DEEP-LEARNING-BASED PROGNOSTICS",
+    "method: II. IOT-ENABLED PROGNOSTICS AND OPPORTUNISTIC MAINTENANCE FRAMEWORK",
+    "method: IV. CONFIGURATION-DRIVEN FLEXIBLE OPPORTUNISTIC MAINTENANCE POLICY",
+    "method: V. NUMERICAL EXPERIMENTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 69986,
+  "truncated": false,
+  "input_tokens": 15854,
+  "output_tokens": 2552,
+  "usage": {
+    "input_tokens": 15854,
+    "output_tokens": 2552,
+    "estimated_cost_usd": 0.051722,
+    "latency_s": 23.9
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4,C5\",\n  \"justification\": \"The work addresses industrial RMS predictive/opportunistic maintenance with an implemented MHCNN for RUL, but experiments use exclusively simulated infrared image streams generated from a heat-transfer PDE and are executed on a workstation GPU (RTX 3060); IoT appears only as the sensing layer with no evidence of on-device or edge inference.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"spindle bearings (RMS machines)\",\n  \"sensors\": \"infrared thermography (IRT)\",\n  \"signals\": \"infrared image streams / thermographic patterns\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

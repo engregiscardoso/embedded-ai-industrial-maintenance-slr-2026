@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements an SVM for fault detection in a molecular pump on a physical test system, which satisfies C1, C2 and C3. However, the abstract does not say that inference runs on embedded or edge hardware, so C4 is NR. The decision rule only allows INCLUDE when C1-C3 are MET and none of C4-C6 is NOT_MET, and the abstract gives no sign that the edge or embedded focus of the review is met. This is a strict borderline exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "molecular pump (vacuum pump in a fusion device)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:10:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1734,
+  "output_tokens": 342,
+  "article_id": "S00110",
+  "doi": "10.1080/00223131.2022.2080124",
+  "title": "A support vector machine framework for fault detection in molecular pump",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements an SVM for fault detection in a molecular pump on a physical test system, which satisfies C1, C2 and C3. However, the abstract does not say that inference runs on embedded or edge hardware, so C4 is NR. The decision rule only allows INCLUDE when C1-C3 are MET and none of C4-C6 is NOT_MET, and the abstract gives no sign that the edge or embedded focus of the review is met. This is a strict borderline exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"molecular pump (vacuum pump in a fusion device)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

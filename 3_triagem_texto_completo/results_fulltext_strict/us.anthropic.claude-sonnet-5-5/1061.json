@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The paper is essentially a general overview and survey on IoT and ML predictive maintenance. It reports only descriptive statistics of a dataset (the AI4I-like process temperature, torque and speed variables) and no implemented ML model or results. Data are sent to a centralized or cloud system, with no embedded or edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "generic industrial machines (dataset with process temperature, air temperature, rotational speed, torque)",
+  "sensors": "NR",
+  "signals": "temperature, rotational speed, torque",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1061",
+  "title": "predictive maintenance of industrial machines using ml and iot",
+  "file": "predictive maintenance of industrial machines using ml and iot.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATE WORK",
+    "method: III. METHODS AND MATERIALS",
+    "results: IV. RESULTS AND DISCUSSION"
+  ],
+  "chars_sent": 22932,
+  "truncated": false,
+  "input_tokens": 8541,
+  "output_tokens": 322,
+  "usage": {
+    "input_tokens": 8541,
+    "output_tokens": 322,
+    "estimated_cost_usd": 0.020302,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The paper is essentially a general overview and survey on IoT and ML predictive maintenance. It reports only descriptive statistics of a dataset (the AI4I-like process temperature, torque and speed variables) and no implemented ML model or results. Data are sent to a centralized or cloud system, with no embedded or edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic industrial machines (dataset with process temperature, air temperature, rotational speed, torque)\",\"sensors\":\"NR\",\"signals\":\"temperature, rotational speed, torque\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

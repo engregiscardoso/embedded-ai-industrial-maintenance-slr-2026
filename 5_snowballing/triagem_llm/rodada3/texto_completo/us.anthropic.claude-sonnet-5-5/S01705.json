@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study benchmarks Random Forest, CNN and LSTM models on public datasets for tool wear detection, but all training and evaluation ran on a workstation. No embedded or edge hardware is used, and real-time deployment is listed only as future work, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC milling machines, cutting tools (end-mill, turning), fan-motor and vibration test rig",
+  "sensors": "Bosch CISS tri-axial accelerometer, MMA8452Q accelerometer, SG-Link tri-axial accelerometer, microphone",
+  "signals": "vibration, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01705",
+  "title": "machine learning for cutting toolwear detection: amulti-dataset benchmark study toward predictivemaintenance",
+  "file": "S01705 - machine learning for cutting toolwear detection amulti-dataset benchmark study toward predictivemaintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Datasets",
+    "results: 4 Methodology and Results",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 17940,
+  "truncated": false,
+  "input_tokens": 7512,
+  "output_tokens": 342,
+  "usage": {
+    "input_tokens": 7512,
+    "output_tokens": 342,
+    "estimated_cost_usd": 0.018444,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study benchmarks Random Forest, CNN and LSTM models on public datasets for tool wear detection, but all training and evaluation ran on a workstation. No embedded or edge hardware is used, and real-time deployment is listed only as future work, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC milling machines, cutting tools (end-mill, turning), fan-motor and vibration test rig\",\"sensors\":\"Bosch CISS tri-axial accelerometer, MMA8452Q accelerometer, SG-Link tri-axial accelerometer, microphone\",\"signals\":\"vibration, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

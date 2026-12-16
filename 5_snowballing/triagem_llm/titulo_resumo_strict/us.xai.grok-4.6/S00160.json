@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Deep learning (HED and Xception) is applied at the base station after images and GPS data are transmitted from the drone; the Raspberry Pi is used only for capture and MQTT forwarding, so inference does not run on embedded/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (drone, acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "oil pipeline",
+  "sensors": "Pi camera, GPS",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T13:44:13-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1191,
+  "output_tokens": 2374,
+  "article_id": "S00160",
+  "doi": "10.37917/ijeee.20.1.14",
+  "title": "Internet of Things Based Oil Pipeline Spill Detection System Using Deep Learning and LAB Colour Algorithm",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Deep learning (HED and Xception) is applied at the base station after images and GPS data are transmitted from the drone; the Raspberry Pi is used only for capture and MQTT forwarding, so inference does not run on embedded/edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi (drone, acquisition only)\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"oil pipeline\",\n  \"sensors\": \"Pi camera, GPS\",\n  \"signals\": \"images\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

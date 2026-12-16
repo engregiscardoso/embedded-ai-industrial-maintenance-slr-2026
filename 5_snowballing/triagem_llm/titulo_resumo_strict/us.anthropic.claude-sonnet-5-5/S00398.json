@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study deploys a CatBoost RUL and health-index model on a Jetson AGX Orin edge platform for turbofan engine prognostics, with real-time inference benchmarked at 7.5 ms. The data come from NASA C-MAPSS, a public dataset that is simulated but widely used, and are streamed through a hardware-in-the-loop setup. The abstract does not say whether the data are real, so C5 is NR and not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Nvidia Jetson AGX Orin (with Opal-RT OP5707XG simulator and ADS1115 ADCs for signal acquisition)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "14 C-MAPSS sensor signals emulated as analog voltages, digitized with ADS1115 converters",
+  "signals": "multivariate sensor time series (turbofan engine sensors)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:22:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1971,
+  "output_tokens": 425,
+  "article_id": "S00398",
+  "doi": "10.36001/phmap.2025.v5i1.4646",
+  "title": "Real-time Sensor Data Streaming for deployment in Edge AI for Health Index Construction and Remaining Useful Life Prediction",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study deploys a CatBoost RUL and health-index model on a Jetson AGX Orin edge platform for turbofan engine prognostics, with real-time inference benchmarked at 7.5 ms. The data come from NASA C-MAPSS, a public dataset that is simulated but widely used, and are streamed through a hardware-in-the-loop setup. The abstract does not say whether the data are real, so C5 is NR and not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Nvidia Jetson AGX Orin (with Opal-RT OP5707XG simulator and ADS1115 ADCs for signal acquisition)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"turbofan engine\",\"sensors\":\"14 C-MAPSS sensor signals emulated as analog voltages, digitized with ADS1115 converters\",\"signals\":\"multivariate sensor time series (turbofan engine sensors)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

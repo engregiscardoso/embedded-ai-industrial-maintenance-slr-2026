@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study classifies structural damage in railway steel sleepers from MEMS accelerometer vibration signals, using FFT features with Decision Tree, Random Forest and MLP classifiers. It states that low-complexity models are viable on edge devices such as the ESP32, and a low-cost embedded acquisition system was built. The data come from sensors installed on real sleepers. Peer-review status and language of the publication are not stated, and the abstract is in Portuguese.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (edge device); low-cost embedded acquisition system with MEMS accelerometers",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "railway steel sleepers",
+  "sensors": "MEMS accelerometers",
+  "signals": "vibration (FFT frequency-domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:23:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1876,
+  "output_tokens": 379,
+  "article_id": "S00412",
+  "doi": "10.21528/cbic2025-1191831",
+  "title": "Detecção de danos em dormentes ferroviários baseada em aprendizado de máquina usando FFT",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study classifies structural damage in railway steel sleepers from MEMS accelerometer vibration signals, using FFT features with Decision Tree, Random Forest and MLP classifiers. It states that low-complexity models are viable on edge devices such as the ESP32, and a low-cost embedded acquisition system was built. The data come from sensors installed on real sleepers. Peer-review status and language of the publication are not stated, and the abstract is in Portuguese.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 (edge device); low-cost embedded acquisition system with MEMS accelerometers\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"railway steel sleepers\",\"sensors\":\"MEMS accelerometers\",\"signals\":\"vibration (FFT frequency-domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

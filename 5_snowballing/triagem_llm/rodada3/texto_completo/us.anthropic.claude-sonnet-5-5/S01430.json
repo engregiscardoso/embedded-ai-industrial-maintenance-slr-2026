@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A quantized 8.69K-parameter CNN for bearing fault classification (CNC machinery, predictive maintenance) is implemented as an FPGA accelerator (Xilinx VC707) with real-time inference at 342 mW. It is validated on the real CWRU bench vibration dataset and published in Sensors 2023. Inference on the FPGA is shown by resource and power results, though the FPGA accuracy figure comes from a Python fixed-point evaluation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Virtex-7 FPGA VC707 evaluation board",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings in electric motors (CWRU test rig, applied to CNC machinery)",
+  "sensors": "accelerometers (fan-end used from CWRU)",
+  "signals": "vibration (converted to 64x64 images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01430",
+  "title": "a multiplier-free convolution neural network hardware accelerator for real-time bearing condition detection of cnc machinery",
+  "file": "S01430 - a multiplier-free convolution neural network hardware accelerator for real-time bearing condition detection of cnc machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Exploring Different Fault Diagnosis Methods",
+    "method: 3. The Proposed Methodology",
+    "results: (3) Principal Component Analysis (PCA)",
+    "results: 4. Experimental Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 53379,
+  "truncated": false,
+  "input_tokens": 20701,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 20701,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.045472,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A quantized 8.69K-parameter CNN for bearing fault classification (CNC machinery, predictive maintenance) is implemented as an FPGA accelerator (Xilinx VC707) with real-time inference at 342 mW. It is validated on the real CWRU bench vibration dataset and published in Sensors 2023. Inference on the FPGA is shown by resource and power results, though the FPGA accuracy figure comes from a Python fixed-point evaluation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Virtex-7 FPGA VC707 evaluation board\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings in electric motors (CWRU test rig, applied to CNC machinery)\",\"sensors\":\"accelerometers (fan-end used from CWRU)\",\"signals\":\"vibration (converted to 64x64 images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

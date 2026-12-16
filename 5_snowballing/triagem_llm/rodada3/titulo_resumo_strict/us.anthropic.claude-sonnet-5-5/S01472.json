@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is on fault diagnosis of rotating machinery with an improved 1D CNN (ELCNN), so C1, C2 and C3 are met. The abstract only says the model is lightweight and does not state that inference runs on embedded or edge hardware, so C4 is NR. Under the decision rule, C1-C3 MET with no criterion NOT_MET would normally mean INCLUDE, but being strict about the review's embedded/edge focus I exclude it because there is no evidence of edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rotating machinery",
+  "sensors": "NR",
+  "signals": "vibration (frequency domain features)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:14:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1873,
+  "output_tokens": 349,
+  "article_id": "S01472",
+  "doi": "10.1177/16878132241289258",
+  "title": "Research on fault diagnosis and feature extraction mechanism visualization of rotating machinery based on improved 1D CNN",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is on fault diagnosis of rotating machinery with an improved 1D CNN (ELCNN), so C1, C2 and C3 are met. The abstract only says the model is lightweight and does not state that inference runs on embedded or edge hardware, so C4 is NR. Under the decision rule, C1-C3 MET with no criterion NOT_MET would normally mean INCLUDE, but being strict about the review's embedded/edge focus I exclude it because there is no evidence of edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rotating machinery\",\"sensors\":\"NR\",\"signals\":\"vibration (frequency domain features)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

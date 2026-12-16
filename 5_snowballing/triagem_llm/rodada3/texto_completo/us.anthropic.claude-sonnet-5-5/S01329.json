@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (mining conveyor belt), maintenance-focused (damage detection) and implements a deep CNN (ADCN) on real laboratory test-bench data. However, inference ran on an HP OMEN laptop with an RTX 2060 GPU, which is a workstation and not embedded or edge hardware. The text gives no edge or embedded deployment, so the embedded/edge requirement is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (HP OMEN laptop, i7-9750H, RTX 2060 GPU, used for training and testing)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "mining belt conveyor belt (longitudinal tear and scratch)",
+  "sensors": "visible light camera, 60 FPS, 1280x1024",
+  "signals": "images (visible light video frames)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01329",
+  "title": "research on adcn method for damage detection of mining conveyor belt",
+  "file": "S01329 - research on adcn method for damage detection of mining conveyor belt.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. ADCN STRUCTURE",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 25850,
+  "truncated": false,
+  "input_tokens": 10724,
+  "output_tokens": 385,
+  "usage": {
+    "input_tokens": 10724,
+    "output_tokens": 385,
+    "estimated_cost_usd": 0.025298,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (mining conveyor belt), maintenance-focused (damage detection) and implements a deep CNN (ADCN) on real laboratory test-bench data. However, inference ran on an HP OMEN laptop with an RTX 2060 GPU, which is a workstation and not embedded or edge hardware. The text gives no edge or embedded deployment, so the embedded/edge requirement is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (HP OMEN laptop, i7-9750H, RTX 2060 GPU, used for training and testing)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"mining belt conveyor belt (longitudinal tear and scratch)\",\"sensors\":\"visible light camera, 60 FPS, 1280x1024\",\"signals\":\"images (visible light video frames)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

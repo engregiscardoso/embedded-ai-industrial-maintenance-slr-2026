@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The study applies ML (decision forest and decision tree) to vibration signals from an induction motor for diagnosis and prognosis, so C2 and C3 are met. However, the context is electric vehicle powertrains rather than clearly industrial, and the abstract mentions no embedded or edge deployment. It says 'on-board' tools only in a general sense, so inference location is NR. The decision rests on C1 being unclear in an industrial sense, which is a strict reading.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (EV powertrain)",
+  "sensors": "accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:26:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1871,
+  "output_tokens": 332,
+  "article_id": "S00843",
+  "doi": "10.1109/gpecom58364.2023.10175674",
+  "title": "Diagnostic and Prognostic Health Management of Electric Vehicle Powertrains: An Empirical Methodology for Induction Motor Analysis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4\",\"justification\":\"The study applies ML (decision forest and decision tree) to vibration signals from an induction motor for diagnosis and prognosis, so C2 and C3 are met. However, the context is electric vehicle powertrains rather than clearly industrial, and the abstract mentions no embedded or edge deployment. It says 'on-board' tools only in a general sense, so inference location is NR. The decision rests on C1 being unclear in an industrial sense, which is a strict reading.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (EV powertrain)\",\"sensors\":\"accelerometers\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

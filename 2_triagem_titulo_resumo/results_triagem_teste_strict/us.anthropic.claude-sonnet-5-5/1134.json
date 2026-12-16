@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies a CNN-LSTM to bearing RUL prognosis in industrial equipment, using the real public IEEE PHM 2012 dataset. The abstract says the model is compatible with IIoT systems and allows low-cost edge inference, but it does not report an actual edge deployment. C4 is therefore only weakly supported, and since NR does not exclude, the paper is included.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings",
+  "sensors": "NR (vibration sensors)",
+  "signals": "vibration (spectrograms)",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-11-26T15:39:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1904,
+  "output_tokens": 311,
+  "article_id": "1134",
+  "doi": "10.1109/SIBGRAPI59091.2023.10347179",
+  "title": "bearing failure prognostics using recurrent neural networks: a spectral data based architecture",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies a CNN-LSTM to bearing RUL prognosis in industrial equipment, using the real public IEEE PHM 2012 dataset. The abstract says the model is compatible with IIoT systems and allows low-cost edge inference, but it does not report an actual edge deployment. C4 is therefore only weakly supported, and since NR does not exclude, the paper is included.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings\",\"sensors\":\"NR (vibration sensors)\",\"signals\":\"vibration (spectrograms)\",\"maintenance_type\":\"BOTH\"}"
+}

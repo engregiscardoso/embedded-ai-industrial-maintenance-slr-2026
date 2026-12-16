@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study implements an unsupervised acoustic fault detection framework (denoising plus a conditioned convolutional autoencoder) for UAV health monitoring. It is deployed on a Jetson Orin Nano with TensorRT FP16 at about 20 ms latency. Whether drones count as industrial equipment is borderline, but this is equipment health monitoring with experimental flight data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin Nano Super",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "UAV/drone (propellers/motors)",
+  "sensors": "microphone (acoustic)",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2077,
+  "output_tokens": 334,
+  "article_id": "S01806",
+  "doi": "10.1109/tim.2026.3742099",
+  "title": "Unsupervised Maneuver-Aware Acoustic Fault Detection for Autonomous Drones",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study implements an unsupervised acoustic fault detection framework (denoising plus a conditioned convolutional autoencoder) for UAV health monitoring. It is deployed on a Jetson Orin Nano with TensorRT FP16 at about 20 ms latency. Whether drones count as industrial equipment is borderline, but this is equipment health monitoring with experimental flight data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Orin Nano Super\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"UAV/drone (propellers/motors)\",\"sensors\":\"microphone (acoustic)\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study covers tool wear classification and power monitoring on a legacy lathe, using a hybrid SVM/XGBoost/MLP stacking model on real current and voltage data. This meets the industrial, maintenance and ML criteria. The abstract does not state where inference runs (it mentions IoT and a web dashboard), so C4 is NR and is not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "legacy lathe machine (cutting tool wear)",
+  "sensors": "industrial-grade and low-cost current and voltage sensors (models not given)",
+  "signals": "current, voltage (time-domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:55:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1886,
+  "output_tokens": 339,
+  "article_id": "245",
+  "doi": "10.1177/09544054251378187",
+  "title": "an iot-enabled hybrid machine learning approach for tool wear classification and power monitoring in legacy lathe machines",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study covers tool wear classification and power monitoring on a legacy lathe, using a hybrid SVM/XGBoost/MLP stacking model on real current and voltage data. This meets the industrial, maintenance and ML criteria. The abstract does not state where inference runs (it mentions IoT and a web dashboard), so C4 is NR and is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"legacy lathe machine (cutting tool wear)\",\"sensors\":\"industrial-grade and low-cost current and voltage sensors (models not given)\",\"signals\":\"current, voltage (time-domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

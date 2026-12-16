@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract describes NodeMCU for real-time sensor data collection and transmission to the Thingspeak cloud platform specifically for storage, analysis, processing, and integration with ML anomaly detection models. This makes clear that edge hardware is used only for data acquisition while AI inference and analysis run in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NodeMCU",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "milling machine",
+  "sensors": "temperature, sound, vibration",
+  "signals": "temperature, sound, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T20:21:56-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1276,
+  "output_tokens": 221,
+  "article_id": "1098",
+  "doi": "10.1109/IC3IoT60841.2024.10550333",
+  "title": "iot-enhanced predictive maintenance for industrial machinery with nodemcu integration",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract describes NodeMCU for real-time sensor data collection and transmission to the Thingspeak cloud platform specifically for storage, analysis, processing, and integration with ML anomaly detection models. This makes clear that edge hardware is used only for data acquisition while AI inference and analysis run in the cloud.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NodeMCU\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"milling machine\",\n  \"sensors\": \"temperature, sound, vibration\",\n  \"signals\": \"temperature, sound, vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

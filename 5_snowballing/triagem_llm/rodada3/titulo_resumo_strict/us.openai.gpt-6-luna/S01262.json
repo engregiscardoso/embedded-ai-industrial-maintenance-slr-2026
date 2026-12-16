@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study addresses sensor fault detection and diagnosis, implements SVM classification, and frames the scenario in industrial systems using signals acquired from a physical temperature-to-voltage converter. Fault samples are simulated from normal signals, but the abstract does not establish that validation used exclusively synthetic data; it also does not specify where SVM inference runs.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno microcontroller (used for data acquisition; inference not reported)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Temperature-to-voltage converter / sensor",
+  "sensors": "Temperature-to-voltage converter; sensor model NR",
+  "signals": "Voltage signals; fault signals simulated from normal data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:35-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1192,
+  "output_tokens": 1247,
+  "article_id": "S01262",
+  "doi": "10.1109/access.2017.2705644",
+  "title": "Sensor Fault Classification Based on Support Vector Machine and Statistical Time-Domain Features",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study addresses sensor fault detection and diagnosis, implements SVM classification, and frames the scenario in industrial systems using signals acquired from a physical temperature-to-voltage converter. Fault samples are simulated from normal signals, but the abstract does not establish that validation used exclusively synthetic data; it also does not specify where SVM inference runs.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno microcontroller (used for data acquisition; inference not reported)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Temperature-to-voltage converter / sensor\",\"sensors\":\"Temperature-to-voltage converter; sensor model NR\",\"signals\":\"Voltage signals; fault signals simulated from normal data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

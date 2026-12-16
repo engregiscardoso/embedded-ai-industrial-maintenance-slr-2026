@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The authors explicitly define deployment-oriented as methodological choices rather than embedded runtime or edge-deployment constraints. All training and inference were run in Python on a 4-core x86 workstation; reported edge figures are single-thread emulations of a gateway, not actual on-device or edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearing, Li-ion battery",
+  "sensors": "accelerometer (PCB 352C33), voltage, current, temperature",
+  "signals": "vibration, voltage, current, temperature, capacity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:47:51-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1365",
+  "title": "A Deployment-Oriented Methodology for Remaining Useful Life Estimation Across Electrical Motors and Battery Benchmarks",
+  "file": "A_Deployment-Oriented_Methodology_for_Remaining_Useful_Life_Estimation_Across_Electrical_Motors_and_Battery_Benchmarks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: I. STATISTICAL SIGNIFICANCE OF THE REPORTED DIFFERENCES",
+    "method: V. LIMITATIONS AND FUTURE WORK",
+    "results: IV. EXPERIMENTAL RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 119999,
+  "truncated": true,
+  "input_tokens": 28296,
+  "output_tokens": 4519,
+  "usage": {
+    "input_tokens": 28296,
+    "output_tokens": 4519,
+    "estimated_cost_usd": 0.092077,
+    "latency_s": 29.7
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The authors explicitly define deployment-oriented as methodological choices rather than embedded runtime or edge-deployment constraints. All training and inference were run in Python on a 4-core x86 workstation; reported edge figures are single-thread emulations of a gateway, not actual on-device or edge inference.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"rolling-element bearing, Li-ion battery\",\n \"sensors\": \"accelerometer (PCB 352C33), voltage, current, temperature\",\n \"signals\": \"vibration, voltage, current, temperature, capacity\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

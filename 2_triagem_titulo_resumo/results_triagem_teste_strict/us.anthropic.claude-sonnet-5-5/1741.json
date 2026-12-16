@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The study is in an IIoT context and applies a 1D CNN-LSTM for degradation trend prediction (predictive maintenance), so C1-C3 are met. The abstract only mentions latency and criticizes cloud-based processing. It never states that inference runs on edge or embedded hardware, and it does not say whether the data is real or simulated. By the stated rule, NR in C4 or C5 alone would not force exclusion, but the edge deployment is only implied, so this is a borderline case; on strict reading the core embedded/edge focus is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "vibration, pressure and temperature sensors (models NR)",
+  "signals": "vibration, pressure, temperature time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:37:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1910,
+  "output_tokens": 386,
+  "article_id": "1741",
+  "doi": "10.1109/ICDSNS65743.2025.11168763",
+  "title": "Deep Learning Based Digital Twin Framework for Predictive Analytics in Industrial Iot Environments",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The study is in an IIoT context and applies a 1D CNN-LSTM for degradation trend prediction (predictive maintenance), so C1-C3 are met. The abstract only mentions latency and criticizes cloud-based processing. It never states that inference runs on edge or embedded hardware, and it does not say whether the data is real or simulated. By the stated rule, NR in C4 or C5 alone would not force exclusion, but the edge deployment is only implied, so this is a borderline case; on strict reading the core embedded/edge focus is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"vibration, pressure and temperature sensors (models NR)\",\"signals\":\"vibration, pressure, temperature time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

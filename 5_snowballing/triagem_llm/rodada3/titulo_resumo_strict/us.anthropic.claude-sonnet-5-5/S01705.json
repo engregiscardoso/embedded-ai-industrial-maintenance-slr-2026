@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5",
+  "justification": "The study benchmarks RF, 1D-CNN and LSTM for cutting tool wear detection on public datasets, which fits an industrial maintenance context with ML actually implemented. However, no embedded or edge inference is reported, and real-time deployment is left as future work. The best result came from a vibration dataset 'simulating fault conditions', so validation data may be simulated. Edge deployment is not shown, which is the core of the review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "cutting machine tools (tool wear)",
+  "sensors": "accelerometer, audio",
+  "signals": "vibration, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:24:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1893,
+  "output_tokens": 333,
+  "article_id": "S01705",
+  "doi": "10.70314/is.2025.skui.6224",
+  "title": "Machine Learning for Cutting ToolWear Detection: AMulti-Dataset Benchmark Study Toward PredictiveMaintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5\",\"justification\":\"The study benchmarks RF, 1D-CNN and LSTM for cutting tool wear detection on public datasets, which fits an industrial maintenance context with ML actually implemented. However, no embedded or edge inference is reported, and real-time deployment is left as future work. The best result came from a vibration dataset 'simulating fault conditions', so validation data may be simulated. Edge deployment is not shown, which is the core of the review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"cutting machine tools (tool wear)\",\"sensors\":\"accelerometer, audio\",\"signals\":\"vibration, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

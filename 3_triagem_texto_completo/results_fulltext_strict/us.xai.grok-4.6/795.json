@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper focuses on industrial motor bearing fault diagnosis via an implemented CNN-BiGRU + Adaboost + transfer-learning model (CB-AD-FTL) inside an IIoT architecture whose edge-computing module performs the inference. Validation uses the real Jiangnan University public bearing dataset collected on a physical test platform; the work is a 2025 English journal article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H743",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "motor bearing",
+  "sensors": "three-axis acceleration sensor, current sensor, temperature sensor",
+  "signals": "vibration, acoustic, temperature, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:27:00-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "795",
+  "title": "motor bearing fault diagnosis based on industrial internet of things and transfer learning",
+  "file": "motor bearing fault diagnosis based on industrial internet of things and transfer learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 3 Motor bearing fault diagnosis model development using IIoT and transfer learning",
+    "results: 4 Performance validation of IIoT-TL motor bearing fault diagnosis model",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 31816,
+  "truncated": false,
+  "input_tokens": 8186,
+  "output_tokens": 3975,
+  "usage": {
+    "input_tokens": 8186,
+    "output_tokens": 3975,
+    "estimated_cost_usd": 0.044244,
+    "latency_s": 28.0
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper focuses on industrial motor bearing fault diagnosis via an implemented CNN-BiGRU + Adaboost + transfer-learning model (CB-AD-FTL) inside an IIoT architecture whose edge-computing module performs the inference. Validation uses the real Jiangnan University public bearing dataset collected on a physical test platform; the work is a 2025 English journal article.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"STM32H743\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"motor bearing\",\n  \"sensors\": \"three-axis acceleration sensor, current sensor, temperature sensor\",\n  \"signals\": \"vibration, acoustic, temperature, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

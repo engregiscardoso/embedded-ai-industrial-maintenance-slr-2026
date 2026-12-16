@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates machine-learning classifiers for identifying short-circuit faults in a wind-turbine generator using measurements from a physical experimental test bench. It deploys and tests inference on Raspberry Pi, Jetson TX2, and Jetson AGX Xavier edge devices.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi, Jetson TX2, Jetson AGX Xavier",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Wind turbine squirrel-cage induction generator",
+  "sensors": "Three-phase current transformer sensors; three-axis MEMS accelerometer; custom axial magnetic-flux coil",
+  "signals": "Current, vibration, axial magnetic flux",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:18:50-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1265",
+  "title": "multi-sensor edge computing architecture for identification of failures short-circuits in wind turbine generators",
+  "file": "multi-sensor edge computing architecture for identification of failures short-circuits in wind turbine generators.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. The short-circuit faults database",
+    "method: 3. Experimental settings",
+    "method: 4. Analyses of sensor settings for incipient short-circuit identification",
+    "method: 5. Analyses of the embedded system",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 54528,
+  "truncated": false,
+  "input_tokens": 16564,
+  "output_tokens": 475,
+  "usage": {
+    "input_tokens": 16564,
+    "output_tokens": 475,
+    "estimated_cost_usd": 0.001894,
+    "latency_s": 4.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates machine-learning classifiers for identifying short-circuit faults in a wind-turbine generator using measurements from a physical experimental test bench. It deploys and tests inference on Raspberry Pi, Jetson TX2, and Jetson AGX Xavier edge devices.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi, Jetson TX2, Jetson AGX Xavier\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Wind turbine squirrel-cage induction generator\",\"sensors\":\"Three-phase current transformer sensors; three-axis MEMS accelerometer; custom axial magnetic-flux coil\",\"signals\":\"Current, vibration, axial magnetic flux\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

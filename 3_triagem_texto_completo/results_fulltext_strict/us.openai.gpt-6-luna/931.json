@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 and C6 NR",
+  "justification": "The study evaluates AdaBoost for classifying stoppage types on circular knitting machines in a textile plant, with the stated goal of enabling predictive maintenance. It reports real machine data and an ESP32-based acquisition system, but does not explicitly establish where model inference occurs or report publication details; neither is stated as non-compliant.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 mounted on a specially designed PCB",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Circular knitting machine",
+  "sensors": "Machine speed and yarn feeder sensors; built-in stop detection sensors (models NR)",
+  "signals": "Machine speed, machine steps, stop events, PWM operation/stop signals, event duration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:07:19-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "931",
+  "title": "enhancing predictive maintenance in industrial iot through machine learning models",
+  "file": "enhancing predictive maintenance in industrial iot through machine learning models.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM IMPLEMENTATION",
+    "method: IV. DATASET",
+    "method: VI. CONCLUTION",
+    "results: V. RESULT AND DISCUSSION:"
+  ],
+  "chars_sent": 20512,
+  "truncated": false,
+  "input_tokens": 5059,
+  "output_tokens": 869,
+  "usage": {
+    "input_tokens": 5059,
+    "output_tokens": 869,
+    "estimated_cost_usd": 0.00094,
+    "latency_s": 7.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 and C6 NR\",\"justification\":\"The study evaluates AdaBoost for classifying stoppage types on circular knitting machines in a textile plant, with the stated goal of enabling predictive maintenance. It reports real machine data and an ESP32-based acquisition system, but does not explicitly establish where model inference occurs or report publication details; neither is stated as non-compliant.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 mounted on a specially designed PCB\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Circular knitting machine\",\"sensors\":\"Machine speed and yarn feeder sensors; built-in stop detection sensors (models NR)\",\"signals\":\"Machine speed, machine steps, stop events, PWM operation/stop signals, event duration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

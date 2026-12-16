@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (induction motor bearing test bench) with RF/XGBoost/DT fault diagnosis on real vibration data. However, the architecture sends sensor data to the cloud/IoT broker, and the RF model runs in the IoT platform. Training was done on a PC, and no embedded or edge inference is shown, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor bearings (TECO AEHF 3-phase motor, 6204 bearing)",
+  "sensors": "Wilcoxon 786A accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00091",
+  "title": "experimental setup for online fault diagnosis of induction machines via promising iot and machine learning: towards industry 4.0 empowerment",
+  "file": "S00091 - experimental setup for online fault diagnosis of induction machines via promising iot and machine learning towards industry 4.0 empowerment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED INDUSTRIAL IoT ARCHITECTURE",
+    "method: III. MACHINE LEARNING ALGORITHMS",
+    "method: 14: End",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 38808,
+  "truncated": false,
+  "input_tokens": 14291,
+  "output_tokens": 328,
+  "usage": {
+    "input_tokens": 14291,
+    "output_tokens": 328,
+    "estimated_cost_usd": 0.031862,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (induction motor bearing test bench) with RF/XGBoost/DT fault diagnosis on real vibration data. However, the architecture sends sensor data to the cloud/IoT broker, and the RF model runs in the IoT platform. Training was done on a PC, and no embedded or edge inference is shown, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor bearings (TECO AEHF 3-phase motor, 6204 bearing)\",\"sensors\":\"Wilcoxon 786A accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

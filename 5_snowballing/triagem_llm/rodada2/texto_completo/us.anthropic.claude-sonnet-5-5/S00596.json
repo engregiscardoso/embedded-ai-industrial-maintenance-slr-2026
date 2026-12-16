@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET), C1/C2 (weak)",
+  "justification": "The system classifies aerators as on/off from surveillance video with RF-KLT features and a linear SVM, but all experiments ran on a personal laptop (Intel i5 CPU). No edge or embedded deployment is described, so C4 is not met. Aquaculture aerator monitoring is also only weakly an industrial maintenance setting, and the on/off detection is not true health monitoring or prognosis.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (laptop Intel i5-3230M CPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "impeller aerator (aquaculture)",
+  "sensors": "surveillance cameras (existing IoT monitoring platform)",
+  "signals": "video images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:41:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00596",
+  "title": "a real time expert system for anomaly detection of aerators based on computer vision and surveillance cameras",
+  "file": "S00596 - a real time expert system for anomaly detection of aerators based on computer vision and surveillance cameras.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Material and method",
+    "results: 4. Result and discussion",
+    "conclusion: 5. Conclusion and future work"
+  ],
+  "chars_sent": 61333,
+  "truncated": false,
+  "input_tokens": 22113,
+  "output_tokens": 370,
+  "usage": {
+    "input_tokens": 22113,
+    "output_tokens": 370,
+    "estimated_cost_usd": 0.047926,
+    "latency_s": 5.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET), C1/C2 (weak)\",\"justification\":\"The system classifies aerators as on/off from surveillance video with RF-KLT features and a linear SVM, but all experiments ran on a personal laptop (Intel i5 CPU). No edge or embedded deployment is described, so C4 is not met. Aquaculture aerator monitoring is also only weakly an industrial maintenance setting, and the on/off detection is not true health monitoring or prognosis.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (laptop Intel i5-3230M CPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"impeller aerator (aquaculture)\",\"sensors\":\"surveillance cameras (existing IoT monitoring platform)\",\"signals\":\"video images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

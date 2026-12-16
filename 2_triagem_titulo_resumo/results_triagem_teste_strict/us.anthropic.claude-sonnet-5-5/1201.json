@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial setting (chemical plant, IIoT) and implements deep learning for fault prediction and root cause classification, using real sensor data. However, the abstract never states that inference runs on embedded or edge hardware. The 'embedded' in the title refers to the CPS and wireless sensor network, not the AI deployment. Since C4 is NR rather than NOT_MET, this does not alone justify exclusion, but the strict reading of the review's embedded-AI focus is not supported by the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "chemical plant process",
+  "sensors": "wireless sensors (models NR)",
+  "signals": "time-series sensory data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:33:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1870,
+  "output_tokens": 354,
+  "article_id": "1201",
+  "doi": "10.1109/ACCESS.2022.3144333",
+  "title": "deep learning-based fault prediction in wireless sensor network embedded cyber-physical systems for industrial processes",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial setting (chemical plant, IIoT) and implements deep learning for fault prediction and root cause classification, using real sensor data. However, the abstract never states that inference runs on embedded or edge hardware. The 'embedded' in the title refers to the CPS and wireless sensor network, not the AI deployment. Since C4 is NR rather than NOT_MET, this does not alone justify exclusion, but the strict reading of the review's embedded-AI focus is not supported by the abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"chemical plant process\",\"sensors\":\"wireless sensors (models NR)\",\"signals\":\"time-series sensory data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

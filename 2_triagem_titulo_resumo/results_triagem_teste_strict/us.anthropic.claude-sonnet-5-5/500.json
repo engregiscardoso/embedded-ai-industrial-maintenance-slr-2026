@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive-maintenance system for lathe machines that uses ML for failure prediction and anomaly detection, deployed on 20 machines. The NodeMCU only handles data acquisition and transmission, while the ML runs on a backend infrastructure, so the edge part is acquisition only and C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NodeMCU microcontroller (data acquisition and transmission only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "lathe machines",
+  "sensors": "IIoT sensors for vibration, temperature, rpm and power draw (models not given)",
+  "signals": "vibration, temperature, rpm, power draw",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:05:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1735,
+  "output_tokens": 344,
+  "article_id": "500",
+  "doi": "10.1109/PuneCon67554.2025.11379705",
+  "title": "digital twins for msme sector",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive-maintenance system for lathe machines that uses ML for failure prediction and anomaly detection, deployed on 20 machines. The NodeMCU only handles data acquisition and transmission, while the ML runs on a backend infrastructure, so the edge part is acquisition only and C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NodeMCU microcontroller (data acquisition and transmission only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"lathe machines\",\"sensors\":\"IIoT sensors for vibration, temperature, rpm and power draw (models not given)\",\"signals\":\"vibration, temperature, rpm, power draw\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

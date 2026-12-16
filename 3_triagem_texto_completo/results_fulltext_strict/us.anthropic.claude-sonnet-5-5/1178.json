@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper is set in an industrial IIoT context and addresses predictive maintenance, estimating downtime and remaining life with random forest, bagging and boosting. The text states that IEC servers collect real-time data and estimate maintenance at the edge, and the dataset is real and public (NASA turbofan / C-MAPSS, although the described features look like the AI4I dataset). Edge inference is only loosely evidenced, because the ML runs in Google Colab and the offloading is simulated. Per the lenient C4 rule, edge inference is marked MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (generic IEC servers; experiments run on Google Colab)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial machines / turbofan engines (generic)",
+  "sensors": "NR (IIoT sensors generic)",
+  "signals": "air temperature, process temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1178",
+  "title": "a combined approach of industrial edge computing and machine learning for predictive maintenance",
+  "file": "A_Combined_Approach_of_Industrial_Edge_Computing_and_Machine_Learning_for_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM MODEL AND PROBLEM FORMULATION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. NUMERICAL ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 29725,
+  "truncated": false,
+  "input_tokens": 12988,
+  "output_tokens": 418,
+  "usage": {
+    "input_tokens": 12988,
+    "output_tokens": 418,
+    "estimated_cost_usd": 0.030156,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper is set in an industrial IIoT context and addresses predictive maintenance, estimating downtime and remaining life with random forest, bagging and boosting. The text states that IEC servers collect real-time data and estimate maintenance at the edge, and the dataset is real and public (NASA turbofan / C-MAPSS, although the described features look like the AI4I dataset). Edge inference is only loosely evidenced, because the ML runs in Google Colab and the offloading is simulated. Per the lenient C4 rule, edge inference is marked MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (generic IEC servers; experiments run on Google Colab)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial machines / turbofan engines (generic)\",\"sensors\":\"NR (IIoT sensors generic)\",\"signals\":\"air temperature, process temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

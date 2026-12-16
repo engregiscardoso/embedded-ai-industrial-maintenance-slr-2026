@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper applies a lightweight Bi-LSTM to fault prediction and degradation detection in Industrial IoT, and it is evaluated on the real public C-MAPSS and NASA battery datasets. It targets low-power edge devices, but the abstract does not say where inference actually runs, so C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (C-MAPSS), batteries (NASA)",
+  "sensors": "NR",
+  "signals": "multivariate operational sensor data, battery degradation data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:27:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1785,
+  "output_tokens": 316,
+  "article_id": "1482",
+  "doi": "10.1109/ISEAE69422.2026.11544414",
+  "title": "Interpretable Fault Prediction for Industrial IoT Using a Lightweight Bidirectional LSTM",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper applies a lightweight Bi-LSTM to fault prediction and degradation detection in Industrial IoT, and it is evaluated on the real public C-MAPSS and NASA battery datasets. It targets low-power edge devices, but the abstract does not say where inference actually runs, so C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (C-MAPSS), batteries (NASA)\",\"sensors\":\"NR\",\"signals\":\"multivariate operational sensor data, battery degradation data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper presents an IIoT power supply for oil and gas that runs an INT8 QNN for fault detection and predictive maintenance on an STM32H7 microcontroller (36 µs inference). It was trained and validated on telemetry from a physical prototype under environmental chamber stress. The faults were induced by controlled perturbation, but the data are real bench data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H7 (Cortex-M7, 480 MHz) with ESP32 gateway",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC-DC backbone power supply unit for oil and gas instrumentation",
+  "sensors": "HLW8032 energy metering IC, INA226 power monitor, SHT31 humidity sensor, NTC thermistor SC30 with AD4114 ADC",
+  "signals": "AC voltage/current, DC voltage/current, temperature, humidity (telemetry windows)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "337",
+  "title": "design and experimental validation of a secure, ml-enabled iiot power supply for the oil and gas industry",
+  "file": "Design_and_Experimental_Validation_of_a_Secure_ML-Enabled_IIoT_Power_Supply_for_the_Oil_and_Gas_Industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. PROPOSED SYSTEM DESIGN",
+    "results: IV. IMPLEMENTATION RESULTS",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 50576,
+  "truncated": false,
+  "input_tokens": 20367,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 20367,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.044984,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper presents an IIoT power supply for oil and gas that runs an INT8 QNN for fault detection and predictive maintenance on an STM32H7 microcontroller (36 µs inference). It was trained and validated on telemetry from a physical prototype under environmental chamber stress. The faults were induced by controlled perturbation, but the data are real bench data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H7 (Cortex-M7, 480 MHz) with ESP32 gateway\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC-DC backbone power supply unit for oil and gas instrumentation\",\"sensors\":\"HLW8032 energy metering IC, INA226 power monitor, SHT31 humidity sensor, NTC thermistor SC30 with AD4114 ADC\",\"signals\":\"AC voltage/current, DC voltage/current, temperature, humidity (telemetry windows)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

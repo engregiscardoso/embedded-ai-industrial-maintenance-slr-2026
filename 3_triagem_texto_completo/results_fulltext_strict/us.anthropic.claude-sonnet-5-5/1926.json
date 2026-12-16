@@ -1,0 +1,47 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial CNC predictive maintenance system using a Bi-LSTM on real spindle load data. However, inference runs on a server-side AI engine (Kafka/InfluxDB backend, RTX3090 GPU for training). The text reports no edge, embedded or constrained-hardware deployment, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine tool spindle",
+  "sensors": "NR (spindle load via PLC/controller through IIoT middleware)",
+  "signals": "spindle load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1926",
+  "title": "A STUDY ON THE PREDICTIVE MAINTENANCE SYSTEM FOR CNC FACILITIES BASED ON INTELLIGENT CUTTING TOOL LOAD PREDICTION",
+  "file": "a study on the predictive maintenance system for cnc facilities based on intelligent cutting tool load prediction.pdf",
+  "sections_status": "full_text",
+  "sections_used": [
+    "full_text"
+  ],
+  "chars_sent": 18183,
+  "truncated": false,
+  "input_tokens": 7577,
+  "output_tokens": 321,
+  "usage": {
+    "input_tokens": 7577,
+    "output_tokens": 321,
+    "estimated_cost_usd": 0.018364,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial CNC predictive maintenance system using a Bi-LSTM on real spindle load data. However, inference runs on a server-side AI engine (Kafka/InfluxDB backend, RTX3090 GPU for training). The text reports no edge, embedded or constrained-hardware deployment, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine tool spindle\",\"sensors\":\"NR (spindle load via PLC/controller through IIoT middleware)\",\"signals\":\"spindle load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

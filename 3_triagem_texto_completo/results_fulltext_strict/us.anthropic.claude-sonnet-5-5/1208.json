@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NR), C4 (weak)",
+  "justification": "The paper is a conceptual IIoT predictive maintenance architecture for oil and gas. It states that a Bi-LSTM is trained in the cloud and deployed to the edge, but it reports no concrete experiment, dataset, edge hardware or results. It names XGBoost and Bi-LSTM and mentions evaluation metrics, but gives no evidence that a model was actually implemented and validated, so C3 is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (generic oil and gas equipment)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1208",
+  "title": "iiot-based predictive maintenance for oil and gas industry",
+  "file": "IIoT-based Predictive Maintenance for Oil and Gas Industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 INTRODUCTION",
+    "method: ABSTRACT",
+    "method: 2 PREDICTIVE MAINTENANCE SYSTEM",
+    "method: 3 PREDICTION MODEL",
+    "conclusion: 4 SUMMARY AND CHALLENGES"
+  ],
+  "chars_sent": 18039,
+  "truncated": false,
+  "input_tokens": 6710,
+  "output_tokens": 332,
+  "usage": {
+    "input_tokens": 6710,
+    "output_tokens": 332,
+    "estimated_cost_usd": 0.01674,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NR), C4 (weak)\",\"justification\":\"The paper is a conceptual IIoT predictive maintenance architecture for oil and gas. It states that a Bi-LSTM is trained in the cloud and deployed to the edge, but it reports no concrete experiment, dataset, edge hardware or results. It names XGBoost and Bi-LSTM and mentions evaluation metrics, but gives no evidence that a model was actually implemented and validated, so C3 is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (generic oil and gas equipment)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

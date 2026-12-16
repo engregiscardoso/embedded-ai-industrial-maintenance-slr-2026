@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight transfer-learning network for bearing fault diagnosis and validates it on real JNU and CWRU bench data. However, all training and inference ran on an RTX 2060 SUPER GPU workstation, and there is no deployment on embedded or edge hardware. Lightweight is claimed only through parameter counts and MACs, so C4 is not demonstrated and the core embedded/edge requirement is missing.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (JNU and CWRU test benches)",
+  "sensors": "PCB MA352A60 accelerometer (JNU); accelerometer (CWRU)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01685",
+  "title": "majatnet: a lightweight multi-scale attention joint adaptive adversarial transfer network for bearing unsupervised cross-domain fault diagnosis",
+  "file": "S01685 - majatnet a lightweight multi-scale attention joint adaptive adversarial transfer network for bearing unsupervised cross-domain fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed MAJATNet Method",
+    "method: 4. Experimental Verification",
+    "results: (3) Comparative experimental results",
+    "results: (2) Anti-noise experiment results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 74645,
+  "truncated": false,
+  "input_tokens": 31179,
+  "output_tokens": 361,
+  "usage": {
+    "input_tokens": 31179,
+    "output_tokens": 361,
+    "estimated_cost_usd": 0.065968,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight transfer-learning network for bearing fault diagnosis and validates it on real JNU and CWRU bench data. However, all training and inference ran on an RTX 2060 SUPER GPU workstation, and there is no deployment on embedded or edge hardware. Lightweight is claimed only through parameter counts and MACs, so C4 is not demonstrated and the core embedded/edge requirement is missing.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (JNU and CWRU test benches)\",\"sensors\":\"PCB MA352A60 accelerometer (JNU); accelerometer (CWRU)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

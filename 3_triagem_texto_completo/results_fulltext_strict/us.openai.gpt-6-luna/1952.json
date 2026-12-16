@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses predictive maintenance for industrial injection molding and validates it using an experimental injection-molding bench with a cooling-system malfunction introduced. It implements PCA for on-premises cooling-condition analysis and an XGBoost model in IBM Watson for mold-temperature prediction; the text identifies both edge/on-premises and cloud analytics.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge and cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Injection molding machine and mold cooling system",
+  "sensors": "Post-gate temperature and pressure sensors, strain gauge, barrel pressure sensor, clamp-force sensor, screw-position sensor",
+  "signals": "Temperature, pressure, strain, clamp force, screw position",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:49:08-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1952",
+  "title": "A data-driven predictive maintenance framework for injection molding process",
+  "file": "a data-driven predictive maintenance framework for injection molding process.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Proposed predictive maintenance framework",
+    "method: 3. Case study",
+    "conclusion: 4. Concluding remarks and outlook"
+  ],
+  "chars_sent": 39014,
+  "truncated": false,
+  "input_tokens": 8342,
+  "output_tokens": 1078,
+  "usage": {
+    "input_tokens": 8342,
+    "output_tokens": 1078,
+    "estimated_cost_usd": 0.001373,
+    "latency_s": 9.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses predictive maintenance for industrial injection molding and validates it using an experimental injection-molding bench with a cooling-system malfunction introduced. It implements PCA for on-premises cooling-condition analysis and an XGBoost model in IBM Watson for mold-temperature prediction; the text identifies both edge/on-premises and cloud analytics.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge and cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Injection molding machine and mold cooling system\",\"sensors\":\"Post-gate temperature and pressure sensors, strain gauge, barrel pressure sensor, clamp-force sensor, screw-position sensor\",\"signals\":\"Temperature, pressure, strain, clamp force, screw position\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is in a manufacturing job-shop context and integrates GRU-based RUL prediction with MADDQN for production and maintenance scheduling (C1-C3 met). However, all training and inference run on a workstation (Dell server, Tesla V100 GPU) in a SimPy simulation. There is no edge or embedded deployment, only a passing mention of resource-constrained suitability, so C4 is NOT_MET. The RUL data come from a public filter-clogging dataset, but the shop floor is simulated and the data are augmented with noise.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "filter-clogging machines (gas-solid separation filters), simulated as 8 job-shop machines",
+  "sensors": "NR (flow rate and differential pressure recorded in dataset)",
+  "signals": "differential pressure, flow rate",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00239",
+  "title": "adaptive real-time scheduling for production and maintenance: integrating rul prediction with multi-agent deep reinforcement learning",
+  "file": "S00239 - adaptive real-time scheduling for production and maintenance integrating rul prediction with multi-agent deep reinforcement learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Problem description and formulation",
+    "method: 3. The proposed ARSPM method",
+    "method: 4. Experiments",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 82032,
+  "truncated": false,
+  "input_tokens": 33453,
+  "output_tokens": 409,
+  "usage": {
+    "input_tokens": 33453,
+    "output_tokens": 409,
+    "estimated_cost_usd": 0.070996,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is in a manufacturing job-shop context and integrates GRU-based RUL prediction with MADDQN for production and maintenance scheduling (C1-C3 met). However, all training and inference run on a workstation (Dell server, Tesla V100 GPU) in a SimPy simulation. There is no edge or embedded deployment, only a passing mention of resource-constrained suitability, so C4 is NOT_MET. The RUL data come from a public filter-clogging dataset, but the shop floor is simulated and the data are augmented with noise.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"filter-clogging machines (gas-solid separation filters), simulated as 8 job-shop machines\",\"sensors\":\"NR (flow rate and differential pressure recorded in dataset)\",\"signals\":\"differential pressure, flow rate\",\"maintenance_type\":\"BOTH\"}"
+}

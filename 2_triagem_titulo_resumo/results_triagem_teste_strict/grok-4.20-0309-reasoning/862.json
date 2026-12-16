@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET)",
+  "justification": "The central application is automation and optimization of coal wagon loading for efficiency and to avoid financial penalties, using AI for adaptive PID tuning in weight control. Predictive fault detection and anomaly detection are mentioned only as secondary capabilities of the CNN without dedicated evaluation, not as the primary focus on maintenance, diagnosis or equipment health monitoring.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32F446RE",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "coal wagon loader / conveyor",
+  "sensors": "load cells (Zemic H3-C3 with HX711 ADC)",
+  "signals": "weight",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T19:16:26-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1241,
+  "output_tokens": 236,
+  "article_id": "862",
+  "doi": "10.1109/IETACS68750.2025.11385778",
+  "title": "ai augmented iot framework for precision coal wagon loading using stm32 and cloud based weight control",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2 (NOT_MET)\",\n  \"justification\": \"The central application is automation and optimization of coal wagon loading for efficiency and to avoid financial penalties, using AI for adaptive PID tuning in weight control. Predictive fault detection and anomaly detection are mentioned only as secondary capabilities of the CNN without dedicated evaluation, not as the primary focus on maintenance, diagnosis or equipment health monitoring.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"NOT_MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"STM32F446RE\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"coal wagon loader / conveyor\",\n  \"sensors\": \"load cells (Zemic H3-C3 with HX711 ADC)\",\n  \"signals\": \"weight\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

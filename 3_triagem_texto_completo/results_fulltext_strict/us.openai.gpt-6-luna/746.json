@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates implemented machine-learning classifiers for compressed-air leak fault detection, a maintenance-related task in an industrial context. Inference is performed on a Raspberry Pi 4, and the dataset consists of recorded acoustic samples collected in a controlled environment; publication type and date are not reported in the provided text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench (recordings in a controlled, simulated environment)",
+  "monitored_equipment": "Compressed-air system leaks",
+  "sensors": "Four Earthworks M30 omnidirectional microphones",
+  "signals": "Acoustic/audio",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:34-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "746",
+  "title": "on-device fault classification for industrial environments: leveraging hierarchical cnns for energy efficiency",
+  "file": "On-device_Fault_Classification_for_industrial_environments_leveraging_hierarchical_CNNs_for_energy_efficiency.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. C-CNN: METHODOLOGY AND APPROACH",
+    "results: IV. VALIDATION",
+    "conclusion: V. CONCLUSION AND FUTURE-WORK"
+  ],
+  "chars_sent": 16164,
+  "truncated": false,
+  "input_tokens": 3963,
+  "output_tokens": 942,
+  "usage": {
+    "input_tokens": 3963,
+    "output_tokens": 942,
+    "estimated_cost_usd": 0.000867,
+    "latency_s": 8.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates implemented machine-learning classifiers for compressed-air leak fault detection, a maintenance-related task in an industrial context. Inference is performed on a Raspberry Pi 4, and the dataset consists of recorded acoustic samples collected in a controlled environment; publication type and date are not reported in the provided text.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench (recordings in a controlled, simulated environment)\",\"monitored_equipment\":\"Compressed-air system leaks\",\"sensors\":\"Four Earthworks M30 omnidirectional microphones\",\"signals\":\"Acoustic/audio\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

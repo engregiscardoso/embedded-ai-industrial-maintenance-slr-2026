@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper proposes and trains a lightweight CNN for bearing and gearbox fault diagnosis in industrial rotating machinery, evaluated on the real public CWRU, MFPT and UoC datasets. Inference time was measured on a Raspberry Pi 4B using PyTorch Mobile, which shows edge deployment. Noise was added synthetically, but the underlying signals are real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (PyTorch Mobile, XNNPACK)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearings and two-stage gearbox",
+  "sensors": "NR",
+  "signals": "vibration (with added AWGN)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00901",
+  "title": "frfconv-tdsnet: lightweight, noise-robust convolutional neural network leveraging full-receptive-field convolution and time-domain statistics for intelligent machine fault diagnosis",
+  "file": "S00901 - frfconv-tdsnet lightweight, noise-robust convolutional neural network leveraging full-receptive-field convolution and time-domain statistics for intel.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. FRFCONV-TDSNET ARCHITECTURE",
+    "results: IV. PERFORMANCE EVALUATION",
+    "results: V. ANALYSIS OF FRFCONV-TDSNET",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 41195,
+  "truncated": false,
+  "input_tokens": 16246,
+  "output_tokens": 356,
+  "usage": {
+    "input_tokens": 16246,
+    "output_tokens": 356,
+    "estimated_cost_usd": 0.036052,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper proposes and trains a lightweight CNN for bearing and gearbox fault diagnosis in industrial rotating machinery, evaluated on the real public CWRU, MFPT and UoC datasets. Inference time was measured on a Raspberry Pi 4B using PyTorch Mobile, which shows edge deployment. Noise was added synthetically, but the underlying signals are real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B (PyTorch Mobile, XNNPACK)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling-element bearings and two-stage gearbox\",\"sensors\":\"NR\",\"signals\":\"vibration (with added AWGN)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

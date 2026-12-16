@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies a CAE-BiLSTM anomaly detection model to a BDB 825 diamond drilling machine in an industrial setting. It monitors for mechanical failures or jamming, and the quantized model runs on Arduino via TensorFlow Lite Micro. Training used GAN-synthetic data augmented from real accelerometer data, and testing used real data from a separate session with the machine.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino (Uno mentioned) with Würth Elektronik Sensor Shield and WSEN-EVAL ISDS 6-axis IMU, running TensorFlow Lite for Microcontrollers",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "BDB 825 diamond dry drilling machine",
+  "sensors": "Würth Elektronik WSEN-EVAL ISDS 6-axis IMU (accelerometer + gyroscope)",
+  "signals": "vibration/acceleration and gyroscope (6-axis)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1783",
+  "title": "Real-Time Anomaly Detection with LSTM-Autoencoder Network on Microcontrollers for Industrial Applications",
+  "file": "real-time anomaly detection with lstm-autoencoder network on microcontrollers for industrial applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 DATA COLLECTION",
+    "method: 4 METHODOLOGY",
+    "results: 5 DISCUSSION",
+    "conclusion: 6 CONCLUSION"
+  ],
+  "chars_sent": 19954,
+  "truncated": false,
+  "input_tokens": 8444,
+  "output_tokens": 446,
+  "usage": {
+    "input_tokens": 8444,
+    "output_tokens": 446,
+    "estimated_cost_usd": 0.021348,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies a CAE-BiLSTM anomaly detection model to a BDB 825 diamond drilling machine in an industrial setting. It monitors for mechanical failures or jamming, and the quantized model runs on Arduino via TensorFlow Lite Micro. Training used GAN-synthetic data augmented from real accelerometer data, and testing used real data from a separate session with the machine.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino (Uno mentioned) with Würth Elektronik Sensor Shield and WSEN-EVAL ISDS 6-axis IMU, running TensorFlow Lite for Microcontrollers\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"BDB 825 diamond dry drilling machine\",\"sensors\":\"Würth Elektronik WSEN-EVAL ISDS 6-axis IMU (accelerometer + gyroscope)\",\"signals\":\"vibration/acceleration and gyroscope (6-axis)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

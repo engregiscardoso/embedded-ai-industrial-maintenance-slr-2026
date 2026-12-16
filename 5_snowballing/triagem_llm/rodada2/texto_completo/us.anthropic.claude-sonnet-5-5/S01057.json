@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper applies SDAE, LSTM-attention and a Bayesian Wiener model to fault detection, classification and RUL prediction of avionics equipment, using real flight data and C-MAPSS. Inference latency and memory were benchmarked on a Jetson AGX Xavier and a Raspberry Pi 4B+ after quantization and pruning, which meets the edge-deployment criterion. The avionics/aviation context is treated as industrial.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson AGX Xavier; Raspberry Pi 4B+ (ARM Cortex-A72)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "avionics equipment (power modules, communication circuits, controllers, chips); engine compressor (C-MAPSS)",
+  "sensors": "IoT sensors for voltage, current, temperature, acceleration, speed and communication signal strength (models NR)",
+  "signals": "voltage, current, temperature, acceleration, speed, communication signal strength; C-MAPSS pressure and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01057",
+  "title": "a multi-layer deep learning framework for real-time fault detection and rul prediction in avionics systems",
+  "file": "S01057 - a multi-layer deep learning framework for real-time fault detection and rul prediction in avionics systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 3 Research methods",
+    "results: 4 Experimental evaluation",
+    "results: 5 Discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 51350,
+  "truncated": false,
+  "input_tokens": 18116,
+  "output_tokens": 473,
+  "usage": {
+    "input_tokens": 18116,
+    "output_tokens": 473,
+    "estimated_cost_usd": 0.040962,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper applies SDAE, LSTM-attention and a Bayesian Wiener model to fault detection, classification and RUL prediction of avionics equipment, using real flight data and C-MAPSS. Inference latency and memory were benchmarked on a Jetson AGX Xavier and a Raspberry Pi 4B+ after quantization and pruning, which meets the edge-deployment criterion. The avionics/aviation context is treated as industrial.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson AGX Xavier; Raspberry Pi 4B+ (ARM Cortex-A72)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"avionics equipment (power modules, communication circuits, controllers, chips); engine compressor (C-MAPSS)\",\"sensors\":\"IoT sensors for voltage, current, temperature, acceleration, speed and communication signal strength (models NR)\",\"signals\":\"voltage, current, temperature, acceleration, speed, communication signal strength; C-MAPSS pressure and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

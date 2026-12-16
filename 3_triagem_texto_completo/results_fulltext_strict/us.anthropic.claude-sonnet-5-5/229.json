@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies AutoML to predictive maintenance in IIoT and manufacturing, using the Kaggle Machine Predictive Maintenance dataset, and reports measured classification and RUL results. Edge deployment and inference latency are part of the optimization objective, but no edge hardware is described or tested, so C4 is only weakly supported. Some validation data is synthetic, but the Kaggle dataset is a public one, so C5 is not clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "manufacturing machines/tools (generic; bearings, wear)",
+  "sensors": "vibration, temperature, acoustic (models NR)",
+  "signals": "vibration, temperature, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "229",
+  "title": "implementation of an automl framework for predictive maintenance in industrial iot systems",
+  "file": "implementation of an automl framework for predictive maintenance in industrial iot systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Proposed Methodology",
+    "results: 4 Results and Discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 32576,
+  "truncated": false,
+  "input_tokens": 12315,
+  "output_tokens": 365,
+  "usage": {
+    "input_tokens": 12315,
+    "output_tokens": 365,
+    "estimated_cost_usd": 0.02828,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies AutoML to predictive maintenance in IIoT and manufacturing, using the Kaggle Machine Predictive Maintenance dataset, and reports measured classification and RUL results. Edge deployment and inference latency are part of the optimization objective, but no edge hardware is described or tested, so C4 is only weakly supported. Some validation data is synthetic, but the Kaggle dataset is a public one, so C5 is not clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"manufacturing machines/tools (generic; bearings, wear)\",\"sensors\":\"vibration, temperature, acoustic (models NR)\",\"signals\":\"vibration, temperature, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets bearing fault detection and predictive maintenance for legacy industrial tea rollers. It trains a Random Forest and runs it on an ESP32 (HIL benchmark with latency and RAM measured). Validation uses the real CWRU bearing dataset, with only the Gaussian noise injected synthetically; the on-device HIL test used synthetic vibration data. No criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-WROOM-32 (240 MHz dual-core, 520 KB SRAM) with MPU6050/ADXL345 MEMS accelerometer",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Bearings (CWRU benchmark) as a proxy for orthodox tea roller motors",
+  "sensors": "MEMS accelerometer (MPU6050 or ADXL345) proposed; CWRU accelerometer data used for validation",
+  "signals": "vibration (FFT spectral features: peak amplitude, energy, entropy)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "257",
+  "title": "frugal edge ai: robust tinyml for predictive maintenance in sri lankan msmes",
+  "file": "Frugal_Edge_AI_Robust_TinyML_for_Predictive_Maintenance_in_Sri_Lankan_MSMEs.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. METHODOLOGY: PHYSICS-INFORMED SIMULATION",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VI. DISCUSSION & INDUSTRY 5.0 IMPLICATIONS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 21282,
+  "truncated": false,
+  "input_tokens": 10369,
+  "output_tokens": 458,
+  "usage": {
+    "input_tokens": 10369,
+    "output_tokens": 458,
+    "estimated_cost_usd": 0.025318,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper targets bearing fault detection and predictive maintenance for legacy industrial tea rollers. It trains a Random Forest and runs it on an ESP32 (HIL benchmark with latency and RAM measured). Validation uses the real CWRU bearing dataset, with only the Gaussian noise injected synthetically; the on-device HIL test used synthetic vibration data. No criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-WROOM-32 (240 MHz dual-core, 520 KB SRAM) with MPU6050/ADXL345 MEMS accelerometer\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Bearings (CWRU benchmark) as a proxy for orthodox tea roller motors\",\"sensors\":\"MEMS accelerometer (MPU6050 or ADXL345) proposed; CWRU accelerometer data used for validation\",\"signals\":\"vibration (FFT spectral features: peak amplitude, energy, entropy)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

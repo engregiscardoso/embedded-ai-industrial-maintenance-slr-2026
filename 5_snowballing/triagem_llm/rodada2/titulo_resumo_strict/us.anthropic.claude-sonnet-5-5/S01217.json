@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A rotating-disc test bench with real accelerometer data is used to classify mechanical unbalance (fault diagnosis) with a 1D-CNN. The quantized model is deployed on an Artix-7 FPGA with post-route results and board testing, so inference runs on constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Nexys A7-100T (Xilinx Artix-7 FPGA)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating disc / rotating machinery (mechanical unbalance)",
+  "sensors": "ADXL345 triaxial MEMS accelerometer",
+  "signals": "vibration (triaxial acceleration, 200 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2141,
+  "output_tokens": 345,
+  "article_id": "S01217",
+  "doi": "10.1109/access.2026.3748936",
+  "title": "FPGA-Based Quantized 1D-CNN for Real-Time Mechanical Unbalance Classification in Rotating Machinery",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A rotating-disc test bench with real accelerometer data is used to classify mechanical unbalance (fault diagnosis) with a 1D-CNN. The quantized model is deployed on an Artix-7 FPGA with post-route results and board testing, so inference runs on constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Nexys A7-100T (Xilinx Artix-7 FPGA)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating disc / rotating machinery (mechanical unbalance)\",\"sensors\":\"ADXL345 triaxial MEMS accelerometer\",\"signals\":\"vibration (triaxial acceleration, 200 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

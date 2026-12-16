@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper applies a stacked sparse autoencoder to fault diagnosis on the Tennessee Eastman Process benchmark, so C2 and C3 are met. It does not say the model runs on embedded or edge hardware; 'real time online' alone does not show that. TEP is a simulated chemical process benchmark, so C1 is only weakly met and C5 is uncertain. The abstract does not establish an industrial maintenance context with embedded inference, so the paper falls outside the review scope.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman chemical process",
+  "sensors": "NR",
+  "signals": "process variables",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:06:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1647,
+  "output_tokens": 345,
+  "article_id": "S00013",
+  "doi": "10.1109/acc.2016.7526751",
+  "title": "Fault diagnosis based on deep learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper applies a stacked sparse autoencoder to fault diagnosis on the Tennessee Eastman Process benchmark, so C2 and C3 are met. It does not say the model runs on embedded or edge hardware; 'real time online' alone does not show that. TEP is a simulated chemical process benchmark, so C1 is only weakly met and C5 is uncertain. The abstract does not establish an industrial maintenance context with embedded inference, so the paper falls outside the review scope.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman chemical process\",\"sensors\":\"NR\",\"signals\":\"process variables\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

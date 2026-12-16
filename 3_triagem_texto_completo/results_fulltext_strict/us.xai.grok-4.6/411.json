@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The work implements Decision Trees and an 8-DT Random Forest on the ISM330DHCX MLC for on-sensor classification of rotor-unbalance vibration patterns, with the explicit goal of real-time fault detection and predictive maintenance of an electric-truck powertrain motor. Validation used physical test-bench measurements of a real high-voltage traction motor under controlled unbalance conditions.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ISM330DHCX MLC (STWIN kit)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric traction motor (truck powertrain rotor)",
+  "sensors": "ISM330DHCX 3-axis accelerometer and 3-axis gyroscope",
+  "signals": "vibration (accelerometer and gyroscope)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:28:56-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "411",
+  "title": "connected electric truck powertrain: non-invasive fault detection using ultra-low power edge ai sensor network",
+  "file": "Connected_Electric_Truck_Powertrain_Non-Invasive_Fault_Detection_using_Ultra-Low_Power_Edge_AI_Sensor_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSIONS"
+  ],
+  "chars_sent": 20935,
+  "truncated": false,
+  "input_tokens": 6010,
+  "output_tokens": 4070,
+  "usage": {
+    "input_tokens": 6010,
+    "output_tokens": 4070,
+    "estimated_cost_usd": 0.040084,
+    "latency_s": 27.0
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The work implements Decision Trees and an 8-DT Random Forest on the ISM330DHCX MLC for on-sensor classification of rotor-unbalance vibration patterns, with the explicit goal of real-time fault detection and predictive maintenance of an electric-truck powertrain motor. Validation used physical test-bench measurements of a real high-voltage traction motor under controlled unbalance conditions.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"ISM330DHCX MLC (STWIN kit)\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"electric traction motor (truck powertrain rotor)\",\n  \"sensors\": \"ISM330DHCX 3-axis accelerometer and 3-axis gyroscope\",\n  \"signals\": \"vibration (accelerometer and gyroscope)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

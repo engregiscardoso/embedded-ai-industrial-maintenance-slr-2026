@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper uses a CNN-LSTM on the real UCI hydraulic test rig dataset for predictive maintenance, so C1, C2, C3 and C5 are met. However, it never says where inference runs. The Edge-Fog-Cloud figure is only a cited illustration, and no embedded hardware, deployment, or latency evaluation is reported. Edge/embedded deployment is the core of this review, so the absence of any evidence for C4 leads to exclusion even though the stated rule treats NR on C4 as non-excluding.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "hydraulic test rig (cooler, pump, accumulator, valve)",
+  "sensors": "pressure, flow, temperature, vibration, motor-power sensors (models NR)",
+  "signals": "pressure, flow, temperature, vibration, motor power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:43:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01808",
+  "title": "machine learning–enabled predictive maintenance for industrial sensor networks: a hybrid deep learning approach for real-time anomaly detection and asset health management",
+  "file": "S01808 - machine learning–enabled predictive maintenance for industrial sensor networks a hybrid deep learning approach for real-time anomaly detection and ass.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. RESEARCH METHODOLOGY",
+    "method: 4. RESULTS AND CONCLUSION",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 26436,
+  "truncated": false,
+  "input_tokens": 11601,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 11601,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.027272,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper uses a CNN-LSTM on the real UCI hydraulic test rig dataset for predictive maintenance, so C1, C2, C3 and C5 are met. However, it never says where inference runs. The Edge-Fog-Cloud figure is only a cited illustration, and no embedded hardware, deployment, or latency evaluation is reported. Edge/embedded deployment is the core of this review, so the absence of any evidence for C4 leads to exclusion even though the stated rule treats NR on C4 as non-excluding.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"hydraulic test rig (cooler, pump, accumulator, valve)\",\"sensors\":\"pressure, flow, temperature, vibration, motor-power sensors (models NR)\",\"signals\":\"pressure, flow, temperature, vibration, motor power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

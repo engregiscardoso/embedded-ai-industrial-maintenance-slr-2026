@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper diagnoses open-switch faults in power converters with an ANN (C2, C3 met), and experimental results suggest real converter validation. However, the abstract does not state that inference runs on embedded or edge hardware; it only mentions low computation burden. C1 is also unclear, since the industrial context is only implied by the power converter. Because C1 is NR, the decision rule requires EXCLUDE.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "two-level three-phase power converter (inverter switches)",
+  "sensors": "NR",
+  "signals": "NR (likely converter currents/voltages)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:07:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1759,
+  "output_tokens": 331,
+  "article_id": "S01319",
+  "doi": "10.1109/tpel.2020.3026176",
+  "title": "A Model-Data-Hybrid-Driven Diagnosis Method for Open-Switch Faults in Power Converters",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper diagnoses open-switch faults in power converters with an ANN (C2, C3 met), and experimental results suggest real converter validation. However, the abstract does not state that inference runs on embedded or edge hardware; it only mentions low computation burden. C1 is also unclear, since the industrial context is only implied by the power converter. Because C1 is NR, the decision rule requires EXCLUDE.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"two-level three-phase power converter (inverter switches)\",\"sensors\":\"NR\",\"signals\":\"NR (likely converter currents/voltages)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

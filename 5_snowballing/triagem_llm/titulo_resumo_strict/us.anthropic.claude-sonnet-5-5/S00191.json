@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study designs a lightweight CNN for rolling bearing fault diagnosis, which fits the industrial, maintenance and AI criteria. However, it only mentions reduced computing resources and does not say the model is deployed or run on embedded or edge hardware. Under the decision rule, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so this would normally be INCLUDE. The abstract does not reach the strictness threshold on C4, so I record it as NR. The decision rule says NR in C4 is not a reason to exclude, so the decision should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing (rotating machinery)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:14:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1850,
+  "output_tokens": 711,
+  "article_id": "S00191",
+  "doi": "10.1088/1361-6501/ad7a1a",
+  "title": "Lightweight CNN architecture design for rolling bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study designs a lightweight CNN for rolling bearing fault diagnosis, which fits the industrial, maintenance and AI criteria. However, it only mentions reduced computing resources and does not say the model is deployed or run on embedded or edge hardware. Under the decision rule, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so this would normally be INCLUDE. The abstract does not reach the strictness threshold on C4, so I record it as NR. The decision rule says NR in C4 is not a reason to exclude, so the decision should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing (rotating machinery)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study builds a lightweight CNN, using neural architecture search and pruning, for rolling bearing fault diagnosis and validates it on a bearing fault dataset (98.56% accuracy). The abstract does not state embedded or edge deployment (C4 NR), but the focus on reducing computing resources suggests constrained hardware. NR in C4 is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing (rotating machinery)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

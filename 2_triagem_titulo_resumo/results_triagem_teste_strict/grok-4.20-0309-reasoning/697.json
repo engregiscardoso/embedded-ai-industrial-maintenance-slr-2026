@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Abstract describes predictive maintenance for cloth polishing machines in textile industry (C1-C2 MET) with random forest ML model achieving 98% accuracy on real-time IR and vibration sensor data (C3, C5 MET). ESP32 is used only for data collection; processing via random forest with results stored in Excel sheet makes it clear that inference runs elsewhere, not on the embedded device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "cloth polishing machine",
+  "sensors": "IR sensor, vibration sensor",
+  "signals": "vibration, speed (RPM)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T18:32:07-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1330,
+  "output_tokens": 241,
+  "article_id": "697",
+  "doi": "10.1109/ICSSAS66150.2025.11081301",
+  "title": "predictive maintenance approach in textile industry using machine learning",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Abstract describes predictive maintenance for cloth polishing machines in textile industry (C1-C2 MET) with random forest ML model achieving 98% accuracy on real-time IR and vibration sensor data (C3, C5 MET). ESP32 is used only for data collection; processing via random forest with results stored in Excel sheet makes it clear that inference runs elsewhere, not on the embedded device.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"ESP32 microcontroller\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"cloth polishing machine\",\n  \"sensors\": \"IR sensor, vibration sensor\",\n  \"signals\": \"vibration, speed (RPM)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

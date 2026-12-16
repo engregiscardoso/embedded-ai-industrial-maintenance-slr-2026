@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses gearbox fault diagnosis on a real test bench and a public gearbox dataset. It implements deep learning models compressed by knowledge distillation and quantization for edge deployment, with cloud training and edge inference. No criterion is NOT_MET, although the text does not report testing on a specific embedded device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox (friction plate, gears; planetary and parallel gearbox)",
+  "sensors": "three-axis vibration accelerometers (7 on the friction plate bench; 7 accelerometers and 1 torque sensor on the gearbox dataset)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01528",
+  "title": "mkdc: a lightweight method for cloud-edge collaborative fault diagnosis model",
+  "file": "S01528 - mkdc a lightweight method for cloud-edge collaborative fault diagnosis model.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. LIGHTWEIGHT METHOD FOR CLOUD EDGE COLLABORATIVE FAULT DIAGNOSIS MODEL",
+    "method: IV. EXPERIMENTAL VERIFICATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 45292,
+  "truncated": false,
+  "input_tokens": 16283,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 16283,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.036066,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses gearbox fault diagnosis on a real test bench and a public gearbox dataset. It implements deep learning models compressed by knowledge distillation and quantization for edge deployment, with cloud training and edge inference. No criterion is NOT_MET, although the text does not report testing on a specific embedded device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (friction plate, gears; planetary and parallel gearbox)\",\"sensors\":\"three-axis vibration accelerometers (7 on the friction plate bench; 7 accelerometers and 1 torque sensor on the gearbox dataset)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

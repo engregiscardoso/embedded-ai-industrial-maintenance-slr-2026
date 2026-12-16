@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper proposes an sPSDAE model for rolling bearing fault diagnosis and evaluates it on a public bearing dataset, so C2, C3 and C5 are met and C1 is plausibly met. However, the abstract says nothing about embedded, edge or on-device inference. Pruning is used to improve training efficiency, not for deployment on constrained hardware, so the review's embedded/edge focus is not shown. Under the strict rule the core of the review is not visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:06:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1867,
+  "output_tokens": 327,
+  "article_id": "S01293",
+  "doi": "10.1016/j.asoc.2019.106060",
+  "title": "Stacked pruning sparse denoising autoencoder based intelligent fault diagnosis of rolling bearings",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper proposes an sPSDAE model for rolling bearing fault diagnosis and evaluates it on a public bearing dataset, so C2, C3 and C5 are met and C1 is plausibly met. However, the abstract says nothing about embedded, edge or on-device inference. Pruning is used to improve training efficiency, not for deployment on constrained hardware, so the review's embedded/edge focus is not shown. Under the strict rule the core of the review is not visible.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

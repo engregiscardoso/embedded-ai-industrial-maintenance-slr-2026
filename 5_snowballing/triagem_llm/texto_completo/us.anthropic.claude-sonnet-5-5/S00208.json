@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (hydroforming machines) and applies ML (Isolation Forest variants, HDBSCAN) to anomaly detection for predictive maintenance, using real data. However, inference and training run on a Kubernetes server (24 cores, 128 GB RAM, GPU) and not on embedded or edge hardware. The authors themselves say edge deployment is a limitation and future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (bare-metal Kubernetes server, Dask worker pod with 24 cores and 128 GB RAM)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "hydroforming machines",
+  "sensors": "power/energy consumption measurement (models NR)",
+  "signals": "power consumption time series (10 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00208",
+  "title": "exploring machine learning methods for the identification of production cycles and anomaly detection",
+  "file": "S00208 - exploring machine learning methods for the identification of production cycles and anomaly detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. The SCAMP-ML approach",
+    "method: 4. The architecture of SCAMP-ML",
+    "results: 5. Validation and experiments",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 51159,
+  "truncated": false,
+  "input_tokens": 18348,
+  "output_tokens": 366,
+  "usage": {
+    "input_tokens": 18348,
+    "output_tokens": 366,
+    "estimated_cost_usd": 0.040356,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (hydroforming machines) and applies ML (Isolation Forest variants, HDBSCAN) to anomaly detection for predictive maintenance, using real data. However, inference and training run on a Kubernetes server (24 cores, 128 GB RAM, GPU) and not on embedded or edge hardware. The authors themselves say edge deployment is a limitation and future work.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (bare-metal Kubernetes server, Dask worker pod with 24 cores and 128 GB RAM)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"hydroforming machines\",\"sensors\":\"power/energy consumption measurement (models NR)\",\"signals\":\"power consumption time series (10 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

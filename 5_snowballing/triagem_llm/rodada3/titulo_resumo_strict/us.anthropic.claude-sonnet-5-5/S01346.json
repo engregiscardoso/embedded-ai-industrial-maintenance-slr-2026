@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies cost-sensitive LightGBM to detect wind turbine gearbox faults using SCADA data, so C1, C2 and C3 are met. The abstract says nothing about embedded or edge deployment, and it never states where inference runs. The decision rule treats NR in C4 as non-exclusionary, but \"online\" in the title is not enough to show local inference. I am reading the strict instruction as requiring some edge indication, so I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine gearbox",
+  "sensors": "SCADA system",
+  "signals": "SCADA operational data (features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:08:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1970,
+  "output_tokens": 336,
+  "article_id": "S01346",
+  "doi": "10.3389/fenrg.2021.701574",
+  "title": "Cost-Sensitive LightGBM-Based Online Fault Detection Method for Wind Turbine Gearboxes",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies cost-sensitive LightGBM to detect wind turbine gearbox faults using SCADA data, so C1, C2 and C3 are met. The abstract says nothing about embedded or edge deployment, and it never states where inference runs. The decision rule treats NR in C4 as non-exclusionary, but \\\"online\\\" in the title is not enough to show local inference. I am reading the strict instruction as requiring some edge indication, so I exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbine gearbox\",\"sensors\":\"SCADA system\",\"signals\":\"SCADA operational data (features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

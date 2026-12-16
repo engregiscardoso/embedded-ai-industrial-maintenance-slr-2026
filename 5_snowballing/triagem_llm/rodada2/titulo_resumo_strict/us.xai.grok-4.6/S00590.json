@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation uses only simulated MEA models (Boeing 787 in PSCAD/EMTDC and Airbus E-Fan in Simscape), so C5 is NOT_MET. Fault detection and isolation with an implemented LSTM on FPGA otherwise matches C1–C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "MEA / aircraft electrical power system",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:27:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1129,
+  "output_tokens": 1833,
+  "article_id": "S00590",
+  "doi": "10.1109/access.2019.2950918",
+  "title": "Real-Time FPGA-Based Hardware Neural Network for Fault Detection and Isolation in More Electric Aircraft",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"Validation uses only simulated MEA models (Boeing 787 in PSCAD/EMTDC and Airbus E-Fan in Simscape), so C5 is NOT_MET. Fault detection and isolation with an implemented LSTM on FPGA otherwise matches C1–C4.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"FPGA\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"MEA / aircraft electrical power system\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

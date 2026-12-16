@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work targets industrial collaborative robots (UR10e) with predictive maintenance as the core goal (RUL, fault detection, downtime reduction) and implements DRL plus a physics-informed neural network. Edge inference is explicit on an NVIDIA Jetson AGX Orin with HiL validation on the physical robot, so C1–C5 are met and C6 is only unstated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson AGX Orin",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "collaborative robotic arm (UR10e)",
+  "sensors": "torque, vibration and thermal sensors (models NR)",
+  "signals": "torque, vibration, thermal",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:24:25-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1176,
+  "output_tokens": 1698,
+  "article_id": "S00440",
+  "doi": "10.1007/s44291-026-00241-8",
+  "title": "Physics informed digital twin approach for real time predictive maintenance of collaborative robotic arms",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The work targets industrial collaborative robots (UR10e) with predictive maintenance as the core goal (RUL, fault detection, downtime reduction) and implements DRL plus a physics-informed neural network. Edge inference is explicit on an NVIDIA Jetson AGX Orin with HiL validation on the physical robot, so C1–C5 are met and C6 is only unstated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NVIDIA Jetson AGX Orin\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"collaborative robotic arm (UR10e)\",\n  \"sensors\": \"torque, vibration and thermal sensors (models NR)\",\n  \"signals\": \"torque, vibration, thermal\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies ML models (decision tree, KNN, SVM, etc.) to predictive maintenance of milling machines in an IIoT setting, but deployment and inference run on Google Cloud AI Platform. This is clearly cloud-only, with no edge or embedded inference, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "milling machine",
+  "sensors": "NR",
+  "signals": "torque, rotational speed, temperature, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:50:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1905,
+  "output_tokens": 289,
+  "article_id": "140",
+  "doi": "10.1109/ICCMC69250.2026.11624758",
+  "title": "machine learning-based predictive maintenance for industrial iot devices using google cloud ai platform",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies ML models (decision tree, KNN, SVM, etc.) to predictive maintenance of milling machines in an IIoT setting, but deployment and inference run on Google Cloud AI Platform. This is clearly cloud-only, with no edge or embedded inference, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"milling machine\",\"sensors\":\"NR\",\"signals\":\"torque, rotational speed, temperature, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

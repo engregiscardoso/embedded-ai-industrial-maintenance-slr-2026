@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about rolling bearing fault diagnosis with a lightweight deep learning model, tested on the CWRU and Paderborn datasets, so C1, C2, C3 and C5 are met. Edge computing is only the motivation and a stated 'application potential'. The abstract does not report deployment or inference on an edge or embedded device, so C4 is NR rather than NOT_MET. Under the strict reading, the edge deployment is not demonstrated, but the decision rule does not exclude on NR in C4. The rule therefore points to INCLUDE, and I am overriding my first lean to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:25:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2023,
+  "output_tokens": 659,
+  "article_id": "S01727",
+  "doi": "10.1088/1361-6501/ae5272",
+  "title": "Lightweight fault feature extraction and recognition based on multi-dimensional attention and wavelet convolution",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about rolling bearing fault diagnosis with a lightweight deep learning model, tested on the CWRU and Paderborn datasets, so C1, C2, C3 and C5 are met. Edge computing is only the motivation and a stated 'application potential'. The abstract does not report deployment or inference on an edge or embedded device, so C4 is NR rather than NOT_MET. Under the strict reading, the edge deployment is not demonstrated, but the decision rule does not exclude on NR in C4. The rule therefore points to INCLUDE, and I am overriding my first lean to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Rolling bearing fault diagnosis under industrial conditions, with a lightweight deep learning model validated on the real public CWRU and Paderborn datasets. The edge-computing deployment is only a motivation, so C4 is NR, which is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

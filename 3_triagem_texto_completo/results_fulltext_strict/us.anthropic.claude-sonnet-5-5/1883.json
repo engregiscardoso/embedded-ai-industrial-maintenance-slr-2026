@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study implements a real predictive maintenance anomaly detection model (HS-Trees + OCKNN) on real Metro do Porto APU data. However, the data are sent to a cloud server, and the model is developed in Python with scikit-multiflow and scikit-learn. No edge or embedded deployment is reported. Data stream mining is chosen for limited resources, but inference is not shown to run on constrained hardware; it appears to run server-side.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Air Production Unit (compressor) of Metro do Porto train",
+  "sensors": "pressure sensors (TP2, TP3, DV pressure), motor current, oil temperature, flowmeter, digital signals (COMP, DV electric, MPG, LPS, oil level)",
+  "signals": "pressure, motor current, temperature, airflow, digital valve states",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1883",
+  "title": "Data-driven predictive maintenance framework for railway systems",
+  "file": "data-driven predictive maintenance framework for railway systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 4. Methodology",
+    "results: 5. Model Evaluation",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 26092,
+  "truncated": false,
+  "input_tokens": 10525,
+  "output_tokens": 423,
+  "usage": {
+    "input_tokens": 10525,
+    "output_tokens": 423,
+    "estimated_cost_usd": 0.02528,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study implements a real predictive maintenance anomaly detection model (HS-Trees + OCKNN) on real Metro do Porto APU data. However, the data are sent to a cloud server, and the model is developed in Python with scikit-multiflow and scikit-learn. No edge or embedded deployment is reported. Data stream mining is chosen for limited resources, but inference is not shown to run on constrained hardware; it appears to run server-side.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Air Production Unit (compressor) of Metro do Porto train\",\"sensors\":\"pressure sensors (TP2, TP3, DV pressure), motor current, oil temperature, flowmeter, digital signals (COMP, DV electric, MPG, LPS, oil level)\",\"signals\":\"pressure, motor current, temperature, airflow, digital valve states\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

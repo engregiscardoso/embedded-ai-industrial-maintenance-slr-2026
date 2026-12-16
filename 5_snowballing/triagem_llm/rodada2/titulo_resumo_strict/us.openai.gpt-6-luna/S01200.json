@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The title and abstract focus on detecting faults in electric vehicle motors, and describe an implemented lightweight machine-learning classifier for identifying defects. The classifier runs on an ESP32-S3, indicating embedded inference; the abstract does not specify the data origin or publication details.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Electric vehicle motor",
+  "sensors": "Infrared speed sensor; DS18B20 temperature sensor; INA219 current sensor; MPU6050 vibration sensor",
+  "signals": "Speed, temperature, current, vibration; FFT-derived frequency-domain values",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:17:01-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1025,
+  "output_tokens": 674,
+  "article_id": "S01200",
+  "doi": "10.2991/978-94-6239-789-7_11",
+  "title": "AI-Based Fault Detection in Electric Vehicle Motors Using FFT-Based Vibration Analysis and Edge AI",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The title and abstract focus on detecting faults in electric vehicle motors, and describe an implemented lightweight machine-learning classifier for identifying defects. The classifier runs on an ESP32-S3, indicating embedded inference; the abstract does not specify the data origin or publication details.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Electric vehicle motor\",\"sensors\":\"Infrared speed sensor; DS18B20 temperature sensor; INA219 current sensor; MPU6050 vibration sensor\",\"signals\":\"Speed, temperature, current, vibration; FFT-derived frequency-domain values\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

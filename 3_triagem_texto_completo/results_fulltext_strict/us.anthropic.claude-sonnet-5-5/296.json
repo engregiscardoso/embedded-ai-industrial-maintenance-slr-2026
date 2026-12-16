@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5, C4",
+  "justification": "The study uses the Kaggle Machine Predictive Maintenance dataset, which the text describes as simulated machine operational data. Edge deployment is only simulated: latencies are compared between lightweight and cloud models, with no embedded hardware reported. Validation therefore rests exclusively on simulated data (C5 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic machine (AI4I-style predictive maintenance dataset)",
+  "sensors": "NR",
+  "signals": "air temperature, process temperature, rotational speed, torque, tool wear (tabular)",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "296",
+  "title": "edge-cloud predictive maintenance models for industry 4.0",
+  "file": "EdgeCloud_Predictive_Maintenance_Models_for_Industry_4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 23284,
+  "truncated": false,
+  "input_tokens": 10010,
+  "output_tokens": 323,
+  "usage": {
+    "input_tokens": 10010,
+    "output_tokens": 323,
+    "estimated_cost_usd": 0.02325,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5, C4\",\"justification\":\"The study uses the Kaggle Machine Predictive Maintenance dataset, which the text describes as simulated machine operational data. Edge deployment is only simulated: latencies are compared between lightweight and cloud models, with no embedded hardware reported. Validation therefore rests exclusively on simulated data (C5 NOT_MET).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic machine (AI4I-style predictive maintenance dataset)\",\"sensors\":\"NR\",\"signals\":\"air temperature, process temperature, rotational speed, torque, tool wear (tabular)\",\"maintenance_type\":\"BOTH\"}"
+}

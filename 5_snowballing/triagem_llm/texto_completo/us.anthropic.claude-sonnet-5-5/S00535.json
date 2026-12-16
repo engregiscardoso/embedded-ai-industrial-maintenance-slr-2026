@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Oilfield drilling and pump equipment was monitored in a 30-day field test. A quantized INT8 1D CNN diagnoses imbalance, bearing wear and misalignment, and runs on an Advantech edge gateway with 6.8 ms inference. Real field data were used, and early warnings were confirmed by maintenance inspections. Peer-review status is not explicitly stated, but the paper is an IEEE conference paper (NR is not grounds for exclusion).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Advantech ARK-1123H industrial gateway (Intel Atom x5-E3940, 4 GB RAM); STM32F407 microcontroller for data acquisition",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "drilling pump, auxiliary pump group, mud circulation system, pumping unit, compressor (oilfield drilling platform)",
+  "sensors": "MEMS inertial (vibration) sensors, piezoresistive pressure transducers, temperature and current sensors",
+  "signals": "vibration, pressure, temperature, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:30:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00535",
+  "title": "real-time monitoring system design for petroleum equipment based on edge computing",
+  "file": "S00535 - real-time monitoring system design for petroleum equipment based on edge computing.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: II. SYSTEM REQUIREMENTS ANALYSIS AND OVERALL DESIGN",
+    "results: IV. SYSTEM TESTING AND APPLICATION ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 27350,
+  "truncated": false,
+  "input_tokens": 11599,
+  "output_tokens": 474,
+  "usage": {
+    "input_tokens": 11599,
+    "output_tokens": 474,
+    "estimated_cost_usd": 0.027938,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Oilfield drilling and pump equipment was monitored in a 30-day field test. A quantized INT8 1D CNN diagnoses imbalance, bearing wear and misalignment, and runs on an Advantech edge gateway with 6.8 ms inference. Real field data were used, and early warnings were confirmed by maintenance inspections. Peer-review status is not explicitly stated, but the paper is an IEEE conference paper (NR is not grounds for exclusion).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Advantech ARK-1123H industrial gateway (Intel Atom x5-E3940, 4 GB RAM); STM32F407 microcontroller for data acquisition\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"drilling pump, auxiliary pump group, mud circulation system, pumping unit, compressor (oilfield drilling platform)\",\"sensors\":\"MEMS inertial (vibration) sensors, piezoresistive pressure transducers, temperature and current sensors\",\"signals\":\"vibration, pressure, temperature, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

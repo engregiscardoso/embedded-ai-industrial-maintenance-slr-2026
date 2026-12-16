@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study applies implemented neural-network and Local Outlier Factor models to detect anomalies and faults in a kitchen-hood motor and a water-purification pump. It reports edge computation on an IIoT gateway and tests using recorded measurements and physically injected anomalies; peer-review status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "SECO C23 gateway with NXP Cortex A9 CPU (kitchen-hood case); pump-case hardware NR",
+  "inference_location": "edge",
+  "training_location": "edge (explicit for kitchen-hood case); NR for pump case",
+  "data_origin": "real bench",
+  "monitored_equipment": "Kitchen-hood electric motor; water-purification pump",
+  "sensors": "Piezoelectric microphone; accelerometer; other pump sensors unspecified",
+  "signals": "Vibration/acoustic signature; accelerometer readings and other sensor readings; water-flow changes",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:22:38-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1332",
+  "title": "machine learning at the edge: a few applicative cases of novelty detection on iiot gateways",
+  "file": "Machine_Learning_at_the_Edge_a_few_applicative_cases_of_Novelty_Detection_on_IIoT_gateways (1).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CONDITION MONITORING AND FAULT DETECTION IN IOT SYSTEMS",
+    "method: III. CASE STUDIES",
+    "results: Results",
+    "results: Results",
+    "conclusion: CONCLUSIONS"
+  ],
+  "chars_sent": 19338,
+  "truncated": false,
+  "input_tokens": 4648,
+  "output_tokens": 1006,
+  "usage": {
+    "input_tokens": 4648,
+    "output_tokens": 1006,
+    "estimated_cost_usd": 0.000968,
+    "latency_s": 8.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study applies implemented neural-network and Local Outlier Factor models to detect anomalies and faults in a kitchen-hood motor and a water-purification pump. It reports edge computation on an IIoT gateway and tests using recorded measurements and physically injected anomalies; peer-review status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"SECO C23 gateway with NXP Cortex A9 CPU (kitchen-hood case); pump-case hardware NR\",\"inference_location\":\"edge\",\"training_location\":\"edge (explicit for kitchen-hood case); NR for pump case\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Kitchen-hood electric motor; water-purification pump\",\"sensors\":\"Piezoelectric microphone; accelerometer; other pump sensors unspecified\",\"signals\":\"Vibration/acoustic signature; accelerometer readings and other sensor readings; water-flow changes\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

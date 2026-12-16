@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers servo motor bearing fault diagnosis with a federated distillation GAN, and it is validated on two rolling bearing datasets. C1, C2 and C3 are met. However, the abstract never says the model runs on edge or embedded hardware. 'Lightweight' GAN and federated learning alone do not show on-device inference, so the embedded/edge requirement is not visible. Under the rules NR in C4 is not a reason to exclude by itself, but the abstract gives no evidence of embedded deployment, so the strict reading is to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "servo motor rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:30:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1884,
+  "output_tokens": 359,
+  "article_id": "S00941",
+  "doi": "10.1109/jiot.2024.3522327",
+  "title": "Federated Distillation With Lightweight Generative Adversarial Network for Servo Motor Bearing Fault Diagnosis in Heterogeneous Data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers servo motor bearing fault diagnosis with a federated distillation GAN, and it is validated on two rolling bearing datasets. C1, C2 and C3 are met. However, the abstract never says the model runs on edge or embedded hardware. 'Lightweight' GAN and federated learning alone do not show on-device inference, so the embedded/edge requirement is not visible. Under the rules NR in C4 is not a reason to exclude by itself, but the abstract gives no evidence of embedded deployment, so the strict reading is to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"servo motor rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

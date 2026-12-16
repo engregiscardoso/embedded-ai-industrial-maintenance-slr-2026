@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study implements a CNN-LSTM-attention model for fault warning and diagnosis of electrical equipment in industrial scenarios. It is deployed at the edge with TensorRT quantization and model compression, with 50-70 ms inference latency. Data are multimodal (vibration, thermal images, electrical parameters) and appear to come from real equipment, though the abstract does not state this explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (TensorRT suggests an NVIDIA edge device, but the model is not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electrical equipment (smart grid, braking states)",
+  "sensors": "vibration sensors, thermal imaging, electrical parameter sensors",
+  "signals": "vibration, temperature field images, electrical parameters",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:32:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2041,
+  "output_tokens": 378,
+  "article_id": "S01000",
+  "doi": "10.1109/icctdc64446.2025.11158801",
+  "title": "Application of Machine Algorithm in Electrical Equipment Fault Warning and Diagnosis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study implements a CNN-LSTM-attention model for fault warning and diagnosis of electrical equipment in industrial scenarios. It is deployed at the edge with TensorRT quantization and model compression, with 50-70 ms inference latency. Data are multimodal (vibration, thermal images, electrical parameters) and appear to come from real equipment, though the abstract does not state this explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (TensorRT suggests an NVIDIA edge device, but the model is not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electrical equipment (smart grid, braking states)\",\"sensors\":\"vibration sensors, thermal imaging, electrical parameter sensors\",\"signals\":\"vibration, temperature field images, electrical parameters\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

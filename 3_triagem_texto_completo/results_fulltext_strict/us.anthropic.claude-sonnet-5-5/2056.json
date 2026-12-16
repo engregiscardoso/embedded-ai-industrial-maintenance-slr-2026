@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper implements an LSTM for RUL prediction on C-MAPSS aircraft engine data, and frames it as manufacturing prognostics. It never mentions edge, embedded or on-device inference. Aircraft engines are also only loosely an industrial maintenance context. Under the strict rule, it does not show that the AI runs on constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "aircraft turbofan engine (NASA C-MAPSS)",
+  "sensors": "T24, T30, T50, P30, Nf, Nc (on-board engine sensors)",
+  "signals": "temperature, pressure, fan and core speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "2056",
+  "title": "Deep Learning for Improved System Remaining Life Prediction",
+  "file": "deep learning for improved system remaining life prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. LSTM-based Prognostic Method",
+    "method: 3. LSTM for Aircraft Engine RUL Prediction",
+    "results: 4. Data Analysis and Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 24617,
+  "truncated": false,
+  "input_tokens": 11080,
+  "output_tokens": 343,
+  "usage": {
+    "input_tokens": 11080,
+    "output_tokens": 343,
+    "estimated_cost_usd": 0.02559,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper implements an LSTM for RUL prediction on C-MAPSS aircraft engine data, and frames it as manufacturing prognostics. It never mentions edge, embedded or on-device inference. Aircraft engines are also only loosely an industrial maintenance context. Under the strict rule, it does not show that the AI runs on constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"aircraft turbofan engine (NASA C-MAPSS)\",\"sensors\":\"T24, T30, T50, P30, Nf, Nc (on-board engine sensors)\",\"signals\":\"temperature, pressure, fan and core speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

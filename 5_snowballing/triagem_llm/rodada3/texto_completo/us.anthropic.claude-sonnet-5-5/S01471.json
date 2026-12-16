@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper diagnoses bearing faults in IoT/industrial machinery with a DGJO-optimized LSTM. It proposes a memristor-based analog LSTM hardware circuit as low-power, portable in-memory computing, and validates the classifier on the real Paderborn University bearing dataset. The memristor hardware is only simulated and C4 is borderline, but the work targets resource-constrained hardware inference, so no criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Memristor-based (AIST model) analog LSTM circuit, simulated; no physical device reported",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (Paderborn University test rig)",
+  "sensors": "NR",
+  "signals": "vibration, current, torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:34:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01471",
+  "title": "memristor-based long and short-term memory network models for optimal prediction in iot",
+  "file": "S01471 - memristor-based long and short-term memory network models for optimal prediction in iot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. HARDWARE IMPLEMENTATION OF LSTM NEURAL NETWORK CIRCUIT",
+    "method: III. DOUBLE-POPULATION GOLDEN JACKAL OPTIMISATION ALGORITHM",
+    "method: IV. BUILD DGJO-LSTM PREDICTION MODEL AND TESTING EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 37160,
+  "truncated": false,
+  "input_tokens": 15580,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 15580,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.03494,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper diagnoses bearing faults in IoT/industrial machinery with a DGJO-optimized LSTM. It proposes a memristor-based analog LSTM hardware circuit as low-power, portable in-memory computing, and validates the classifier on the real Paderborn University bearing dataset. The memristor hardware is only simulated and C4 is borderline, but the work targets resource-constrained hardware inference, so no criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Memristor-based (AIST model) analog LSTM circuit, simulated; no physical device reported\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (Paderborn University test rig)\",\"sensors\":\"NR\",\"signals\":\"vibration, current, torque\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

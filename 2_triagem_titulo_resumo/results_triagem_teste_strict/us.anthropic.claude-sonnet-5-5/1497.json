@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1-C3: it applies an attention-GRU model with Sand Cat Optimization to industrial robot predictive maintenance. However, the abstract never states that inference runs on an embedded or edge device. It mentions only 'lower computational cost' and 'real-time robot control', so C4 is NR. The rule says NR in C4 is not a reason to exclude, so this is a borderline case that I lean toward excluding because the edge component is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial robots",
+  "sensors": "NR",
+  "signals": "multivariate sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:27:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2000,
+  "output_tokens": 329,
+  "article_id": "1497",
+  "doi": "10.3390/electronics15030715",
+  "title": "AI-Driven Hybrid Deep Learning and Swarm Intelligence for Predictive Maintenance of Smart Manufacturing Robots in Industry 4.0",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1-C3: it applies an attention-GRU model with Sand Cat Optimization to industrial robot predictive maintenance. However, the abstract never states that inference runs on an embedded or edge device. It mentions only 'lower computational cost' and 'real-time robot control', so C4 is NR. The rule says NR in C4 is not a reason to exclude, so this is a borderline case that I lean toward excluding because the edge component is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial robots\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

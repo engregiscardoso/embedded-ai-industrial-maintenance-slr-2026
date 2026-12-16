@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper presents a full IIoT/Industry 4.0 architecture and LITA Transformer-UNet autoencoder whose sole purpose is unsupervised HI construction for predictive maintenance of rotating machinery. Inference of the trained model is executed on edge nodes (explicitly evaluated on Jetson Orin NX) while training occurs in the cloud; validation uses the real IMS bearing test-rig dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jetson Orin NX",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:40:23-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "898",
+  "title": "a containerized edge ai predictive maintenance infrastructure for rotating components using continuous wavelet transform images and transformer unet autoencoder for industry 4.0",
+  "file": "a containerized edge ai predictive maintenance infrastructure for rotating components using continuous wavelet transform images and transformer unet autoencoder for industry 4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 The proposed predictive maintenance solution",
+    "results: 4 Experimental results and discussion",
+    "conclusion: 5 Conclusion and future work"
+  ],
+  "chars_sent": 78033,
+  "truncated": false,
+  "input_tokens": 18183,
+  "output_tokens": 3188,
+  "usage": {
+    "input_tokens": 18183,
+    "output_tokens": 3188,
+    "estimated_cost_usd": 0.061043,
+    "latency_s": 20.9
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper presents a full IIoT/Industry 4.0 architecture and LITA Transformer-UNet autoencoder whose sole purpose is unsupervised HI construction for predictive maintenance of rotating machinery. Inference of the trained model is executed on edge nodes (explicitly evaluated on Jetson Orin NX) while training occurs in the cloud; validation uses the real IMS bearing test-rig dataset.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Jetson Orin NX\",\n \"inference_location\": \"edge\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"bearing\",\n \"sensors\": \"accelerometer\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

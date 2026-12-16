@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates machine-learning anomaly detection as predictive maintenance for a physical 3D printer, using sensor data collected during controlled printing jobs. It reports inference analysis for microcontroller and edge-board targets through simulation; the text does not claim physical deployment on those boards.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Alif Ensemble microcontroller and other boards evaluated as simulated deployment targets; Raspberry Pi 3 used for data acquisition",
+  "inference_location": "edge (deployment inference evaluated by simulation)",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Upgraded Creality Ender 3 3D printer",
+  "sensors": "MPU-6050 six-axis motion-tracking sensor",
+  "signals": "accelerometer and gyroscope readings on x, y, and z axes (vibration/motion)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:45:09-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1837",
+  "title": "Generalisable Predictive Maintenance in Additive Manufacturing Using Machine Learning",
+  "file": "generalisable predictive maintenance in additive manufacturing using machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHODOLOGY",
+    "results: III. RESULTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 18292,
+  "truncated": false,
+  "input_tokens": 4743,
+  "output_tokens": 1125,
+  "usage": {
+    "input_tokens": 4743,
+    "output_tokens": 1125,
+    "estimated_cost_usd": 0.001037,
+    "latency_s": 9.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates machine-learning anomaly detection as predictive maintenance for a physical 3D printer, using sensor data collected during controlled printing jobs. It reports inference analysis for microcontroller and edge-board targets through simulation; the text does not claim physical deployment on those boards.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Alif Ensemble microcontroller and other boards evaluated as simulated deployment targets; Raspberry Pi 3 used for data acquisition\",\"inference_location\":\"edge (deployment inference evaluated by simulation)\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Upgraded Creality Ender 3 3D printer\",\"sensors\":\"MPU-6050 six-axis motion-tracking sensor\",\"signals\":\"accelerometer and gyroscope readings on x, y, and z axes (vibration/motion)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

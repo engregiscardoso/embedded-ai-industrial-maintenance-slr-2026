@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C2",
+  "justification": "The study applies an AIS/NOVAS one-class anomaly detector to a TMR angular decoder test bench, but this is sensor self-calibration, not maintenance of industrial equipment. The classification and self-healing run in Python on a server (edge computing server only mentioned in a figure), and the Red Pitaya FPGA is used only for CFIA configuration and data acquisition. The self-healing is manual.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Red Pitaya FPGA board (acquisition/CFIA configuration only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "TMR sensor-based angular decoder on a DC motor shaft (measurement system)",
+  "sensors": "TMR sensor (Sensitec prototype), CFIA analog front end",
+  "signals": "sine/cosine differential voltage signals; time and frequency domain features",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1905",
+  "title": "Development of a Self-X Sensory Electronics for Anomaly Detection and its Conceptual Implementation on an XMR-based Angular Decoder Prototype, [Entwicklung einer Selbst-X-Sensorelektronik zur Erkennung von Anomalien und ihre konzeptionelle Umsetzung auf einem XMR-basierten Winkeldecoder-Prototyp]",
+  "file": "development of a self-x sensory electronics for anomaly detection and its conceptual implementation on an xmr-based angu.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Proposed Methodology",
+    "results: 3 Experimental Setup and Results",
+    "conclusion: 4 Conclusions"
+  ],
+  "chars_sent": 18641,
+  "truncated": false,
+  "input_tokens": 8056,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 8056,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.020182,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C2\",\"justification\":\"The study applies an AIS/NOVAS one-class anomaly detector to a TMR angular decoder test bench, but this is sensor self-calibration, not maintenance of industrial equipment. The classification and self-healing run in Python on a server (edge computing server only mentioned in a figure), and the Red Pitaya FPGA is used only for CFIA configuration and data acquisition. The self-healing is manual.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Red Pitaya FPGA board (acquisition/CFIA configuration only)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"TMR sensor-based angular decoder on a DC motor shaft (measurement system)\",\"sensors\":\"TMR sensor (Sensitec prototype), CFIA analog front end\",\"signals\":\"sine/cosine differential voltage signals; time and frequency domain features\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

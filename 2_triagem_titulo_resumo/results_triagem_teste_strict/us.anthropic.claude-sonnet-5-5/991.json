@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study uses IIoT sensor data from industrial setups for preventive/early failure prediction. Federated learning with linear, DNN, CNN and RNN models runs on edge SBCs (15 W), and the abstract states ML operated only at the edge. Data origin is not explicit, but NR on C5 is not grounds for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "single board computer (SBC), 15 W, passively cooled with heat-sink and fans",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (industrial setup across varied geography)",
+  "sensors": "NR (multiple IIoT sensors)",
+  "signals": "NR (sensor values)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:24:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1951,
+  "output_tokens": 337,
+  "article_id": "991",
+  "doi": "10.12785/ijcds/1601100",
+  "title": "industrial iot sensor data federation in an enterprise for an early failure prediction",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study uses IIoT sensor data from industrial setups for preventive/early failure prediction. Federated learning with linear, DNN, CNN and RNN models runs on edge SBCs (15 W), and the abstract states ML operated only at the edge. Data origin is not explicit, but NR on C5 is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"single board computer (SBC), 15 W, passively cooled with heat-sink and fans\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (industrial setup across varied geography)\",\"sensors\":\"NR (multiple IIoT sensors)\",\"signals\":\"NR (sensor values)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR), C5 (NOT_MET)",
+  "justification": "The study compares Edge/Cloud architectures for rolling-stock technical-condition monitoring using a discrete-time digital twin and only mentions an ML-inference compute load, without evidence that AI/ML models were actually implemented. Validation is clearly based on that digital-twin simulation (full factorial design), i.e., exclusively simulated data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "on-board computer",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "HSR rolling stock (train)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T19:12:33-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1217,
+  "output_tokens": 3468,
+  "article_id": "S01804",
+  "doi": "10.18664/ikszt.v31i3.371953",
+  "title": "A comparative analysis of edge and cloud computing architectures for rolling stock monitoring systems",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C3 (NR), C5 (NOT_MET)\",\n  \"justification\": \"The study compares Edge/Cloud architectures for rolling-stock technical-condition monitoring using a discrete-time digital twin and only mentions an ML-inference compute load, without evidence that AI/ML models were actually implemented. Validation is clearly based on that digital-twin simulation (full factorial design), i.e., exclusively simulated data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"NR\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"on-board computer\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"HSR rolling stock (train)\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

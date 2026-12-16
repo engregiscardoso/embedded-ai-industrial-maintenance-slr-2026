@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial predictive maintenance study on a SAG mill: C1 and C2 are met, C3 is met (gradient boosting and LSTM), and C5 is met (one year of real industrial data). Nothing in the abstract says the inference runs on an embedded or edge device. It describes a digital twin with a Streamlit interface, which suggests server-side processing. C4 is NR, which is not a reason to exclude by itself, but the review focuses on Embedded/Edge AI and the abstract gives no edge evidence. Under the strict decision rule the borderline outcome is INCLUDE, but I lean toward exclusion because edge deployment is absent.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "semi-autogenous grinding (SAG) mill",
+  "sensors": "NR",
+  "signals": "IoT process data (hourly records)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:55:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1879,
+  "output_tokens": 411,
+  "article_id": "258",
+  "doi": "10.3390/mining6010007",
+  "title": "from reactive to resilient: a hybrid digital twin and deep learning framework for mining operational reliability",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial predictive maintenance study on a SAG mill: C1 and C2 are met, C3 is met (gradient boosting and LSTM), and C5 is met (one year of real industrial data). Nothing in the abstract says the inference runs on an embedded or edge device. It describes a digital twin with a Streamlit interface, which suggests server-side processing. C4 is NR, which is not a reason to exclude by itself, but the review focuses on Embedded/Edge AI and the abstract gives no edge evidence. Under the strict decision rule the borderline outcome is INCLUDE, but I lean toward exclusion because edge deployment is absent.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"semi-autogenous grinding (SAG) mill\",\"sensors\":\"NR\",\"signals\":\"IoT process data (hourly records)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

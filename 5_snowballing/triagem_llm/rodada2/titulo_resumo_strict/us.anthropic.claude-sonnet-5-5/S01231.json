@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A TinyML ANN runs on an ESP32 microcontroller and classifies the health of a conveyor prototype (NORMAL, DEGRADATION, ABNORMAL) from vibration, current/power and temperature data. This is fault classification and condition monitoring, with data acquired from a physical lab-scale test bench, so all core criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "miniature conveyor prototype (motor-driven equipment)",
+  "sensors": "MPU6050 (accelerometer/IMU), INA219 (current/power), DS18B20 (temperature)",
+  "signals": "vibration, electrical current and power, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2135,
+  "output_tokens": 363,
+  "article_id": "S01231",
+  "doi": "10.1109/icsima71086.2026.11766688",
+  "title": "IoT-Driven Predictive Maintenance System for Industrial Equipment",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A TinyML ANN runs on an ESP32 microcontroller and classifies the health of a conveyor prototype (NORMAL, DEGRADATION, ABNORMAL) from vibration, current/power and temperature data. This is fault classification and condition monitoring, with data acquired from a physical lab-scale test bench, so all core criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"miniature conveyor prototype (motor-driven equipment)\",\"sensors\":\"MPU6050 (accelerometer/IMU), INA219 (current/power), DS18B20 (temperature)\",\"signals\":\"vibration, electrical current and power, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

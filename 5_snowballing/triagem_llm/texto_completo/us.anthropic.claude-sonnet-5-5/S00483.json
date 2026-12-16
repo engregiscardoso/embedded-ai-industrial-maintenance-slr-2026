@@ -1,0 +1,49 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets construction machinery health prediction (CNN-LSTM) with sensor data, run on an ARM-based industrial embedded edge unit in offline mode with reported inference times. Data come from sensor acquisition plus simulation experiments (mixed, not exclusively synthetic), so C5 is not NOT_MET. Health state also drives scheduling, but the maintenance focus is health prediction.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Industrial embedded computing unit, multi-core ARM CPU, 8 GB RAM, 256 GB SSD, Embedded Linux",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Construction machinery (excavators, loaders, cranes; simulation equipment platform)",
+  "sensors": "Vibration, temperature, hydraulic pressure, fuel consumption, rotational speed, operating load sensors (models NR)",
+  "signals": "vibration, temperature, hydraulic pressure, fuel consumption, rotational speed, load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00483",
+  "title": "design and verification of full-process offline management and control system for construction machinery and equipment without public network environment",
+  "file": "S00483 - design and verification of full-process offline management and control system for construction machinery and equipment without public network.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RESEARCH METHOD"
+  ],
+  "chars_sent": 19490,
+  "truncated": false,
+  "input_tokens": 9852,
+  "output_tokens": 446,
+  "usage": {
+    "input_tokens": 9852,
+    "output_tokens": 446,
+    "estimated_cost_usd": 0.024164,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets construction machinery health prediction (CNN-LSTM) with sensor data, run on an ARM-based industrial embedded edge unit in offline mode with reported inference times. Data come from sensor acquisition plus simulation experiments (mixed, not exclusively synthetic), so C5 is not NOT_MET. Health state also drives scheduling, but the maintenance focus is health prediction.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Industrial embedded computing unit, multi-core ARM CPU, 8 GB RAM, 256 GB SSD, Embedded Linux\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Construction machinery (excavators, loaders, cranes; simulation equipment platform)\",\"sensors\":\"Vibration, temperature, hydraulic pressure, fuel consumption, rotational speed, operating load sensors (models NR)\",\"signals\":\"vibration, temperature, hydraulic pressure, fuel consumption, rotational speed, load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

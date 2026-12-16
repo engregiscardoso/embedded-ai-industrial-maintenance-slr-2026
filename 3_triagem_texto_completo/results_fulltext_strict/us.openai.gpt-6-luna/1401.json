@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5 (MET); C6 (NR)",
+  "justification": "The study evaluates implemented AI fault diagnosis and early-warning models for a mining scraper conveyor using data collected during on-site operation, and deploys a lightweight diagnostic model on an edge gateway alongside cloud models. The text identifies a 2026 IEEE conference paper but does not explicitly report peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Intrinsically safe edge computing gateway; model unspecified",
+  "inference_location": "edge + cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Mining scraper conveyor, including sprocket bearings, reducer and motor",
+  "sensors": "IEPE vibration accelerometers, PT100 temperature sensors, three-phase current transformer, intrinsically safe HD camera",
+  "signals": "Vibration, temperature, three-phase current, video",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:24:51-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1401",
+  "title": "Development of Intelligent Monitoring Algorithm and Safety Operation Management System for Mining Scraper Conveyors Integrating Multi-Source Sensor Data",
+  "file": "development of intelligent monitoring algorithm and safety operation management system for mining scraper conveyors inte.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V.CONCLUSION"
+  ],
+  "chars_sent": 27586,
+  "truncated": false,
+  "input_tokens": 6051,
+  "output_tokens": 853,
+  "usage": {
+    "input_tokens": 6051,
+    "output_tokens": 853,
+    "estimated_cost_usd": 0.001032,
+    "latency_s": 7.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5 (MET); C6 (NR)\",\"justification\":\"The study evaluates implemented AI fault diagnosis and early-warning models for a mining scraper conveyor using data collected during on-site operation, and deploys a lightweight diagnostic model on an edge gateway alongside cloud models. The text identifies a 2026 IEEE conference paper but does not explicitly report peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Intrinsically safe edge computing gateway; model unspecified\",\"inference_location\":\"edge + cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Mining scraper conveyor, including sprocket bearings, reducer and motor\",\"sensors\":\"IEPE vibration accelerometers, PT100 temperature sensors, three-phase current transformer, intrinsically safe HD camera\",\"signals\":\"Vibration, temperature, three-phase current, video\",\"maintenance_type\":\"BOTH\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study addresses fault diagnosis of mechanical equipment with deep learning on real bench vibration data (C1, C2, C3, C5 met). However, all training and evaluation run on an RTX-2080 GPU workstation, with no deployment on embedded or edge hardware. Edge computing is only mentioned in the introduction as motivation, and the 'practical deployment' remarks are speculative. Embedded or edge inference is therefore not shown, and on this strict reading C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "two-stage gearbox, propulsive shaft rig, steam turbine rig",
+  "sensors": "accelerometer 1A341E, DH5922D acquisition device; accelerometers on the PS and ST rigs",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01155",
+  "title": "open-set black-box domain adaptation for mechanical fault diagnosis via reliable pseudolabel learning",
+  "file": "S01155 - open-set black-box domain adaptation for mechanical fault diagnosis via reliable pseudolabel learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHOD",
+    "method: III. EXPERIMENTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 45677,
+  "truncated": false,
+  "input_tokens": 18782,
+  "output_tokens": 397,
+  "usage": {
+    "input_tokens": 18782,
+    "output_tokens": 397,
+    "estimated_cost_usd": 0.041534,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study addresses fault diagnosis of mechanical equipment with deep learning on real bench vibration data (C1, C2, C3, C5 met). However, all training and evaluation run on an RTX-2080 GPU workstation, with no deployment on embedded or edge hardware. Edge computing is only mentioned in the introduction as motivation, and the 'practical deployment' remarks are speculative. Embedded or edge inference is therefore not shown, and on this strict reading C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"two-stage gearbox, propulsive shaft rig, steam turbine rig\",\"sensors\":\"accelerometer 1A341E, DH5922D acquisition device; accelerometers on the PS and ST rigs\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

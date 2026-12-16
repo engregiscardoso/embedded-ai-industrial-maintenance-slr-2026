@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study proposes a lightweight neural network for weld crack leakage monitoring on pressure pipelines using AE, validated experimentally. However, it never states that inference runs on edge or embedded hardware; the lightweight design and data compression are only motivated by transmission and processing load. C2 is also questionable, since leak monitoring is closer to structural health monitoring than maintenance. C4 is NR, which alone would not exclude, but the borderline C2 and the lack of any edge evidence make this an exclusion under strict review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "pressure pipeline welds (crack leakage)",
+  "sensors": "acoustic emission sensors",
+  "signals": "acoustic emission (peak voltage, energy, compressed AE data)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:11:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1772,
+  "output_tokens": 384,
+  "article_id": "S01411",
+  "doi": "10.1109/tim.2023.3298393",
+  "title": "Lightweight Neural Network Architecture for Pipeline Weld Crack Leakage Monitoring Using Acoustic Emission",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study proposes a lightweight neural network for weld crack leakage monitoring on pressure pipelines using AE, validated experimentally. However, it never states that inference runs on edge or embedded hardware; the lightweight design and data compression are only motivated by transmission and processing load. C2 is also questionable, since leak monitoring is closer to structural health monitoring than maintenance. C4 is NR, which alone would not exclude, but the borderline C2 and the lack of any edge evidence make this an exclusion under strict review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"pressure pipeline welds (crack leakage)\",\"sensors\":\"acoustic emission sensors\",\"signals\":\"acoustic emission (peak voltage, energy, compressed AE data)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

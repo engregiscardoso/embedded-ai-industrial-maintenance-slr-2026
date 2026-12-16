@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies data mining classifiers (rule-based, tree-based, lazy) to real historical machine-disruption records from an injection molding factory, which is a predictive maintenance-type task. The abstract gives no sign of embedded or edge inference; the models are trained and evaluated offline on historical data. Because C4 is NR, not NOT_MET, the exclusion rests on the review's strict stance rather than on the stated decision rule, which would otherwise allow inclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "thermoplastic injection molding machines",
+  "sensors": "NR",
+  "signals": "historical MRD records (part ID, machine ID, mold age, disruption order)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:16:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2181,
+  "output_tokens": 352,
+  "article_id": "S00633",
+  "doi": "10.1109/rams48097.2021.9605729",
+  "title": "A Data Mining Approach for Forecasting Machine Related Disruptions",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies data mining classifiers (rule-based, tree-based, lazy) to real historical machine-disruption records from an injection molding factory, which is a predictive maintenance-type task. The abstract gives no sign of embedded or edge inference; the models are trained and evaluated offline on historical data. Because C4 is NR, not NOT_MET, the exclusion rests on the review's strict stance rather than on the stated decision rule, which would otherwise allow inclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"thermoplastic injection molding machines\",\"sensors\":\"NR\",\"signals\":\"historical MRD records (part ID, machine ID, mold age, disruption order)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

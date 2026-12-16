@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies deep learning to fault detection and diagnosis on the Tennessee Eastman benchmark in process manufacturing, so C1, C2 and C3 are met. However, the abstract never mentions edge, embedded or on-device inference, so the core embedded/edge element is not shown. Also, the Tennessee Eastman dataset is a simulated process, which makes C5 doubtful. Under a strict reading, this paper does not address Embedded/Edge AI.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "chemical process (Tennessee Eastman process)",
+  "sensors": "NR",
+  "signals": "process sensor variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:29:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2041,
+  "output_tokens": 345,
+  "article_id": "1101",
+  "doi": "10.1016/j.compind.2024.104111",
+  "title": "knowledge-enhanced spatiotemporal analysis for anomaly detection in process manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies deep learning to fault detection and diagnosis on the Tennessee Eastman benchmark in process manufacturing, so C1, C2 and C3 are met. However, the abstract never mentions edge, embedded or on-device inference, so the core embedded/edge element is not shown. Also, the Tennessee Eastman dataset is a simulated process, which makes C5 doubtful. Under a strict reading, this paper does not address Embedded/Edge AI.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"chemical process (Tennessee Eastman process)\",\"sensors\":\"NR\",\"signals\":\"process sensor variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

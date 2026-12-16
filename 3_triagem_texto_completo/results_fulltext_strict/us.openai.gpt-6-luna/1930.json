@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (MET); C4 (NR)",
+  "justification": "The study evaluates machine-learning-based lifetime estimation for an electromechanical cylinder on a physical lifetime-test bench using real sensor data. The text identifies an embedded STM32-based data-acquisition unit, but does not report where model inference or training runs.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "SmartUp Unit based on STM32F767Zi microcontroller (used for data acquisition; inference use not reported)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Festo ESBF electromechanical cylinder (EMC) on a lifetime-test bench",
+  "sensors": "InvenSense MPU-9250 9-axis IMU; Bosch BMA280 3-axis accelerometer; Kistler 8712A5M1 accelerometer; motor-current sensors; microphone; axial-force, pneumatic-pressure, velocity and temperature sensors",
+  "signals": "Acceleration, motor current, acoustic, axial force, pneumatic pressure, velocity, temperature, trigger",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:48:14-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1930",
+  "title": "Uncertainty-aware data pipeline of calibrated MEMS sensors used for machine learning",
+  "file": "uncertainty-aware data pipeline of calibrated mems sensors used for machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Measurement setup",
+    "method: 3. Data presentation",
+    "method: 4. Methods for ZeMA DAQ and SUU data alignment",
+    "method: 5. Lifetime estimation with ML",
+    "conclusion: 6. Conclusion and outlook"
+  ],
+  "chars_sent": 31866,
+  "truncated": false,
+  "input_tokens": 8228,
+  "output_tokens": 737,
+  "usage": {
+    "input_tokens": 8228,
+    "output_tokens": 737,
+    "estimated_cost_usd": 0.001191,
+    "latency_s": 6.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (MET); C4 (NR)\",\"justification\":\"The study evaluates machine-learning-based lifetime estimation for an electromechanical cylinder on a physical lifetime-test bench using real sensor data. The text identifies an embedded STM32-based data-acquisition unit, but does not report where model inference or training runs.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"SmartUp Unit based on STM32F767Zi microcontroller (used for data acquisition; inference use not reported)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Festo ESBF electromechanical cylinder (EMC) on a lifetime-test bench\",\"sensors\":\"InvenSense MPU-9250 9-axis IMU; Bosch BMA280 3-axis accelerometer; Kistler 8712A5M1 accelerometer; motor-current sensors; microphone; axial-force, pneumatic-pressure, velocity and temperature sensors\",\"signals\":\"Acceleration, motor current, acoustic, axial force, pneumatic pressure, velocity, temperature, trigger\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

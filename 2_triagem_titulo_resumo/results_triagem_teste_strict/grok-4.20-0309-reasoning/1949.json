@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "Abstract presents predictive maintenance for bearing degradation stages in pharmaceutical production machines (C1, C2 MET) using an AutoEncoder for latent space embedding, k-means segmentation, and a supervised model trained on labeled data with experimental results on the public FEMTO dataset (C3, C5 MET). No mention of embedded/edge hardware, on-device inference, or cloud-only execution (C4 NR, C6 NR).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-elements bearings",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-27T00:01:00-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1217,
+  "output_tokens": 238,
+  "article_id": "1949",
+  "doi": "10.1145/3534678.3539057",
+  "title": "Predicting Bearings Degradation Stages for Predictive Maintenance in the Pharmaceutical Industry",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C4 (NR)\",\n  \"justification\": \"Abstract presents predictive maintenance for bearing degradation stages in pharmaceutical production machines (C1, C2 MET) using an AutoEncoder for latent space embedding, k-means segmentation, and a supervised model trained on labeled data with experimental results on the public FEMTO dataset (C3, C5 MET). No mention of embedded/edge hardware, on-device inference, or cloud-only execution (C4 NR, C6 NR).\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"rolling-elements bearings\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR),C5,C6",
+  "justification": "The study evaluates implemented self-supervised anomalous-sound detection for industrial machine condition monitoring, using the public MIMII dataset, and reports detection results. Edge inference is not reported; edge optimization is described as future work, but the text does not establish that inference runs only on a server or cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Fan, pump, valve, slide rail",
+  "sensors": "Microphone array (8 microphones)",
+  "signals": "Acoustic sound recordings",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:26:00-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1459",
+  "title": "Noise-Adaptive Spectral-Temporal Feature Learning for Robust Anomalous Sound Detection in Industrial Machines",
+  "file": "noise-adaptive spectral-temporal feature learning for robust anomalous sound detection in industrial machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 20042,
+  "truncated": false,
+  "input_tokens": 6238,
+  "output_tokens": 946,
+  "usage": {
+    "input_tokens": 6238,
+    "output_tokens": 946,
+    "estimated_cost_usd": 0.001097,
+    "latency_s": 8.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (NR),C5,C6\",\"justification\":\"The study evaluates implemented self-supervised anomalous-sound detection for industrial machine condition monitoring, using the public MIMII dataset, and reports detection results. Edge inference is not reported; edge optimization is described as future work, but the text does not establish that inference runs only on a server or cloud.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Fan, pump, valve, slide rail\",\"sensors\":\"Microphone array (8 microphones)\",\"signals\":\"Acoustic sound recordings\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

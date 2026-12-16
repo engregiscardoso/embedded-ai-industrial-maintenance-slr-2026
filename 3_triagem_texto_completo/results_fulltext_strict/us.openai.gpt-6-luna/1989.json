@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates industrial condition monitoring and tool-wear estimation, implementing an LSTM model with reported prediction results. The trained model is deployed in the fog layer for local inference, and validation uses real machining data from a public dataset collected on a Matsuura machining center.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Fog-layer computing system; specific hardware NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "Matsuura MC-510V machining center and cutting tool; the platform also monitors a manufacturing line",
+  "sensors": "Current sensor",
+  "signals": "Current; vibration and acoustic-emission signals are in the dataset but were not selected for this estimation case",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:49:38-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1989",
+  "title": "Cloud-Manufacturing-Based Condition Monitoring Platform With 5G and Standard Information Model",
+  "file": "cloud-manufacturing-based condition monitoring platform with 5g and standard information model.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED CLOUD ARCHITECTURE",
+    "method: III. PROPOSED CMFG-BASED CM SYSTEM",
+    "method: IV. APPLICATION OF THE PLATFORM",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 35850,
+  "truncated": false,
+  "input_tokens": 7843,
+  "output_tokens": 830,
+  "usage": {
+    "input_tokens": 7843,
+    "output_tokens": 830,
+    "estimated_cost_usd": 0.001199,
+    "latency_s": 7.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The study evaluates industrial condition monitoring and tool-wear estimation, implementing an LSTM model with reported prediction results. The trained model is deployed in the fog layer for local inference, and validation uses real machining data from a public dataset collected on a Matsuura machining center.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Fog-layer computing system; specific hardware NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"Matsuura MC-510V machining center and cutting tool; the platform also monitors a manufacturing line\",\n  \"sensors\": \"Current sensor\",\n  \"signals\": \"Current; vibration and acoustic-emission signals are in the dataset but were not selected for this estimation case\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

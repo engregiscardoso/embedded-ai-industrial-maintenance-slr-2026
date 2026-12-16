@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses rolling bearing faults with a neural network classifier on vibration and speed data, and it is designed for deployment in embedded electronics with reduced complexity. It was trained on emulated data from a test bench and validated on real public vibration data. The abstract does not say that inference was actually run on embedded hardware, so C4 is only weakly supported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "vibration sensor and rotation speed measurement",
+  "signals": "vibration, rotation speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:18:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1893,
+  "output_tokens": 313,
+  "article_id": "S00665",
+  "doi": "10.3390/s23177546",
+  "title": "A Low Complexity Rolling Bearing Diagnosis Technique Based on Machine Learning and Smart Preprocessing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses rolling bearing faults with a neural network classifier on vibration and speed data, and it is designed for deployment in embedded electronics with reduced complexity. It was trained on emulated data from a test bench and validated on real public vibration data. The abstract does not say that inference was actually run on embedded hardware, so C4 is only weakly supported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"vibration sensor and rotation speed measurement\",\"signals\":\"vibration, rotation speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

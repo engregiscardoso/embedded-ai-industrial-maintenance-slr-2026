@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "ESP32 nodes perform only 4 kHz vibration acquisition and UART streaming to a PC logger that stores CSV files; all Random Forest, SVM, kNN, XGBoost and Decision Tree models are trained and evaluated offline on those files, with no on-device or edge inference described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 NodeMCU + IIS3DWB",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotor-bearing test rig (motor, shaft, rolling-element bearings)",
+  "sensors": "IIS3DWB triaxial MEMS accelerometer (piezoelectric reference)",
+  "signals": "vibration (triaxial acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:34:49-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "453",
+  "title": "design and validation of low-cost mems sensor networks for ai-based predictive maintenance in industry 4.0",
+  "file": "Design_and_Validation_of_Low-Cost_MEMS_Sensor_Networks_for_AI-Based_Predictive_Maintenance_in_Industry_4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DESIGN AND IMPLEMENTATION",
+    "method: III. EXPERIMENTAL SETUP AND MEASUREMENT STAND",
+    "method: IV. METHODOLOGY",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 22094,
+  "truncated": false,
+  "input_tokens": 5713,
+  "output_tokens": 2608,
+  "usage": {
+    "input_tokens": 5713,
+    "output_tokens": 2608,
+    "estimated_cost_usd": 0.029781,
+    "latency_s": 18.0
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"ESP32 nodes perform only 4 kHz vibration acquisition and UART streaming to a PC logger that stores CSV files; all Random Forest, SVM, kNN, XGBoost and Decision Tree models are trained and evaluated offline on those files, with no on-device or edge inference described.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"ESP32 NodeMCU + IIS3DWB\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"rotor-bearing test rig (motor, shaft, rolling-element bearings)\",\n \"sensors\": \"IIS3DWB triaxial MEMS accelerometer (piezoelectric reference)\",\n \"signals\": \"vibration (triaxial acceleration)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

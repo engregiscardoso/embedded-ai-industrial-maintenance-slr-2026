@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract presents ML models (gradient boosting, random forest, XGBoost) for predictive RUL on real woodworking machine event/log data in an industrial setting. However, the approach is deployed on a big data framework processing terabytes of data for multiple machines, indicating cloud/server inference rather than on embedded/edge constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "woodworking machines",
+  "sensors": "NR",
+  "signals": "event data, log data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T21:18:02-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1280,
+  "output_tokens": 223,
+  "article_id": "1310",
+  "doi": "10.3390/INFO11040202",
+  "title": "sophia: an event-based iot and machine learning architecture for predictive maintenance in industry 4.0",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract presents ML models (gradient boosting, random forest, XGBoost) for predictive RUL on real woodworking machine event/log data in an industrial setting. However, the approach is deployed on a big data framework processing terabytes of data for multiple machines, indicating cloud/server inference rather than on embedded/edge constrained hardware.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"woodworking machines\",\n  \"sensors\": \"NR\",\n  \"signals\": \"event data, log data\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets predictive maintenance of induction motors. Compressed recurrent neural networks run locally on ultra-low power wireless sensors, so inference happens on the device, and the sensor sends only a failure probability. The abstract does not state the data origin, but it compares accuracy and energy consumption, which suggests real measurements. C5 and C6 are therefore NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Ultra-low power wireless sensor node (specific MCU not stated)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:08:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1831,
+  "output_tokens": 326,
+  "article_id": "S00050",
+  "doi": "10.1109/access.2019.2953019",
+  "title": "Predictive Maintenance of Induction Motors Using Ultra-Low Power Wireless Sensors and Compressed Recurrent Neural Networks",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets predictive maintenance of induction motors. Compressed recurrent neural networks run locally on ultra-low power wireless sensors, so inference happens on the device, and the sensor sends only a failure probability. The abstract does not state the data origin, but it compares accuracy and energy consumption, which suggests real measurements. C5 and C6 are therefore NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Ultra-low power wireless sensor node (specific MCU not stated)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

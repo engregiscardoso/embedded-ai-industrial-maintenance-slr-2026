@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates an Inception V3 CNN for surface defect classification (broken/worn/rusted/normal) on elevator steel wire ropes using 2000 real images collected from operating elevator installations. Fault detection for equipment health and predictive maintenance is the central evaluated contribution; C4 is unspecified rather than shown to be cloud-only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "elevator steel wire rope",
+  "sensors": "12-megapixel camera",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:39:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "473",
+  "title": "detection of steel wire rope surface defects on elevators: a transfer learning approach",
+  "file": "detection of steel wire rope surface defects on elevators a transfer learning approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results and discussions",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 21862,
+  "truncated": false,
+  "input_tokens": 5419,
+  "output_tokens": 2760,
+  "usage": {
+    "input_tokens": 5419,
+    "output_tokens": 2760,
+    "estimated_cost_usd": 0.030138,
+    "latency_s": 25.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates an Inception V3 CNN for surface defect classification (broken/worn/rusted/normal) on elevator steel wire ropes using 2000 real images collected from operating elevator installations. Fault detection for equipment health and predictive maintenance is the central evaluated contribution; C4 is unspecified rather than shown to be cloud-only.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"elevator steel wire rope\",\n  \"sensors\": \"12-megapixel camera\",\n  \"signals\": \"images\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

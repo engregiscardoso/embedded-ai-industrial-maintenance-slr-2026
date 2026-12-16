@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study detects malfunctions in industrial machines (fan, valve, pump, slide rail) from sound, using a CNN with MFE features deployed on an ESP32 microcontroller for real-time on-device inference. It was validated on the real public MIMII dataset. The task is fault detection/diagnosis, so it counts as maintenance-focused.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "DOIT ESP32 DevKit v1 microcontroller with INMP441 microphone",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "fan, valve, pump, slide rail (MIMII dataset)",
+  "sensors": "INMP441 MEMS microphone",
+  "signals": "acoustic (sound), Mel-filterbank energy features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00920",
+  "title": "sound-based industrial machine malfunction identification system by deep learning approach",
+  "file": "S00920 - sound-based industrial machine malfunction identification system by deep learning approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Proposed method",
+    "method: 3. System design",
+    "results: 4. Result and discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 35820,
+  "truncated": false,
+  "input_tokens": 14246,
+  "output_tokens": 362,
+  "usage": {
+    "input_tokens": 14246,
+    "output_tokens": 362,
+    "estimated_cost_usd": 0.032112,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study detects malfunctions in industrial machines (fan, valve, pump, slide rail) from sound, using a CNN with MFE features deployed on an ESP32 microcontroller for real-time on-device inference. It was validated on the real public MIMII dataset. The task is fault detection/diagnosis, so it counts as maintenance-focused.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"DOIT ESP32 DevKit v1 microcontroller with INMP441 microphone\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"fan, valve, pump, slide rail (MIMII dataset)\",\"sensors\":\"INMP441 MEMS microphone\",\"signals\":\"acoustic (sound), Mel-filterbank energy features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

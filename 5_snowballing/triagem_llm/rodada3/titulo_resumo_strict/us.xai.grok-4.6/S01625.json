@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The deep learning model (1D-ResNet) is explicitly assigned to the cloud for diagnosis, while the edge only performs data acquisition, EMD, and feature extraction. Inference therefore does not run on embedded/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotor-bearing system",
+  "sensors": "piezoelectric sensors, eddy current sensors",
+  "signals": "acceleration, displacement",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T17:41:50-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1197,
+  "output_tokens": 1958,
+  "article_id": "S01625",
+  "doi": "10.1109/jsen.2024.3513644",
+  "title": "Cloud–Edge Collaborative Intelligent Fault Diagnosis of Rotor-Bearing System: Methodology and Experiment",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The deep learning model (1D-ResNet) is explicitly assigned to the cloud for diagnosis, while the edge only performs data acquisition, EMD, and feature extraction. Inference therefore does not run on embedded/edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"rotor-bearing system\",\n  \"sensors\": \"piezoelectric sensors, eddy current sensors\",\n  \"signals\": \"acceleration, displacement\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper compresses a transformer anomaly detector for an industrial combustion engine with pruning and quantization (TinyML). However, training and inference ran on an NVIDIA A40 GPU and an AMD EPYC server CPU, and deployment on embedded platforms is stated only as future work. Inference on constrained hardware is therefore not demonstrated. C2 is also weak, since the work is anomaly detection in combustion cylinders rather than an evaluated maintenance application.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (AMD EPYC 7443 server CPU used for inference; embedded deployment is future work)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "Seven-cylinder industrial combustion engine (maritime)",
+  "sensors": "NR (flywheel instantaneous speed)",
+  "signals": "Instantaneous flywheel speed time series",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00245",
+  "title": "cascaded tinyml-based reduction for the anomaly detection model of an industrial combustion system",
+  "file": "S00245 - cascaded tinyml-based reduction for the anomaly detection model of an industrial combustion system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. ANOMALY DETECTION SYSTEM",
+    "method: IV. TINYML-BASED MODEL REDUCTION",
+    "method: V. ANALYTICAL APPROACH TO ANOMALY DETECTION",
+    "results: VI. EXPERIMENTS AND RESULTS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 24682,
+  "truncated": false,
+  "input_tokens": 10056,
+  "output_tokens": 403,
+  "usage": {
+    "input_tokens": 10056,
+    "output_tokens": 403,
+    "estimated_cost_usd": 0.024142,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper compresses a transformer anomaly detector for an industrial combustion engine with pruning and quantization (TinyML). However, training and inference ran on an NVIDIA A40 GPU and an AMD EPYC server CPU, and deployment on embedded platforms is stated only as future work. Inference on constrained hardware is therefore not demonstrated. C2 is also weak, since the work is anomaly detection in combustion cylinders rather than an evaluated maintenance application.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (AMD EPYC 7443 server CPU used for inference; embedded deployment is future work)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Seven-cylinder industrial combustion engine (maritime)\",\"sensors\":\"NR (flywheel instantaneous speed)\",\"signals\":\"Instantaneous flywheel speed time series\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

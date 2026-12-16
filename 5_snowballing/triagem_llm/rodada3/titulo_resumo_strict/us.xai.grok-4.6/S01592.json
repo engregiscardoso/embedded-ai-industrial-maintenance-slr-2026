@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The work diagnoses open-circuit faults in inverter IGBT power devices with a multi-module neural network that is actually trained/evaluated and deployed on an STM32G431RBT6 DSP controlling a physical IGBT inverter. C1–C4 are therefore met; data origin and venue details are not stated, so C5 and C6 remain NR and do not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32G431RBT6 DSP",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "inverter IGBT power module",
+  "sensors": "current sensors (implied)",
+  "signals": "current (after voltage-space-vector injection)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T17:25:10-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1072,
+  "output_tokens": 1757,
+  "article_id": "S01592",
+  "doi": "10.1109/ipemc-ecceasia60879.2024.10567341",
+  "title": "Voltage Injection-Based Fault Diagnosis for Power Devices with Multi-Module Neural Networks",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4\",\n  \"justification\": \"The work diagnoses open-circuit faults in inverter IGBT power devices with a multi-module neural network that is actually trained/evaluated and deployed on an STM32G431RBT6 DSP controlling a physical IGBT inverter. C1–C4 are therefore met; data origin and venue details are not stated, so C5 and C6 remain NR and do not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"STM32G431RBT6 DSP\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"inverter IGBT power module\",\n  \"sensors\": \"current sensors (implied)\",\n  \"signals\": \"current (after voltage-space-vector injection)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

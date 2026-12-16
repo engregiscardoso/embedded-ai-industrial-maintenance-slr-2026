@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 and C6 are NR",
+  "justification": "The study addresses predictive maintenance and fault diagnosis of commercial industrial blast freezers and implements LSTM models for equipment-health monitoring. ESP32 devices are identified for data collection, but the abstract does not state where inference occurs; it reports five months of sensor data from blast freezer compressors.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-based data collection devices; inference hardware NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Commercial blast freezer compressors",
+  "sensors": "Custom IoT sensors; specific sensor models NR",
+  "signals": "Three-phase current, multi-axis vibration (x, y, z), thermal data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:33:54-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "148",
+  "doi": "10.1109/ICIIS69028.2026.11450878",
+  "title": "lstm-based fault diagnosis for industrial blast freezers using multisensor time-series data"
+}

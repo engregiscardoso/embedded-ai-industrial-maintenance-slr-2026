@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The framework is deployed in a real manufacturing plant and applied to fault detection on a syngas reciprocating compressor for predictive maintenance. A stacked sparse autoencoder is trained in the cloud and its inference runs on an on-premises edge layer, a Spark cluster of edge nodes, with real sensor data from 2013 to 2018. The edge hardware is a cluster rather than a constrained microcontroller, but the text states edge deployment, which meets C4 under the given rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge cluster/edge devices running Apache Spark, Kafka and OPC collector (specific hardware NR)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Syngas reciprocating compressor",
+  "sensors": "Industrial IoT sensors (43 features: vibration, pressure, temperature, velocity, humidity, speed); models NR",
+  "signals": "vibration, pressure, temperature, velocity, humidity, speed (time series, 1 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1116",
+  "title": "edge computing-assisted iot framework with an autoencoder for fault detection in manufacturing predictive maintenance",
+  "file": "Edge_Computing-Assisted_IoT_Framework_With_an_Autoencoder_for_Fault_Detection_in_Manufacturing_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. REAL-TIME FRAMEWORK FOR IOT FAULT ANALYTICS: ARCHITECTURE, IMPLEMENTATION, AND TECHNIQUES",
+    "method: IV. INDUSTRIAL CASE STUDY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 44420,
+  "truncated": false,
+  "input_tokens": 16188,
+  "output_tokens": 451,
+  "usage": {
+    "input_tokens": 16188,
+    "output_tokens": 451,
+    "estimated_cost_usd": 0.036886,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The framework is deployed in a real manufacturing plant and applied to fault detection on a syngas reciprocating compressor for predictive maintenance. A stacked sparse autoencoder is trained in the cloud and its inference runs on an on-premises edge layer, a Spark cluster of edge nodes, with real sensor data from 2013 to 2018. The edge hardware is a cluster rather than a constrained microcontroller, but the text states edge deployment, which meets C4 under the given rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge cluster/edge devices running Apache Spark, Kafka and OPC collector (specific hardware NR)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Syngas reciprocating compressor\",\"sensors\":\"Industrial IoT sensors (43 features: vibration, pressure, temperature, velocity, humidity, speed); models NR\",\"signals\":\"vibration, pressure, temperature, velocity, humidity, speed (time series, 1 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

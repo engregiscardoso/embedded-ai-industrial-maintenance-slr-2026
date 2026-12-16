@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies a stacked autoencoder to real field-current data from a steel manufacturer's production motor to detect anomalies 70 min before failure. The framework places a pre-trained model on an IoT/edge device for inference, with parameter reduction motivated by edge constraints. Edge deployment is described but no specific hardware was tested, so C4 is MET only under the lenient rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (generic IoT/edge device, no specific hardware)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial rotary motor (DC motor tension drive in a steel production line)",
+  "sensors": "Drive-based motor sensors (speed, current, voltage); the model uses only Actual Field Current. Models NR.",
+  "signals": "current (actual field current, 100 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1212",
+  "title": "anomaly detection using autoencoder reconstruction upon industrial motors",
+  "file": "anomaly detection using autoencoder reconstruction upon industrial motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Methods",
+    "results: 4. Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 57520,
+  "truncated": false,
+  "input_tokens": 19312,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 19312,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.042484,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies a stacked autoencoder to real field-current data from a steel manufacturer's production motor to detect anomalies 70 min before failure. The framework places a pre-trained model on an IoT/edge device for inference, with parameter reduction motivated by edge constraints. Edge deployment is described but no specific hardware was tested, so C4 is MET only under the lenient rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (generic IoT/edge device, no specific hardware)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial rotary motor (DC motor tension drive in a steel production line)\",\"sensors\":\"Drive-based motor sensors (speed, current, voltage); the model uses only Actual Field Current. Models NR.\",\"signals\":\"current (actual field current, 100 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

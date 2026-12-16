@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The Type-2 FLS is applied to telemetry after transmission; the in-house 32-bit microcontroller only acquires sensor data and sends it via GSM/GPRS, while the text states that bulk processing is moved to a private cloud/server. Inference therefore occurs only in the cloud, not on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "in-house 32-bit microcontroller board (DAQ only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "water pumps",
+  "sensors": "AC current sensor (up to 30 A), pressure transducer (up to 25 Bar)",
+  "signals": "current, pressure (derived power/energy)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:23:00-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1245",
+  "title": "a big bang-big crunch type-2 fuzzy logic system for explainable predictive maintenance",
+  "file": "a big bang-big crunch type-2 fuzzy logic system for explainable predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. A BRIEF OVERVIEW ON FUZZY LOGIC SYSTEMS",
+    "method: III. A BRIEF OVERVIEW OF THE BIG BANG BIG CRUNCH ALGORITHM",
+    "method: V. THE PROPOSED BB-BC TYPE-2 FLS FOR EXPLAINABLE PREDICTIVE MAINTENANCE",
+    "results: VI. EXPERIMENTS AND RESULTS",
+    "conclusion: VII. CONCLUSIONS & FUTURE WORK"
+  ],
+  "chars_sent": 34069,
+  "truncated": false,
+  "input_tokens": 9704,
+  "output_tokens": 2116,
+  "usage": {
+    "input_tokens": 9704,
+    "output_tokens": 2116,
+    "estimated_cost_usd": 0.035314,
+    "latency_s": 13.7
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The Type-2 FLS is applied to telemetry after transmission; the in-house 32-bit microcontroller only acquires sensor data and sends it via GSM/GPRS, while the text states that bulk processing is moved to a private cloud/server. Inference therefore occurs only in the cloud, not on embedded or edge hardware.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"in-house 32-bit microcontroller board (DAQ only)\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"water pumps\",\n \"sensors\": \"AC current sensor (up to 30 A), pressure transducer (up to 25 Bar)\",\n \"signals\": \"current, pressure (derived power/energy)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The abstract describes a neural network for predictive maintenance fault detection in industrial IoT, so C1, C2 and C3 are met. However, it never says the model runs on an edge or embedded device, and it does not state the origin of the data. Real-time processing and reduced latency are claimed, but these do not show local inference. Under the decision rule, NR on C4 or C5 alone would not exclude, so the INCLUDE-by-rule reading is borderline. On a strict reading the edge component is not evidenced, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (unspecified)",
+  "sensors": "IoT sensors (unspecified)",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:18:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1917,
+  "output_tokens": 369,
+  "article_id": "846",
+  "doi": "10.1109/IEMENTech65115.2025.10959502",
+  "title": "ai-driven predictive maintenance for industrial iot with real-time fault detection and prediction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The abstract describes a neural network for predictive maintenance fault detection in industrial IoT, so C1, C2 and C3 are met. However, it never says the model runs on an edge or embedded device, and it does not state the origin of the data. Real-time processing and reduced latency are claimed, but these do not show local inference. Under the decision rule, NR on C4 or C5 alone would not exclude, so the INCLUDE-by-rule reading is borderline. On a strict reading the edge component is not evidenced, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (unspecified)\",\"sensors\":\"IoT sensors (unspecified)\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

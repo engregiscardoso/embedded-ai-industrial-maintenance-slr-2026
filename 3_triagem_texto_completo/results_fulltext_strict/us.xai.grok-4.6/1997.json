@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper proposes and evaluates an edge-cloud PHM framework whose central goal is industrial predictive maintenance (diagnostics, novelty/anomaly detection, RUL). A physical test-rig case study implements streaming novelty-detection and clustering algorithms on real vibration/temperature data, satisfying the core criteria; edge inference is explicitly claimed and C4–C6 are not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "computer (NI 9274 chassis + NI9230 modules)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "asynchronous motor, gearbox, pulleys, shafts, gears, electromagnetic brake",
+  "sensors": "Dytran 3093D3 triaxial accelerometers, OPTRIS CSmicro infrared pyrometer",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:40:24-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1997",
+  "title": "Predictive maintenance: a novel framework for a data-driven, semi-supervised, and partially online prognostic health management application in industries",
+  "file": "predictive maintenance a novel framework for a data-driven semi-supervised and partially online prognostic health manage.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. The Proposed PHM System",
+    "method: 4. Case Study",
+    "results: Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 55371,
+  "truncated": false,
+  "input_tokens": 12050,
+  "output_tokens": 2670,
+  "usage": {
+    "input_tokens": 12050,
+    "output_tokens": 2670,
+    "estimated_cost_usd": 0.044132,
+    "latency_s": 21.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper proposes and evaluates an edge-cloud PHM framework whose central goal is industrial predictive maintenance (diagnostics, novelty/anomaly detection, RUL). A physical test-rig case study implements streaming novelty-detection and clustering algorithms on real vibration/temperature data, satisfying the core criteria; edge inference is explicitly claimed and C4–C6 are not violated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"computer (NI 9274 chassis + NI9230 modules)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"asynchronous motor, gearbox, pulleys, shafts, gears, electromagnetic brake\",\n  \"sensors\": \"Dytran 3093D3 triaxial accelerometers, OPTRIS CSmicro infrared pyrometer\",\n  \"signals\": \"vibration, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

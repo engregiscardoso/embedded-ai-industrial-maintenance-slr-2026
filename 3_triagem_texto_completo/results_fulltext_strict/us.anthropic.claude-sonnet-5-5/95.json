@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5",
+  "justification": "The study trains XGBoost, MLP and Isolation Forest on a Kaggle IoT production telemetry dataset for maintenance classification. No embedded or edge deployment or inference is described, and real-time streaming is only listed as future work. The dataset is a Kaggle \"Real-Time IoT-Driven Production System\" set whose real or synthetic origin is not established. Without an edge component, the study does not meet the review's core scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "generic production machines (machine IDs)",
+  "sensors": "NR",
+  "signals": "temperature, vibration, power consumption, pressure, cycle time, error rate, material flow rate, downtime",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "95",
+  "title": "real-time telemetry modernization using distributed stream analytics for global product monitoring systems",
+  "file": "real-time telemetry modernization using distributed stream analytics for global product monitoring systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 21893,
+  "truncated": false,
+  "input_tokens": 9488,
+  "output_tokens": 358,
+  "usage": {
+    "input_tokens": 9488,
+    "output_tokens": 358,
+    "estimated_cost_usd": 0.022556,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5\",\"justification\":\"The study trains XGBoost, MLP and Isolation Forest on a Kaggle IoT production telemetry dataset for maintenance classification. No embedded or edge deployment or inference is described, and real-time streaming is only listed as future work. The dataset is a Kaggle \\\"Real-Time IoT-Driven Production System\\\" set whose real or synthetic origin is not established. Without an edge component, the study does not meet the review's core scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic production machines (machine IDs)\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, power consumption, pressure, cycle time, error rate, material flow rate, downtime\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

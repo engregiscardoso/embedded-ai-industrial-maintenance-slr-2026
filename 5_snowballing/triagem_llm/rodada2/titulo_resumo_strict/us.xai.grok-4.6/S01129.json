@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The abstract describes factory production testing of BLDC motors with implemented LSTM-autoencoder fault/anomaly detection deployed on an STM32H563, validated on factory datasets of normal and faulty motors. Industrial manufacturing context, fault detection as the core task, actual ML use, on-device inference, and real data are all explicit; publication metadata are not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32H563 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "BLDC motor",
+  "sensors": "on-board electrical / three-phase current measurements",
+  "signals": "three-phase current (FFT / frequency domain)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:41:31-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1221,
+  "output_tokens": 2049,
+  "article_id": "S01129",
+  "doi": "10.1007/s44163-026-01397-8",
+  "title": "Embedded LSTM-autoencoder for FFT-guided BLDC motor fault detection",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The abstract describes factory production testing of BLDC motors with implemented LSTM-autoencoder fault/anomaly detection deployed on an STM32H563, validated on factory datasets of normal and faulty motors. Industrial manufacturing context, fault detection as the core task, actual ML use, on-device inference, and real data are all explicit; publication metadata are not stated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"STM32H563 microcontroller\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"BLDC motor\",\n  \"sensors\": \"on-board electrical / three-phase current measurements\",\n  \"signals\": \"three-phase current (FFT / frequency domain)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

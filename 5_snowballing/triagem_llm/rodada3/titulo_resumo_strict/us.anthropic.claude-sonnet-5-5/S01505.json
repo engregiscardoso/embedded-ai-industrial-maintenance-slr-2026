@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Mini-YOLO runs on a Rockchip RK3588 NPU (edge device) for wire rope fault/defect detection in coal mines, which is an industrial setting. Detection of wire rope defects counts as fault detection and equipment health monitoring. Real data are not explicitly stated, so C5 is NR, and this does not exclude the paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Rockchip RK3588 (NPU)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "wire rope (coal mine)",
+  "sensors": "NR (image acquisition, camera not specified)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:15:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1939,
+  "output_tokens": 320,
+  "article_id": "S01505",
+  "doi": "10.1038/s41598-025-16043-z",
+  "title": "Real time wire rope detection method based on Rockchip RK3588",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Mini-YOLO runs on a Rockchip RK3588 NPU (edge device) for wire rope fault/defect detection in coal mines, which is an industrial setting. Detection of wire rope defects counts as fault detection and equipment health monitoring. Real data are not explicitly stated, so C5 is NR, and this does not exclude the paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Rockchip RK3588 (NPU)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"wire rope (coal mine)\",\"sensors\":\"NR (image acquisition, camera not specified)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

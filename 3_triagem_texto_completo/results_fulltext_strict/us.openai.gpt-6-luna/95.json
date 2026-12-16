@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4,C5,C6 NR",
+  "justification": "The study applies XGBoost, MLP, and Isolation Forest to classify maintenance status and detect anomalies in an industrial production-monitoring context. The text does not report where inference or training occurs, whether the dataset contains real rather than synthetic observations, or publication details; none of these criteria is explicitly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Production-system machines (specific equipment not identified)",
+  "sensors": "NR (sensor models not given)",
+  "signals": "Temperature, vibration intensity, power consumption, pressure, cycle time, error rate, material flow rate, downtime, and efficiency",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:02-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "95",
+  "title": "real-time telemetry modernization using distributed stream analytics for global product monitoring systems",
+  "file": "real-time telemetry modernization using distributed stream analytics for global product monitoring systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 21893,
+  "truncated": false,
+  "input_tokens": 5743,
+  "output_tokens": 692,
+  "usage": {
+    "input_tokens": 5743,
+    "output_tokens": 692,
+    "estimated_cost_usd": 0.00092,
+    "latency_s": 6.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4,C5,C6 NR\",\"justification\":\"The study applies XGBoost, MLP, and Isolation Forest to classify maintenance status and detect anomalies in an industrial production-monitoring context. The text does not report where inference or training occurs, whether the dataset contains real rather than synthetic observations, or publication details; none of these criteria is explicitly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Production-system machines (specific equipment not identified)\",\"sensors\":\"NR (sensor models not given)\",\"signals\":\"Temperature, vibration intensity, power consumption, pressure, cycle time, error rate, material flow rate, downtime, and efficiency\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

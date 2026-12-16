@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper targets industrial DC motors with a physical multi-sensor experimental bench, implements and evaluates multiple ML models (RF 93.4 % accuracy) for fault detection, RUL prediction and maintenance alerts, and explicitly states that the trained model is embedded in a microcontroller for real-time monitoring.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino microcontroller (X-NUCLEO-IKS02A1 expansion)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC motor",
+  "sensors": "DS18B20 temperature, ACS712 current, voltage sensor, X-NUCLEO-IKS02A1 (IIS2DLPC accelerometer, ISM330DHCX IMU, IIS2MDC magnetometer), microphone",
+  "signals": "vibration, current, voltage, temperature, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:37:24-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "465",
+  "title": "a hybrid framework of iot and machine learning for predictive analytics of a dc motor",
+  "file": "a hybrid framework of iot and machine learning for predictive analytics of a dc motor.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHOD",
+    "results: 3. RESULTS AND DISCUSSION",
+    "conclusion: 4. CONCLUSION"
+  ],
+  "chars_sent": 20775,
+  "truncated": false,
+  "input_tokens": 4900,
+  "output_tokens": 2931,
+  "usage": {
+    "input_tokens": 4900,
+    "output_tokens": 2931,
+    "estimated_cost_usd": 0.030125,
+    "latency_s": 20.1
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper targets industrial DC motors with a physical multi-sensor experimental bench, implements and evaluates multiple ML models (RF 93.4 % accuracy) for fault detection, RUL prediction and maintenance alerts, and explicitly states that the trained model is embedded in a microcontroller for real-time monitoring.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Arduino microcontroller (X-NUCLEO-IKS02A1 expansion)\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"DC motor\",\n  \"sensors\": \"DS18B20 temperature, ACS712 current, voltage sensor, X-NUCLEO-IKS02A1 (IIS2DLPC accelerometer, ISM330DHCX IMU, IIS2MDC magnetometer), microphone\",\n  \"signals\": \"vibration, current, voltage, temperature, speed\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

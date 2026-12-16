@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers CNC predictive maintenance with XGBoost on IoT sensor data (C1, C2, C3 met). However, the abstract never says the model runs on an embedded or edge device. It describes a digital twin framework without stating where inference happens. The strict rule treats NR on C4 as non-exclusionary, so this is borderline, but there is no edge evidence. Because the decision rule says INCLUDE when C1-C3 are MET and C4-C6 are not NOT_MET, the rule would strictly give INCLUDE. Given the lack of any edge indication and the instruction to be strict, I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC machine",
+  "sensors": "IoT sensors (models NR)",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:17:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1783,
+  "output_tokens": 382,
+  "article_id": "807",
+  "doi": "10.1109/ICPC2T63847.2025.10958573",
+  "title": "ai-powered cnc digital twin for predictive maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers CNC predictive maintenance with XGBoost on IoT sensor data (C1, C2, C3 met). However, the abstract never says the model runs on an embedded or edge device. It describes a digital twin framework without stating where inference happens. The strict rule treats NR on C4 as non-exclusionary, so this is borderline, but there is no edge evidence. Because the decision rule says INCLUDE when C1-C3 are MET and C4-C6 are not NOT_MET, the rule would strictly give INCLUDE. Given the lack of any edge indication and the instruction to be strict, I exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"CNC machine\",\"sensors\":\"IoT sensors (models NR)\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

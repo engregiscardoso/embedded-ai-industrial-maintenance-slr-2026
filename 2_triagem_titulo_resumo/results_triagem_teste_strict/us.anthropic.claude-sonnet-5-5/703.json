@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study diagnoses faults in milling machines (manufacturing) from acoustic emission signals using pre-trained CNNs (EfficientNet-B0, InceptionV3), UMAP and k-NN, so C1-C3 are met. Embedded/edge deployment is not stated (only 'computationally efficient' and 'potential for real-time monitoring'), so C4 is NR, which is not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "milling machine (tool and machine faults)",
+  "sensors": "acoustic emission sensor (model NR)",
+  "signals": "acoustic emission (scalograms via CWT, spectrograms via STFT)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:13:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1904,
+  "output_tokens": 353,
+  "article_id": "703",
+  "doi": "10.1109/ACCESS.2025.3578248",
+  "title": "advanced fault diagnosis in milling machines using acoustic emission and transfer learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study diagnoses faults in milling machines (manufacturing) from acoustic emission signals using pre-trained CNNs (EfficientNet-B0, InceptionV3), UMAP and k-NN, so C1-C3 are met. Embedded/edge deployment is not stated (only 'computationally efficient' and 'potential for real-time monitoring'), so C4 is NR, which is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"milling machine (tool and machine faults)\",\"sensors\":\"acoustic emission sensor (model NR)\",\"signals\":\"acoustic emission (scalograms via CWT, spectrograms via STFT)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

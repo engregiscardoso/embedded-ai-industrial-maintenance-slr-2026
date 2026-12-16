@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study evaluates machine-learning models for predictive maintenance and fault monitoring of a DC motor, reporting model performance and an experimental setup. It states that the trained model is embedded in a microcontroller for real-time monitoring; the publication’s peer-review status is not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Microcontroller (specific model NR; Arduino is mentioned for sensor interfacing)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC motor (bearing vibration monitored)",
+  "sensors": "DS18B20 temperature sensor; ACS712 current sensor; X-NUCLEO-IKS02A1 accelerometer module; microphone and industrial motion MEMS sensors also mentioned",
+  "signals": "temperature, current, voltage, vibration, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:33-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "465",
+  "title": "a hybrid framework of iot and machine learning for predictive analytics of a dc motor",
+  "file": "a hybrid framework of iot and machine learning for predictive analytics of a dc motor.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHOD",
+    "results: 3. RESULTS AND DISCUSSION",
+    "conclusion: 4. CONCLUSION"
+  ],
+  "chars_sent": 20775,
+  "truncated": false,
+  "input_tokens": 4878,
+  "output_tokens": 814,
+  "usage": {
+    "input_tokens": 4878,
+    "output_tokens": 814,
+    "estimated_cost_usd": 0.000895,
+    "latency_s": 7.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study evaluates machine-learning models for predictive maintenance and fault monitoring of a DC motor, reporting model performance and an experimental setup. It states that the trained model is embedded in a microcontroller for real-time monitoring; the publication’s peer-review status is not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Microcontroller (specific model NR; Arduino is mentioned for sensor interfacing)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DC motor (bearing vibration monitored)\",\"sensors\":\"DS18B20 temperature sensor; ACS712 current sensor; X-NUCLEO-IKS02A1 accelerometer module; microphone and industrial motion MEMS sensors also mentioned\",\"signals\":\"temperature, current, voltage, vibration, speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

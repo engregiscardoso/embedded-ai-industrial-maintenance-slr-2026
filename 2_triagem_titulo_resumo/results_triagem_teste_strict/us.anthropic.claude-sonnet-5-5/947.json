@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The paper proposes a CNN-BLSTM model for fault prognosis of industrial machinery in Industry 4.0, so C1, C2 and C3 are met. However, the abstract does not state edge or embedded inference (only a vague 'solitary chip computing' and embedded sensors) and does not state the data origin. Per the decision rule, NR in C4/C5/C6 alone would not exclude, but the weak C3 evidence and the fault-oriented focus rather than a clearly implemented model lead to a strict exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (generic)",
+  "sensors": "temperature, vibration, pressure sensors",
+  "signals": "temperature, vibration, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:23:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1921,
+  "output_tokens": 378,
+  "article_id": "947",
+  "doi": "10.1007/s13198-022-01777-0",
+  "title": "machine learning based fault-oriented predictive maintenance in industry 4.0",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The paper proposes a CNN-BLSTM model for fault prognosis of industrial machinery in Industry 4.0, so C1, C2 and C3 are met. However, the abstract does not state edge or embedded inference (only a vague 'solitary chip computing' and embedded sensors) and does not state the data origin. Per the decision rule, NR in C4/C5/C6 alone would not exclude, but the weak C3 evidence and the fault-oriented focus rather than a clearly implemented model lead to a strict exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (generic)\",\"sensors\":\"temperature, vibration, pressure sensors\",\"signals\":\"temperature, vibration, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

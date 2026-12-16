@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The article presents predictive maintenance and industrial analytics in SAP/manufacturing as the application, and describes implemented LLM workflows and predictive models including Random Forest regression. It claims evaluation on real-world SAP industrial datasets, but does not report where inference runs or identify embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "vibration (mentioned as an example prompt; no evaluated signal specified)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:04-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "601",
+  "title": "enhancing sap predictive maintenance and industrial analytics with llm-driven automation",
+  "file": "enhancing sap predictive maintenance and industrial analytics with llm-driven automation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. METHODOLOGY: INTEGRATING LANGUAGE MODELS WITH EXTERNAL TOOLS",
+    "method: III. WORKFLOW EXECUTION",
+    "method: VI. FUTURE WORK",
+    "results: IV. RESULTS AND DISCUSSION",
+    "results: V. DISCUSSION AND PRACTICAL IMPLICATIONS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 20837,
+  "truncated": false,
+  "input_tokens": 4678,
+  "output_tokens": 775,
+  "usage": {
+    "input_tokens": 4678,
+    "output_tokens": 775,
+    "estimated_cost_usd": 0.000855,
+    "latency_s": 6.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The article presents predictive maintenance and industrial analytics in SAP/manufacturing as the application, and describes implemented LLM workflows and predictive models including Random Forest regression. It claims evaluation on real-world SAP industrial datasets, but does not report where inference runs or identify embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"vibration (mentioned as an example prompt; no evaluated signal specified)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

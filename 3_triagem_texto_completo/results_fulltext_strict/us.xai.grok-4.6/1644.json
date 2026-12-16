@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates an LSTM-ConvNeXt model for RUL prediction, multi-class fault classification and health-indicator monitoring on the real IMS bearing dataset in an explicit IIoT predictive-maintenance setting. Inference hardware is never stated, so C4 remains NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:07:49-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1644",
+  "title": "LSTM-Convnext Framework Using Multimodal Sensor Data for Predictive Maintenance in IIoT",
+  "file": "lstm-convnext framework using multimodal sensor data for predictive maintenance in iiot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATED CONTENT",
+    "method: III. PREDICITVE MAINTENANCE IN IIOT SYSTEM",
+    "method: IV. PROPOSED LSTM- CONVNEXT FRAMEWORK",
+    "results: V. RESULTS AND DISCUSSIONS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 20009,
+  "truncated": false,
+  "input_tokens": 4944,
+  "output_tokens": 4776,
+  "usage": {
+    "input_tokens": 4944,
+    "output_tokens": 4776,
+    "estimated_cost_usd": 0.042398,
+    "latency_s": 41.8
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates an LSTM-ConvNeXt model for RUL prediction, multi-class fault classification and health-indicator monitoring on the real IMS bearing dataset in an explicit IIoT predictive-maintenance setting. Inference hardware is never stated, so C4 remains NR and does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing\",\n  \"sensors\": \"accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

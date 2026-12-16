@@ -1,0 +1,49 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper presents and experimentally evaluates an IIoT industrial power-supply platform whose central diagnostic function is an on-device quantized neural network for electrical/environmental fault classification (96.7 % accuracy), satisfying industrial context, maintenance-oriented diagnosis, implemented ML, embedded inference on STM32H7, and real-bench validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H7 microcontroller (ESP32 used only as TLS gateway)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial AC-DC power supply (60 W isolated flyback)",
+  "sensors": "AC/DC voltage and current sensors, RTD temperature, digital humidity sensor",
+  "signals": "voltage, current, temperature, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:27:40-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "68",
+  "title": "a secure industrial iot power supply architecture with embedded machine learning",
+  "file": "a secure industrial iot power supply architecture with embedded machine learning.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 27430,
+  "truncated": false,
+  "input_tokens": 6822,
+  "output_tokens": 2606,
+  "usage": {
+    "input_tokens": 6822,
+    "output_tokens": 2606,
+    "estimated_cost_usd": 0.032208,
+    "latency_s": 17.0
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper presents and experimentally evaluates an IIoT industrial power-supply platform whose central diagnostic function is an on-device quantized neural network for electrical/environmental fault classification (96.7 % accuracy), satisfying industrial context, maintenance-oriented diagnosis, implemented ML, embedded inference on STM32H7, and real-bench validation.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"STM32H7 microcontroller (ESP32 used only as TLS gateway)\",\n \"inference_location\": \"device\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"industrial AC-DC power supply (60 W isolated flyback)\",\n \"sensors\": \"AC/DC voltage and current sensors, RTD temperature, digital humidity sensor\",\n \"signals\": \"voltage, current, temperature, humidity\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

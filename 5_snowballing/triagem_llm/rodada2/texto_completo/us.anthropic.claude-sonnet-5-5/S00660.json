@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies federated learning with CAE and a classifier to bearing fault diagnosis in an industrial setting. It uses a rail-transit transmission test bench and the Paderborn dataset. Clients are Jetson TX1 edge nodes that train the CAEs and run the encoder and classifier for diagnosis, while the server trains the GFDC.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson TX1 (clients/edge nodes); server with RTX 2060 GPU",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (rail transit transmission fault simulation platform; Paderborn bearing test rig)",
+  "sensors": "vibration transducer (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00660",
+  "title": "fedcae: a new federated learning framework for edge-cloud collaboration based machine fault diagnosis",
+  "file": "S00660 - fedcae a new federated learning framework for edge-cloud collaboration based machine fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROBLEM STATEMENT",
+    "method: III. PROPOSED FRAMEWORK",
+    "method: IV. CASE STUDY I",
+    "method: V. CASE STUDY II",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 45508,
+  "truncated": false,
+  "input_tokens": 18295,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 18295,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.04023,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies federated learning with CAE and a classifier to bearing fault diagnosis in an industrial setting. It uses a rail-transit transmission test bench and the Paderborn dataset. Clients are Jetson TX1 edge nodes that train the CAEs and run the encoder and classifier for diagnosis, while the server trains the GFDC.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson TX1 (clients/edge nodes); server with RTX 2060 GPU\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (rail transit transmission fault simulation platform; Paderborn bearing test rig)\",\"sensors\":\"vibration transducer (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

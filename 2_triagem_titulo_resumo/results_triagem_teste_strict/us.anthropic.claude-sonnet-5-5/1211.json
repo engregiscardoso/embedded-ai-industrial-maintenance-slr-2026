@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract describes an IoT framework for predictive maintenance in production environments, with ML models tested on open-source datasets (C1, C2, C3 MET). It never states that inference runs on embedded or edge hardware, so C4 is NR. The framework also looks like a general platform with dashboard and digital twin, with no evidence of edge deployment. Under the decision rule, NR on C4 alone would not exclude, but the core requirement of embedded/edge AI is not evidenced, and this is a strict review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engine, hydraulic system",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:33:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1802,
+  "output_tokens": 344,
+  "article_id": "1211",
+  "doi": "10.1007/978-3-030-85577-2_54",
+  "title": "predictive maintenance framework for production environments using digital twin",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract describes an IoT framework for predictive maintenance in production environments, with ML models tested on open-source datasets (C1, C2, C3 MET). It never states that inference runs on embedded or edge hardware, so C4 is NR. The framework also looks like a general platform with dashboard and digital twin, with no evidence of edge deployment. Under the decision rule, NR on C4 alone would not exclude, but the core requirement of embedded/edge AI is not evidenced, and this is a strict review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engine, hydraulic system\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

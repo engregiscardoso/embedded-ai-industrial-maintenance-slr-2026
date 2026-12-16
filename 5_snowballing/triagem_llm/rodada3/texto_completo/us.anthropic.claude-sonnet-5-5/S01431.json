@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A CNN estimates milling tool wear from vibration (STFT) data recorded on a real CNC machine. It is deployed as an HLS accelerator on an FPGA with a RISC-V microcontroller, i.e. embedded inference, and the work is framed as predictive maintenance and condition monitoring. Validation uses real experimental data (795 recordings).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Digilent NexysVideo FPGA with AIRISC RISC-V microcontroller and HLS CNN coprocessor accelerator",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC milling machine tool (Hermle C30u), tool wear",
+  "sensors": "Analog Devices CN-0532 board with ADXL1002 MEMS accelerometer and AD8541 amplifier",
+  "signals": "vibration (acceleration), STFT spectra",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01431",
+  "title": "hardware accelerators for a convolutional neural network in condition monitoring of cnc machines",
+  "file": "S01431 - hardware accelerators for a convolutional neural network in condition monitoring of cnc machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSIONS AND OUTLOOK"
+  ],
+  "chars_sent": 13178,
+  "truncated": false,
+  "input_tokens": 6256,
+  "output_tokens": 408,
+  "usage": {
+    "input_tokens": 6256,
+    "output_tokens": 408,
+    "estimated_cost_usd": 0.016592,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A CNN estimates milling tool wear from vibration (STFT) data recorded on a real CNC machine. It is deployed as an HLS accelerator on an FPGA with a RISC-V microcontroller, i.e. embedded inference, and the work is framed as predictive maintenance and condition monitoring. Validation uses real experimental data (795 recordings).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Digilent NexysVideo FPGA with AIRISC RISC-V microcontroller and HLS CNN coprocessor accelerator\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC milling machine tool (Hermle C30u), tool wear\",\"sensors\":\"Analog Devices CN-0532 board with ADXL1002 MEMS accelerometer and AD8541 amplifier\",\"signals\":\"vibration (acceleration), STFT spectra\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

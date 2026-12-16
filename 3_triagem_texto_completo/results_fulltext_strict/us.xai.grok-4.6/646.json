@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper targets wind-turbine predictive maintenance via acoustic classification of operational states, implements and evaluates a fine-tuned wav2vec model under both centralized and federated training, and describes local processing plus real-time anomaly detection on edge/SBC devices using a public real-world acoustic dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Single Board Computer",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "wind turbine (blades)",
+  "sensors": "microphone",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:04:50-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "646",
+  "title": "federated learning at the edge for wind turbine predictive maintenance",
+  "file": "Federated_Learning_at_the_Edge_for_Wind_Turbine_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL PROCEDURE",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 30079,
+  "truncated": false,
+  "input_tokens": 6608,
+  "output_tokens": 2456,
+  "usage": {
+    "input_tokens": 6608,
+    "output_tokens": 2456,
+    "estimated_cost_usd": 0.030747,
+    "latency_s": 16.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper targets wind-turbine predictive maintenance via acoustic classification of operational states, implements and evaluates a fine-tuned wav2vec model under both centralized and federated training, and describes local processing plus real-time anomaly detection on edge/SBC devices using a public real-world acoustic dataset.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Single Board Computer\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"wind turbine (blades)\",\n  \"sensors\": \"microphone\",\n  \"signals\": \"acoustic\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

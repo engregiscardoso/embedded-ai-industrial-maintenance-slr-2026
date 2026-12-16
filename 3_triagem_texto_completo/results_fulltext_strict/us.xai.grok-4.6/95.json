@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates XGBoost, MLP and Isolation Forest models for binary classification of production status (Running vs Maintenance) and anomaly detection on the public Real-Time IoT-Driven Production System telemetry dataset in an Industry 4.0 / manufacturing setting. C4 and C6 are unreported but not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "production machines",
+  "sensors": "temperature, vibration, power consumption, pressure, cycle time, error rate, material flow rate",
+  "signals": "temperature, vibration, power, pressure, cycle time, error rate, downtime, efficiency",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:42-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "95",
+  "title": "real-time telemetry modernization using distributed stream analytics for global product monitoring systems",
+  "file": "real-time telemetry modernization using distributed stream analytics for global product monitoring systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 21893,
+  "truncated": false,
+  "input_tokens": 5496,
+  "output_tokens": 3002,
+  "usage": {
+    "input_tokens": 5496,
+    "output_tokens": 3002,
+    "estimated_cost_usd": 0.031904,
+    "latency_s": 20.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates XGBoost, MLP and Isolation Forest models for binary classification of production status (Running vs Maintenance) and anomaly detection on the public Real-Time IoT-Driven Production System telemetry dataset in an Industry 4.0 / manufacturing setting. C4 and C6 are unreported but not violated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"production machines\",\n  \"sensors\": \"temperature, vibration, power consumption, pressure, cycle time, error rate, material flow rate\",\n  \"signals\": \"temperature, vibration, power, pressure, cycle time, error rate, downtime, efficiency\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

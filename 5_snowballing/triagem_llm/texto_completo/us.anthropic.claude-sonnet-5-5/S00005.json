@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Backpropagation neural networks run on-sensor on Jennic JN5139 microcontroller nodes for induction motor fault diagnosis (loose feet, imbalance, load change) on a physical test bench. Training was done offline and the weights were embedded on the nodes. Real experimental vibration and current data were used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jennic JN5139 wireless microcontroller nodes (32-bit RISC, 96 kB RAM)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "single-phase induction motor with DC generator load",
+  "sensors": "ADXL335 MEMS accelerometer, DIGITECH OM-1565 current transformer",
+  "signals": "vibration, stator current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:18:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00005",
+  "title": "novel industrial wireless sensor networks for machine condition monitoring and fault diagnosis",
+  "file": "S00005 - novel industrial wireless sensor networks for machine condition monitoring and fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE AND IMPLEMENTATION",
+    "results: IV. EXPERIMENTAL VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 40822,
+  "truncated": false,
+  "input_tokens": 15613,
+  "output_tokens": 358,
+  "usage": {
+    "input_tokens": 15613,
+    "output_tokens": 358,
+    "estimated_cost_usd": 0.034806,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Backpropagation neural networks run on-sensor on Jennic JN5139 microcontroller nodes for induction motor fault diagnosis (loose feet, imbalance, load change) on a physical test bench. Training was done offline and the weights were embedded on the nodes. Real experimental vibration and current data were used.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Jennic JN5139 wireless microcontroller nodes (32-bit RISC, 96 kB RAM)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"single-phase induction motor with DC generator load\",\"sensors\":\"ADXL335 MEMS accelerometer, DIGITECH OM-1565 current transformer\",\"signals\":\"vibration, stator current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

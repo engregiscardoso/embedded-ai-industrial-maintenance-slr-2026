@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A low-cost embedded system (NUCLEO-H7A3ZI-Q, ARM Cortex-M) runs a KNN machine-learning algorithm to detect and classify PMSM stator interturn faults from phase currents. It was validated experimentally on a 2.5 kW PMSM, so the industrial, maintenance, AI and embedded criteria are all met. Experimental tests indicate real bench data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NUCLEO-H7A3ZI-Q (ARM Cortex-M7 microcontroller)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "2.5 kW permanent-magnet synchronous motor (stator windings)",
+  "sensors": "LEM LESR 6-NP current transducers on a custom PCB",
+  "signals": "stator phase currents",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:13:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1893,
+  "output_tokens": 388,
+  "article_id": "S01461",
+  "doi": "10.3390/electronics13152975",
+  "title": "Low-Cost Microcontroller-Based System for Condition Monitoring of Permanent-Magnet Synchronous Motor Stator Windings",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A low-cost embedded system (NUCLEO-H7A3ZI-Q, ARM Cortex-M) runs a KNN machine-learning algorithm to detect and classify PMSM stator interturn faults from phase currents. It was validated experimentally on a 2.5 kW PMSM, so the industrial, maintenance, AI and embedded criteria are all met. Experimental tests indicate real bench data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NUCLEO-H7A3ZI-Q (ARM Cortex-M7 microcontroller)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"2.5 kW permanent-magnet synchronous motor (stator windings)\",\"sensors\":\"LEM LESR 6-NP current transducers on a custom PCB\",\"signals\":\"stator phase currents\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

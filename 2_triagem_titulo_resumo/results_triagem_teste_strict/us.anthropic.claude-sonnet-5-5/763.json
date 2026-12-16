@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract shows an industrial IIoT setting (C1), fault detection and predictive maintenance as the focus (C2), and SVM, KNN and random forest actually implemented (C3). It never states that inference runs on edge or embedded hardware, and the system is described only as an IIoT architecture. Because C4 is NR, the core embedded/edge requirement is not visible, so the strict reading is to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial equipment (generic)",
+  "sensors": "temperature, pressure, vibration, humidity sensors",
+  "signals": "temperature, pressure, vibration, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:15:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1819,
+  "output_tokens": 339,
+  "article_id": "763",
+  "doi": "10.1109/ICAAIC64647.2025.11331151",
+  "title": "industrial iot architecture for equipment health monitoring and predictive fault detection using ml models",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract shows an industrial IIoT setting (C1), fault detection and predictive maintenance as the focus (C2), and SVM, KNN and random forest actually implemented (C3). It never states that inference runs on edge or embedded hardware, and the system is described only as an IIoT architecture. Because C4 is NR, the core embedded/edge requirement is not visible, so the strict reading is to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial equipment (generic)\",\"sensors\":\"temperature, pressure, vibration, humidity sensors\",\"signals\":\"temperature, pressure, vibration, humidity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Predictive maintenance (RUL classification) for industrial assembly equipment uses an LR-Stacking ensemble of LGBM, ET and RF. Training and prediction run on edge servers, with voting fusion via smart contracts. Real data come from an initiating-explosive product manufacturer. The edge servers are GPU-equipped PCs rather than microcontrollers, but the text states edge deployment, which is enough for C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge servers (Intel i5-10400F, GTX 1660 6GB, 8GB RAM)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Initiating explosive product assembly equipment (10 machines)",
+  "sensors": "NR (servo speed, acceleration, pulses, motor torque, angular velocity sensors; no models given)",
+  "signals": "control parameters, servo speed, acceleration, pulses, motor torque, processing time, angular velocity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "936",
+  "title": "blockchain-of-things-based edge learning contracts for federated predictive maintenance toward resilient manufacturing",
+  "file": "Blockchain-of-Things-Based Edge Learning Contracts for Federated Predictive Maintenance Toward Resilient Manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. FRAMEWORK OF BOT MIDDLEWARE PLATFORM",
+    "method: IV. KEY ENABLERS",
+    "method: V. PROTOTYPE SYSTEM AND A CASE STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 54366,
+  "truncated": false,
+  "input_tokens": 19529,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 19529,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.043358,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Predictive maintenance (RUL classification) for industrial assembly equipment uses an LR-Stacking ensemble of LGBM, ET and RF. Training and prediction run on edge servers, with voting fusion via smart contracts. Real data come from an initiating-explosive product manufacturer. The edge servers are GPU-equipped PCs rather than microcontrollers, but the text states edge deployment, which is enough for C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge servers (Intel i5-10400F, GTX 1660 6GB, 8GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Initiating explosive product assembly equipment (10 machines)\",\"sensors\":\"NR (servo speed, acceleration, pulses, motor torque, angular velocity sensors; no models given)\",\"signals\":\"control parameters, servo speed, acceleration, pulses, motor torque, processing time, angular velocity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

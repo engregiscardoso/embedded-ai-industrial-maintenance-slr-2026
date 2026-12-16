@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The paper implements LSTM and RNN models for predictive maintenance of aircraft engines but validates exclusively on the NASA C-MAPSS dataset, which the text itself describes as simulated aircraft sensor data. This violates the real-data requirement of C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft engines (turbofan)",
+  "sensors": "21 sensors (temperature, pressure, speed, air ratio)",
+  "signals": "temperature, pressure, speed, air ratio",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:55:39-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1496",
+  "title": "IoT Enabled Predictive Maintenance in Aviation using LSTM and RNN Models",
+  "file": "iot enabled predictive maintenance in aviation using lstm and rnn models.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 16654,
+  "truncated": false,
+  "input_tokens": 4099,
+  "output_tokens": 2717,
+  "usage": {
+    "input_tokens": 4099,
+    "output_tokens": 2717,
+    "estimated_cost_usd": 0.02695,
+    "latency_s": 21.1
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The paper implements LSTM and RNN models for predictive maintenance of aircraft engines but validates exclusively on the NASA C-MAPSS dataset, which the text itself describes as simulated aircraft sensor data. This violates the real-data requirement of C5.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"aircraft engines (turbofan)\",\n  \"sensors\": \"21 sensors (temperature, pressure, speed, air ratio)\",\n  \"signals\": \"temperature, pressure, speed, air ratio\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

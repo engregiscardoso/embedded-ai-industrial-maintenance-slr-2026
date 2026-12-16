@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A lightweight 2D-CNN is deployed on an edge computation board (TensorRT) for real-time open-circuit fault diagnosis of ANPC inverters in PMSM drives. It is verified experimentally on a physical platform. Fault diagnosis is the central focus, so C1-C4 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge computation board (TensorRT-accelerated; specific model not stated)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "3L-ANPC inverter in PMSM drive system",
+  "sensors": "NR",
+  "signals": "NR (multisource fused electrical signals, likely current/voltage)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:22:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1857,
+  "output_tokens": 334,
+  "article_id": "S01654",
+  "doi": "10.1109/tie.2025.3549086",
+  "title": "Real-Time Diagnosis of Multiple Open-Circuit Faults in ANPC Inverters Based on Lightweight Deployment of Edge 2D-CNN",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A lightweight 2D-CNN is deployed on an edge computation board (TensorRT) for real-time open-circuit fault diagnosis of ANPC inverters in PMSM drives. It is verified experimentally on a physical platform. Fault diagnosis is the central focus, so C1-C4 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge computation board (TensorRT-accelerated; specific model not stated)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3L-ANPC inverter in PMSM drive system\",\"sensors\":\"NR\",\"signals\":\"NR (multisource fused electrical signals, likely current/voltage)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

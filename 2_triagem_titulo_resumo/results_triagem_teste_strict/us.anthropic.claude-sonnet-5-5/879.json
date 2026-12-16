@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study covers CNC lathe monitoring with LSTM/GRU RUL prognostics for predictive maintenance. However, the microcontroller nodes only collect data at the edge, and the analytics are cloud-hosted via a LoRa gateway, so inference does not run on constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Microcontroller-based LoRa transceivers (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC lathe machine",
+  "sensors": "NR",
+  "signals": "multi-dimensional sensor telemetry",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:38:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1863,
+  "output_tokens": 305,
+  "article_id": "879",
+  "doi": "10.1109/ICoICI65217.2025.11252543",
+  "title": "lora-driven deep learning system for real-time cnc machine monitoring and predictive maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study covers CNC lathe monitoring with LSTM/GRU RUL prognostics for predictive maintenance. However, the microcontroller nodes only collect data at the edge, and the analytics are cloud-hosted via a LoRa gateway, so inference does not run on constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Microcontroller-based LoRa transceivers (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"CNC lathe machine\",\"sensors\":\"NR\",\"signals\":\"multi-dimensional sensor telemetry\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

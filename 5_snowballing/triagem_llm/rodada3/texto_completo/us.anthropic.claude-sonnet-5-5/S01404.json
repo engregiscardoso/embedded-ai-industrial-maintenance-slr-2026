@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A MobileNetV3-Small is implemented to classify bearing faults (inner race, outer race, ball) from vibration data from an experimental test bench, aimed at microcontroller deployment in IoT smart sensors. Data are real bench measurements from accelerometers, although they emulate fault signals. Embedded deployment is argued from memory and MAC estimates, with no on-device run reported, but the text frames it as edge/embedded, so C4 is treated as met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Not deployed; STM32 Disco boards (microcontroller with external RAM) suggested as a target",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "roller bearing (SKF 6205-2RS) emulated on a loudspeaker-based test bench",
+  "sensors": "B&K 4326A triaxial piezoelectric accelerometer; two triaxial MEMS accelerometers based on ADXL1005",
+  "signals": "vibration (converted to 64x64 grayscale images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01404",
+  "title": "a mobilenet neural network model for fault diagnosis in roller bearings",
+  "file": "S01404 - a mobilenet neural network model for fault diagnosis in roller bearings.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. BEARING FAULT EMULATOR",
+    "method: III. DATASET GENERATION",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSIONS"
+  ],
+  "chars_sent": 27622,
+  "truncated": false,
+  "input_tokens": 11226,
+  "output_tokens": 449,
+  "usage": {
+    "input_tokens": 11226,
+    "output_tokens": 449,
+    "estimated_cost_usd": 0.026942,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A MobileNetV3-Small is implemented to classify bearing faults (inner race, outer race, ball) from vibration data from an experimental test bench, aimed at microcontroller deployment in IoT smart sensors. Data are real bench measurements from accelerometers, although they emulate fault signals. Embedded deployment is argued from memory and MAC estimates, with no on-device run reported, but the text frames it as edge/embedded, so C4 is treated as met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Not deployed; STM32 Disco boards (microcontroller with external RAM) suggested as a target\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"roller bearing (SKF 6205-2RS) emulated on a loudspeaker-based test bench\",\"sensors\":\"B&K 4326A triaxial piezoelectric accelerometer; two triaxial MEMS accelerometers based on ADXL1005\",\"signals\":\"vibration (converted to 64x64 grayscale images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

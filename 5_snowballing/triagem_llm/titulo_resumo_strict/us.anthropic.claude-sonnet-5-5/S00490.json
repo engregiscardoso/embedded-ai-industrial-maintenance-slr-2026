@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1,C2,C3 evaluated",
+  "justification": "The study applies SVM for predictive maintenance of robots in manufacturing, which meets C1, C2 and C3. However, the abstract does not state whether inference runs on edge or embedded hardware, mentioning only 'real-time deployment' and 'computational overhead'. The data origin is also not stated. Under the decision rule, NR on C4 and C5 does not by itself justify exclusion, so on a strict reading this is borderline. Edge/embedded is the review's focus and the abstract gives no indication of it, so I am excluding it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial robots",
+  "sensors": "NR",
+  "signals": "sensor data (unspecified)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:26:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1864,
+  "output_tokens": 368,
+  "article_id": "S00490",
+  "doi": "",
+  "title": "Predictive Maintenance Automation in Robot Manufacturing with Support Vector Machines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1,C2,C3 evaluated\",\"justification\":\"The study applies SVM for predictive maintenance of robots in manufacturing, which meets C1, C2 and C3. However, the abstract does not state whether inference runs on edge or embedded hardware, mentioning only 'real-time deployment' and 'computational overhead'. The data origin is also not stated. Under the decision rule, NR on C4 and C5 does not by itself justify exclusion, so on a strict reading this is borderline. Edge/embedded is the review's focus and the abstract gives no indication of it, so I am excluding it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial robots\",\"sensors\":\"NR\",\"signals\":\"sensor data (unspecified)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

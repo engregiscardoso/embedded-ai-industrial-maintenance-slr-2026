@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The GNN was trained and evaluated on a server with an RTX 3090 GPU, and nothing in the text indicates edge or embedded deployment, so C4 is NOT_MET. Validation used a public power system dataset with injected synthetic anomalies (voltage spikes, current drops, temperature surges), so the evaluation relies on synthetic faults and C5 is not satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "power equipment (transformers, generators, circuit breakers)",
+  "sensors": "NR",
+  "signals": "voltage, current, temperature, operational status",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "683",
+  "title": "graph neural network-based framework for intelligent monitoring and anomaly detection in power equipment using multi-source data",
+  "file": "graph neural network-based framework for intelligent monitoring and anomaly detection in power equipment using multi-sou.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. REVIEW OF EXISTING METHODS",
+    "method: III. PROPOSED ANOMALY DETECTION MODEL",
+    "results: IV. EXPERIMENTAL EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 19855,
+  "truncated": false,
+  "input_tokens": 8291,
+  "output_tokens": 332,
+  "usage": {
+    "input_tokens": 8291,
+    "output_tokens": 332,
+    "estimated_cost_usd": 0.019902,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The GNN was trained and evaluated on a server with an RTX 3090 GPU, and nothing in the text indicates edge or embedded deployment, so C4 is NOT_MET. Validation used a public power system dataset with injected synthetic anomalies (voltage spikes, current drops, temperature surges), so the evaluation relies on synthetic faults and C5 is not satisfied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"power equipment (transformers, generators, circuit breakers)\",\"sensors\":\"NR\",\"signals\":\"voltage, current, temperature, operational status\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

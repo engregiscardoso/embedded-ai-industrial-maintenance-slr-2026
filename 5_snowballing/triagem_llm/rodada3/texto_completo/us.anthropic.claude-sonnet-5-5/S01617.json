@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4, C5",
+  "justification": "The paper proposes a spatio-temporal attention PINN for RUL prediction and tests it only on the simulated C-MAPSS dataset, with training on an RTX 4090 GPU. No embedded or edge deployment is mentioned, and validation uses simulated data only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft turbofan engines (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series (temperature, pressure, fan speed, etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:38:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01617",
+  "title": "spatio-temporal attention-based hidden physics-informed neural network for remaining useful life prediction",
+  "file": "S01617 - spatio-temporal attention-based hidden physics-informed neural network for remaining useful life prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Experiment",
+    "method: 4. Ablation study",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 33451,
+  "truncated": false,
+  "input_tokens": 13606,
+  "output_tokens": 308,
+  "usage": {
+    "input_tokens": 13606,
+    "output_tokens": 308,
+    "estimated_cost_usd": 0.030292,
+    "latency_s": 2.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4, C5\",\"justification\":\"The paper proposes a spatio-temporal attention PINN for RUL prediction and tests it only on the simulated C-MAPSS dataset, with training on an RTX 4090 GPU. No embedded or edge deployment is mentioned, and validation uses simulated data only.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"aircraft turbofan engines (C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series (temperature, pressure, fan speed, etc.)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

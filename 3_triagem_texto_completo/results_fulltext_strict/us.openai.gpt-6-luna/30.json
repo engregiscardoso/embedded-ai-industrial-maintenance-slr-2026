@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies SCINet split learning to predictive maintenance and fault classification of AC motors in an IIoT/manufacturing context. It describes local model feature extraction on edge devices with the remaining model processing and classification on the cloud, and evaluates the approach using sensor data from the motor system; peer-review status is not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge devices for AC motor clients; specific hardware not reported",
+  "inference_location": "edge + cloud (split model; cloud completes classification)",
+  "training_location": "edge + cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC motors",
+  "sensors": "Vibration, current, object temperature, ambient temperature; models not reported",
+  "signals": "Vibration, current, temperature, ambient temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:01-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "30",
+  "title": "split learning for predictive maintenance in industrial internet of things",
+  "file": "Split Learning for Predictive Maintenance in Industrial Internet of Things.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 METHODOLOGIES",
+    "method: 4 PROPOSED SYSTEM DESIGN",
+    "results: 5 RESULTS AND DISCUSSION",
+    "conclusion: 6 CONCLUSIONS"
+  ],
+  "chars_sent": 15909,
+  "truncated": false,
+  "input_tokens": 3882,
+  "output_tokens": 925,
+  "usage": {
+    "input_tokens": 3882,
+    "output_tokens": 925,
+    "estimated_cost_usd": 0.000851,
+    "latency_s": 8.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies SCINet split learning to predictive maintenance and fault classification of AC motors in an IIoT/manufacturing context. It describes local model feature extraction on edge devices with the remaining model processing and classification on the cloud, and evaluates the approach using sensor data from the motor system; peer-review status is not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge devices for AC motor clients; specific hardware not reported\",\"inference_location\":\"edge + cloud (split model; cloud completes classification)\",\"training_location\":\"edge + cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC motors\",\"sensors\":\"Vibration, current, object temperature, ambient temperature; models not reported\",\"signals\":\"Vibration, current, temperature, ambient temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

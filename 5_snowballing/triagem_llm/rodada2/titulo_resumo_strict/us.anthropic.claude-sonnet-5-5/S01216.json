@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Random Forest fault classification of an induction motor is deployed on a Raspberry Pi 4 edge platform. Data were collected experimentally from a real motor test bench with current, vibration, temperature and voltage sensors. Maintenance focus (fault diagnosis) and AI implementation are clear.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 with dual ADS1115 ADCs",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Three-phase induction motor (Crompton Greaves 3HP), bearing, stator winding",
+  "sensors": "SCT013-030 current, ADXL335 triaxial accelerometer, DS18B20 temperature, ZMPT101B voltage",
+  "signals": "vibration, current, voltage, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2027,
+  "output_tokens": 376,
+  "article_id": "S01216",
+  "doi": "10.62441/actainnovations.vi.2619",
+  "title": "REAL-TIME FAULT CLASSIFICATION OF THREE-PHASE INDUCTION MOTOR USING MULTI-SENSOR MONITORING AND MACHINE LEARNING",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Random Forest fault classification of an induction motor is deployed on a Raspberry Pi 4 edge platform. Data were collected experimentally from a real motor test bench with current, vibration, temperature and voltage sensors. Maintenance focus (fault diagnosis) and AI implementation are clear.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 with dual ADS1115 ADCs\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Three-phase induction motor (Crompton Greaves 3HP), bearing, stator winding\",\"sensors\":\"SCT013-030 current, ADXL335 triaxial accelerometer, DS18B20 temperature, ZMPT101B voltage\",\"signals\":\"vibration, current, voltage, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

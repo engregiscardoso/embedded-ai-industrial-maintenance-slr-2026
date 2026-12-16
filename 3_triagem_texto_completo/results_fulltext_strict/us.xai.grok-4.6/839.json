@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4,C5",
+  "justification": "The paper implements only an STM32-based CAN/SMS/GPS data-acquisition terminal; no AI/ML model is trained, deployed or evaluated (C3). The text explicitly states that AI inference occurs solely on the backend server and that the terminal performs no on-device inference (C4). All reported tests inject simulated faults rather than using real crane operational data (C5).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F103RBT6 (Cortex-M3)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "mobile crane",
+  "sensors": "CAN-bus sensors (torque, height, pressure, position), GPS (GM862-GPS)",
+  "signals": "CAN operational parameters (load, boom angle, engine status), GPS location",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:33:47-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "839",
+  "title": "ai-enabled design and implementation of a mobile crane monitoring communication terminal",
+  "file": "ai-enabled design and implementation of a mobile crane monitoring communication terminal.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Design of PL-LRC Vehicle Hardware Terminal",
+    "conclusion: 4 Conclusion"
+  ],
+  "chars_sent": 27754,
+  "truncated": false,
+  "input_tokens": 6797,
+  "output_tokens": 4182,
+  "usage": {
+    "input_tokens": 6797,
+    "output_tokens": 4182,
+    "estimated_cost_usd": 0.042555,
+    "latency_s": 29.7
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C3,C4,C5\",\n \"justification\": \"The paper implements only an STM32-based CAN/SMS/GPS data-acquisition terminal; no AI/ML model is trained, deployed or evaluated (C3). The text explicitly states that AI inference occurs solely on the backend server and that the terminal performs no on-device inference (C4). All reported tests inject simulated faults rather than using real crane operational data (C5).\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"NOT_MET\", \"C4\": \"NOT_MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"STM32F103RBT6 (Cortex-M3)\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"mobile crane\",\n \"sensors\": \"CAN-bus sensors (torque, height, pressure, position), GPS (GM862-GPS)\",\n \"signals\": \"CAN operational parameters (load, boom angle, engine status), GPS location\",\n \"maintenance_type\": \"NOT IDENTIFIED\"}"
+}

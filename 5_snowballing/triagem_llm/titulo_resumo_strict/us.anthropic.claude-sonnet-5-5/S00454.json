@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The abstract describes a sensor-to-cloud architecture in which the ESP32 acquires data and transmits it over MQTT to a Node-RED dashboard. It does not say the ANN inference runs on the embedded device, so the edge part appears to be data acquisition only. The context (EV powertrain test bench) and the ANN-based fault detection are otherwise valid.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (sensing/transmission)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "scaled-down EV powertrain (BLDC motor, coupling, gearbox)",
+  "sensors": "vibration, acoustic and current sensors (models NR)",
+  "signals": "vibration, acoustic, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:25:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2084,
+  "output_tokens": 352,
+  "article_id": "S00454",
+  "doi": "10.1016/j.hybadv.2026.100708",
+  "title": "A scalable IoT-integrated neural network approach for real-time fault detection in electric vehicle power trains",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The abstract describes a sensor-to-cloud architecture in which the ESP32 acquires data and transmits it over MQTT to a Node-RED dashboard. It does not say the ANN inference runs on the embedded device, so the edge part appears to be data acquisition only. The context (EV powertrain test bench) and the ANN-based fault detection are otherwise valid.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 (sensing/transmission)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"scaled-down EV powertrain (BLDC motor, coupling, gearbox)\",\"sensors\":\"vibration, acoustic and current sensors (models NR)\",\"signals\":\"vibration, acoustic, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

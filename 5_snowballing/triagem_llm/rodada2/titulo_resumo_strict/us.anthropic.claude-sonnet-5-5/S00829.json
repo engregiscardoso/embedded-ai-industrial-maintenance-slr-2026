@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system predicts cutting tool wear and RUL in machining, and a lightweight CNN-RF model runs on an edge device while CNN-LSTM runs in the cloud. Experiments were run in a real-world machining workshop, so inference is at least partly local and the data is real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (edge device, unspecified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "cutting tool (machining)",
+  "sensors": "NR",
+  "signals": "tooling condition signals compressed into 2D images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:25:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1926,
+  "output_tokens": 293,
+  "article_id": "S00829",
+  "doi": "10.1177/09544054221148776",
+  "title": "Distributed deep learning enabled prediction on cutting tool wear and remaining useful life",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system predicts cutting tool wear and RUL in machining, and a lightweight CNN-RF model runs on an edge device while CNN-LSTM runs in the cloud. Experiments were run in a real-world machining workshop, so inference is at least partly local and the data is real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (edge device, unspecified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"cutting tool (machining)\",\"sensors\":\"NR\",\"signals\":\"tooling condition signals compressed into 2D images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

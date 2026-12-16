@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial fault diagnosis of beam pumping units using an LSTM network, validated on real data from 45 oil wells. However, the model is only described as lightweight (FLOPs and parameters) and was trained and tested on an RTX 2080 GPU workstation. The text never reports deployment on embedded or edge hardware, and the data are fed into a 'data analysis system', so no edge inference is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an NVIDIA RTX 2080 GPU workstation)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "beam pumping units (oilfield)",
+  "sensors": "accelerometer and dynamometer (load) at the suspension point; models NR",
+  "signals": "acceleration (converted to displacement) and load time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01577",
+  "title": "a lightweight fault diagnosis method of beam pumping units based on dynamic warping matching and parallel deep network",
+  "file": "S01577 - a lightweight fault diagnosis method of beam pumping units based on dynamic warping matching and parallel deep network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DATA PREPROCESSING",
+    "method: III. FAULT DIAGNOSIS BASED ON PARALLEL DEEP NEURAL NETWORK",
+    "results: IV. EXPERIMENTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 46197,
+  "truncated": false,
+  "input_tokens": 18780,
+  "output_tokens": 383,
+  "usage": {
+    "input_tokens": 18780,
+    "output_tokens": 383,
+    "estimated_cost_usd": 0.04139,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial fault diagnosis of beam pumping units using an LSTM network, validated on real data from 45 oil wells. However, the model is only described as lightweight (FLOPs and parameters) and was trained and tested on an RTX 2080 GPU workstation. The text never reports deployment on embedded or edge hardware, and the data are fed into a 'data analysis system', so no edge inference is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an NVIDIA RTX 2080 GPU workstation)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"beam pumping units (oilfield)\",\"sensors\":\"accelerometer and dynamometer (load) at the suspension point; models NR\",\"signals\":\"acceleration (converted to displacement) and load time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

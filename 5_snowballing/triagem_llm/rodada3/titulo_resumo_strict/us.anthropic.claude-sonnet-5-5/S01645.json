@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study detects inter-turn short-circuit faults in industrial induction motors from phase currents using an MLP, reaching 93.18% accuracy. The network is implemented on a low-cost FPGA board for standalone, online, in situ processing, so inference is embedded. The data appear to be measured on real motors, although the abstract does not say so explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Low-cost, low-range FPGA board",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Induction motor (winding turn short-circuit)",
+  "sensors": "Phase current measurement (non-invasive, models NR)",
+  "signals": "Phase currents",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:22:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1967,
+  "output_tokens": 330,
+  "article_id": "S01645",
+  "doi": "10.3390/pr13030815",
+  "title": "Detection of Short-Circuit Faults in Induction Motor Winding Turns Using a Neural Network and Its Implementation in FPGA",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study detects inter-turn short-circuit faults in industrial induction motors from phase currents using an MLP, reaching 93.18% accuracy. The network is implemented on a low-cost FPGA board for standalone, online, in situ processing, so inference is embedded. The data appear to be measured on real motors, although the abstract does not say so explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Low-cost, low-range FPGA board\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Induction motor (winding turn short-circuit)\",\"sensors\":\"Phase current measurement (non-invasive, models NR)\",\"signals\":\"Phase currents\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

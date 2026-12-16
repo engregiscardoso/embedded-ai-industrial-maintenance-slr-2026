@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial-style gearbox fault diagnosis with a CNN (CF-Net) validated on lab bench current data and the CWRU dataset. However, all training and inference ran on a PC with an RTX2080 GPU, and no embedded or edge deployment is reported. 'Lightweight' refers to parameter count to avoid overfitting, not to deployment on constrained hardware, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (PC with NVIDIA RTX2080 GPU, Xeon CPU used)",
+  "inference_location": "workstation/PC (not edge)",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor with one-stage gearbox (gear wear/pitting); CWRU motor bearings",
+  "sensors": "LTS 6-NP Hall effect current transducer, NI 9234 DAQ; CWRU accelerometer",
+  "signals": "stator current; vibration (CWRU)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01419",
+  "title": "a current-based fault diagnosis method for rotating machinery with limited training samples",
+  "file": "S01419 - a current-based fault diagnosis method for rotating machinery with limited training samples.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. THEORETICAL FOUNDATION",
+    "method: III. PROPOSED DIAGNOSIS METHOD",
+    "results: IV. EXPERIMENT RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 52791,
+  "truncated": false,
+  "input_tokens": 20572,
+  "output_tokens": 421,
+  "usage": {
+    "input_tokens": 20572,
+    "output_tokens": 421,
+    "estimated_cost_usd": 0.045354,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial-style gearbox fault diagnosis with a CNN (CF-Net) validated on lab bench current data and the CWRU dataset. However, all training and inference ran on a PC with an RTX2080 GPU, and no embedded or edge deployment is reported. 'Lightweight' refers to parameter count to avoid overfitting, not to deployment on constrained hardware, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (PC with NVIDIA RTX2080 GPU, Xeon CPU used)\",\"inference_location\":\"workstation/PC (not edge)\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor with one-stage gearbox (gear wear/pitting); CWRU motor bearings\",\"sensors\":\"LTS 6-NP Hall effect current transducer, NI 9234 DAQ; CWRU accelerometer\",\"signals\":\"stator current; vibration (CWRU)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

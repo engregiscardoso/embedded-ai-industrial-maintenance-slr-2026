@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work targets bearing-fault diagnosis on public industrial bearing datasets (HIT, HUST, SEU) and actually implements and evaluates a structured-pruning plus knowledge-distillation method (PruneDistill-Core). Edge/CPU deployment of the compressed model (fp32 and INT8) is indicated, so C4 is not violated and C5 uses real public data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "CPU",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T19:16:24-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1388,
+  "output_tokens": 2655,
+  "article_id": "S01813",
+  "doi": "10.3390/machines14111276",
+  "title": "Flexible Alternation of Structured Pruning and Knowledge Distillation with Recovery-Aware Scheduling for Lightweight Bearing-Fault Diagnosis",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work targets bearing-fault diagnosis on public industrial bearing datasets (HIT, HUST, SEU) and actually implements and evaluates a structured-pruning plus knowledge-distillation method (PruneDistill-Core). Edge/CPU deployment of the compressed model (fp32 and INT8) is indicated, so C4 is not violated and C5 uses real public data.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"CPU\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

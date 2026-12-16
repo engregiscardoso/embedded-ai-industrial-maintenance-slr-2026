@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A recurrent SNN runs and trains on a ReckOn accelerator on an FPGA MPSoC (Ultra96V2) to detect condenser fouling in a chiller. This is predictive maintenance on a physical test bench, with real sensor data from controlled fouling experiments. The reported test accuracy is 0.96, with 2.1 W power draw.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Avnet Ultra96V2 (Xilinx Zynq UltraScale+ MPSoC FPGA) with ReckOn RSNN accelerator",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "R290 (propane) chiller condenser",
+  "sensors": "NTC and PTC thermistors (TEWA), Copeland PP30 pressure transmitters, Carlo Gavazzi EM340 energy meter, IFM SM7120 flowmeter",
+  "signals": "pressure, temperature, flow and power consumption, encoded as spike trains",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00402",
+  "title": "toward chiller condenser fouling factor prediction using spiking edgeai",
+  "file": "S00402 - toward chiller condenser fouling factor prediction using spiking edgeai.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHODS",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSIONS"
+  ],
+  "chars_sent": 32883,
+  "truncated": false,
+  "input_tokens": 13928,
+  "output_tokens": 439,
+  "usage": {
+    "input_tokens": 13928,
+    "output_tokens": 439,
+    "estimated_cost_usd": 0.032246,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A recurrent SNN runs and trains on a ReckOn accelerator on an FPGA MPSoC (Ultra96V2) to detect condenser fouling in a chiller. This is predictive maintenance on a physical test bench, with real sensor data from controlled fouling experiments. The reported test accuracy is 0.96, with 2.1 W power draw.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Avnet Ultra96V2 (Xilinx Zynq UltraScale+ MPSoC FPGA) with ReckOn RSNN accelerator\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"R290 (propane) chiller condenser\",\"sensors\":\"NTC and PTC thermistors (TEWA), Copeland PP30 pressure transmitters, Carlo Gavazzi EM340 energy meter, IFM SM7120 flowmeter\",\"signals\":\"pressure, temperature, flow and power consumption, encoded as spike trains\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

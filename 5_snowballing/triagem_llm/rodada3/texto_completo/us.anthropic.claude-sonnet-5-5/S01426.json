@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it applies a DANN-based fault diagnosis model to real turbomachinery vibration data from compressors, turbines and generators. It never reports embedded or edge deployment. Training and comparison ran on a GPU workstation, and inference location is not stated. Under the decision rule, an NR on C4 alone is not a reason to exclude, but the approach is a purely offline workstation study with no evidence of edge relevance, so it does not fit the review scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "centrifugal compressors, steam turbines, generators (turbomachinery)",
+  "sensors": "eddy current displacement sensors (X and Y directions)",
+  "signals": "vibration (radial shaft vibration, orbit images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01426",
+  "title": "orbitdann: a mechanism-informed transfer learning method for automatic fault diagnosis of turbomachinery",
+  "file": "S01426 - orbitdann a mechanism-informed transfer learning method for automatic fault diagnosis of turbomachinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. BAYESIAN WAVELET THRESHOLDING",
+    "method: II. FAULT MECHANISM-INFORMED ORBITS",
+    "method: IV. ORBITDANN ADVERSARIAL TRANSFER LEARNING METHOD",
+    "method: VI. COMPARATIVE STUDY",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 59334,
+  "truncated": false,
+  "input_tokens": 22241,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 22241,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.048342,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it applies a DANN-based fault diagnosis model to real turbomachinery vibration data from compressors, turbines and generators. It never reports embedded or edge deployment. Training and comparison ran on a GPU workstation, and inference location is not stated. Under the decision rule, an NR on C4 alone is not a reason to exclude, but the approach is a purely offline workstation study with no evidence of edge relevance, so it does not fit the review scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"centrifugal compressors, steam turbines, generators (turbomachinery)\",\"sensors\":\"eddy current displacement sensors (X and Y directions)\",\"signals\":\"vibration (radial shaft vibration, orbit images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an IIoT predictive-maintenance context and implements a graph-based ML method for RUL prediction on C-MAPSS. However, it never reports that inference runs on edge or embedded hardware; 'edge devices' are only mentioned as the source of missing data. Under the decision rule C4 NR alone would not exclude, but the core focus is a data-imputation and representation-learning algorithm with no edge deployment evidence. Because C-MAPSS is simulated data (C5 NOT_MET), the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engines (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate time-series degradation data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:05:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2025,
+  "output_tokens": 370,
+  "article_id": "510",
+  "doi": "10.1109/JIOT.2025.3581906",
+  "title": "semi-bipartite graph-based representation learning method for remaining useful life prognosis with missing values",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an IIoT predictive-maintenance context and implements a graph-based ML method for RUL prediction on C-MAPSS. However, it never reports that inference runs on edge or embedded hardware; 'edge devices' are only mentioned as the source of missing data. Under the decision rule C4 NR alone would not exclude, but the core focus is a data-imputation and representation-learning algorithm with no edge deployment evidence. Because C-MAPSS is simulated data (C5 NOT_MET), the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan engines (C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate time-series degradation data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

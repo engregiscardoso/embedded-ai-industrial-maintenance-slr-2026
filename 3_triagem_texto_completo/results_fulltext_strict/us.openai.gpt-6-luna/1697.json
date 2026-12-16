@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C4 (NR), C6 (NR)",
+  "justification": "The study evaluates implemented ML/CNN methods for detecting wear on spur gears in an industrially relevant physical engine test bench, with predictive-maintenance decisions and maintenance actions described. The text does not specify where model inference or training runs, and does not explicitly report peer-review status; neither NR status excludes the article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (a computer and Arduino are described for image acquisition; inference hardware is unspecified)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Spur gears, including the intermediate gearing set in a 150-cc combustion engine",
+  "sensors": "Endoscopic cameras (models not reported)",
+  "signals": "Digital images of gear teeth",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:31:15-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1697",
+  "title": "Predictive maintenance management of gear systems in the era of computer vision",
+  "file": "predictive maintenance management of gear systems in the era of computer vision.pdf",
+  "sections_status": "partial_no_intro",
+  "sections_used": [
+    "method: Abstract",
+    "method: 3. Materials and methods",
+    "results: 4. Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 41665,
+  "truncated": false,
+  "input_tokens": 9983,
+  "output_tokens": 1137,
+  "usage": {
+    "input_tokens": 9983,
+    "output_tokens": 1137,
+    "estimated_cost_usd": 0.001567,
+    "latency_s": 10.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C4 (NR), C6 (NR)\",\"justification\":\"The study evaluates implemented ML/CNN methods for detecting wear on spur gears in an industrially relevant physical engine test bench, with predictive-maintenance decisions and maintenance actions described. The text does not specify where model inference or training runs, and does not explicitly report peer-review status; neither NR status excludes the article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (a computer and Arduino are described for image acquisition; inference hardware is unspecified)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Spur gears, including the intermediate gearing set in a 150-cc combustion engine\",\"sensors\":\"Endoscopic cameras (models not reported)\",\"signals\":\"Digital images of gear teeth\",\"maintenance_type\":\"BOTH\"}"
+}

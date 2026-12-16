@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1 (NOT_MET)",
+  "justification": "The application is connected vehicles (automotive/transportation), not industrial or manufacturing equipment, so the industrial context in C1 is not met. Maintenance is central, LSTM is implemented, and edge processing is used (EKF at the edge), but the domain does not fit the review's industrial scope.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32/Arduino devices connected to CAN bus",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "connected vehicle (brakes, engine, temperature, fuel)",
+  "sensors": "temperature, vibration, fuel consumption, brake parameters via CAN bus",
+  "signals": "temperature, vibration, fuel consumption, brake parameters",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:25:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2137,
+  "output_tokens": 353,
+  "article_id": "S00461",
+  "doi": "10.1109/icicit69063.2026.11633884",
+  "title": "IoT-Enabled Smart Vehicle Monitoring and Predictive Maintenance System",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1 (NOT_MET)\",\"justification\":\"The application is connected vehicles (automotive/transportation), not industrial or manufacturing equipment, so the industrial context in C1 is not met. Maintenance is central, LSTM is implemented, and edge processing is used (EKF at the edge), but the domain does not fit the review's industrial scope.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32/Arduino devices connected to CAN bus\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"connected vehicle (brakes, engine, temperature, fuel)\",\"sensors\":\"temperature, vibration, fuel consumption, brake parameters via CAN bus\",\"signals\":\"temperature, vibration, fuel consumption, brake parameters\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

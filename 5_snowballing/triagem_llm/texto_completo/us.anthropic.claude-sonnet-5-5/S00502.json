@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study addresses condition monitoring, health assessment and maintenance decision-making on CNC machines, robots and motor drives in a real manufacturing facility. It uses a CNN-LSTM model and Q-learning, with CNN-LSTM inference deployed on a production-line gateway or edge node (8-core CPU, 16 GB RAM). Real data were collected from October 2024 to March 2025. The prescriptive element is genuine: the system selects maintenance actions under resource constraints.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge node/gateway with 8-core CPU, 16 GB RAM (no specific model)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machining units, industrial robots, conveying units, motor drives, PLC workstations",
+  "sensors": "vibration sensor (1 kHz), temperature sensor, electrical acquisition module (current/voltage), PLC data (speed, air pressure, cycle time); no models given",
+  "signals": "vibration, temperature, current, voltage, rotational speed, air pressure, cycle time, alarm logs, maintenance records",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00502",
+  "title": "edge-cloud intelligent monitoring and maintenance for smart production lines",
+  "file": "S00502 - Edge-Cloud Intelligent Monitoring and Maintenance for Smart Production Lines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Edge-Cloud Maintenance Foundations",
+    "method: 3. Edge-Cloud Collaborative O&M Method",
+    "results: 4. Experimental design and results analysis",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 63208,
+  "truncated": false,
+  "input_tokens": 24375,
+  "output_tokens": 483,
+  "usage": {
+    "input_tokens": 24375,
+    "output_tokens": 483,
+    "estimated_cost_usd": 0.05358,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study addresses condition monitoring, health assessment and maintenance decision-making on CNC machines, robots and motor drives in a real manufacturing facility. It uses a CNN-LSTM model and Q-learning, with CNN-LSTM inference deployed on a production-line gateway or edge node (8-core CPU, 16 GB RAM). Real data were collected from October 2024 to March 2025. The prescriptive element is genuine: the system selects maintenance actions under resource constraints.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge node/gateway with 8-core CPU, 16 GB RAM (no specific model)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machining units, industrial robots, conveying units, motor drives, PLC workstations\",\"sensors\":\"vibration sensor (1 kHz), temperature sensor, electrical acquisition module (current/voltage), PLC data (speed, air pressure, cycle time); no models given\",\"signals\":\"vibration, temperature, current, voltage, rotational speed, air pressure, cycle time, alarm logs, maintenance records\",\"maintenance_type\":\"BOTH\"}"
+}

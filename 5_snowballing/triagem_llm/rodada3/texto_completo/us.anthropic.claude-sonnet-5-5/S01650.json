@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "Fault diagnosis of a cold rolling plant main motor using a dual-channel CNN with D-S fusion, embedded in a Jetson Orin NX edge node that performs the inference. The data are real, from an actual tension leveler unit. The paper is a peer-reviewed journal article (Appl. Sci. 2025).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin NX development board with I2C ADC module",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "main motor (drive-end bearing 6232) of a tension leveler in a cold rolling plant",
+  "sensors": "RH104T vibration sensor (accelerometer), CA-YD-170 temperature sensor",
+  "signals": "vibration (16 kHz) and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01650",
+  "title": "research on fault diagnosis method for rotating machinery based on edge computing",
+  "file": "S01650 - research on fault diagnosis method for rotating machinery based on edge computing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 4. Fault Diagnosis Method Based on Edge Computing",
+    "results: 5. Experimental Validation",
+    "results: Accuracy evaluation",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 41654,
+  "truncated": false,
+  "input_tokens": 16301,
+  "output_tokens": 381,
+  "usage": {
+    "input_tokens": 16301,
+    "output_tokens": 381,
+    "estimated_cost_usd": 0.036412,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"Fault diagnosis of a cold rolling plant main motor using a dual-channel CNN with D-S fusion, embedded in a Jetson Orin NX edge node that performs the inference. The data are real, from an actual tension leveler unit. The paper is a peer-reviewed journal article (Appl. Sci. 2025).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Orin NX development board with I2C ADC module\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"main motor (drive-end bearing 6232) of a tension leveler in a cold rolling plant\",\"sensors\":\"RH104T vibration sensor (accelerometer), CA-YD-170 temperature sensor\",\"signals\":\"vibration (16 kHz) and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The work designs and experimentally validates an IIoT AC-DC power-supply platform for oil-and-gas instrumentation, with an edge-deployed INT8 QNN performing real-time multi-class fault detection and health monitoring on an STM32H7. All six criteria are explicitly satisfied by the industrial setting, evaluated predictive fault inference, on-device ML, physical-prototype telemetry, and IEEE TII publication.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H7 (STM32H743VIT6) microcontroller; ESP32-WROOM-32 gateway",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "backbone AC-DC industrial power supply",
+  "sensors": "HLW8032 energy-metering IC, INA226 power monitor, SHT31 humidity sensor, SC30 NTC thermistor, AD4114 24-bit ADC",
+  "signals": "voltage, current, temperature, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:19:21-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "337",
+  "title": "design and experimental validation of a secure, ml-enabled iiot power supply for the oil and gas industry",
+  "file": "Design_and_Experimental_Validation_of_a_Secure_ML-Enabled_IIoT_Power_Supply_for_the_Oil_and_Gas_Industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. PROPOSED SYSTEM DESIGN",
+    "results: IV. IMPLEMENTATION RESULTS",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 50576,
+  "truncated": false,
+  "input_tokens": 11694,
+  "output_tokens": 2375,
+  "usage": {
+    "input_tokens": 11694,
+    "output_tokens": 2375,
+    "estimated_cost_usd": 0.041402,
+    "latency_s": 17.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The work designs and experimentally validates an IIoT AC-DC power-supply platform for oil-and-gas instrumentation, with an edge-deployed INT8 QNN performing real-time multi-class fault detection and health monitoring on an STM32H7. All six criteria are explicitly satisfied by the industrial setting, evaluated predictive fault inference, on-device ML, physical-prototype telemetry, and IEEE TII publication.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"STM32H7 (STM32H743VIT6) microcontroller; ESP32-WROOM-32 gateway\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"backbone AC-DC industrial power supply\",\n  \"sensors\": \"HLW8032 energy-metering IC, INA226 power monitor, SHT31 humidity sensor, SC30 NTC thermistor, AD4114 24-bit ADC\",\n  \"signals\": \"voltage, current, temperature, humidity\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

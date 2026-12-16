@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates multiple ML regression and classification models (NN, BDT, etc.) for tool wear and RUL prediction as the core of a predictive-maintenance framework for milling. Validation uses the real NASA milling experimental dataset from a CNC machine; C4 is simply unreported and C5–C6 are satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC milling machine / cutting tool",
+  "sensors": "acoustic emission, vibration, spindle motor current",
+  "signals": "vibration, acoustic emission, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:37:29-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1323",
+  "title": "machine learning framework for predictive maintenance in milling",
+  "file": "machine learning framework for predictive maintenance in milling.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. WEAR MONITORING FOR MILLING",
+    "method: 3. FRAMEWORK",
+    "results: 4. USE CASE AND RESULTS",
+    "conclusion: 5. CONCLUSIONS AND FUTURE WORKS"
+  ],
+  "chars_sent": 30735,
+  "truncated": false,
+  "input_tokens": 7390,
+  "output_tokens": 2239,
+  "usage": {
+    "input_tokens": 7390,
+    "output_tokens": 2239,
+    "estimated_cost_usd": 0.031035,
+    "latency_s": 13.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates multiple ML regression and classification models (NN, BDT, etc.) for tool wear and RUL prediction as the core of a predictive-maintenance framework for milling. Validation uses the real NASA milling experimental dataset from a CNC machine; C4 is simply unreported and C5–C6 are satisfied.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"CNC milling machine / cutting tool\",\n  \"sensors\": \"acoustic emission, vibration, spindle motor current\",\n  \"signals\": \"vibration, acoustic emission, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

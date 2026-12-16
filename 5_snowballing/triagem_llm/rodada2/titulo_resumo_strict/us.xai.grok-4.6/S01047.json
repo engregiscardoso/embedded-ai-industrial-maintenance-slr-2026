@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Arduino/ESP32 is used only for multi-sensor data acquisition; data are sent via MQTT to a cloud platform for storage and analysis, where Random Forest, LSTM and GAN models are applied. Inference therefore runs in the cloud, not on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino/ESP32",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC electric motor agitators",
+  "sensors": "vibration, temperature, rotation",
+  "signals": "vibration, temperature, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:12:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1205,
+  "output_tokens": 1541,
+  "article_id": "S01047",
+  "doi": "10.31284/j.iptek.2025.v29i2.8230",
+  "title": "Development of IOT-Based Predictive System for Water Treatment for Monitoring Electric Motor Agitators",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Arduino/ESP32 is used only for multi-sensor data acquisition; data are sent via MQTT to a cloud platform for storage and analysis, where Random Forest, LSTM and GAN models are applied. Inference therefore runs in the cloud, not on embedded or edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Arduino/ESP32\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"AC electric motor agitators\",\n  \"sensors\": \"vibration, temperature, rotation\",\n  \"signals\": \"vibration, temperature, rotational speed\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

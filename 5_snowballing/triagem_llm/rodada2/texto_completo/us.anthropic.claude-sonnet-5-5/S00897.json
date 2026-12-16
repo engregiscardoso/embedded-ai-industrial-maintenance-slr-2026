@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A lightweight MobileNet for fault diagnosis of rotating machinery (gearbox/bearings) runs on an STM32F405 sensor node in an MvWSN, with on-device inference (~136 ms, 98% accuracy). It was validated on the CWRU public dataset and on data from a DDS experimental test bench. The paper was published in Sensors 2024.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F405 (Cortex-M4) MvWSN sensor node with CC2530 transmission chip, using STM32Cube.AI",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Drivetrain diagnostic simulator (planetary and fixed-shaft gearbox: gears and bearings); CWRU bearings",
+  "sensors": "IEPE vibration sensors with 24-bit ADC",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00897",
+  "title": "edge computing and fault diagnosis of rotating machinery based on mobilenet in wireless sensor networks for mechanical vibration",
+  "file": "S00897 - edge computing and fault diagnosis of rotating machinery based on mobilenet in wireless sensor networks for mechanical vibration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed Method",
+    "results: 4. Experiments and Analysis",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 23872,
+  "truncated": false,
+  "input_tokens": 10142,
+  "output_tokens": 405,
+  "usage": {
+    "input_tokens": 10142,
+    "output_tokens": 405,
+    "estimated_cost_usd": 0.024334,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A lightweight MobileNet for fault diagnosis of rotating machinery (gearbox/bearings) runs on an STM32F405 sensor node in an MvWSN, with on-device inference (~136 ms, 98% accuracy). It was validated on the CWRU public dataset and on data from a DDS experimental test bench. The paper was published in Sensors 2024.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F405 (Cortex-M4) MvWSN sensor node with CC2530 transmission chip, using STM32Cube.AI\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Drivetrain diagnostic simulator (planetary and fixed-shaft gearbox: gears and bearings); CWRU bearings\",\"sensors\":\"IEPE vibration sensors with 24-bit ADC\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

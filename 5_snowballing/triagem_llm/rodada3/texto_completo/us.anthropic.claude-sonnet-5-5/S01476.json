@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it diagnoses induction motor faults on a physical test bench with FFT preprocessing and a KNN classifier. However, nothing indicates the model runs on an embedded or edge device. Data is acquired with an NI USB-6361 DAQ card, and the text mentions only 'real-time' potential without any edge or embedded deployment. Under the decision rule, NR is not by itself an exclusion reason for C4, but the study offers no evidence of embedded or edge inference, so it falls outside the scope of the review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase squirrel-cage induction motor (3.7 kW) with induced rotor unbalance, broken bars and stator short circuits",
+  "sensors": "ZMPT101B voltage sensor, SCT013 clamp current sensor, ADXL335 tri-axial accelerometer, NI USB-6361 DAQ",
+  "signals": "three-phase voltage, three-phase current, tri-axial vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:34:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01476",
+  "title": "implementation a multi-fault diagnosis system for three-phase induction motors using machine learning techniques",
+  "file": "S01476 - implementation a multi-fault diagnosis system for three-phase induction motors using machine learning techniques.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED MACHINE LEARNING BASED MOTOR FAULT DIAGNOSIS TECHNIQUES",
+    "method: III. EXPERIMENTIAL SETTING AND FDD SYSTEM ARCHITECTURE",
+    "results: IV. EXPERIMENT RESULTS AND DISCUSSIONS"
+  ],
+  "chars_sent": 34670,
+  "truncated": false,
+  "input_tokens": 13197,
+  "output_tokens": 468,
+  "usage": {
+    "input_tokens": 13197,
+    "output_tokens": 468,
+    "estimated_cost_usd": 0.031074,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it diagnoses induction motor faults on a physical test bench with FFT preprocessing and a KNN classifier. However, nothing indicates the model runs on an embedded or edge device. Data is acquired with an NI USB-6361 DAQ card, and the text mentions only 'real-time' potential without any edge or embedded deployment. Under the decision rule, NR is not by itself an exclusion reason for C4, but the study offers no evidence of embedded or edge inference, so it falls outside the scope of the review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase squirrel-cage induction motor (3.7 kW) with induced rotor unbalance, broken bars and stator short circuits\",\"sensors\":\"ZMPT101B voltage sensor, SCT013 clamp current sensor, ADXL335 tri-axial accelerometer, NI USB-6361 DAQ\",\"signals\":\"three-phase voltage, three-phase current, tri-axial vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

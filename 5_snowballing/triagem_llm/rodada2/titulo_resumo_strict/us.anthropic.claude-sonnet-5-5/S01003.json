@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The study compares six ML algorithms for predictive maintenance of industrial machinery, so C1, C2 and C3 are met. Embedded deployment is only implied by the mention of resource-constrained environments, model size and prediction speed, and no edge or embedded hardware inference is stated. The data origin is not stated and could be synthetic. Because the model size and speed are evaluated with no deployment on constrained hardware shown, the evidence for edge inference is weak, but under the decision rule NR in C4 and C5 does not exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (unspecified)",
+  "sensors": "NR",
+  "signals": "temperature, vibration, machine condition",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:33:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1863,
+  "output_tokens": 726,
+  "article_id": "S01003",
+  "doi": "10.12913/22998624/208284",
+  "title": "Comparison of machine learning methods in predictive maintenance of machines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The study compares six ML algorithms for predictive maintenance of industrial machinery, so C1, C2 and C3 are met. Embedded deployment is only implied by the mention of resource-constrained environments, model size and prediction speed, and no edge or embedded hardware inference is stated. The data origin is not stated and could be synthetic. Because the model size and speed are evaluated with no deployment on constrained hardware shown, the evidence for edge inference is weak, but under the decision rule NR in C4 and C5 does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (unspecified)\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, machine condition\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the stated decision rule, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so the correct decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Predictive maintenance of industrial machinery is evaluated with six ML algorithms on temperature, vibration and condition data. Suitability for resource-constrained environments is assessed through model size and prediction speed, but actual edge deployment is not stated (C4 NR). C5 and C6 are not reported, and none is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (unspecified)\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, machine condition\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

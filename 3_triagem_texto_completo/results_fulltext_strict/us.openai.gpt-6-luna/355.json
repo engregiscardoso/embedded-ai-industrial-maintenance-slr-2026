@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study predicts relay-contact remaining useful life and failure risk using an implemented CNN-Transformer, validated on data from a physical AgSnO2 relay-contact durability test bench. It reports inference feasibility for embedded systems and real-time edge deployment; no specific hardware or explicit peer-review status is reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electromagnetic relay contacts (AgSnO2)",
+  "sensors": "pressure transducer; Hall-effect current sensor; dynamic force sensor (models NR)",
+  "signals": "current, voltage, contact force, contact resistance; arcing energy, bounce energy, static force, and dynamic rate of change of contact resistance",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:14-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "355",
+  "title": "cnn-transformer-based lifetime prediction and degradation modeling of electromagnetic relay contacts for aerospace materials",
+  "file": "cnn-transformer-based lifetime prediction and degradation modeling of electromagnetic relay contacts for aerospace materials.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Data acquisition",
+    "method: 3 Model overview",
+    "results: 4 Prediction analysis",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 29285,
+  "truncated": false,
+  "input_tokens": 6870,
+  "output_tokens": 690,
+  "usage": {
+    "input_tokens": 6870,
+    "output_tokens": 690,
+    "estimated_cost_usd": 0.001032,
+    "latency_s": 6.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study predicts relay-contact remaining useful life and failure risk using an implemented CNN-Transformer, validated on data from a physical AgSnO2 relay-contact durability test bench. It reports inference feasibility for embedded systems and real-time edge deployment; no specific hardware or explicit peer-review status is reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electromagnetic relay contacts (AgSnO2)\",\"sensors\":\"pressure transducer; Hall-effect current sensor; dynamic force sensor (models NR)\",\"signals\":\"current, voltage, contact force, contact resistance; arcing energy, bounce energy, static force, and dynamic rate of change of contact resistance\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

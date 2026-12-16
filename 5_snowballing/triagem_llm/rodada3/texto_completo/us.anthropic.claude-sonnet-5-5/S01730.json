@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses open-switch and current sensor faults in three-level NPC inverters (industrial power electronics) using DACGAN data augmentation and the ECA-RLNet classifier. ECA-RLNet is deployed on a Raspberry Pi and its diagnosis time is measured (25 ms), which meets the edge inference criterion. Data come from a hardware-in-the-loop platform with a DSP controller and a dSPACE simulator, which is a physical experimental bench, so C5 is not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi (inference); TMS320F28335 DSP serves only as the HIL controller",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Three-level NPC inverter (power switches and current sensors), HIL platform",
+  "sensors": "Phase current sensors (models NR)",
+  "signals": "Three-phase output current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01730",
+  "title": "open-switch and current sensor faults diagnosis in three-level npc inverters under small samples",
+  "file": "S01730 - open-switch and current sensor faults diagnosis in three-level npc inverters under small samples.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. EXPERIMENTAL VERIFICATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 53945,
+  "truncated": false,
+  "input_tokens": 22440,
+  "output_tokens": 410,
+  "usage": {
+    "input_tokens": 22440,
+    "output_tokens": 410,
+    "estimated_cost_usd": 0.04898,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses open-switch and current sensor faults in three-level NPC inverters (industrial power electronics) using DACGAN data augmentation and the ECA-RLNet classifier. ECA-RLNet is deployed on a Raspberry Pi and its diagnosis time is measured (25 ms), which meets the edge inference criterion. Data come from a hardware-in-the-loop platform with a DSP controller and a dSPACE simulator, which is a physical experimental bench, so C5 is not violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi (inference); TMS320F28335 DSP serves only as the HIL controller\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Three-level NPC inverter (power switches and current sensors), HIL platform\",\"sensors\":\"Phase current sensors (models NR)\",\"signals\":\"Three-phase output current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

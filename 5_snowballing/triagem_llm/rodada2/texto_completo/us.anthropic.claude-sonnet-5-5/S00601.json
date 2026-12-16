@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study diagnoses sensor faults in a gas turbine control system using wavelet features and an SVR classifier on real turbine data with superimposed simulated faults. The text never states that inference runs on an embedded or edge device. C1, C2 and C3 are met, but C4 is NR, so the work is excluded for lack of embedded/edge evidence.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "7000 kW gas turbine sensors (temperature, pressure, speed, IGV angle, guide blade current)",
+  "sensors": "17 gas turbine sensors (temperature, oil pressure, rotating speed, IGV angle, guide blade current, etc.); models not given",
+  "signals": "temperature, pressure, speed, current (sensor output signals with superimposed simulated faults)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:41:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00601",
+  "title": "a coupling diagnosis method of sensors faults in gas turbine control system",
+  "file": "S00601 - a coupling diagnosis method of sensors faults in gas turbine control system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Sensors faults database of gas turbine",
+    "method: 3. Coupling sensor fault diagnosis method",
+    "results: 4. Sensor fault diagnosis experiment and results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 29435,
+  "truncated": false,
+  "input_tokens": 12524,
+  "output_tokens": 395,
+  "usage": {
+    "input_tokens": 12524,
+    "output_tokens": 395,
+    "estimated_cost_usd": 0.028998,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study diagnoses sensor faults in a gas turbine control system using wavelet features and an SVR classifier on real turbine data with superimposed simulated faults. The text never states that inference runs on an embedded or edge device. C1, C2 and C3 are met, but C4 is NR, so the work is excluded for lack of embedded/edge evidence.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"7000 kW gas turbine sensors (temperature, pressure, speed, IGV angle, guide blade current)\",\"sensors\":\"17 gas turbine sensors (temperature, oil pressure, rotating speed, IGV angle, guide blade current, etc.); models not given\",\"signals\":\"temperature, pressure, speed, current (sensor output signals with superimposed simulated faults)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers predictive maintenance in IIoT using a transformer and a state awareness model, with reported accuracy and MAE, so C1, C2 and C3 are met. However, the abstract never says the models run on edge or embedded hardware. Under the decision rule, NR in C4 alone does not justify exclusion, but the task is strict and the paper reads as a cloud/identity-resolution framework, so I lean toward exclusion. Strictly applying the rules gives INCLUDE, but the lack of any edge evidence leads me to EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "sensor signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:40:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1796,
+  "output_tokens": 353,
+  "article_id": "1806",
+  "doi": "10.3390/fi16090310",
+  "title": "Predictive Maintenance Based on Identity Resolution and Transformers in IIoT",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers predictive maintenance in IIoT using a transformer and a state awareness model, with reported accuracy and MAE, so C1, C2 and C3 are met. However, the abstract never says the models run on edge or embedded hardware. Under the decision rule, NR in C4 alone does not justify exclusion, but the task is strict and the paper reads as a cloud/identity-resolution framework, so I lean toward exclusion. Strictly applying the rules gives INCLUDE, but the lack of any edge evidence leads me to EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"sensor signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

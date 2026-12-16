@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements supervised ML (primarily NNs) for chip-form classification as a PdM task on a lathe/turning process in smart manufacturing, with models trained on real experimental cutting-force data and deployed for on-device inference on STM32 microcontrollers.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NUCLEO-H743ZI2, B-U585I-IOT02A, NUCLEO-F401RE (STM32)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "lathe/turning machine, cutting tools",
+  "sensors": "Kistler 9263 three-channel piezoelectric dynamometer",
+  "signals": "cutting forces (Fc, Ff, Fp)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:47:27-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "973",
+  "title": "a detailed study on algorithms for predictive maintenance in smart manufacturing: chip form classification using edge machine learning",
+  "file": "A_Detailed_Study_on_Algorithms_for_Predictive_Maintenance_in_Smart_Manufacturing_Chip_Form_Classification_Using_Edge_Machine_Learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MAINTENANCE",
+    "method: IV. EDGE ML",
+    "method: V. CASE STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 53356,
+  "truncated": false,
+  "input_tokens": 11402,
+  "output_tokens": 1832,
+  "usage": {
+    "input_tokens": 11402,
+    "output_tokens": 1832,
+    "estimated_cost_usd": 0.037176,
+    "latency_s": 12.9
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements supervised ML (primarily NNs) for chip-form classification as a PdM task on a lathe/turning process in smart manufacturing, with models trained on real experimental cutting-force data and deployed for on-device inference on STM32 microcontrollers.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NUCLEO-H743ZI2, B-U585I-IOT02A, NUCLEO-F401RE (STM32)\",\n \"inference_location\": \"device\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"lathe/turning machine, cutting tools\",\n \"sensors\": \"Kistler 9263 three-channel piezoelectric dynamometer\",\n \"signals\": \"cutting forces (Fc, Ff, Fp)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

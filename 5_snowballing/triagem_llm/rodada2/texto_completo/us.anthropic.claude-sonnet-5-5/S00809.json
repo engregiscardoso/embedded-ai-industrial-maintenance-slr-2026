@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The framework is industrial, covers fault detection, and uses ML (dictionary learning) with inference at the edge. However, validation used only a numerical simulation and a laboratory 'digital roaster' that generates synthetic data from mechanistic models plus operation data. The text makes clear no real equipment data were used for validation, so C5 is NOT_MET. The edge device in the experiment was just a PC.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Personal computer as edge device (an edge controller is mentioned at the real roaster site)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "zinc boiling roaster (industrial roasting process)",
+  "sensors": "NR",
+  "signals": "multivariate process data (e.g., temperature)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00809",
+  "title": "cloud-edge collaborative method for industrial process monitoring based on error-triggered dictionary learning",
+  "file": "S00809 - cloud-edge collaborative method for industrial process monitoring based on error-triggered dictionary learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. METHODOLOGY",
+    "method: III. ILLUSTRATIVE EXAMPLES",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 43996,
+  "truncated": false,
+  "input_tokens": 17871,
+  "output_tokens": 354,
+  "usage": {
+    "input_tokens": 17871,
+    "output_tokens": 354,
+    "estimated_cost_usd": 0.039282,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The framework is industrial, covers fault detection, and uses ML (dictionary learning) with inference at the edge. However, validation used only a numerical simulation and a laboratory 'digital roaster' that generates synthetic data from mechanistic models plus operation data. The text makes clear no real equipment data were used for validation, so C5 is NOT_MET. The edge device in the experiment was just a PC.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Personal computer as edge device (an edge controller is mentioned at the real roaster site)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"zinc boiling roaster (industrial roasting process)\",\"sensors\":\"NR\",\"signals\":\"multivariate process data (e.g., temperature)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

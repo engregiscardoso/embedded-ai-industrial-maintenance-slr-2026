@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The text centers on industrial predictive maintenance, evaluates implemented anomaly-detection ML/DL models, and states that the models are deployed and evaluated on an edge-computing device. Validation uses the publicly available NASA C-MAPSS Turbofan Engine dataset; peer-reviewed publication status and date are not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi or NVIDIA Jetson; the text does not specify which was used",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Turbofan engine (NASA C-MAPSS); industrial equipment is also described generically",
+  "sensors": "Temperature, vibration, pressure, and energy sensors; models not reported",
+  "signals": "Temperature, vibration, pressure, and energy consumption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:53-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "618",
+  "title": "real-time anomaly detection in industrial iot: ai-based predictive maintenance",
+  "file": "real-time anomaly detection in industrial iot ai-based predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. LITERATURE REVIEW",
+    "method: VII. ENHANCEMENTS AND FUTURE PROSPECTS",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND DISCUSSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 18269,
+  "truncated": false,
+  "input_tokens": 4479,
+  "output_tokens": 670,
+  "usage": {
+    "input_tokens": 4479,
+    "output_tokens": 670,
+    "estimated_cost_usd": 0.000783,
+    "latency_s": 6.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The text centers on industrial predictive maintenance, evaluates implemented anomaly-detection ML/DL models, and states that the models are deployed and evaluated on an edge-computing device. Validation uses the publicly available NASA C-MAPSS Turbofan Engine dataset; peer-reviewed publication status and date are not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi or NVIDIA Jetson; the text does not specify which was used\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Turbofan engine (NASA C-MAPSS); industrial equipment is also described generically\",\"sensors\":\"Temperature, vibration, pressure, and energy sensors; models not reported\",\"signals\":\"Temperature, vibration, pressure, and energy consumption\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

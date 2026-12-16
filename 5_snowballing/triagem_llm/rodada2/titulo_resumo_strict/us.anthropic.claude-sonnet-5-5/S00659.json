@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) not decisive; C3 and C1 met; excluded due to unclear edge deployment? See justification",
+  "justification": "Tool wear prediction in machining with SSAE and MLP models is industrial, maintenance-related and uses implemented ML. However, the abstract does not mention embedded, edge or on-device inference, so C4 is NR. Under the strict rule, NR in C4 is not a reason to exclude, so this should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "machining cutting tool",
+  "sensors": "NR",
+  "signals": "real-time signals (unspecified)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:17:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1828,
+  "output_tokens": 644,
+  "article_id": "S00659",
+  "doi": "10.1109/tim.2023.3273683",
+  "title": "A Physics-Assisted Online Learning Method for Tool Wear Prediction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) not decisive; C3 and C1 met; excluded due to unclear edge deployment? See justification\",\"justification\":\"Tool wear prediction in machining with SSAE and MLP models is industrial, maintenance-related and uses implemented ML. However, the abstract does not mention embedded, edge or on-device inference, so C4 is NR. Under the strict rule, NR in C4 is not a reason to exclude, so this should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"machining cutting tool\",\"sensors\":\"NR\",\"signals\":\"real-time signals (unspecified)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule strictly, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Tool wear prediction in machining with SSAE and MLP online learning is an industrial predictive maintenance application with implemented ML. Edge/embedded deployment, data origin and publication status are not reported (NR), which does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"machining cutting tool\",\"sensors\":\"NR\",\"signals\":\"real-time signals (unspecified)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

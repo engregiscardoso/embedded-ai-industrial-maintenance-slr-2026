@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The system was deployed in a UK machining company on two CNC machining centers for about three months. It uses a CNN to detect tool wear, tool breakage and spindle failure from power signals. The trained CNN runs inference on a Raspberry Pi fog node, while training is done in the cloud. When a fault is detected the machine is stopped for maintenance and re-scheduling is triggered.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi (1.4 GHz, 1GB) fog node; Wemos WiFi board for acquisition",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machining centers (MX520, MAZAK VTC-800/20SR); tool wear, tool breakage, spindle failure",
+  "sensors": "power sensors with ADC on Wemos WiFi board",
+  "signals": "machine power signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00041",
+  "title": "fog computing and convolutional neural network enabled prognosis for machining process optimization",
+  "file": "S00041 - fog computing and convolutional neural network enabled prognosis for machining process optimization.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. System framework and workflow",
+    "results: 5. System deployment and analysis",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 38815,
+  "truncated": false,
+  "input_tokens": 15132,
+  "output_tokens": 399,
+  "usage": {
+    "input_tokens": 15132,
+    "output_tokens": 399,
+    "estimated_cost_usd": 0.034254,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The system was deployed in a UK machining company on two CNC machining centers for about three months. It uses a CNN to detect tool wear, tool breakage and spindle failure from power signals. The trained CNN runs inference on a Raspberry Pi fog node, while training is done in the cloud. When a fault is detected the machine is stopped for maintenance and re-scheduling is triggered.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi (1.4 GHz, 1GB) fog node; Wemos WiFi board for acquisition\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machining centers (MX520, MAZAK VTC-800/20SR); tool wear, tool breakage, spindle failure\",\"sensors\":\"power sensors with ADC on Wemos WiFi board\",\"signals\":\"machine power signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

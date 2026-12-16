@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 (C4 NR)",
+  "justification": "The study applies a CAE+DNN to voltage/current data for motor fault diagnosis and validates it in an actual industrial environment, so C1, C2 and C3 are met. Edge or embedded deployment is not stated; 'real-time data streaming' alone does not show it, so C4 is NR, which does not justify exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electric motor",
+  "sensors": "NR (voltage and current measurements)",
+  "signals": "three-phase voltage and current, THD, voltage unbalance, mapped to RGB images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:29:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1922,
+  "output_tokens": 325,
+  "article_id": "S00913",
+  "doi": "10.3390/electronics13193946",
+  "title": "Motor Fault Diagnosis and Detection with Convolutional Autoencoder (CAE) Based on Analysis of Electrical Energy Data",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 (C4 NR)\",\"justification\":\"The study applies a CAE+DNN to voltage/current data for motor fault diagnosis and validates it in an actual industrial environment, so C1, C2 and C3 are met. Edge or embedded deployment is not stated; 'real-time data streaming' alone does not show it, so C4 is NR, which does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"electric motor\",\"sensors\":\"NR (voltage and current measurements)\",\"signals\":\"three-phase voltage and current, THD, voltage unbalance, mapped to RGB images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

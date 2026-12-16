@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (hydraulic subsea control test rig), centers on fault diagnosis, and implements a CNN validated on real test rig and open-source data. However, no embedded/edge deployment is stated. Only 'real-time' and reduced computational complexity are mentioned. Under the rules C4 NR is not an exclusion reason, so the decision is borderline, but I judged the edge requirement as unmet in practice.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric-hydraulic subsea control system test rig; hydraulic system",
+  "sensors": "multiple sensors (unspecified)",
+  "signals": "multi-sensor process signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:19:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1913,
+  "output_tokens": 345,
+  "article_id": "S01581",
+  "doi": "10.3390/s24020353",
+  "title": "Real-Time Fault Diagnosis for Hydraulic System Based on Multi-Sensor Convolutional Neural Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (hydraulic subsea control test rig), centers on fault diagnosis, and implements a CNN validated on real test rig and open-source data. However, no embedded/edge deployment is stated. Only 'real-time' and reduced computational complexity are mentioned. Under the rules C4 NR is not an exclusion reason, so the decision is borderline, but I judged the edge requirement as unmet in practice.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric-hydraulic subsea control system test rig; hydraulic system\",\"sensors\":\"multiple sensors (unspecified)\",\"signals\":\"multi-sensor process signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

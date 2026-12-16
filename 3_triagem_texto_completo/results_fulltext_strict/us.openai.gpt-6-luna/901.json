@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1 (NOT_MET), C4 (NOT_MET)",
+  "justification": "The evaluated case study concerns water tank trucks operated by Jordan’s Civil Defense Directorate, not industrial machinery or a manufacturing/industrial application; industrial contexts are discussed generally. Although an OBD II reader collects vehicle data, the text says analytics and anomaly processing occur on Microsoft Azure, with no local AI inference described.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "OBD II reader integrated into the vehicles; no edge AI hardware identified",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real Civil Defense fleet",
+  "monitored_equipment": "Water tank trucks: gear transmission, clutch, and diesel injection system",
+  "sensors": "OBD II reader and condition-monitoring sensors; specific sensor models NR",
+  "signals": "Gear usage, clutch wear/travel, diesel injection pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:06:28-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "901",
+  "title": "a comprehensive framework for iot-driven predictive maintenance: leveraging ai and edge computing for enhanced equipment reliability",
+  "file": "a comprehensive framework foriot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 2 Materials and methods",
+    "method: 9 Availability statement",
+    "method: 10 Supplementary materials",
+    "results: 3 Results and discussion",
+    "conclusion: 4 Conclusions"
+  ],
+  "chars_sent": 68312,
+  "truncated": false,
+  "input_tokens": 13438,
+  "output_tokens": 1485,
+  "usage": {
+    "input_tokens": 13438,
+    "output_tokens": 1485,
+    "estimated_cost_usd": 0.002086,
+    "latency_s": 12.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1 (NOT_MET), C4 (NOT_MET)\",\"justification\":\"The evaluated case study concerns water tank trucks operated by Jordan’s Civil Defense Directorate, not industrial machinery or a manufacturing/industrial application; industrial contexts are discussed generally. Although an OBD II reader collects vehicle data, the text says analytics and anomaly processing occur on Microsoft Azure, with no local AI inference described.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"OBD II reader integrated into the vehicles; no edge AI hardware identified\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real Civil Defense fleet\",\"monitored_equipment\":\"Water tank trucks: gear transmission, clutch, and diesel injection system\",\"sensors\":\"OBD II reader and condition-monitoring sensors; specific sensor models NR\",\"signals\":\"Gear usage, clutch wear/travel, diesel injection pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

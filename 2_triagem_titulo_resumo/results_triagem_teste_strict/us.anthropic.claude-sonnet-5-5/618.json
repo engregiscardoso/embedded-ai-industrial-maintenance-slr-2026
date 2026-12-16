@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies ML/DL (isolation forest, autoencoders, LSTM-CNN) to IIoT predictive maintenance using public datasets. However, the abstract does not say the models run on edge or embedded hardware. It reports only real-time detection latency, so C4 is NR. The review's core is edge/embedded AI, yet NR on C4 is not formally an exclusion reason under the stated rule; as the core criteria C1-C3 are met and no criterion is NOT_MET, the rule would require INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "sensor data streams",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:54:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1773,
+  "output_tokens": 344,
+  "article_id": "618",
+  "doi": "10.23919/INDIACom66777.2025.11115572",
+  "title": "real-time anomaly detection in industrial iot: ai-based predictive maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies ML/DL (isolation forest, autoencoders, LSTM-CNN) to IIoT predictive maintenance using public datasets. However, the abstract does not say the models run on edge or embedded hardware. It reports only real-time detection latency, so C4 is NR. The review's core is edge/embedded AI, yet NR on C4 is not formally an exclusion reason under the stated rule; as the core criteria C1-C3 are met and no criterion is NOT_MET, the rule would require INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"sensor data streams\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

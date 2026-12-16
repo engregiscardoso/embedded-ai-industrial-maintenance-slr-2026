@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements TinyML anomaly detection for predictive maintenance of a rotating machine on a physical test bench. Inference runs on-device on a Cortex-M4F, the Syntiant NDP120 and an OpenMV H7+, and the data are real measurements from the bench. The late-fusion stage is offline and some modalities have intra-session leakage, but these do not violate any inclusion criterion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nicla Sense ME (nRF52832 Cortex-M4F), Nicla Voice (Syntiant NDP120), OpenMV Cam H7+ with FLIR Lepton, Arduino Portenta H7 gateway",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bench grinder motor with unbalance disk (rotating machine testbed)",
+  "sensors": "Bosch BHI260AP triaxial MEMS accelerometer, MEMS microphone (Nicla Voice), FLIR Lepton 3.5 thermal camera",
+  "signals": "vibration (time-domain features), acoustic (log-Mel), thermographic images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1468",
+  "title": "A Multimodal TinyML-Based Predictive Maintenance Architecture for Industrial IoT in the 6G Era",
+  "file": "a multimodal tinyml-based predictive maintenance architecture for industrial iot in the 6g era.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. System Architecture and Key System Components",
+    "method: 4. Materials and Methods",
+    "results: 5. Results",
+    "results: 6. Discussion",
+    "conclusion: 7. Conclusions and Future Work"
+  ],
+  "chars_sent": 87476,
+  "truncated": false,
+  "input_tokens": 34075,
+  "output_tokens": 494,
+  "usage": {
+    "input_tokens": 34075,
+    "output_tokens": 494,
+    "estimated_cost_usd": 0.07309,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper implements TinyML anomaly detection for predictive maintenance of a rotating machine on a physical test bench. Inference runs on-device on a Cortex-M4F, the Syntiant NDP120 and an OpenMV H7+, and the data are real measurements from the bench. The late-fusion stage is offline and some modalities have intra-session leakage, but these do not violate any inclusion criterion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Nicla Sense ME (nRF52832 Cortex-M4F), Nicla Voice (Syntiant NDP120), OpenMV Cam H7+ with FLIR Lepton, Arduino Portenta H7 gateway\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bench grinder motor with unbalance disk (rotating machine testbed)\",\"sensors\":\"Bosch BHI260AP triaxial MEMS accelerometer, MEMS microphone (Nicla Voice), FLIR Lepton 3.5 thermal camera\",\"signals\":\"vibration (time-domain features), acoustic (log-Mel), thermographic images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study addresses tool wear and RUL prediction on a CNC machine in a real machining workshop. A CNN-RF model runs on a Raspberry Pi edge device, with memory usage monitored, and a CNN-LSTM model runs in the cloud for RUL. Validation used real sensor data from experiments, and no criterion is violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi Zero (1 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC gear machining tool (JCMT JCS30, TNEX 1604 XF insert) cutting a ring synchroniser",
+  "sensors": "YHDC SCT013 current sensors (x3), MMA7361 three-axis accelerometer",
+  "signals": "vibration (4 kHz), power/current (20 Hz), compressed into 2D grayscale images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:47:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00829",
+  "title": "distributed deep learning enabled prediction on cutting tool wear and remaining useful life",
+  "file": "S00829 - distributed deep learning enabled prediction on cutting tool wear and remaining useful life.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Research Methodology",
+    "method: 4. Experiments and Analyses",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 28403,
+  "truncated": false,
+  "input_tokens": 12500,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 12500,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.02907,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study addresses tool wear and RUL prediction on a CNC machine in a real machining workshop. A CNN-RF model runs on a Raspberry Pi edge device, with memory usage monitored, and a CNN-LSTM model runs in the cloud for RUL. Validation used real sensor data from experiments, and no criterion is violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi Zero (1 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC gear machining tool (JCMT JCS30, TNEX 1604 XF insert) cutting a ring synchroniser\",\"sensors\":\"YHDC SCT013 current sensors (x3), MMA7361 three-axis accelerometer\",\"signals\":\"vibration (4 kHz), power/current (20 Hz), compressed into 2D grayscale images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

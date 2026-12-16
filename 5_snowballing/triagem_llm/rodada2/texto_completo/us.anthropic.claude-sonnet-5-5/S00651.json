@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial induction motor fault diagnosis with a 1-D CNN on a real test bench (C1, C2, C3, C5 met). However, the CNN was trained and tested on a PC with a GTX 1080 GPU. The FPGA was used only for data acquisition, and the signals were sent to a PC. The text reports no embedded or edge inference; \"lightweight\" refers only to the parameter count (6,654).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (FPGA used only for data acquisition; PC with GTX 1080 for the model)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "1 hp three-phase induction motor (bearing outer raceway fault, turn-to-turn and phase-to-ground short circuits), ASD-powered",
+  "sensors": "Hall-effect current sensors ACS758LCB-050B, ADS7841 12-bit ADC, custom FPGA acquisition",
+  "signals": "stator current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00651",
+  "title": "diagnostic of combined mechanical and electrical faults in asd-powered induction motor using modwt and a lightweight 1-d cnn",
+  "file": "S00651 - diagnostic of combined mechanical and electrical faults in asd-powered induction motor using modwt and a lightweight 1-d cnn.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VI. DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 30084,
+  "truncated": false,
+  "input_tokens": 12013,
+  "output_tokens": 442,
+  "usage": {
+    "input_tokens": 12013,
+    "output_tokens": 442,
+    "estimated_cost_usd": 0.028446,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial induction motor fault diagnosis with a 1-D CNN on a real test bench (C1, C2, C3, C5 met). However, the CNN was trained and tested on a PC with a GTX 1080 GPU. The FPGA was used only for data acquisition, and the signals were sent to a PC. The text reports no embedded or edge inference; \\\"lightweight\\\" refers only to the parameter count (6,654).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (FPGA used only for data acquisition; PC with GTX 1080 for the model)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1 hp three-phase induction motor (bearing outer raceway fault, turn-to-turn and phase-to-ground short circuits), ASD-powered\",\"sensors\":\"Hall-effect current sensors ACS758LCB-050B, ADS7841 12-bit ADC, custom FPGA acquisition\",\"signals\":\"stator current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

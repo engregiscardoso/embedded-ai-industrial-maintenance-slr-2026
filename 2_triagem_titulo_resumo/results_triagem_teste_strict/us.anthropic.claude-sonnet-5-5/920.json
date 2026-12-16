@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The industrial context (C1) and the maintenance focus (C2) are met. However, the system only does data acquisition and monitoring with Arduino Uno, ESP32 and a Blynk dashboard. ML is mentioned only as a general enabler, and no ML model is reported as implemented or run on the device, so C3 is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno, ESP32",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "demo site intelligent manufacturing system (spindle, tool holder, conveyor, coolant, control cabinet)",
+  "sensors": "spindle speed, spindle vibration, tool holder temperature, coolant level, cabinet temperature, conveyor speed sensors (models NR)",
+  "signals": "speed, vibration, temperature, coolant level",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:21:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2054,
+  "output_tokens": 388,
+  "article_id": "920",
+  "doi": "10.1007/s12008-023-01453-y",
+  "title": "concept and development of iot-based e-maintenance platform for demonstrated system",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The industrial context (C1) and the maintenance focus (C2) are met. However, the system only does data acquisition and monitoring with Arduino Uno, ESP32 and a Blynk dashboard. ML is mentioned only as a general enabler, and no ML model is reported as implemented or run on the device, so C3 is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno, ESP32\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"demo site intelligent manufacturing system (spindle, tool holder, conveyor, coolant, control cabinet)\",\"sensors\":\"spindle speed, spindle vibration, tool holder temperature, coolant level, cabinet temperature, conveyor speed sensors (models NR)\",\"signals\":\"speed, vibration, temperature, coolant level\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper centers on predictive maintenance for industrial machines and describes LSTM/CNN-based fault prediction and RUL estimation, with reported evaluation results. It places the digital twins and ML inference at an edge server; the text does not clearly establish the origin of the evaluation data or peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge server (Raspberry Pi / Jetson-class listed; actual device NR)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial machines (specific equipment NR)",
+  "sensors": "IoT sensors; models NR",
+  "signals": "Vibration, temperature, current, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:33-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "24",
+  "title": "a digital twin-assisted industrial iot framework for predictive maintenance and energy optimization",
+  "file": "A_Digital_TwinAssisted_Industrial_IoT_Framework_for_Predictive_Maintenance_and_Energy_Optimization.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM MODEL & PROBLEM FORMULATION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17840,
+  "truncated": false,
+  "input_tokens": 4653,
+  "output_tokens": 1140,
+  "usage": {
+    "input_tokens": 4653,
+    "output_tokens": 1140,
+    "estimated_cost_usd": 0.001035,
+    "latency_s": 10.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper centers on predictive maintenance for industrial machines and describes LSTM/CNN-based fault prediction and RUL estimation, with reported evaluation results. It places the digital twins and ML inference at an edge server; the text does not clearly establish the origin of the evaluation data or peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge server (Raspberry Pi / Jetson-class listed; actual device NR)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial machines (specific equipment NR)\",\"sensors\":\"IoT sensors; models NR\",\"signals\":\"Vibration, temperature, current, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

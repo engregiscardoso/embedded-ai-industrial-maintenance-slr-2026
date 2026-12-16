@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The YOLOv11 model was trained on an NVIDIA A100 GPU and evaluated offline. No edge or embedded inference was actually implemented. The abstract lists making the model edge-computer friendly as future work, and the conclusion lists compression for resource-constrained devices as future work. Edge deployment is only claimed qualitatively from a comparison table.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (only an NVIDIA A100 GPU for training)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "power grid insulators and bindings",
+  "sensors": "UAV RGB and thermal cameras",
+  "signals": "images (RGB, thermal)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "458",
+  "title": "deep learning for insulator and binding fault diagnosis in smart grids with yolov11 instance segmentation",
+  "file": "Deep_Learning_for_Insulator_and_Binding_Fault_Diagnosis_in_Smart_Grids_With_YOLOv11_Instance_Segmentation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: 2. Data Augmentation",
+    "method: 3. Dataset Organization and splitting",
+    "method: III. EXPERIMENTAL SETUP",
+    "conclusion: IV. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 17153,
+  "truncated": false,
+  "input_tokens": 8063,
+  "output_tokens": 333,
+  "usage": {
+    "input_tokens": 8063,
+    "output_tokens": 333,
+    "estimated_cost_usd": 0.019456,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The YOLOv11 model was trained on an NVIDIA A100 GPU and evaluated offline. No edge or embedded inference was actually implemented. The abstract lists making the model edge-computer friendly as future work, and the conclusion lists compression for resource-constrained devices as future work. Edge deployment is only claimed qualitatively from a comparison table.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (only an NVIDIA A100 GPU for training)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"power grid insulators and bindings\",\"sensors\":\"UAV RGB and thermal cameras\",\"signals\":\"images (RGB, thermal)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

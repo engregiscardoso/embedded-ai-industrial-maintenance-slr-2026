@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Bearing fault diagnosis from acoustic emission signals on a physical rotating-machinery test bench, using compressed CNNs (MobileNetV2/V3 via KD, layer fusion and QAT). The final int8 model was deployed and its inference latency measured on a Raspberry Pi 3B. Data came from a real experimental bench with seeded bearing faults.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 Model B (ARM Cortex-A53, 1 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "cylindrical roller bearings (FAG NJ206-E-TVP2) on a motor-gearbox test rig",
+  "sensors": "wideband acoustic emission sensor (PAC WSα), PCI-2 acquisition board at 250 kHz",
+  "signals": "acoustic emission converted to STFT grayscale spectrograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01531",
+  "title": "efficient bearing fault diagnosis for edge computing using grayscale spectrograms and hybrid neural model compression",
+  "file": "S01531 - efficient bearing fault diagnosis for edge computing using grayscale spectrograms and hybrid neural model compression.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 53848,
+  "truncated": false,
+  "input_tokens": 20061,
+  "output_tokens": 420,
+  "usage": {
+    "input_tokens": 20061,
+    "output_tokens": 420,
+    "estimated_cost_usd": 0.044322,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Bearing fault diagnosis from acoustic emission signals on a physical rotating-machinery test bench, using compressed CNNs (MobileNetV2/V3 via KD, layer fusion and QAT). The final int8 model was deployed and its inference latency measured on a Raspberry Pi 3B. Data came from a real experimental bench with seeded bearing faults.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 Model B (ARM Cortex-A53, 1 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"cylindrical roller bearings (FAG NJ206-E-TVP2) on a motor-gearbox test rig\",\"sensors\":\"wideband acoustic emission sensor (PAC WSα), PCI-2 acquisition board at 250 kHz\",\"signals\":\"acoustic emission converted to STFT grayscale spectrograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

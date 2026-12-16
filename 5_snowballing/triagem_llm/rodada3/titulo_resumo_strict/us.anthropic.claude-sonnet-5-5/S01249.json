@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR), C2",
+  "justification": "The paper applies PCA with k-NN/PNN to fault diagnosis in electric motor drives, so ML is implemented. Real-time implementation is only stated as a final goal, and nothing indicates embedded or edge inference. Faults are sensor and encoder faults in drives, with no stated equipment-health or maintenance focus. The data origin (simulated or real) is not stated, and the application context (automotive, aircraft) is only partly industrial.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "electric motor drive (current sensor, speed encoder faults)",
+  "sensors": "current sensor, speed encoder",
+  "signals": "current, speed",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1869,
+  "output_tokens": 355,
+  "article_id": "S01249",
+  "doi": "10.1109/iemdc.2013.6556173",
+  "title": "Fault diagnosis in electric drives using machine learning approaches",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR), C2\",\"justification\":\"The paper applies PCA with k-NN/PNN to fault diagnosis in electric motor drives, so ML is implemented. Real-time implementation is only stated as a final goal, and nothing indicates embedded or edge inference. Faults are sensor and encoder faults in drives, with no stated equipment-health or maintenance focus. The data origin (simulated or real) is not stated, and the application context (automotive, aircraft) is only partly industrial.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electric motor drive (current sensor, speed encoder faults)\",\"sensors\":\"current sensor, speed encoder\",\"signals\":\"current, speed\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

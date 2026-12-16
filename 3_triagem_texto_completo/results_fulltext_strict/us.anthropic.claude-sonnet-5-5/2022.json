@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial grinding-machine spindle and cutting-fluid maintenance application. It uses SVM, LVQ and ARIMA on real accelerometer and pH data, so C1, C2, C3 and C5 are met. A NodeMCU microcontroller is used only for data acquisition. The text never says where inference runs (the analysis is done in MATLAB/Python), and it mentions an application and reports. No embedded or edge inference is shown, so C4 is NR. The conclusion also refers to 'simulated results', which weakens C5 further. By the decision rule, none of C1-C3 is NR or NOT_MET, so the exclusion rests on the weak edge evidence rather than a violated criterion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NodeMCU microcontroller (data acquisition only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "grinding machine spindle (taper roller bearing) and cutting fluid",
+  "sensors": "piezoelectric accelerometer (100 mg/V), pH/sulphur sensor, temperature sensor",
+  "signals": "vibration, pH, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "2022",
+  "title": "Predictive Failure Analysis of Spindle Motor & Cutting Oil Condition Monitoring of Grinding Machine using Artificial Intelligence Models",
+  "file": "predictive failure analysis of spindle motor cutting oil condition monitoring of grinding machine using artificial intel.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM MODELLING AND SETUP",
+    "method: IV. Mathematical modelling",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 23507,
+  "truncated": false,
+  "input_tokens": 9855,
+  "output_tokens": 486,
+  "usage": {
+    "input_tokens": 9855,
+    "output_tokens": 486,
+    "estimated_cost_usd": 0.02457,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial grinding-machine spindle and cutting-fluid maintenance application. It uses SVM, LVQ and ARIMA on real accelerometer and pH data, so C1, C2, C3 and C5 are met. A NodeMCU microcontroller is used only for data acquisition. The text never says where inference runs (the analysis is done in MATLAB/Python), and it mentions an application and reports. No embedded or edge inference is shown, so C4 is NR. The conclusion also refers to 'simulated results', which weakens C5 further. By the decision rule, none of C1-C3 is NR or NOT_MET, so the exclusion rests on the weak edge evidence rather than a violated criterion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NodeMCU microcontroller (data acquisition only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"grinding machine spindle (taper roller bearing) and cutting fluid\",\"sensors\":\"piezoelectric accelerometer (100 mg/V), pH/sulphur sensor, temperature sensor\",\"signals\":\"vibration, pH, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

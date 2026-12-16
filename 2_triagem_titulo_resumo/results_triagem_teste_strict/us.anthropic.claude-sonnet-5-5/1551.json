@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study targets fault detection in predictive maintenance in Industry 4.0 using ResNet18 with self-attention in federated learning, validated on a public Kaggle weld image dataset. However, the abstract mentions no embedded or edge deployment, only 'lightweight' models in an FL setting. Weld image defect classification is closer to quality inspection than equipment maintenance, which makes C2 doubtful. C4 is NR and C2 is only weakly met, so the paper is excluded under a strict reading.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "weld images (welding quality)",
+  "sensors": "NR",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:30:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1757,
+  "output_tokens": 340,
+  "article_id": "1551",
+  "doi": "10.1109/ICERECT65215.2025.11377916",
+  "title": "Fault Detection in Predictive Maintenance of Industry 4.0 using a Lightweight Hybrid model in the FL System",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study targets fault detection in predictive maintenance in Industry 4.0 using ResNet18 with self-attention in federated learning, validated on a public Kaggle weld image dataset. However, the abstract mentions no embedded or edge deployment, only 'lightweight' models in an FL setting. Weld image defect classification is closer to quality inspection than equipment maintenance, which makes C2 doubtful. C4 is NR and C2 is only weakly met, so the paper is excluded under a strict reading.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"weld images (welding quality)\",\"sensors\":\"NR\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

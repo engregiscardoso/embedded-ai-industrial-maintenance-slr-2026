@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements ML (NanoEdge AI Studio unsupervised models) and DL (CNN via Keras/STM32 Cube.AI) for anomaly detection and classification on industrial motors in a soybean manufacturing context, with on-device inference and training on STM32 Cortex-M4 MCUs using real vibration data collected from physical motors on a lab bench. All core criteria are explicitly met in a 2022 Frontiers journal article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32 ARM Cortex-M4 (STWIN Sensor Tile Wireless Industrial Node)",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor (hammer mill)",
+  "sensors": "3-axis MEMS accelerometer, temperature sensor",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:15:39-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1204",
+  "title": "an intelligent real-time edge processing maintenance system for industrial manufacturing, control, and diagnostic",
+  "file": "an intelligent real-time edge processing maintenance system for industrial manufacturing, control, and diagnostic.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: 1 INTRODUCTION",
+    "method: 2 EVOLUTION OF THE PREDICTIVE AND PRESCRIPTIVE MAINTENANCE IN INDUSTRY 5.0 APPLICATIONS",
+    "method: 3 INTELLIGENT REAL-TIME EDGE PROCESSING MAINTENANCE SYSTEM ARCHITECTURE AND DESIGN",
+    "method: 4 EDGE INTELLIGENCE INTEGRATION",
+    "method: 5 EXPERIMENTAL SETUP"
+  ],
+  "chars_sent": 61199,
+  "truncated": false,
+  "input_tokens": 12999,
+  "output_tokens": 3119,
+  "usage": {
+    "input_tokens": 12999,
+    "output_tokens": 3119,
+    "estimated_cost_usd": 0.049183,
+    "latency_s": 22.0
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements ML (NanoEdge AI Studio unsupervised models) and DL (CNN via Keras/STM32 Cube.AI) for anomaly detection and classification on industrial motors in a soybean manufacturing context, with on-device inference and training on STM32 Cortex-M4 MCUs using real vibration data collected from physical motors on a lab bench. All core criteria are explicitly met in a 2022 Frontiers journal article.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"STM32 ARM Cortex-M4 (STWIN Sensor Tile Wireless Industrial Node)\",\n \"inference_location\": \"device\",\n \"training_location\": \"device\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"electric motor (hammer mill)\",\n \"sensors\": \"3-axis MEMS accelerometer, temperature sensor\",\n \"signals\": \"vibration, temperature\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

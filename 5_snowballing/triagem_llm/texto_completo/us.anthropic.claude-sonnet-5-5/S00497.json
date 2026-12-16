@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study trains CNN and hybrid dual-branch models for rotating machinery fault diagnosis (imbalance, misalignment, bearing faults) on the real MaFaulDa test-bench dataset. The models are compiled to TensorRT and run on a Jetson Nano, with latency and memory measured on the device. Preprocessing is done offline, but inference is on the edge device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (TensorRT FP16/INT8)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Rotating machinery fault simulator (motor-rotor with bearings; SpectraQuest MFS ABVT)",
+  "sensors": "Industrial accelerometers (radial, axial, tangential), 50 kHz; models not given",
+  "signals": "vibration (time-domain windows plus FFT, cepstrum and Hilbert envelope features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00497",
+  "title": "edge ai for fault diagnosis: evaluation and optimization of cnns on the jetson nano using the mafaulda database",
+  "file": "S00497 - edge ai for fault diagnosis evaluation and optimization of cnns on the jetson nano using the mafaulda database.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. CASE STUDY APPLICATION AND METHODOLOGY",
+    "method: IV. HYBRID DUAL-BRANCH NEURAL NETWORK ARCHITECTURES",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 17356,
+  "truncated": false,
+  "input_tokens": 7908,
+  "output_tokens": 420,
+  "usage": {
+    "input_tokens": 7908,
+    "output_tokens": 420,
+    "estimated_cost_usd": 0.020016,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study trains CNN and hybrid dual-branch models for rotating machinery fault diagnosis (imbalance, misalignment, bearing faults) on the real MaFaulDa test-bench dataset. The models are compiled to TensorRT and run on a Jetson Nano, with latency and memory measured on the device. Preprocessing is done offline, but inference is on the edge device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (TensorRT FP16/INT8)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Rotating machinery fault simulator (motor-rotor with bearings; SpectraQuest MFS ABVT)\",\"sensors\":\"Industrial accelerometers (radial, axial, tangential), 50 kHz; models not given\",\"signals\":\"vibration (time-domain windows plus FFT, cepstrum and Hilbert envelope features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

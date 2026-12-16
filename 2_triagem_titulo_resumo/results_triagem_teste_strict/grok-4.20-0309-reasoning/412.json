@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4, C5",
+  "justification": "Abstract describes a cloud-based platform using IoT telematics, cloud oversight and AI-powered predictive maintenance models for OHVs in industrial sectors. No reference to embedded/edge/on-device inference on constrained hardware (C4 NOT_MET); validation relies exclusively on simulation studies of simulated fleets rather than real data (C5 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "off-highway vehicles",
+  "sensors": "NR",
+  "signals": "vibration, engine load, oil pressure, usage trends",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:14:13-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1357,
+  "output_tokens": 233,
+  "article_id": "412",
+  "doi": "10.4271/2025-28-0307",
+  "title": "connected aftermarket services for off-highway vehicles: enhancing fleet management through real-time data and predictive maintenance",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4, C5\",\n  \"justification\": \"Abstract describes a cloud-based platform using IoT telematics, cloud oversight and AI-powered predictive maintenance models for OHVs in industrial sectors. No reference to embedded/edge/on-device inference on constrained hardware (C4 NOT_MET); validation relies exclusively on simulation studies of simulated fleets rather than real data (C5 NOT_MET).\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"off-highway vehicles\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration, engine load, oil pressure, usage trends\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

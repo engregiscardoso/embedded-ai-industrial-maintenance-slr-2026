@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial setting (Industry 4.0, lifetime test of an electromechanical cylinder) and applies ML to lifetime prognosis, so C1-C3 are met. Nothing in the abstract says inference runs on embedded or edge hardware. The work is a data pipeline with an automated ML toolbox and an uncertainty analysis, so embedded/edge deployment is unsupported. The decision rule would permit inclusion with C4 as NR, but this evidence is too weak, so I am excluding under strict review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electromechanical cylinder (EMC)",
+  "sensors": "calibrated MEMS sensors (models NR)",
+  "signals": "time series (vibration/MEMS)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:45:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1860,
+  "output_tokens": 379,
+  "article_id": "1930",
+  "doi": "10.1016/j.measen.2022.100376",
+  "title": "Uncertainty-aware data pipeline of calibrated MEMS sensors used for machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial setting (Industry 4.0, lifetime test of an electromechanical cylinder) and applies ML to lifetime prognosis, so C1-C3 are met. Nothing in the abstract says inference runs on embedded or edge hardware. The work is a data pipeline with an automated ML toolbox and an uncertainty analysis, so embedded/edge deployment is unsupported. The decision rule would permit inclusion with C4 as NR, but this evidence is too weak, so I am excluding under strict review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electromechanical cylinder (EMC)\",\"sensors\":\"calibrated MEMS sensors (models NR)\",\"signals\":\"time series (vibration/MEMS)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

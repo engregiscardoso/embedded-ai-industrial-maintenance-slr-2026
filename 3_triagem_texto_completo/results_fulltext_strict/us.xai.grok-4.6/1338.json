@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper presents an Industry 4.0/IIoT experimental use case whose central goal is predictive maintenance of induction motors via vibration-severity classification. A k-NN supervised model is trained and applied to real accelerometer data acquired on a physical motor test bench using NI DAQ and Arduino+EtherCAT architectures described as smart-box gateways that incorporate the ML classifier.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino board with EtherCAT Shield, NI DAQ 6008",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:40:48-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1338",
+  "title": "predictive maintenance of induction motors in the context of industry 4.0",
+  "file": "predictive maintenance of induction motors in the context of industry 40.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. IIoT and Cyber-Physical Systems",
+    "method: 3. OPC Servers",
+    "method: 4. Industrial Communications",
+    "results: 5. Case Study Predictive Maintenance in Induction Motors based on Vibrations Analysis",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 16219,
+  "truncated": false,
+  "input_tokens": 4034,
+  "output_tokens": 3320,
+  "usage": {
+    "input_tokens": 4034,
+    "output_tokens": 3320,
+    "estimated_cost_usd": 0.030787,
+    "latency_s": 26.5
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper presents an Industry 4.0/IIoT experimental use case whose central goal is predictive maintenance of induction motors via vibration-severity classification. A k-NN supervised model is trained and applied to real accelerometer data acquired on a physical motor test bench using NI DAQ and Arduino+EtherCAT architectures described as smart-box gateways that incorporate the ML classifier.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Arduino board with EtherCAT Shield, NI DAQ 6008\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"induction motor\",\n  \"sensors\": \"accelerometers\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

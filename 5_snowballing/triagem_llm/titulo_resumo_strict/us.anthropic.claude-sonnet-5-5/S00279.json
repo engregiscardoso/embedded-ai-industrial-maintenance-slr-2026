@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper covers an industrial sintering furnace temperature control system, with fault diagnosis and prediction using a fuzzy-logic expert system compared against a BP neural network. The system uses edge computing and an embedded OS on a DCS/PLC, and it was applied to actual furnace monitoring. Where the AI inference runs is not stated explicitly, but the edge architecture suggests local execution.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "DCS hardware with PLC and a transplanted embedded operating system (model NR)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "sintering furnace (metallurgical industry)",
+  "sensors": "temperature sensors (models NR)",
+  "signals": "temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:17:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2177,
+  "output_tokens": 351,
+  "article_id": "S00279",
+  "doi": "10.1371/journal.pone.0253246",
+  "title": "Design and fault diagnosis of DCS sintering furnace’s temperature control system for edge computing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper covers an industrial sintering furnace temperature control system, with fault diagnosis and prediction using a fuzzy-logic expert system compared against a BP neural network. The system uses edge computing and an embedded OS on a DCS/PLC, and it was applied to actual furnace monitoring. Where the AI inference runs is not stated explicitly, but the edge architecture suggests local execution.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"DCS hardware with PLC and a transplanted embedded operating system (model NR)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"sintering furnace (metallurgical industry)\",\"sensors\":\"temperature sensors (models NR)\",\"signals\":\"temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

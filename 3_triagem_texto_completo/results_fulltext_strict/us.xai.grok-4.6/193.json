@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The paper explicitly states that validation uses only the AI4I 2020 dataset, which is synthetically generated, and lists real-world CNC data as future work. C5 is therefore NOT_MET. C1–C3 are visible (industrial CNC/IIoT context, fault prediction plus failure-risk optimization, and implemented BNN+RL), while C4 and C6 are unstated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "CNC machine",
+  "sensors": "air/process temperature, rotational speed, torque, tool wear",
+  "signals": "temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "193",
+  "title": "intelligent digital twins for cnc machining optimization using reinforcement learning and iot data",
+  "file": "intelligent digital twins for cnc machining optimization using reinforcement learning and iot data.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. EXISTING SYSTEM",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VII. PERFORMANCE EVALUATION",
+    "conclusion: VIII.CONCLUSION"
+  ],
+  "chars_sent": 19942,
+  "truncated": false,
+  "input_tokens": 4288,
+  "output_tokens": 3029,
+  "usage": {
+    "input_tokens": 4288,
+    "output_tokens": 3029,
+    "estimated_cost_usd": 0.029425,
+    "latency_s": 29.2
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The paper explicitly states that validation uses only the AI4I 2020 dataset, which is synthetically generated, and lists real-world CNC data as future work. C5 is therefore NOT_MET. C1–C3 are visible (industrial CNC/IIoT context, fault prediction plus failure-risk optimization, and implemented BNN+RL), while C4 and C6 are unstated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"CNC machine\",\n  \"sensors\": \"air/process temperature, rotational speed, torque, tool wear\",\n  \"signals\": \"temperature, rotational speed, torque, tool wear\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

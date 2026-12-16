@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study implements a GRU-CNN-attention model for RUL prediction on N-CMAPSS data, with SHAP and a Feature Interaction Network for interpretability. The text never mentions embedded, edge or on-device inference. It is an offline, workstation-style analysis, so there is no embedded or edge deployment. C4 is therefore treated as not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "aircraft turbofan engines (N-CMAPSS)",
+  "sensors": "NR (N-CMAPSS sensor channels such as Nc, P50, T2, T50, P2)",
+  "signals": "multivariate engine sensor time series (speed, temperature, pressure, flight conditions)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00313",
+  "title": "integrating network theory and shap analysis for enhanced rul prediction in aeronautics",
+  "file": "S00313 - Integrating Network Theory and SHAP Analysis for Enhanced RUL Prediction in Aeronautics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. METHODOLOGY",
+    "results: Integrating Network Theory and SHAP Analysis for Enhanced RUL Prediction in Aeronautics",
+    "results: 4. RESULTS AND DISCUSSION",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 29759,
+  "truncated": false,
+  "input_tokens": 12855,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 12855,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.02942,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study implements a GRU-CNN-attention model for RUL prediction on N-CMAPSS data, with SHAP and a Feature Interaction Network for interpretability. The text never mentions embedded, edge or on-device inference. It is an offline, workstation-style analysis, so there is no embedded or edge deployment. C4 is therefore treated as not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"aircraft turbofan engines (N-CMAPSS)\",\"sensors\":\"NR (N-CMAPSS sensor channels such as Nc, P50, T2, T50, P2)\",\"signals\":\"multivariate engine sensor time series (speed, temperature, pressure, flight conditions)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements ML/ANN fault diagnosis for VSI open-circuit faults with experimentally acquired current signals (C1, C2, C3 met), but it does not mention edge, embedded or on-device inference. Only 'real-time implementation feasible' is stated, and IoT/cloud deployment is left to future work. Under the strict reading, edge inference is not evidenced, so it is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase voltage source inverter (switch open-circuit faults)",
+  "sensors": "Tektronix digital storage oscilloscope (current waveforms)",
+  "signals": "current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:15:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2142,
+  "output_tokens": 341,
+  "article_id": "S01498",
+  "doi": "10.7759/s44389-025-03612-6",
+  "title": "Optimized Fault Diagnosis in Three-Phase Voltage Source Inverters Using Artificial Neural Network and Machine Learning Techniques",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements ML/ANN fault diagnosis for VSI open-circuit faults with experimentally acquired current signals (C1, C2, C3 met), but it does not mention edge, embedded or on-device inference. Only 'real-time implementation feasible' is stated, and IoT/cloud deployment is left to future work. Under the strict reading, edge inference is not evidenced, so it is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase voltage source inverter (switch open-circuit faults)\",\"sensors\":\"Tektronix digital storage oscilloscope (current waveforms)\",\"signals\":\"current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

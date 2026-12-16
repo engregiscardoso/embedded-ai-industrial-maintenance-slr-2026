@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about predictive maintenance of packing machinery with IIoT data, and it implements ML (k-means SMOTE and a self-constructive decision tree). However, the abstract never mentions edge, embedded or on-device inference, and it only says the model is scalable for real-time applications. C4 is NR, which would not by itself exclude the paper. The core criteria are not clearly all MET, because C3 is met but the data origin and deployment are unclear, so I judge it too weak under the strict rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "packing machinery",
+  "sensors": "NR",
+  "signals": "multi-dimensional IIoT sensor data, alarms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:17:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1973,
+  "output_tokens": 349,
+  "article_id": "810",
+  "doi": "10.1109/ICRTEECT67512.2025.11448741",
+  "title": "ai-integrated predictive maintenance system with alarm recognition for smart manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about predictive maintenance of packing machinery with IIoT data, and it implements ML (k-means SMOTE and a self-constructive decision tree). However, the abstract never mentions edge, embedded or on-device inference, and it only says the model is scalable for real-time applications. C4 is NR, which would not by itself exclude the paper. The core criteria are not clearly all MET, because C3 is met but the data origin and deployment are unclear, so I judge it too weak under the strict rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"packing machinery\",\"sensors\":\"NR\",\"signals\":\"multi-dimensional IIoT sensor data, alarms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

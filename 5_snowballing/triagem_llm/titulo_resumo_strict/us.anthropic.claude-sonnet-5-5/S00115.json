@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper describes an infrared-thermography smart sensor that diagnoses bearing and gearbox faults in induction motors. Its processing and classification modules run on digital development boards (in situ), and it is validated on a real experimental test bench. The abstract does not name the classifier, but it does describe a classification-of-faults module, so C3 is judged met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Digital development boards with a low-cost micro thermal camera (models NR)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor with gearbox and rolling bearings",
+  "sensors": "low-cost micro infrared thermal camera",
+  "signals": "infrared thermal images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:10:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2020,
+  "output_tokens": 338,
+  "article_id": "S00115",
+  "doi": "10.3390/s22166075",
+  "title": "Infrared Thermography Smart Sensor for the Condition Monitoring of Gearbox and Bearings Faults in Induction Motors",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper describes an infrared-thermography smart sensor that diagnoses bearing and gearbox faults in induction motors. Its processing and classification modules run on digital development boards (in situ), and it is validated on a real experimental test bench. The abstract does not name the classifier, but it does describe a classification-of-faults module, so C3 is judged met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Digital development boards with a low-cost micro thermal camera (models NR)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor with gearbox and rolling bearings\",\"sensors\":\"low-cost micro infrared thermal camera\",\"signals\":\"infrared thermal images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

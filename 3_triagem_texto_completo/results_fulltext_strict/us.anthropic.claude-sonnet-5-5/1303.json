@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study uses an MLP trained on 157 ERP failure notifications from industrial packaging robots for predictive maintenance (C1-C3 met). The text mentions no edge or embedded deployment. The data are collected manually and processed offline, and an online HMI is only future work, so no embedded or edge inference is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial packaging robots",
+  "sensors": "NR (no IoT sensors; ERP failure notifications)",
+  "signals": "ERP failure notification and downtime records (operation time, downtime, conversion)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1303",
+  "title": "advanced predictive maintenance with machine learning failure estimation in industrial packaging robots",
+  "file": "advanced predictive maintenance with machine learning failure estimation in industrial packaging robots.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATED PREDICTIVE MAINTENANCE STUDIES",
+    "method: III. PROPOSED APPROACH",
+    "results: IV. PERFORMANCE TEST AND EVULATION"
+  ],
+  "chars_sent": 21335,
+  "truncated": false,
+  "input_tokens": 9279,
+  "output_tokens": 329,
+  "usage": {
+    "input_tokens": 9279,
+    "output_tokens": 329,
+    "estimated_cost_usd": 0.021848,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study uses an MLP trained on 157 ERP failure notifications from industrial packaging robots for predictive maintenance (C1-C3 met). The text mentions no edge or embedded deployment. The data are collected manually and processed offline, and an online HMI is only future work, so no embedded or edge inference is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial packaging robots\",\"sensors\":\"NR (no IoT sensors; ERP failure notifications)\",\"signals\":\"ERP failure notification and downtime records (operation time, downtime, conversion)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

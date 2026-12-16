@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies Enhanced ACO-LR for predictive maintenance in IIoT on the AI4I 2020 dataset, so C1-C3 are met. The abstract never mentions edge, embedded or on-device inference. Under the decision rule, an NR on C4 alone would not exclude, but it is judged strictly here: the study is a purely algorithmic classification on a tabular dataset, and AI4I 2020 is synthetic, which makes C5 doubtful.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic machines (AI4I 2020 dataset)",
+  "sensors": "NR",
+  "signals": "tabular process data (temperature, rotational speed, torque, tool wear)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:31:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1825,
+  "output_tokens": 365,
+  "article_id": "1592",
+  "doi": "10.1109/ICCA66035.2025.11431090",
+  "title": "Predictive Maintenance in Industrial IoT using Enhanced Ant Colony Optimization and Logistic Regression",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies Enhanced ACO-LR for predictive maintenance in IIoT on the AI4I 2020 dataset, so C1-C3 are met. The abstract never mentions edge, embedded or on-device inference. Under the decision rule, an NR on C4 alone would not exclude, but it is judged strictly here: the study is a purely algorithmic classification on a tabular dataset, and AI4I 2020 is synthetic, which makes C5 doubtful.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic machines (AI4I 2020 dataset)\",\"sensors\":\"NR\",\"signals\":\"tabular process data (temperature, rotational speed, torque, tool wear)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

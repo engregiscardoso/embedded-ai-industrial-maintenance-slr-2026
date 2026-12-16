@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper presents a wireless sensor network with MEMS sensors and Raspberry Pi 2 doing local signal processing and classification, used to detect faults in rotating components of production systems. It was tested on an axis test rig. The classification algorithm counts as ML/AI, though the abstract gives few details, and local processing on the Raspberry Pi suggests edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 2 with MEMS sensors",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "wear-susceptible rotating components, axis test rig",
+  "sensors": "MEMS sensors",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:06:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1880,
+  "output_tokens": 331,
+  "article_id": "S00008",
+  "doi": "10.1016/j.procir.2015.08.075",
+  "title": "Condition Monitoring in the Cloud",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper presents a wireless sensor network with MEMS sensors and Raspberry Pi 2 doing local signal processing and classification, used to detect faults in rotating components of production systems. It was tested on an axis test rig. The classification algorithm counts as ML/AI, though the abstract gives few details, and local processing on the Raspberry Pi suggests edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 2 with MEMS sensors\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wear-susceptible rotating components, axis test rig\",\"sensors\":\"MEMS sensors\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The smart grid fault prediction work is validated only on a simulated transient fault in a modified IEEE 30-bus test system, with no real data. The text states the SNNs run at a control room acting as an edge unit, which is a weak form of C4, but the simulation-only validation violates C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Distribution grid (modified IEEE 30-bus test system)",
+  "sensors": "Smart meters",
+  "signals": "voltage, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1301",
+  "title": "a hybrid cyber physical digital twin approach for smart grid fault prediction",
+  "file": "a hybrid cyber physical digital twin approach for smart grid fault prediction.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: III. CASE STUDY AND DISCUSSION",
+    "conclusion: IV. CONCLUSIONS AND FUTURE WORK"
+  ],
+  "chars_sent": 20457,
+  "truncated": false,
+  "input_tokens": 7495,
+  "output_tokens": 286,
+  "usage": {
+    "input_tokens": 7495,
+    "output_tokens": 286,
+    "estimated_cost_usd": 0.01785,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The smart grid fault prediction work is validated only on a simulated transient fault in a modified IEEE 30-bus test system, with no real data. The text states the SNNs run at a control room acting as an edge unit, which is a weak form of C4, but the simulation-only validation violates C5.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Distribution grid (modified IEEE 30-bus test system)\",\"sensors\":\"Smart meters\",\"signals\":\"voltage, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

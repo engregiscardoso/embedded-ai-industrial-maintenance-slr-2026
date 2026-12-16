@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets predictive maintenance and unsupervised fault/anomaly detection as its core contribution on real CAN-bus time series from a production car (automotive industry context). LSTM/GRU/CNN models are trained and quantitatively evaluated on the real recordings. Embedded/edge execution is discussed as the design goal and future deployment target but is not reported as having been performed in the study (C4=NR); data are real vehicle recordings and the venue is a 2023 peer-reviewed journal.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "car engine (oil-pressure system)",
+  "sensors": "CAN-bus sensors (oil pressure, oil temperature, engine RPM, coolant temperature, mean effective torque and 80 other variables)",
+  "signals": "multidimensional time series (pressure, temperature, rotational speed, torque)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:12:52-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1180",
+  "title": "unsupervised anomaly detection for cars can sensors time series using small recurrent and convolutional neural networks",
+  "file": "unsupervised anomaly detection for cars can sensors time series using small recurrent and convolutional neural networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction and Related Work",
+    "method: 2. Car Time Series Extracted from the CAN Bus",
+    "method: 3. System Model and Problem Formulation",
+    "results: 4. Results",
+    "conclusion: 5. Discussion and Future Work"
+  ],
+  "chars_sent": 43441,
+  "truncated": false,
+  "input_tokens": 11486,
+  "output_tokens": 5487,
+  "usage": {
+    "input_tokens": 11486,
+    "output_tokens": 5487,
+    "estimated_cost_usd": 0.061483,
+    "latency_s": 44.8
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper targets predictive maintenance and unsupervised fault/anomaly detection as its core contribution on real CAN-bus time series from a production car (automotive industry context). LSTM/GRU/CNN models are trained and quantitatively evaluated on the real recordings. Embedded/edge execution is discussed as the design goal and future deployment target but is not reported as having been performed in the study (C4=NR); data are real vehicle recordings and the venue is a 2023 peer-reviewed journal.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"car engine (oil-pressure system)\",\n \"sensors\": \"CAN-bus sensors (oil pressure, oil temperature, engine RPM, coolant temperature, mean effective torque and 80 other variables)\",\n \"signals\": \"multidimensional time series (pressure, temperature, rotational speed, torque)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

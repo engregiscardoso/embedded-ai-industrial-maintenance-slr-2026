@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies blockchain-based federated learning to device failure detection in IIoT, with a prototype built with an industry partner. This supports C1 and C2 (fault detection), and C3 is likely met because models are trained locally. The abstract does not say that inference runs on embedded or edge hardware, so C4 is NR. The C1-C3 core is visible, so the NR does not by itself force exclusion, but the edge/embedded aspect is unclear. Strictly, this is borderline, and the decision leans toward exclusion because federated learning on clients does not equal embedded inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "IIoT devices (unspecified)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:08:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1887,
+  "output_tokens": 367,
+  "article_id": "S00069",
+  "doi": "10.1109/jiot.2020.3032544",
+  "title": "Blockchain-Based Federated Learning for Device Failure Detection in Industrial IoT",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies blockchain-based federated learning to device failure detection in IIoT, with a prototype built with an industry partner. This supports C1 and C2 (fault detection), and C3 is likely met because models are trained locally. The abstract does not say that inference runs on embedded or edge hardware, so C4 is NR. The C1-C3 core is visible, so the NR does not by itself force exclusion, but the edge/embedded aspect is unclear. Strictly, this is borderline, and the decision leans toward exclusion because federated learning on clients does not equal embedded inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"IIoT devices (unspecified)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

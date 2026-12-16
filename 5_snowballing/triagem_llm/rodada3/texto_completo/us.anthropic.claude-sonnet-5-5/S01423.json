@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight Transformer for rotating machine fault diagnosis (CWRU, PU, and DDS test-rig data). It reports only FLOPs, parameters and GPU memory, and all experiments ran on an RTX 3080 workstation. No embedded or edge deployment or inference was done; 'computationally limited industry systems' is only a motivation. The text therefore shows no edge inference, which fails the core embedded/edge scope of the review.",
+  "criterion_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings, planetary and parallel gearboxes (drivetrain dynamic simulator)",
+  "sensors": "accelerometers (608A11 on DDS; piezoelectric accelerometer on PU; acceleration transducers on CWRU)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01423",
+  "title": "liteformer: a lightweight and efficient transformer for rotating machine fault diagnosis",
+  "file": "S01423 - liteformer a lightweight and efficient transformer for rotating machine fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. PROPOSED LITEFORMER FRAMEWORK",
+    "results: III. ANALYSIS ON SELF-ATTENTION AND CONVOLUTION",
+    "results: V. EXPERIMENT ANALYSIS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 43912,
+  "truncated": false,
+  "input_tokens": 17268,
+  "output_tokens": 398,
+  "usage": {
+    "input_tokens": 17268,
+    "output_tokens": 398,
+    "estimated_cost_usd": 0.038516,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight Transformer for rotating machine fault diagnosis (CWRU, PU, and DDS test-rig data). It reports only FLOPs, parameters and GPU memory, and all experiments ran on an RTX 3080 workstation. No embedded or edge deployment or inference was done; 'computationally limited industry systems' is only a motivation. The text therefore shows no edge inference, which fails the core embedded/edge scope of the review.\",\"criterion_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings, planetary and parallel gearboxes (drivetrain dynamic simulator)\",\"sensors\":\"accelerometers (608A11 on DDS; piezoelectric accelerometer on PU; acceleration transducers on CWRU)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

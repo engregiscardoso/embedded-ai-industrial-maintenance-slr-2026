@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Bearing fault detection in induction motors on an experimental testbed. kNN, SVM, RF and NN models were trained and the selected one was exported to a Raspberry Pi 2 for real-time inference. Data come from a physical bench, although augmentation was used and the evaluation is limited (single bearing per class).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 2 Model B (edge computer), ESP32 ADC",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Siemens 3-phase induction motor bearings (SKF 6206-2RS1/C3)",
+  "sensors": "piezo contact microphone (10 mm piezo disc) with amplifier; ESP32 ADC; NI USB-6008 DAQ for dataset",
+  "signals": "acoustic/vibration sound (MFCC features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00934",
+  "title": "real-time detection of bearing faults in induction motor using edge ai and piezo microphone",
+  "file": "S00934 - real-time detection of bearing faults in induction motor using edge ai and piezo microphone.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "conclusion: I. Conclusion"
+  ],
+  "chars_sent": 21703,
+  "truncated": false,
+  "input_tokens": 8448,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 8448,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.020836,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Bearing fault detection in induction motors on an experimental testbed. kNN, SVM, RF and NN models were trained and the selected one was exported to a Raspberry Pi 2 for real-time inference. Data come from a physical bench, although augmentation was used and the evaluation is limited (single bearing per class).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 2 Model B (edge computer), ESP32 ADC\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Siemens 3-phase induction motor bearings (SKF 6206-2RS1/C3)\",\"sensors\":\"piezo contact microphone (10 mm piezo disc) with amplifier; ESP32 ADC; NI USB-6008 DAQ for dataset\",\"signals\":\"acoustic/vibration sound (MFCC features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

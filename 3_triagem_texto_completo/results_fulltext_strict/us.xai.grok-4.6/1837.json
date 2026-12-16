@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses predictive maintenance via anomaly detection on a physical 3D printer (AM/manufacturing context) and actually trains/evaluates multiple ML classifiers (SVM, NN, Isolation Forest, OC-SVM) on real sensor data collected from the machine. Deployment analysis on microcontrollers and edge boards is explicitly reported, with no criterion shown as violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Alif Ensemble (simulated), Arduino Nano 33 BLE Sense, ESP-32, Raspberry Pi 3, Jetson Orin Nano",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "3D printer (Creality Ender 3)",
+  "sensors": "MPU-6050 (accelerometer + gyroscope)",
+  "signals": "vibration (accel/gyro x,y,z)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:24:27-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1837",
+  "title": "Generalisable Predictive Maintenance in Additive Manufacturing Using Machine Learning",
+  "file": "generalisable predictive maintenance in additive manufacturing using machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHODOLOGY",
+    "results: III. RESULTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 18292,
+  "truncated": false,
+  "input_tokens": 4755,
+  "output_tokens": 2939,
+  "usage": {
+    "input_tokens": 4755,
+    "output_tokens": 2939,
+    "estimated_cost_usd": 0.029858,
+    "latency_s": 19.0
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper addresses predictive maintenance via anomaly detection on a physical 3D printer (AM/manufacturing context) and actually trains/evaluates multiple ML classifiers (SVM, NN, Isolation Forest, OC-SVM) on real sensor data collected from the machine. Deployment analysis on microcontrollers and edge boards is explicitly reported, with no criterion shown as violated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Alif Ensemble (simulated), Arduino Nano 33 BLE Sense, ESP-32, Raspberry Pi 3, Jetson Orin Nano\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"3D printer (Creality Ender 3)\",\n \"sensors\": \"MPU-6050 (accelerometer + gyroscope)\",\n \"signals\": \"vibration (accel/gyro x,y,z)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

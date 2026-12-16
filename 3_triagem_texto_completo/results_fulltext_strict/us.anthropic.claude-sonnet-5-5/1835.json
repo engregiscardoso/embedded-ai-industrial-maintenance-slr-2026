@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper compresses a ResNet by distillation and quantization for bearing fault diagnosis using real bench and wheelset data. It never deploys or runs inference on embedded or edge hardware; it only reports model size and says the model is 'more suitable' for devices with limited resources. Since there is no evidence of embedded or edge inference, the lightweight model is only a motivation and C4 is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (PU, CWRU test rigs, wheelset bearings)",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1835",
+  "title": "A lightweight residual network based on improved knowledge transfer and quantized distillation for cross-domain fault diagnosis of rolling bearings",
+  "file": "a lightweight residual network based on improved knowledge transfer and quantized distillation for cross-domain fault di.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Probability-based knowledge distillation",
+    "method: 3. Methodology",
+    "method: 4. Experiments and analyses",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 46155,
+  "truncated": false,
+  "input_tokens": 19233,
+  "output_tokens": 328,
+  "usage": {
+    "input_tokens": 19233,
+    "output_tokens": 328,
+    "estimated_cost_usd": 0.041746,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper compresses a ResNet by distillation and quantization for bearing fault diagnosis using real bench and wheelset data. It never deploys or runs inference on embedded or edge hardware; it only reports model size and says the model is 'more suitable' for devices with limited resources. Since there is no evidence of embedded or edge inference, the lightweight model is only a motivation and C4 is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (PU, CWRU test rigs, wheelset bearings)\",\"sensors\":\"accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

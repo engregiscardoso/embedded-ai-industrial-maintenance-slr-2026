@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates five autoencoder architectures for unsupervised anomaly detection and predictive maintenance of a metro Air Production Unit using real sensor data, with inference latency measured on a Raspberry Pi 3B edge device versus cloud. Core industrial PdM focus, actual ML usage and real-data validation are explicit; C6 venue/year details are not stated in the provided text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3B",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Air Production Unit (APU) / compressor of metro train",
+  "sensors": "pressure (TP2, TP3, H1, DV pressure, Reservoirs), oil temperature, motor current, digital status (COMP, DV electric, TOWERS, MPG, LPS, Pressure switch, Oil Level, Caudal impulses)",
+  "signals": "pressure, temperature, current, digital states",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:50:37-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "567",
+  "title": "edge-enabled predictive maintenance with autoencoders: a real-time approach",
+  "file": "Edge-Enabled Predictive Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Methods",
+    "results: 4. Results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 28556,
+  "truncated": false,
+  "input_tokens": 6638,
+  "output_tokens": 2881,
+  "usage": {
+    "input_tokens": 6638,
+    "output_tokens": 2881,
+    "estimated_cost_usd": 0.033618,
+    "latency_s": 19.8
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates five autoencoder architectures for unsupervised anomaly detection and predictive maintenance of a metro Air Production Unit using real sensor data, with inference latency measured on a Raspberry Pi 3B edge device versus cloud. Core industrial PdM focus, actual ML usage and real-data validation are explicit; C6 venue/year details are not stated in the provided text.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 3B\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"Air Production Unit (APU) / compressor of metro train\",\n  \"sensors\": \"pressure (TP2, TP3, H1, DV pressure, Reservoirs), oil temperature, motor current, digital status (COMP, DV electric, TOWERS, MPG, LPS, Pressure switch, Oil Level, Caudal impulses)\",\n  \"signals\": \"pressure, temperature, current, digital states\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

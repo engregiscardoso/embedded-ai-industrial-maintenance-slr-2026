@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements ELM-based one-class anomaly detection for predictive maintenance of bearings. It runs inference on a fabricated 65-nm chip with an OpenMSP430 microprocessor, and is validated on the real NASA IMS bearing run-to-failure dataset. Training is online on the device, although the comparative study was run in MATLAB.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Custom UMC 65nm chip with OpenMSP430 microprocessor and on-chip buck DC-DC converter (DVS)",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "Bearings (NASA IMS run-to-failure dataset)",
+  "sensors": "Accelerometer (NASA dataset vibration, 20 kHz); no sensor model given",
+  "signals": "Vibration (time-domain features: RMS, kurtosis, peak-peak, crest factor, skewness)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01290",
+  "title": "adepos: a novel approximate computing framework for anomaly detection systems and its implementation in 65-nm cmos",
+  "file": "S01290 - adepos a novel approximate computing framework for anomaly detection systems and its implementation in 65-nm cmos.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. ELM-AE AND ELM-B BASED OCC",
+    "method: III. ALGORITHMIC IMPROVEMENTS FOR ENERGY SAVING",
+    "method: IV. HARDWARE ARCHITECTURE",
+    "method: VI. CASE STUDY: SEIZURE DETECTION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 50843,
+  "truncated": false,
+  "input_tokens": 20720,
+  "output_tokens": 412,
+  "usage": {
+    "input_tokens": 20720,
+    "output_tokens": 412,
+    "estimated_cost_usd": 0.04556,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper implements ELM-based one-class anomaly detection for predictive maintenance of bearings. It runs inference on a fabricated 65-nm chip with an OpenMSP430 microprocessor, and is validated on the real NASA IMS bearing run-to-failure dataset. Training is online on the device, although the comparative study was run in MATLAB.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Custom UMC 65nm chip with OpenMSP430 microprocessor and on-chip buck DC-DC converter (DVS)\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Bearings (NASA IMS run-to-failure dataset)\",\"sensors\":\"Accelerometer (NASA dataset vibration, 20 kHz); no sensor model given\",\"signals\":\"Vibration (time-domain features: RMS, kurtosis, peak-peak, crest factor, skewness)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

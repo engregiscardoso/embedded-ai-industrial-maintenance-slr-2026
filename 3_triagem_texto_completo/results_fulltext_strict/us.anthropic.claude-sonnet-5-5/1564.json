@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study builds a real experimental bench for induction motor bearing fault diagnosis for predictive maintenance and trains an SVM classifier on real vibration data. Inference location is not stated: data goes to a Raspberry Pi and AWS cloud, and the conclusion only says SVM is suitable for edge-based maintenance. C4 is therefore NR, which is not an exclusion reason.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Raspberry Pi 3 used only as a data gateway to AWS; Siemens S7-1200 PLC for acquisition)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor bearings (6204 2RS) with gearbox",
+  "sensors": "IFM VVB001 IO-Link vibration sensor, IFM AL1300 IO-Link master",
+  "signals": "vibration (V-RMS, a-RMS, a-Peak, crest factor) and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:58:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1564",
+  "title": "Intelligent Fault Diagnosis of Induction Motor Bearings Using SVM Algorithm for Predictive Maintenance Industrial Applications",
+  "file": "intelligent fault diagnosis of induction motor bearings using svm algorithm for predictive maintenance industrial applic.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MODEL TRAINING",
+    "conclusion: IV. CONCLUSIONS"
+  ],
+  "chars_sent": 23887,
+  "truncated": false,
+  "input_tokens": 9747,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 9747,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.023794,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study builds a real experimental bench for induction motor bearing fault diagnosis for predictive maintenance and trains an SVM classifier on real vibration data. Inference location is not stated: data goes to a Raspberry Pi and AWS cloud, and the conclusion only says SVM is suitable for edge-based maintenance. C4 is therefore NR, which is not an exclusion reason.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Raspberry Pi 3 used only as a data gateway to AWS; Siemens S7-1200 PLC for acquisition)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor bearings (6204 2RS) with gearbox\",\"sensors\":\"IFM VVB001 IO-Link vibration sensor, IFM AL1300 IO-Link master\",\"signals\":\"vibration (V-RMS, a-RMS, a-Peak, crest factor) and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

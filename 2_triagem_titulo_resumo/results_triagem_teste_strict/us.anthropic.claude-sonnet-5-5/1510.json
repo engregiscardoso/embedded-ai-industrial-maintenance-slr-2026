@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses digital twin-based predictive maintenance in smart manufacturing. It uses edge-cloud fusion with anomaly scoring and feature aggregation, reporting 96.26% accuracy on the NASA C-MAPSS turbofan dataset. The edge component suggests local processing, but the abstract does not say where inference actually runs, so C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "NR",
+  "signals": "engine degradation sensor data (multivariate time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:28:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1807,
+  "output_tokens": 320,
+  "article_id": "1510",
+  "doi": "10.1109/ICOSAAS68663.2026.11649395",
+  "title": "Edge-Cloud Intelligent Fusion for Digital Twin-based Predictive Maintenance in Smart Manufacturing Systems",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper addresses digital twin-based predictive maintenance in smart manufacturing. It uses edge-cloud fusion with anomaly scoring and feature aggregation, reporting 96.26% accuracy on the NASA C-MAPSS turbofan dataset. The edge component suggests local processing, but the abstract does not say where inference actually runs, so C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engine\",\"sensors\":\"NR\",\"signals\":\"engine degradation sensor data (multivariate time series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

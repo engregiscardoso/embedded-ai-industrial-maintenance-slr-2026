@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a deep transfer learning model (GSAN) to RUL prediction in an IIoT setting, so C1, C2 and C3 appear satisfied. However, the abstract never states that inference runs on edge or embedded hardware, so the embedded/edge core of the review is not shown. NR on C4 alone is not an exclusion reason, but no edge deployment is evident, so the decision is conservative. Under the strict rule, this is a borderline case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:26:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1835,
+  "output_tokens": 317,
+  "article_id": "1032",
+  "doi": "10.1109/JIOT.2024.3361533",
+  "title": "a graph-embedded subdomain adaptation approach for remaining useful life prediction of industrial iot systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a deep transfer learning model (GSAN) to RUL prediction in an IIoT setting, so C1, C2 and C3 appear satisfied. However, the abstract never states that inference runs on edge or embedded hardware, so the embedded/edge core of the review is not shown. NR on C4 alone is not an exclusion reason, but no edge deployment is evident, so the decision is conservative. Under the strict rule, this is a borderline case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

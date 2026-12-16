@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study is an industrial health-monitoring and prognostics (RUL) framework with edge devices running HI construction and prognostics, and it uses federated LoRA adaptation. However, validation is on the Tennessee Eastman Process, which is a simulated benchmark. The abstract does not state this outright, but the TEP is well known as a simulation, so real-data validation is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman Process (simulated chemical process)",
+  "sensors": "NR",
+  "signals": "process variables, health indicator",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:25:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1833,
+  "output_tokens": 315,
+  "article_id": "S00456",
+  "doi": "",
+  "title": "Low-rank federated adaptation for IoT-enabled manufacturing system health monitoring – A TEP case study",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study is an industrial health-monitoring and prognostics (RUL) framework with edge devices running HI construction and prognostics, and it uses federated LoRA adaptation. However, validation is on the Tennessee Eastman Process, which is a simulated benchmark. The abstract does not state this outright, but the TEP is well known as a simulation, so real-data validation is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman Process (simulated chemical process)\",\"sensors\":\"NR\",\"signals\":\"process variables, health indicator\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

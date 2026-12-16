@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses open-circuit faults in PMSMs with a lightweight DNN fed by current-signature features, aimed at predictive maintenance. It is validated in real time on a C2000 LaunchPad in an HIL setup, plus experimental validation with transfer learning. The embedded deployment is indicated and real experimental data are used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "TI C2000 LaunchPad (with RTBox HIL setup)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "permanent magnet synchronous motor (PMSM) drive",
+  "sensors": "phase current sensors, speed measurement",
+  "signals": "current waveforms (wavelet energy and frequency-domain features), speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:27:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "66",
+  "doi": "10.1109/OJIA.2026.3716568",
+  "title": "robust open-circuit fault diagnosis of pmsms using feature fusion of current signatures with deep neural networks"
+}

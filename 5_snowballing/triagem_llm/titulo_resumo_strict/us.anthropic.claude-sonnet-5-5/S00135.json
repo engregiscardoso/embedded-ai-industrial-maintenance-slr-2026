@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A 1D CNN accelerator on an FPGA performs real-time bearing fault diagnosis locally, with no cloud transfer, using current signals. Bearing diagnosis is condition monitoring of industrial machinery, and the CNN is actually implemented and evaluated. The abstract does not state the data origin, so C5 and C6 are NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA evaluation platform (100 MHz clock)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "NR (current signal sensing)",
+  "signals": "current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:11:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1772,
+  "output_tokens": 321,
+  "article_id": "S00135",
+  "doi": "10.3390/s23135897",
+  "title": "CNN Hardware Accelerator for Real-Time Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A 1D CNN accelerator on an FPGA performs real-time bearing fault diagnosis locally, with no cloud transfer, using current signals. Bearing diagnosis is condition monitoring of industrial machinery, and the CNN is actually implemented and evaluated. The abstract does not state the data origin, so C5 and C6 are NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA evaluation platform (100 MHz clock)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR (current signal sensing)\",\"signals\":\"current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

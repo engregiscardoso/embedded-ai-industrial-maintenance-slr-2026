@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements EMD, ADALINE and an FFNN classifier on a Spartan 3E FPGA to diagnose induction motor faults (broken rotor bars, bearing defect, unbalance). It was tested on a physical bench using real startup-current signals, and the testing set contains real signals only. The FFNN was trained offline in Matlab and only inference runs on the FPGA. Its training and validation sets were partly synthetic, but the test data were real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Proprietary board with Xilinx Spartan 3E XCS1600 FPGA at 48 MHz",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "1-hp three-phase induction motor (WEG), rotor bars, bearing, unbalance",
+  "sensors": "Fluke i200 current clamp, data-acquisition system (375 Hz sampling)",
+  "signals": "stator current (startup transient)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:18:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00002",
+  "title": "empirical mode decomposition and neural networks on fpga for fault diagnosis in induction motors",
+  "file": "S00002 - empirical mode decomposition and neural networks on fpga for fault diagnosis in induction motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed Methodology and Its FPGA Implementation",
+    "results: 4. Experimentation and Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 36704,
+  "truncated": false,
+  "input_tokens": 16990,
+  "output_tokens": 422,
+  "usage": {
+    "input_tokens": 16990,
+    "output_tokens": 422,
+    "estimated_cost_usd": 0.0382,
+    "latency_s": 4.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper implements EMD, ADALINE and an FFNN classifier on a Spartan 3E FPGA to diagnose induction motor faults (broken rotor bars, bearing defect, unbalance). It was tested on a physical bench using real startup-current signals, and the testing set contains real signals only. The FFNN was trained offline in Matlab and only inference runs on the FPGA. Its training and validation sets were partly synthetic, but the test data were real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Proprietary board with Xilinx Spartan 3E XCS1600 FPGA at 48 MHz\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1-hp three-phase induction motor (WEG), rotor bars, bearing, unbalance\",\"sensors\":\"Fluke i200 current clamp, data-acquisition system (375 Hz sampling)\",\"signals\":\"stator current (startup transient)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

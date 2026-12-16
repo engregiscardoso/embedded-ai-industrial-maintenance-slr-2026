@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2 and C3: it uses a wavelet packet decomposition and neural network on the stator current of induction motors to detect broken rotor bars, with experimental results. However, the abstract only says 'online' detection and never states embedded, edge or constrained hardware. Under the decision rule, C4 NR alone does not force exclusion, but online detection without any hardware deployment is too weak to meet C4. I am applying the strict reading here and excluding it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (rotor bars)",
+  "sensors": "stator current sensor",
+  "signals": "stator current, slip speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:04:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1695,
+  "output_tokens": 340,
+  "article_id": "S01255",
+  "doi": "10.1109/tim.2009.2013743",
+  "title": "Online Detection of Broken Rotor Bars in Induction Motors by Wavelet Packet Decomposition and Artificial Neural Networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2 and C3: it uses a wavelet packet decomposition and neural network on the stator current of induction motors to detect broken rotor bars, with experimental results. However, the abstract only says 'online' detection and never states embedded, edge or constrained hardware. Under the decision rule, C4 NR alone does not force exclusion, but online detection without any hardware deployment is too weak to meet C4. I am applying the strict reading here and excluding it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (rotor bars)\",\"sensors\":\"stator current sensor\",\"signals\":\"stator current, slip speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

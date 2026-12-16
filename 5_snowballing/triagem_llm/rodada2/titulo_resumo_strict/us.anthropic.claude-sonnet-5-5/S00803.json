@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses open-switch faults in a cascaded H-bridge multilevel inverter using PPCA-SVM and PPCA-kNN. Experimental validation uses an FPGA controller with reported diagnosis times, which suggests embedded execution. The industrial and power-electronics context and fault-diagnosis focus are clear, although whether inference runs on the FPGA is not stated explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA controller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Cascaded H-bridge multilevel inverter (distributed generator units)",
+  "sensors": "NR",
+  "signals": "inverter output voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:24:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2342,
+  "output_tokens": 337,
+  "article_id": "S00803",
+  "doi": "10.1016/j.egyr.2021.11.058",
+  "title": "Open switch fault diagnosis of cascade H-bridge multi-level inverter in distributed power generators by machine learning algorithms",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses open-switch faults in a cascaded H-bridge multilevel inverter using PPCA-SVM and PPCA-kNN. Experimental validation uses an FPGA controller with reported diagnosis times, which suggests embedded execution. The industrial and power-electronics context and fault-diagnosis focus are clear, although whether inference runs on the FPGA is not stated explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA controller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Cascaded H-bridge multilevel inverter (distributed generator units)\",\"sensors\":\"NR\",\"signals\":\"inverter output voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

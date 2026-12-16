@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study detects damage in steel railway sleepers from FFT of accelerometer vibration, which is railway infrastructure maintenance/SHM with trained ML models (DT, RF, MLP) on real laboratory bench data. The ESP32 (Heltec LoRa 32) is the target for embedded inference, but the models were trained and evaluated in Python on a workstation, and the conclusion presents the embedding as future work. C4 is accepted as MET under the lenient rule because edge/microcontroller deployment is stated and not contradicted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Heltec WiFi LoRa 32 V2 (ESP32) with MPU-6050 accelerometer",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "railway steel sleepers (dormentes de aço)",
+  "sensors": "MPU-6050 MEMS accelerometer (512 Hz)",
+  "signals": "vibration (acceleration), FFT spectrum with 256 components",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00412",
+  "title": "detecção de danos em dormentes ferroviários baseada em aprendizado de máquina usando fft",
+  "file": "S00412 - Detecção de danos em dormentes ferroviários baseada em aprendizado de máquina usando FFT.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: I. INTRODUCAO",
+    "method: III. METODOLOGIA",
+    "results: IV. RESULTADOS E DISCUSSAO",
+    "conclusion: V. CONCLUSAO"
+  ],
+  "chars_sent": 27041,
+  "truncated": false,
+  "input_tokens": 12960,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 12960,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.03035,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study detects damage in steel railway sleepers from FFT of accelerometer vibration, which is railway infrastructure maintenance/SHM with trained ML models (DT, RF, MLP) on real laboratory bench data. The ESP32 (Heltec LoRa 32) is the target for embedded inference, but the models were trained and evaluated in Python on a workstation, and the conclusion presents the embedding as future work. C4 is accepted as MET under the lenient rule because edge/microcontroller deployment is stated and not contradicted.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Heltec WiFi LoRa 32 V2 (ESP32) with MPU-6050 accelerometer\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"railway steel sleepers (dormentes de aço)\",\"sensors\":\"MPU-6050 MEMS accelerometer (512 Hz)\",\"signals\":\"vibration (acceleration), FFT spectrum with 256 components\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

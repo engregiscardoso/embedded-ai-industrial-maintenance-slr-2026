@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C6 (MET); C5 (NR)",
+  "justification": "The study implements CNN-LSTM anomaly/fault detection for industrial IoT equipment, with inference explicitly described on edge nodes and the work presented in 2025 IEEE conference proceedings. It evaluates a Kaggle dataset, but the text does not establish whether its data are real, so C5 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge (federated local updates); central model training also stated",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial equipment / industrial IoT systems (specific machine not identified)",
+  "sensors": "NR (sensor types are mentioned, but no models are given)",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:10-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "656",
+  "title": "proactive anomaly detection framework utilizing edge-driven ubiquitous iot for industrial automation systems",
+  "file": "Proactive_Anomaly_Detection_Framework_Utilizing_Edge-Driven_Ubiquitous_IoT_for_Industrial_Automation_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROBLEM STATEMENT",
+    "method: IV. PROPOSED METHODOLOGY",
+    "results: V. RESULT AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORKS"
+  ],
+  "chars_sent": 21819,
+  "truncated": false,
+  "input_tokens": 5326,
+  "output_tokens": 739,
+  "usage": {
+    "input_tokens": 5326,
+    "output_tokens": 739,
+    "estimated_cost_usd": 0.000902,
+    "latency_s": 6.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C6 (MET); C5 (NR)\",\"justification\":\"The study implements CNN-LSTM anomaly/fault detection for industrial IoT equipment, with inference explicitly described on edge nodes and the work presented in 2025 IEEE conference proceedings. It evaluates a Kaggle dataset, but the text does not establish whether its data are real, so C5 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"edge (federated local updates); central model training also stated\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial equipment / industrial IoT systems (specific machine not identified)\",\"sensors\":\"NR (sensor types are mentioned, but no models are given)\",\"signals\":\"vibration, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

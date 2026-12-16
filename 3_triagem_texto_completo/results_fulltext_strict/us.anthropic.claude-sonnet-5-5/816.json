@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study covers predictive maintenance of an oil and gas pump, with a GRU model trained and evaluated on three months of sensor data. The architecture uses an edge/cloud pipeline, which is mentioned but not shown to run inference on the edge. Per the lenient C4 rule, edge/cloud inference is treated as MET, and no criterion is clearly NOT_MET. Real-data status is ambiguous because the text also calls it a 'simulated case study'.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "MOL pump (oil and gas platform), bearing wear and cavitation",
+  "sensors": "vibration, bearing temperature, motor current, discharge pressure and flow sensors (models NR)",
+  "signals": "vibration (RMS, 1000 Hz), temperature, motor current, pressure, flow rate",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "816",
+  "title": "maintenance 5.0: iot-enabled smart maintenance systems in oil & gas",
+  "file": "Maintenance_5.0_IoT-Enabled_Smart_Maintenance_Systems_in_Oil_amp_Gas.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 27703,
+  "truncated": false,
+  "input_tokens": 11607,
+  "output_tokens": 404,
+  "usage": {
+    "input_tokens": 11607,
+    "output_tokens": 404,
+    "estimated_cost_usd": 0.027254,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study covers predictive maintenance of an oil and gas pump, with a GRU model trained and evaluated on three months of sensor data. The architecture uses an edge/cloud pipeline, which is mentioned but not shown to run inference on the edge. Per the lenient C4 rule, edge/cloud inference is treated as MET, and no criterion is clearly NOT_MET. Real-data status is ambiguous because the text also calls it a 'simulated case study'.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"MOL pump (oil and gas platform), bearing wear and cavitation\",\"sensors\":\"vibration, bearing temperature, motor current, discharge pressure and flow sensors (models NR)\",\"signals\":\"vibration (RMS, 1000 Hz), temperature, motor current, pressure, flow rate\",\"maintenance_type\":\"BOTH\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4, C5",
+  "justification": "The study implements a cloud-based predictive maintenance framework with LSTM and SHAP on C-MAPSS, so inference runs in the cloud and not on edge or embedded hardware (C4 NOT_MET). C-MAPSS is a simulated turbofan dataset, which also fails C5 in the strict sense.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft turbofan engines",
+  "sensors": "NR",
+  "signals": "multivariate engine sensor data (C-MAPSS)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:21:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1866,
+  "output_tokens": 308,
+  "article_id": "912",
+  "doi": "10.1109/ICACCS60874.2024.10717276",
+  "title": "cloud based predictive maintenance technique for aviation system",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4, C5\",\"justification\":\"The study implements a cloud-based predictive maintenance framework with LSTM and SHAP on C-MAPSS, so inference runs in the cloud and not on edge or embedded hardware (C4 NOT_MET). C-MAPSS is a simulated turbofan dataset, which also fails C5 in the strict sense.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"aircraft turbofan engines\",\"sensors\":\"NR\",\"signals\":\"multivariate engine sensor data (C-MAPSS)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Vibration-based fault diagnosis of semiconductor cryopumps using a CNN-Transformer-KAN model, deployed and tested on an Orange Pi 5 edge platform (4.11 ms latency, 0.89 MB). Data come from an ECP200(N) cryopump dataset with field-recorded noise, so the data appear to be real experimental data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Orange Pi 5",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "GM cryocooler-based cryopump (ECP200(N)) in semiconductor manufacturing",
+  "sensors": "vibration sensor (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:59:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2397,
+  "output_tokens": 340,
+  "article_id": "345",
+  "doi": "10.1109/TIM.2026.3712941",
+  "title": "cryoformer-kannet: an end-to-end cloud–edge fault diagnosis framework for semiconductor cryopumps",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Vibration-based fault diagnosis of semiconductor cryopumps using a CNN-Transformer-KAN model, deployed and tested on an Orange Pi 5 edge platform (4.11 ms latency, 0.89 MB). Data come from an ECP200(N) cryopump dataset with field-recorded noise, so the data appear to be real experimental data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Orange Pi 5\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"GM cryocooler-based cryopump (ECP200(N)) in semiconductor manufacturing\",\"sensors\":\"vibration sensor (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

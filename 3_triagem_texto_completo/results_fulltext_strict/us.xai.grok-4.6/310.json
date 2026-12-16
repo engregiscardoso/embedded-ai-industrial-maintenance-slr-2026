@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses predictive maintenance of industrial CNC machines as its core topic and reports implemented ML models (XGBoost, LSTM, Random Forest) with concrete metrics (F1-score 0.98, accuracy 0.99). Edge devices and local model deployment are indicated, with no criterion shown as violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi, NVIDIA Jetson",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC machine",
+  "sensors": "MEMS vibration sensors, thermocouples, acoustic sensors, accelerometers, temperature probes",
+  "signals": "vibration, temperature, spindle speed, cutting force, motor vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:16:39-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "310",
+  "title": "autonomous cnc machine tools powered by ai for proactive maintenance and self-restoration",
+  "file": "autonomous cnc machine tools powered by ai for proactive maintenance and self-restoration.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. METHEDOLOGY",
+    "results: V. RESULTS"
+  ],
+  "chars_sent": 14905,
+  "truncated": false,
+  "input_tokens": 3691,
+  "output_tokens": 5203,
+  "usage": {
+    "input_tokens": 3691,
+    "output_tokens": 5203,
+    "estimated_cost_usd": 0.04246,
+    "latency_s": 43.4
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper addresses predictive maintenance of industrial CNC machines as its core topic and reports implemented ML models (XGBoost, LSTM, Random Forest) with concrete metrics (F1-score 0.98, accuracy 0.99). Edge devices and local model deployment are indicated, with no criterion shown as violated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Raspberry Pi, NVIDIA Jetson\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"CNC machine\",\n \"sensors\": \"MEMS vibration sensors, thermocouples, acoustic sensors, accelerometers, temperature probes\",\n \"signals\": \"vibration, temperature, spindle speed, cutting force, motor vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

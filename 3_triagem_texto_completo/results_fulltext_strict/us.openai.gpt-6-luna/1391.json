@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR), C6 (NR)",
+  "justification": "The study implements and evaluates a TCN for tool-health classification and RUL estimation using real CNC milling run-to-failure data from the public NASA Ames dataset. Edge deployment is described as suitable or future work, but actual on-device inference is not reported; peer-review status is also not explicitly stated, and neither is evidence of non-compliance under the decision rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Intel Core i7-class CPU with 16 GB RAM used for training, validation, and profiling; no embedded device reported",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC milling machine cutting tool",
+  "sensors": "Vibration, acoustic emission, spindle motor current AC and DC, force",
+  "signals": "Vibration, acoustic emission, current, force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:24:36-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1391",
+  "title": "Smart Predictive Maintenance: A TCN-Based System for Early Fault Detection in Industrial Machinery",
+  "file": "smart predictive maintenance a tcn-based system for early fault detection in industrial machinery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Results",
+    "results: 5. Discussion and Comparison",
+    "conclusion: 6. Conclusions and Future Work"
+  ],
+  "chars_sent": 70281,
+  "truncated": false,
+  "input_tokens": 16186,
+  "output_tokens": 1270,
+  "usage": {
+    "input_tokens": 16186,
+    "output_tokens": 1270,
+    "estimated_cost_usd": 0.002254,
+    "latency_s": 10.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR), C6 (NR)\",\"justification\":\"The study implements and evaluates a TCN for tool-health classification and RUL estimation using real CNC milling run-to-failure data from the public NASA Ames dataset. Edge deployment is described as suitable or future work, but actual on-device inference is not reported; peer-review status is also not explicitly stated, and neither is evidence of non-compliance under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Intel Core i7-class CPU with 16 GB RAM used for training, validation, and profiling; no embedded device reported\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC milling machine cutting tool\",\"sensors\":\"Vibration, acoustic emission, spindle motor current AC and DC, force\",\"signals\":\"Vibration, acoustic emission, current, force\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

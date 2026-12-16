@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; C4 and C6 are NR, not grounds for exclusion",
+  "justification": "The paper implements online Isolation Forest anomaly detection and incremental explanations for maintenance-related fault detection on a Jacquard loom, with results shown across production runs. Edge computing is discussed, but the text does not explicitly establish where inference runs or identify deployed hardware; publication metadata identifies an ACM conference paper, but peer review is not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Jacquard loom; possible motor stress and bearing degradation are discussed",
+  "sensors": "NR",
+  "signals": "electrical features including phase current balance, phase voltage stability, phase power balance, thermal stress, current THD spread, voltage quality, reactive flow, efficiency ratio, and apparent power",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:27:51-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1519",
+  "title": "Explainable Anomaly Detection for Industrial IoT Data Streams",
+  "file": "explainable anomaly detection for industrial iot data streams.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Anomaly detection",
+    "method: 3 Interactive learning",
+    "results: 4 Discussion"
+  ],
+  "chars_sent": 12412,
+  "truncated": false,
+  "input_tokens": 3594,
+  "output_tokens": 1385,
+  "usage": {
+    "input_tokens": 3594,
+    "output_tokens": 1385,
+    "estimated_cost_usd": 0.001052,
+    "latency_s": 11.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; C4 and C6 are NR, not grounds for exclusion\",\"justification\":\"The paper implements online Isolation Forest anomaly detection and incremental explanations for maintenance-related fault detection on a Jacquard loom, with results shown across production runs. Edge computing is discussed, but the text does not explicitly establish where inference runs or identify deployed hardware; publication metadata identifies an ACM conference paper, but peer review is not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Jacquard loom; possible motor stress and bearing degradation are discussed\",\"sensors\":\"NR\",\"signals\":\"electrical features including phase current balance, phase voltage stability, phase power balance, thermal stress, current THD spread, voltage quality, reactive flow, efficiency ratio, and apparent power\",\"maintenance_type\":\"BOTH\"}"
+}

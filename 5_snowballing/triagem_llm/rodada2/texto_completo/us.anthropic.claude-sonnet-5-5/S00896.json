@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The model is lightweight (2.3M params, 2.1 GFLOPs), but it was trained and tested only on a workstation with an i9 CPU and RTX GPU. No deployment on embedded or edge hardware was done. Pruning and quantization for limited hardware are listed only as future work, so embedded inference is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (workstation with i9-10900K CPU and Nvidia GPU only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Bearings (SKF 6205-2RSJEM drive-end) in a 1.47 kW motor test rig (CWRU)",
+  "sensors": "Accelerometer, 12 kHz sampling",
+  "signals": "Vibration, converted to CWT scalogram images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00896",
+  "title": "effimultiorthobearnet: an efficient lightweight architecture for bearing fault diagnosis",
+  "file": "S00896 - effimultiorthobearnet an efficient lightweight architecture for bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Method",
+    "results: 4. Experimental Validation",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 40164,
+  "truncated": false,
+  "input_tokens": 16089,
+  "output_tokens": 372,
+  "usage": {
+    "input_tokens": 16089,
+    "output_tokens": 372,
+    "estimated_cost_usd": 0.035898,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The model is lightweight (2.3M params, 2.1 GFLOPs), but it was trained and tested only on a workstation with an i9 CPU and RTX GPU. No deployment on embedded or edge hardware was done. Pruning and quantization for limited hardware are listed only as future work, so embedded inference is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (workstation with i9-10900K CPU and Nvidia GPU only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Bearings (SKF 6205-2RSJEM drive-end) in a 1.47 kW motor test rig (CWRU)\",\"sensors\":\"Accelerometer, 12 kHz sampling\",\"signals\":\"Vibration, converted to CWT scalogram images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

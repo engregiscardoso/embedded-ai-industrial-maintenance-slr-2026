@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation uses exclusively the NASA C-MAPSS dataset, which the text explicitly describes as a simulation of turbofan-engine degradation under varying conditions and fault modes, with no physical, industrial or real-sensor data. The implemented Conv-BiLSTM model is evaluated only on an NVIDIA L4 GPU; no embedded or edge inference is performed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan / aircraft engines",
+  "sensors": "21 C-MAPSS sensors (14 selected; e.g. s2, s3, s4, s7, s11, s12)",
+  "signals": "multivariate sensor time-series (temperature, pressure, speed, etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:29-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "29",
+  "title": "starnet: stacked transfer-aware for robust remaining useful life prediction for c-mapss multi-regime engines",
+  "file": "starnet stacked transfer-aware for robust remaining useful life prediction for c-mapss multi-regime engines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: I. ABLATION STUDY",
+    "results: IV. EXPERIMENTS AND ANALYSIS",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 56378,
+  "truncated": false,
+  "input_tokens": 12797,
+  "output_tokens": 3003,
+  "usage": {
+    "input_tokens": 12797,
+    "output_tokens": 3003,
+    "estimated_cost_usd": 0.047973,
+    "latency_s": 29.0
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"Validation uses exclusively the NASA C-MAPSS dataset, which the text explicitly describes as a simulation of turbofan-engine degradation under varying conditions and fault modes, with no physical, industrial or real-sensor data. The implemented Conv-BiLSTM model is evaluated only on an NVIDIA L4 GPU; no embedded or edge inference is performed.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"turbofan / aircraft engines\",\n  \"sensors\": \"21 C-MAPSS sensors (14 selected; e.g. s2, s3, s4, s7, s11, s12)\",\n  \"signals\": \"multivariate sensor time-series (temperature, pressure, speed, etc.)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

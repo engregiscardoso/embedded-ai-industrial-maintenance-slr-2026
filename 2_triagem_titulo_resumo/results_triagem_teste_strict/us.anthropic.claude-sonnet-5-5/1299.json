@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The context is industrial and an LSTM is trained and used for energy anomaly detection, with predictive maintenance named as a focus. However, the edge layer only collects and transforms data, while the machine learning and decisions run centrally in the cloud, so C4 is NOT_MET. Maintenance is also only partly central, since the paper focuses mainly on scheduling and resource allocation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "energy consumption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:37:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2004,
+  "output_tokens": 296,
+  "article_id": "1299",
+  "doi": "10.1016/j.compind.2020.103244",
+  "title": "machine learning for predictive scheduling and resource allocation in large scale manufacturing systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The context is industrial and an LSTM is trained and used for energy anomaly detection, with predictive maintenance named as a focus. However, the edge layer only collects and transforms data, while the machine learning and decisions run centrally in the cloud, so C4 is NOT_MET. Maintenance is also only partly central, since the paper focuses mainly on scheduling and resource allocation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"energy consumption\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study uses a physical test bench with a 0.55 kW induction motor and an unsupervised K-means anomaly detector built in Edge Impulse. The model is deployed on an Arduino GIGA R1 WiFi for edge inference to detect vibration anomalies (unbalanced load) for predictive maintenance. Validation used real recordings from the bench, although it was done offline on a small set of recordings.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino GIGA R1 WiFi (inference), Arduino Nicla Sense ME (sensing), Arduino OPTA PLC (control)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (0.55 kW) with Siemens Sinamics V20 drive",
+  "sensors": "Arduino Nicla Sense ME tri-axial accelerometer",
+  "signals": "vibration (tri-axial acceleration at 50 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:30:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00543",
+  "title": "an edge artificial intelligence and internet of things-driven smart motor control and vibration diagnostic system powered by dual-board hardware architecture",
+  "file": "S00543 - an edge artificial intelligence and internet of things-driven smart motor control and vibration diagnostic system powered by dual-board hardw.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MOTOR DRIVE AND CONTROL INFRASTRUCTURE",
+    "results: III. DIAGNOSTIC PIPELINE MODEL AND OFFLINE EVALUATION",
+    "results: IV. SYSTEM IMPLEMENTATION AND VALIDATION",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 21280,
+  "truncated": false,
+  "input_tokens": 9435,
+  "output_tokens": 427,
+  "usage": {
+    "input_tokens": 9435,
+    "output_tokens": 427,
+    "estimated_cost_usd": 0.02314,
+    "latency_s": 4.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study uses a physical test bench with a 0.55 kW induction motor and an unsupervised K-means anomaly detector built in Edge Impulse. The model is deployed on an Arduino GIGA R1 WiFi for edge inference to detect vibration anomalies (unbalanced load) for predictive maintenance. Validation used real recordings from the bench, although it was done offline on a small set of recordings.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino GIGA R1 WiFi (inference), Arduino Nicla Sense ME (sensing), Arduino OPTA PLC (control)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (0.55 kW) with Siemens Sinamics V20 drive\",\"sensors\":\"Arduino Nicla Sense ME tri-axial accelerometer\",\"signals\":\"vibration (tri-axial acceleration at 50 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

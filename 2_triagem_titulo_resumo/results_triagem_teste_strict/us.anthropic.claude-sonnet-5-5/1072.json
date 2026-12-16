@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The framework (Kafka, Spark, Cassandra) is a big data architecture with server/cluster processing and no edge or embedded inference. Validation uses the simulated NASA turbofan (C-MAPSS) dataset, which the abstract itself describes as simulated data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan jet engine",
+  "sensors": "NR",
+  "signals": "multivariate sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:28:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1786,
+  "output_tokens": 279,
+  "article_id": "1072",
+  "doi": "10.1007/978-3-031-60215-3_2",
+  "title": "framework for real-time predictive maintenance supported by big data technologies",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The framework (Kafka, Spark, Cassandra) is a big data architecture with server/cluster processing and no edge or embedded inference. Validation uses the simulated NASA turbofan (C-MAPSS) dataset, which the abstract itself describes as simulated data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbofan jet engine\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

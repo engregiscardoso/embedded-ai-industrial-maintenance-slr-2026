@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; C4 and C6 are NR",
+  "justification": "The study evaluates implemented CNN-LSTM and RF-LSTM models for predictive fault detection on a public industrial water-pump dataset. Edge deployment is described as support or a candidate use, but the text does not establish where inference actually ran; the conference publication is identified, but peer review is not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial water pump",
+  "sensors": "51 sensors; examples include motor housing vibration (sensor_00), motor current (sensor_05), and pump oil return temperature (sensor_38); sensor models not reported",
+  "signals": "vibration, motor current, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:34-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "721",
+  "title": "optimizing predictive maintenance based on digital twins using artificial intelligence tools",
+  "file": "Optimizing_Predictive_Maintenance_Based_on_Digital_Twins_Using_Artificial_Intelligence_Tools.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "results: IV. EVALUATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20974,
+  "truncated": false,
+  "input_tokens": 4924,
+  "output_tokens": 1029,
+  "usage": {
+    "input_tokens": 4924,
+    "output_tokens": 1029,
+    "estimated_cost_usd": 0.001007,
+    "latency_s": 9.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; C4 and C6 are NR\",\"justification\":\"The study evaluates implemented CNN-LSTM and RF-LSTM models for predictive fault detection on a public industrial water-pump dataset. Edge deployment is described as support or a candidate use, but the text does not establish where inference actually ran; the conference publication is identified, but peer review is not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial water pump\",\"sensors\":\"51 sensors; examples include motor housing vibration (sensor_00), motor current (sensor_05), and pump oil return temperature (sensor_38); sensor models not reported\",\"signals\":\"vibration, motor current, temperature, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

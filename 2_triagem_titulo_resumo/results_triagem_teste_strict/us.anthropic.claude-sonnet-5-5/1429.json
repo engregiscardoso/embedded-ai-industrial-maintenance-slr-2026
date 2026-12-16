@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The framework combines HAZOP, FMEA and IoT sensing (HCSR-04, MPU6050) for anomaly detection in a railway depot. No AI/ML model is implemented; AI-based predictive systems are named only as future work. Embedded inference is not reported either.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "locomotive lifting jacks (stoppers, drive motors)",
+  "sensors": "HCSR-04 ultrasonic sensor, MPU6050 IMU",
+  "signals": "height (distance), inclination/acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:25:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1970,
+  "output_tokens": 314,
+  "article_id": "1429",
+  "doi": "10.22441/sinergi.2026.1.014",
+  "title": "A predictive safety and maintenance framework for railway locomotives: integrating HAZOP, FMEA, and IoT-based risk mitigation",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3\",\"justification\":\"The framework combines HAZOP, FMEA and IoT sensing (HCSR-04, MPU6050) for anomaly detection in a railway depot. No AI/ML model is implemented; AI-based predictive systems are named only as future work. Embedded inference is not reported either.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"locomotive lifting jacks (stoppers, drive motors)\",\"sensors\":\"HCSR-04 ultrasonic sensor, MPU6050 IMU\",\"signals\":\"height (distance), inclination/acceleration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

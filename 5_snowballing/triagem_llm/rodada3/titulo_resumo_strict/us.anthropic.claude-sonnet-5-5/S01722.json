@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a deep learning model (MVPNet) for fault diagnosis using the CWRU dataset and a self-built bench, so C1, C2 and C3 are met. However, the abstract does not mention edge, embedded or on-device inference, and the edge terms refer to image edge perception. The decision rule includes when C4 is NR, but here the paper appears to be a pure algorithm work, so I judge it strictly. Since C1-C3 are met and no criterion is NOT_MET, the rule formally says INCLUDE; this is borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings (CWRU and self-built Anhui University of Science and Technology platform)",
+  "sensors": "NR",
+  "signals": "vibration (time-frequency representation)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:25:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2087,
+  "output_tokens": 386,
+  "article_id": "S01722",
+  "doi": "10.1177/14759217261421162",
+  "title": "Noise, edge, and difficulty perception: a multiview perception-driven network based on time–frequency representation for intelligent fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a deep learning model (MVPNet) for fault diagnosis using the CWRU dataset and a self-built bench, so C1, C2 and C3 are met. However, the abstract does not mention edge, embedded or on-device inference, and the edge terms refer to image edge perception. The decision rule includes when C4 is NR, but here the paper appears to be a pure algorithm work, so I judge it strictly. Since C1-C3 are met and no criterion is NOT_MET, the rule formally says INCLUDE; this is borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings (CWRU and self-built Anhui University of Science and Technology platform)\",\"sensors\":\"NR\",\"signals\":\"vibration (time-frequency representation)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

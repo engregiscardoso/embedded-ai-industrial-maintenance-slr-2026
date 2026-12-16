@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Industrial silos with radar sensors and a random forest model predicting failures fit C1, C2 and C3. However, the model is integrated with SCADA via TIA Portal, and real-time data processing is listed only as a future improvement. Nothing indicates that inference runs on embedded or edge hardware, so this looks like SCADA/server-level processing.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial silos (polypropylene resin level)",
+  "sensors": "Siemens SITRANS LR560 radar level sensor",
+  "signals": "radar level measurements",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:17:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1817,
+  "output_tokens": 326,
+  "article_id": "821",
+  "doi": "10.18687/LACCEI2025.1.1.1120",
+  "title": "intelligent optimization of resin level in industrial silos using radar sensors and random forest algorithms, [optimización inteligente del nivel de resina en silos industriales mediante sensores de radar y algoritmos random forest]",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"Industrial silos with radar sensors and a random forest model predicting failures fit C1, C2 and C3. However, the model is integrated with SCADA via TIA Portal, and real-time data processing is listed only as a future improvement. Nothing indicates that inference runs on embedded or edge hardware, so this looks like SCADA/server-level processing.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial silos (polypropylene resin level)\",\"sensors\":\"Siemens SITRANS LR560 radar level sensor\",\"signals\":\"radar level measurements\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

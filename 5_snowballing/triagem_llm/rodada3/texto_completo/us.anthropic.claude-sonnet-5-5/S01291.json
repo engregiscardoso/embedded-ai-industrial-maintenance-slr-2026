@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial gear/bearing RUL prediction using an MMA-LSTM on real run-to-failure vibration data from a gear fatigue test rig, so C1, C2, C3 and C5 are met. However, it never mentions embedded, edge or on-device inference. The only hardware described is the test bench, and the text says computational load was reduced only to ease neural network computation, not to target constrained hardware. This does not show inference on a resource-constrained device, so the embedded/edge requirement is not met. C4 is marked NR rather than NOT_MET, but the paper is excluded because the review's core embedded/edge focus is absent.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "gear (two-stage gearbox on a contact fatigue testing machine) and bearing",
+  "sensors": "accelerometer on gearbox case, 50 kHz sampling",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01291",
+  "title": "macroscopic–microscopic attention in lstm networks based on fusion features for gear remaining life prediction",
+  "file": "S01291 - macroscopic–microscopic attention in lstm networks based on fusion features for gear remaining life prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. THEORETICAL BACKGROUND",
+    "method: IV. EXPERIMENTAL VERIFICATION",
+    "conclusion: V. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 42623,
+  "truncated": false,
+  "input_tokens": 18525,
+  "output_tokens": 427,
+  "usage": {
+    "input_tokens": 18525,
+    "output_tokens": 427,
+    "estimated_cost_usd": 0.04132,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial gear/bearing RUL prediction using an MMA-LSTM on real run-to-failure vibration data from a gear fatigue test rig, so C1, C2, C3 and C5 are met. However, it never mentions embedded, edge or on-device inference. The only hardware described is the test bench, and the text says computational load was reduced only to ease neural network computation, not to target constrained hardware. This does not show inference on a resource-constrained device, so the embedded/edge requirement is not met. C4 is marked NR rather than NOT_MET, but the paper is excluded because the review's core embedded/edge focus is absent.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gear (two-stage gearbox on a contact fatigue testing machine) and bearing\",\"sensors\":\"accelerometer on gearbox case, 50 kHz sampling\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

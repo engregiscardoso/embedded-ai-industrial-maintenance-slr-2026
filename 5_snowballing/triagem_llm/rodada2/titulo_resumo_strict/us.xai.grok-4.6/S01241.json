@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ESP32 node only acquires voltage, current, temperature, vibration and speed and transmits them over Wi-Fi to a backend and dashboard; the machine-learning classifier is described as processing those transmitted data, so inference is not on the embedded device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (acquisition/transmission only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "AC electric motors",
+  "sensors": "AC voltage sensor, voltage/current meter, DS18B20, SW-420 vibration sensor, Hall-effect speed sensor",
+  "signals": "voltage, current, temperature, vibration, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T23:26:47-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1110,
+  "output_tokens": 2241,
+  "article_id": "S01241",
+  "doi": "10.22214/ijraset.2026.85753",
+  "title": "Predictive Maintenance Node for Motors",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The ESP32 node only acquires voltage, current, temperature, vibration and speed and transmits them over Wi-Fi to a backend and dashboard; the machine-learning classifier is described as processing those transmitted data, so inference is not on the embedded device.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"NR\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ESP32 (acquisition/transmission only)\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"AC electric motors\",\n \"sensors\": \"AC voltage sensor, voltage/current meter, DS18B20, SW-420 vibration sensor, Hall-effect speed sensor\",\n \"signals\": \"voltage, current, temperature, vibration, speed\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies structured pruning and knowledge distillation to deep bearing-fault-diagnosis models, targeting edge deployment. It is evaluated on public real bearing datasets (HIT, HUST, SEU) and includes CPU deployment checks with fp32 compaction and INT8 quantization. Edge hardware is stated as the target, and the CPU deployment test supports C4, although the specific device is not named.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "CPU (unspecified) deployment test",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings",
+  "sensors": "NR",
+  "signals": "vibration (implied by bearing datasets, not explicit)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2267,
+  "output_tokens": 337,
+  "article_id": "S01813",
+  "doi": "10.3390/machines14111276",
+  "title": "Flexible Alternation of Structured Pruning and Knowledge Distillation with Recovery-Aware Scheduling for Lightweight Bearing-Fault Diagnosis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies structured pruning and knowledge distillation to deep bearing-fault-diagnosis models, targeting edge deployment. It is evaluated on public real bearing datasets (HIT, HUST, SEU) and includes CPU deployment checks with fp32 compaction and INT8 quantization. Edge hardware is stated as the target, and the CPU deployment test supports C4, although the specific device is not named.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"CPU (unspecified) deployment test\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings\",\"sensors\":\"NR\",\"signals\":\"vibration (implied by bearing datasets, not explicit)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

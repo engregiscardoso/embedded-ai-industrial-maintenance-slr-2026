@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract describes ESP8266 microcontroller solely for acquiring data from sensors and wirelessly transmitting it to Firebase Realtime Database for cloud-based visualization, supervision and data analytics. No indication is given that any ML model for abnormality detection or predictive maintenance runs locally on the constrained hardware; analytics are separated as a cloud component. C3 is also borderline as only the title mentions ML while the abstract refers only to generic 'data analytics' without any model implementation details.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP8266 microcontroller",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial equipment",
+  "sensors": "temperature, humidity, and vibration sensors",
+  "signals": "temperature, humidity, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T21:43:43-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1141,
+  "output_tokens": 255,
+  "article_id": "1407",
+  "doi": "10.1109/ICCCES62661.2026.11436270",
+  "title": "Predictive Maintenance for Industrial Equipment Using IoT and ML",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract describes ESP8266 microcontroller solely for acquiring data from sensors and wirelessly transmitting it to Firebase Realtime Database for cloud-based visualization, supervision and data analytics. No indication is given that any ML model for abnormality detection or predictive maintenance runs locally on the constrained hardware; analytics are separated as a cloud component. C3 is also borderline as only the title mentions ML while the abstract refers only to generic 'data analytics' without any model implementation details.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"ESP8266 microcontroller\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"industrial equipment\",\n  \"sensors\": \"temperature, humidity, and vibration sensors\",\n  \"signals\": \"temperature, humidity, vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

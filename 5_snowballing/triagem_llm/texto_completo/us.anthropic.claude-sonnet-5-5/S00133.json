@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A CNN (ECNN) for BLDC motor fault diagnosis runs inference on an STM32F407 MCU and a Raspberry Pi. It was validated on real experimental bench data (vibration and three-phase current from healthy and faulty motors) in an IEEE TIM paper, with a real-time shutdown case study.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F407 MCU (X-CUBE-AI deployment); Raspberry Pi for comparison",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Brushless DC motors (healthy, high-resistance connection, open phase, Hall sensor fault, rotor unbalance, bearing inner/outer raceway faults)",
+  "sensors": "ADXL1001 accelerometer; three Fluke 80i-110s current probes; AD7606 ADC",
+  "signals": "vibration and three-phase current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00133",
+  "title": "edge solution for real-time motor fault diagnosis based on efficient convolutional neural network",
+  "file": "S00133 - edge solution for real-time motor fault diagnosis based on efficient convolutional neural network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED ECNN METHOD",
+    "method: III. HARDWARE DESIGN AND EXPERIMENTAL SETUP",
+    "method: V. METHOD COMPARISON AND APPLICATION",
+    "results: IV. VALIDATION OF MODEL AND SYSTEM",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 44524,
+  "truncated": false,
+  "input_tokens": 17189,
+  "output_tokens": 414,
+  "usage": {
+    "input_tokens": 17189,
+    "output_tokens": 414,
+    "estimated_cost_usd": 0.038518,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A CNN (ECNN) for BLDC motor fault diagnosis runs inference on an STM32F407 MCU and a Raspberry Pi. It was validated on real experimental bench data (vibration and three-phase current from healthy and faulty motors) in an IEEE TIM paper, with a real-time shutdown case study.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F407 MCU (X-CUBE-AI deployment); Raspberry Pi for comparison\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Brushless DC motors (healthy, high-resistance connection, open phase, Hall sensor fault, rotor unbalance, bearing inner/outer raceway faults)\",\"sensors\":\"ADXL1001 accelerometer; three Fluke 80i-110s current probes; AD7606 ADC\",\"signals\":\"vibration and three-phase current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

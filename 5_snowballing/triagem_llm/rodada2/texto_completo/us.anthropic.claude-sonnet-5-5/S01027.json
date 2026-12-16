@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study classifies bearing faults in rotating machinery (CWRU public dataset with real bench data) using a DWT + CNN-BiLSTM-attention model. The quantized model runs inference on a Zynq UltraScale+ MPSoC FPGA (12.6 ms, 4.3 W), and the paper links this to condition-monitoring predictive maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Puzhi Xilinx Zynq UltraScale+ MPSoC AI 4EV/5EV (ZU5EV) FPGA, ARM Cortex-A53 PS",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings in motor test rig (CWRU), single and compound faults",
+  "sensors": "accelerometers (drive end), 12 kHz and 48 kHz sampling",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01027",
+  "title": "a deep learning approach enhanced by discrete wavelet transform for precise fault classification in rotating machinery systems",
+  "file": "S01027 - a deep learning approach enhanced by discrete wavelet transform for precise fault classification in rotating machinery systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SUGGESTED APPROACH",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSIONS"
+  ],
+  "chars_sent": 16819,
+  "truncated": false,
+  "input_tokens": 7684,
+  "output_tokens": 402,
+  "usage": {
+    "input_tokens": 7684,
+    "output_tokens": 402,
+    "estimated_cost_usd": 0.019388,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study classifies bearing faults in rotating machinery (CWRU public dataset with real bench data) using a DWT + CNN-BiLSTM-attention model. The quantized model runs inference on a Zynq UltraScale+ MPSoC FPGA (12.6 ms, 4.3 W), and the paper links this to condition-monitoring predictive maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Puzhi Xilinx Zynq UltraScale+ MPSoC AI 4EV/5EV (ZU5EV) FPGA, ARM Cortex-A53 PS\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings in motor test rig (CWRU), single and compound faults\",\"sensors\":\"accelerometers (drive end), 12 kHz and 48 kHz sampling\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

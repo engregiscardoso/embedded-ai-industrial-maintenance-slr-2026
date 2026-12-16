@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The work centres on a modular AI architecture for ICS cybersecurity (Modbus TCP anomaly detection) and energy-efficiency monitoring. It does not address equipment maintenance (predictive maintenance, diagnosis, prognosis or equipment health monitoring), so C2 is not met even though edge AI is deployed on ICS hardware in an industrial plant.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ICS-compliant hardware (not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "ICS network communications (Modbus TCP supervisory-to-field) and plant energy consumption",
+  "sensors": "NR",
+  "signals": "Modbus network traffic, energy consumption data",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T14:25:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "10",
+  "doi": "10.1109/ACCESS.2026.3728856",
+  "title": "toward intelligent infrastructure: maia, a modular ai architecture for industrial control systems"
+}

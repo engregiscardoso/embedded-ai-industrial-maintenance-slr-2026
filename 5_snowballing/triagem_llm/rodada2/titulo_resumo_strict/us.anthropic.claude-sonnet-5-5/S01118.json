@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is on bearing fault diagnosis with a lightweight neural network (2835 parameters), tested on real public bearing datasets (CWRU, PU, MFPT), so C1, C2, C3 and C5 are met. However, the abstract never mentions deploying or running inference on embedded or edge hardware; 'lightweight' and 'parameter-efficient' are only implied suitability. C4 is therefore NR, and the review requires embedded/edge inference to be visible, so this is borderline and I lean to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings",
+  "sensors": "NR",
+  "signals": "vibration (frequency spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:37:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2273,
+  "output_tokens": 354,
+  "article_id": "S01118",
+  "doi": "10.3390/app16115602",
+  "title": "BEAM-Net: A Lightweight Bearing Fault Diagnosis Network via Spectral Trend Decomposition and Weighted Convolution",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is on bearing fault diagnosis with a lightweight neural network (2835 parameters), tested on real public bearing datasets (CWRU, PU, MFPT), so C1, C2, C3 and C5 are met. However, the abstract never mentions deploying or running inference on embedded or edge hardware; 'lightweight' and 'parameter-efficient' are only implied suitability. C4 is therefore NR, and the review requires embedded/edge inference to be visible, so this is borderline and I lean to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings\",\"sensors\":\"NR\",\"signals\":\"vibration (frequency spectrum)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

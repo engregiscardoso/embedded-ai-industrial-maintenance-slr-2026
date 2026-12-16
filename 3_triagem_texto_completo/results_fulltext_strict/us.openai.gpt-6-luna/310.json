@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The article focuses on predictive maintenance and fault detection for CNC machines and reports implemented ML models with evaluation results. It states that models were deployed at edge nodes for local response; data origin and peer-review status are not explicitly established, but neither is shown to violate the criteria.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (Raspberry Pi and NVIDIA Jetson are mentioned as gateways, but their actual use is not confirmed)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC machine and components",
+  "sensors": "MEMS vibration sensors, thermocouples, acoustic sensors, temperature probes, accelerometers",
+  "signals": "spindle speed, temperature, vibration, cutting force, motor vibration, acoustic measurements",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:05-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "310",
+  "title": "autonomous cnc machine tools powered by ai for proactive maintenance and self-restoration",
+  "file": "autonomous cnc machine tools powered by ai for proactive maintenance and self-restoration.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. METHEDOLOGY",
+    "results: V. RESULTS"
+  ],
+  "chars_sent": 14905,
+  "truncated": false,
+  "input_tokens": 3617,
+  "output_tokens": 815,
+  "usage": {
+    "input_tokens": 3617,
+    "output_tokens": 815,
+    "estimated_cost_usd": 0.000769,
+    "latency_s": 7.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The article focuses on predictive maintenance and fault detection for CNC machines and reports implemented ML models with evaluation results. It states that models were deployed at edge nodes for local response; data origin and peer-review status are not explicitly established, but neither is shown to violate the criteria.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (Raspberry Pi and NVIDIA Jetson are mentioned as gateways, but their actual use is not confirmed)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"CNC machine and components\",\"sensors\":\"MEMS vibration sensors, thermocouples, acoustic sensors, temperature probes, accelerometers\",\"signals\":\"spindle speed, temperature, vibration, cutting force, motor vibration, acoustic measurements\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

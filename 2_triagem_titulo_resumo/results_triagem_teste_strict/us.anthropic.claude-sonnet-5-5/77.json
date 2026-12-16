@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The NodeMCU microcontroller is used only for data retrieval and MQTT messaging, while ML analytics feed PowerBI dashboards and an Android app, which points to server-side inference rather than on-device inference. Context (lathes in SMEs), the maintenance focus, ML use and real industrial testing are all met, but the edge part appears to be data acquisition only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NodeMCU microcontroller (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "lathe machines",
+  "sensors": "IoT sensors for vibration, temperature, RPM and power consumption (models NR)",
+  "signals": "vibration, temperature, RPM, power consumption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:27:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "77",
+  "doi": "10.1007/978-3-032-05545-3_25",
+  "title": "retrofitting approach for predictive maintenance"
+}

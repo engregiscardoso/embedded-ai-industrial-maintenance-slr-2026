@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "An FCM+GWO supervised model detects anomalies on an experimental oil & gas plant (a physical test bench), which fits industrial fault detection and ML. The text does not report edge or embedded deployment; it only says the algorithm needs no complex hardware for real-time use. C4 is therefore NR, which is not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "experimental oil & gas industrial plant (Università Politecnica delle Marche, Ancona) with valves and sensors",
+  "sensors": "NR (plant sensors S; models not given)",
+  "signals": "NR (plant sensor readings, process variables)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00864",
+  "title": "a data-driven knowledge system for anomaly detection in the oil & gas industry",
+  "file": "S00864 - a data-driven knowledge system for anomaly detection in the oil & gas industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION AND BACKGROUND",
+    "method: II. METHODOLOGY",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 19099,
+  "truncated": false,
+  "input_tokens": 8786,
+  "output_tokens": 351,
+  "usage": {
+    "input_tokens": 8786,
+    "output_tokens": 351,
+    "estimated_cost_usd": 0.021082,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"An FCM+GWO supervised model detects anomalies on an experimental oil & gas plant (a physical test bench), which fits industrial fault detection and ML. The text does not report edge or embedded deployment; it only says the algorithm needs no complex hardware for real-time use. C4 is therefore NR, which is not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"experimental oil & gas industrial plant (Università Politecnica delle Marche, Ancona) with valves and sensors\",\"sensors\":\"NR (plant sensors S; models not given)\",\"signals\":\"NR (plant sensor readings, process variables)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

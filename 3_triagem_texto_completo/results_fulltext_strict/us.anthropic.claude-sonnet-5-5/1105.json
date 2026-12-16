@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The two-class logistic regression model is trained and deployed in Microsoft Azure Machine Learning Studio, and the architecture places training, prediction and deployment in the cloud layer. The fog layer is only simulated (FogWorkflowSim) for GA task scheduling, so the ML inference does not run on embedded or edge hardware. Maintenance is a case study alongside the scheduling contribution, and the failure data come from a public Azure predictive-maintenance dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (desktop i9-9960X; fog nodes only simulated)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "manufacturing machines (generic, e.g. die casting, laser cutting)",
+  "sensors": "voltage, rotation, pressure and vibration sensors (no models given)",
+  "signals": "voltage, rotational speed, pressure, vibration, error codes, component age",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1105",
+  "title": "iot and fog-computing-based predictive maintenance model for effective asset management in industry 4.0 using machine learning",
+  "file": "IoT_and_Fog-Computing-Based_Predictive_Maintenance_Model_for_Effective_Asset_Management_in_Industry_4.0_Using_Machine_Learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED TECHNIQUE",
+    "results: IV. PERFORMANCE EVALUATION",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 26020,
+  "truncated": false,
+  "input_tokens": 10672,
+  "output_tokens": 411,
+  "usage": {
+    "input_tokens": 10672,
+    "output_tokens": 411,
+    "estimated_cost_usd": 0.025454,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The two-class logistic regression model is trained and deployed in Microsoft Azure Machine Learning Studio, and the architecture places training, prediction and deployment in the cloud layer. The fog layer is only simulated (FogWorkflowSim) for GA task scheduling, so the ML inference does not run on embedded or edge hardware. Maintenance is a case study alongside the scheduling contribution, and the failure data come from a public Azure predictive-maintenance dataset.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (desktop i9-9960X; fog nodes only simulated)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"manufacturing machines (generic, e.g. die casting, laser cutting)\",\"sensors\":\"voltage, rotation, pressure and vibration sensors (no models given)\",\"signals\":\"voltage, rotational speed, pressure, vibration, error codes, component age\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

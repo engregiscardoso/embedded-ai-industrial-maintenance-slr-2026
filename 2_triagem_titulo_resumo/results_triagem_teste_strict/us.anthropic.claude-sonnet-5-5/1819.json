@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "FPGA-based IIoT edge device (Pynq-Z2 with Intel NCS2 accelerator) runs MFCC preprocessing and a CNN for bearing fault diagnosis from vibration data, in an Industry 4.0 predictive maintenance context. An experimental IIoT test validated the system, with latency under 40 ms.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Pynq-Z2 FPGA board with Intel NCS2 accelerator",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:40:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1966,
+  "output_tokens": 312,
+  "article_id": "1819",
+  "doi": "10.1007/s13369-023-08268-9",
+  "title": "Design and Hardware Implementation of an Intelligent Industrial IoT Edge Device for Bearing Monitoring and Fault Diagnosis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"FPGA-based IIoT edge device (Pynq-Z2 with Intel NCS2 accelerator) runs MFCC preprocessing and a CNN for bearing fault diagnosis from vibration data, in an Industry 4.0 predictive maintenance context. An experimental IIoT test validated the system, with latency under 40 ms.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Pynq-Z2 FPGA board with Intel NCS2 accelerator\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

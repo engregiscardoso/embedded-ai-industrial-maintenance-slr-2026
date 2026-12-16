@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper diagnoses faults in railway axle box bearings using a lightweight CNN (LADF) validated on two real test-rig datasets, so the industrial, maintenance and AI criteria are met. It is framed for edge deployment and reports MACs, memory footprint and inference time, but all experiments ran on a PC with an RTX 3070 Ti GPU and no embedded hardware was tested, so C4 is only weakly supported (MET per the lenient rule).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (evaluated on Intel i7-12700 CPU and RTX 3070 Ti GPU; no edge device reported)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "railway axle box bearings (rolling element, inner race, outer race and compound faults)",
+  "sensors": "accelerometer mounted on bearing housing (model NR)",
+  "signals": "vibration (envelope spectrum, with injected Gaussian noise)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:53:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01092",
+  "title": "edge intelligence-driven bearing fault diagnosis: a lightweight anti-noise diagnostic framework",
+  "file": "S01092 - edge intelligence-driven bearing fault diagnosis a lightweight anti-noise diagnostic framework.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "method: 4. Experiments",
+    "method: 6. Ablation Experiments",
+    "results: 5. Discussion",
+    "conclusion: 7. Conclusions"
+  ],
+  "chars_sent": 56689,
+  "truncated": false,
+  "input_tokens": 25248,
+  "output_tokens": 432,
+  "usage": {
+    "input_tokens": 25248,
+    "output_tokens": 432,
+    "estimated_cost_usd": 0.054816,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper diagnoses faults in railway axle box bearings using a lightweight CNN (LADF) validated on two real test-rig datasets, so the industrial, maintenance and AI criteria are met. It is framed for edge deployment and reports MACs, memory footprint and inference time, but all experiments ran on a PC with an RTX 3070 Ti GPU and no embedded hardware was tested, so C4 is only weakly supported (MET per the lenient rule).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (evaluated on Intel i7-12700 CPU and RTX 3070 Ti GPU; no edge device reported)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"railway axle box bearings (rolling element, inner race, outer race and compound faults)\",\"sensors\":\"accelerometer mounted on bearing housing (model NR)\",\"signals\":\"vibration (envelope spectrum, with injected Gaussian noise)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Bearing fault diagnosis for industrial machine condition monitoring in an IIoT/IWSN setting. A multiclass SVM was trained offline and its parameters embedded and tested on a Jennic JN5139 sensor node (192 kB ROM, 96 kB RAM). It was validated on real CWRU bench vibration data. HHT feature extraction was only simulated in MATLAB, but SVM inference does run on the node.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jennic JN5139 IWSN sensor node (192 kB ROM, 96 kB RAM, ZigBee)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (motor test bed, CWRU)",
+  "sensors": "accelerometers (CWRU, 12 kHz sampling)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00773",
+  "title": "machine fault diagnosis using iiot, iwsns, hht, and svm",
+  "file": "S00773 - machine fault diagnosis using iiot, iwsns, hht, and svm.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM STRUCTURE AND IMPLEMENTATION",
+    "conclusion: IV. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 17172,
+  "truncated": false,
+  "input_tokens": 8094,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 8094,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.020058,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Bearing fault diagnosis for industrial machine condition monitoring in an IIoT/IWSN setting. A multiclass SVM was trained offline and its parameters embedded and tested on a Jennic JN5139 sensor node (192 kB ROM, 96 kB RAM). It was validated on real CWRU bench vibration data. HHT feature extraction was only simulated in MATLAB, but SVM inference does run on the node.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Jennic JN5139 IWSN sensor node (192 kB ROM, 96 kB RAM, ZigBee)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing (motor test bed, CWRU)\",\"sensors\":\"accelerometers (CWRU, 12 kHz sampling)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

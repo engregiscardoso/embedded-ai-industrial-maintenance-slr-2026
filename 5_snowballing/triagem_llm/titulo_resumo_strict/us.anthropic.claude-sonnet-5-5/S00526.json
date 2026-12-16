@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements fault diagnosis, which is a maintenance task, using GAN-LLM models trained locally with QLoRA on edge-deployed LLMs. It is validated on the CWRU bearing dataset, which holds real bench data. The industrial context is implied by bearing fault diagnosis. The edge deployment is stated in the title, and no criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (CWRU test bench)",
+  "sensors": "NR",
+  "signals": "vibration (time-series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:28:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1754,
+  "output_tokens": 309,
+  "article_id": "S00526",
+  "doi": "10.1109/iciea69691.2026.11760602",
+  "title": "Implementation of a Privacy-Preserving Distributed Fault Diagnosis System Using Edge-Deployed Large Language Models",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper implements fault diagnosis, which is a maintenance task, using GAN-LLM models trained locally with QLoRA on edge-deployed LLMs. It is validated on the CWRU bearing dataset, which holds real bench data. The industrial context is implied by bearing fault diagnosis. The edge deployment is stated in the title, and no criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing (CWRU test bench)\",\"sensors\":\"NR\",\"signals\":\"vibration (time-series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

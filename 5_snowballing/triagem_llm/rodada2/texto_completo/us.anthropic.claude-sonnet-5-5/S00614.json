@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper compresses an LSTM into a CNN for RUL prediction and motivates this by edge deployment, but it never deploys or runs inference on edge or embedded hardware. Efficiency is reported only as weight counts and FLOPs. C4 is therefore NOT_MET in practice: the study shows no actual edge inference, only compression for possible edge use. C5 is met because C-MAPSS and PHM2008 are public datasets, although C-MAPSS is simulated turbofan data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (C-MAPSS, PHM2008)",
+  "sensors": "NR (21 sensor channels in C-MAPSS, 14 used)",
+  "signals": "multivariate sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:41:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00614",
+  "title": "kdnet-rul: a knowledge distillation framework to compress deep neural networks for machine remaining useful life prediction",
+  "file": "S00614 - kdnet-rul a knowledge distillation framework to compress deep neural networks for machine remaining useful life prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 37881,
+  "truncated": false,
+  "input_tokens": 15173,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 15173,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.034126,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper compresses an LSTM into a CNN for RUL prediction and motivates this by edge deployment, but it never deploys or runs inference on edge or embedded hardware. Efficiency is reported only as weight counts and FLOPs. C4 is therefore NOT_MET in practice: the study shows no actual edge inference, only compression for possible edge use. C5 is met because C-MAPSS and PHM2008 are public datasets, although C-MAPSS is simulated turbofan data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (C-MAPSS, PHM2008)\",\"sensors\":\"NR (21 sensor channels in C-MAPSS, 14 used)\",\"signals\":\"multivariate sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

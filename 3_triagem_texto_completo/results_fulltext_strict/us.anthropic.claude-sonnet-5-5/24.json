@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The paper proposes a digital twin IIoT framework for predictive maintenance with ML (LSTM/CNN) running on an edge server. However, validation is in a simulation setup (Table I, 1,000 time slots, simulated machines), and the conclusion says real-world hardware testbeds are still future work. The only data shown is simulated, so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge server (Raspberry Pi / Jetson-class), simulated",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic industrial machines (10-50 simulated)",
+  "sensors": "vibration, temperature, current, acoustic IoT sensors (no models given)",
+  "signals": "vibration, temperature, current, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:35:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "24",
+  "title": "a digital twin-assisted industrial iot framework for predictive maintenance and energy optimization",
+  "file": "A_Digital_TwinAssisted_Industrial_IoT_Framework_for_Predictive_Maintenance_and_Energy_Optimization.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM MODEL & PROBLEM FORMULATION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17840,
+  "truncated": false,
+  "input_tokens": 7924,
+  "output_tokens": 361,
+  "usage": {
+    "input_tokens": 7924,
+    "output_tokens": 361,
+    "estimated_cost_usd": 0.019458,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The paper proposes a digital twin IIoT framework for predictive maintenance with ML (LSTM/CNN) running on an edge server. However, validation is in a simulation setup (Table I, 1,000 time slots, simulated machines), and the conclusion says real-world hardware testbeds are still future work. The only data shown is simulated, so C5 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge server (Raspberry Pi / Jetson-class), simulated\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic industrial machines (10-50 simulated)\",\"sensors\":\"vibration, temperature, current, acoustic IoT sensors (no models given)\",\"signals\":\"vibration, temperature, current, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies an AS-IOHMM, a probabilistic ML model, for prognosis and maintenance decisions on oil-rig mud pumps, using real sensor and maintenance data. The abstract never mentions embedded, edge or on-device inference. NR on C4 alone would not justify exclusion, but the model's real-time use is not tied to any constrained hardware, so edge deployment is not evident. Strictly the criteria are C1 MET, C2 MET, C3 MET, C4 NR, C5 MET. The decision rule would formally give INCLUDE, but this is a borderline case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "mud pump (oil rig)",
+  "sensors": "NR",
+  "signals": "continuous sensor signals plus discrete maintenance events",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:29:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1920,
+  "output_tokens": 728,
+  "article_id": "S00929",
+  "doi": "10.1109/tr.2024.3511706",
+  "title": "Modeling Continuous Sensor Signals and Discrete Maintenance Events Using the Action Specific-Input Output Hidden Markov Model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies an AS-IOHMM, a probabilistic ML model, for prognosis and maintenance decisions on oil-rig mud pumps, using real sensor and maintenance data. The abstract never mentions embedded, edge or on-device inference. NR on C4 alone would not justify exclusion, but the model's real-time use is not tied to any constrained hardware, so edge deployment is not evident. Strictly the criteria are C1 MET, C2 MET, C3 MET, C4 NR, C5 MET. The decision rule would formally give INCLUDE, but this is a borderline case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"mud pump (oil rig)\",\"sensors\":\"NR\",\"signals\":\"continuous sensor signals plus discrete maintenance events\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection after applying the rule strictly: C1, C2 and C3 are MET, and none of C4, C5 or C6 is NOT_MET. The formal decision is therefore INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper applies an AS-IOHMM for prognosis and maintenance scheduling on oil-rig mud pumps, validated with real sensor and maintenance data. C4 is not reported, which is not a reason to exclude under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"mud pump (oil rig)\",\"sensors\":\"NR\",\"signals\":\"continuous sensor signals plus discrete maintenance events\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

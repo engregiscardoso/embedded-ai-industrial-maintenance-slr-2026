@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Abstract combines embedded physical damage sensors (four-wire resistance circuit) for in-situ degradation tracking on BGA/QFN packages under vibration with a neural forecasting model for RUL prediction to support predictive maintenance. No evidence shows neural model inference on embedded/edge hardware; it is applied alongside finite element simulation, indicating the edge component is limited to data acquisition while AI runs elsewhere.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BGA/QFN electronic packages (PCB solder joints)",
+  "sensors": "four-wire resistance circuit",
+  "signals": "electrical resistance, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:53:37-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1263,
+  "output_tokens": 242,
+  "article_id": "210",
+  "doi": "10.1109/TCPMT.2026.3679983",
+  "title": "integrating a degradation-driven methodology in board level vibration testing",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Abstract combines embedded physical damage sensors (four-wire resistance circuit) for in-situ degradation tracking on BGA/QFN packages under vibration with a neural forecasting model for RUL prediction to support predictive maintenance. No evidence shows neural model inference on embedded/edge hardware; it is applied alongside finite element simulation, indicating the edge component is limited to data acquisition while AI runs elsewhere.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"BGA/QFN electronic packages (PCB solder joints)\",\n  \"sensors\": \"four-wire resistance circuit\",\n  \"signals\": \"electrical resistance, vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper applies a lightweight 1-D ConvNeXt with a wavelet stem to fault diagnosis of a wind turbine gearbox test bed and an automatic washing equipment bearing dataset, using real vibration data. It is designed for edge computing and reports parameters, multiply-adds and inference time. However, it was only timed on a laptop CPU/GPU and not deployed on an embedded device, so C4 is MET only in the permissive sense of edge-oriented design.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (inference time measured on Intel Core i7-9750H CPU and Nvidia RTX-3000 GPU; no embedded device)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "planetary gearbox of wind turbine test bed; dual-bearing of automatic washing equipment",
+  "sensors": "accelerometers (single-axis, models NR)",
+  "signals": "vibration/acceleration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01526",
+  "title": "wave-convnext: an efficient and precise fault diagnosis method for iiot leveraging tailored convnext and wavelet transform",
+  "file": "S01526 - wave-convnext an efficient and precise fault diagnosis method for iiot leveraging tailored convnext and wavelet transform.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED WAVE-CONVNEXT FAULT DIAGNOSIS APPROACH",
+    "method: IV. EXPERIMENTAL SETUP AND DATA DESCRIPTION",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 53976,
+  "truncated": false,
+  "input_tokens": 20161,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 20161,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.044622,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper applies a lightweight 1-D ConvNeXt with a wavelet stem to fault diagnosis of a wind turbine gearbox test bed and an automatic washing equipment bearing dataset, using real vibration data. It is designed for edge computing and reports parameters, multiply-adds and inference time. However, it was only timed on a laptop CPU/GPU and not deployed on an embedded device, so C4 is MET only in the permissive sense of edge-oriented design.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (inference time measured on Intel Core i7-9750H CPU and Nvidia RTX-3000 GPU; no embedded device)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"planetary gearbox of wind turbine test bed; dual-bearing of automatic washing equipment\",\"sensors\":\"accelerometers (single-axis, models NR)\",\"signals\":\"vibration/acceleration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

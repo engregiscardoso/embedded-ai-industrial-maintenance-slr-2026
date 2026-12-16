@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work centers on predictive maintenance via implemented VAE+PSO anomaly detection evaluated on real-world sensor data from a consumer-electronics and energy-network test system (transformers, meters, breakers). Edge/embedded execution is mentioned only as a future possibility, so C4 remains NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "consumer electronics, transformers, meters, breakers",
+  "sensors": "temperature, voltage",
+  "signals": "temperature, voltage, system logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:41:57-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "909",
+  "title": "unsupervised learning applications for predictive maintenance in consumer electronics and intelligent energy networks",
+  "file": "Unsupervised_Learning_Applications_for_Predictive_Maintenance_in_Consumer_Electronics_and_Intelligent_Energy_Networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. PROBLEM DEFINITION AND OBJECTIVES",
+    "method: III. ANALYTICAL METHOD",
+    "method: IV. IMPLEMENTATION STRATEGY",
+    "results: V. EXPERIMENTAL RESULTS AND ANALYSIS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 34972,
+  "truncated": false,
+  "input_tokens": 8163,
+  "output_tokens": 3887,
+  "usage": {
+    "input_tokens": 8163,
+    "output_tokens": 3887,
+    "estimated_cost_usd": 0.043613,
+    "latency_s": 32.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work centers on predictive maintenance via implemented VAE+PSO anomaly detection evaluated on real-world sensor data from a consumer-electronics and energy-network test system (transformers, meters, breakers). Edge/embedded execution is mentioned only as a future possibility, so C4 remains NR and does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"consumer electronics, transformers, meters, breakers\",\n  \"sensors\": \"temperature, voltage\",\n  \"signals\": \"temperature, voltage, system logs\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

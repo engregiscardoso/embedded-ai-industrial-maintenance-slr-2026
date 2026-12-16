@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper predicts RUL of turbofan engines (industrial predictive maintenance) with LSTM/CNN models deployed on an STM32F767ZI microcontroller via X-CUBE-AI (TinyML). It uses the public NASA C-MAPSS dataset. Note that C-MAPSS is simulated data, but it is widely treated as a public benchmark and the abstract does not state exclusive use of synthetic data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32F767ZI microcontroller (X-CUBE-AI)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines",
+  "sensors": "NR",
+  "signals": "multivariate engine sensor time series (C-MAPSS)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:18:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1871,
+  "output_tokens": 356,
+  "article_id": "S00290",
+  "doi": "10.1109/etfa52439.2022.9921629",
+  "title": "TinyML-based approach for Remaining Useful Life Prediction of Turbofan Engines",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper predicts RUL of turbofan engines (industrial predictive maintenance) with LSTM/CNN models deployed on an STM32F767ZI microcontroller via X-CUBE-AI (TinyML). It uses the public NASA C-MAPSS dataset. Note that C-MAPSS is simulated data, but it is widely treated as a public benchmark and the abstract does not state exclusive use of synthetic data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32F767ZI microcontroller (X-CUBE-AI)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines\",\"sensors\":\"NR\",\"signals\":\"multivariate engine sensor time series (C-MAPSS)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

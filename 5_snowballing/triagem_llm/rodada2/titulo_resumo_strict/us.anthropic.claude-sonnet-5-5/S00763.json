@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper presents an IWSN-based machine condition monitoring and fault detection system. One-class classifiers are trained centrally and deployed to the sensor nodes by over-the-air programming, so in-node classification runs on computationally weak hardware. It was evaluated on a rotary machine simulator, which is a physical test bench.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "IRIS IWSN sensor nodes",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotary machine simulator",
+  "sensors": "NR",
+  "signals": "vibration (presumed from rotary machine MCM; not explicitly stated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:22:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1873,
+  "output_tokens": 319,
+  "article_id": "S00763",
+  "doi": "10.1109/tii.2013.2290432",
+  "title": "A Distributed Fault Detection System Based on IWSN for Machine Condition Monitoring",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper presents an IWSN-based machine condition monitoring and fault detection system. One-class classifiers are trained centrally and deployed to the sensor nodes by over-the-air programming, so in-node classification runs on computationally weak hardware. It was evaluated on a rotary machine simulator, which is a physical test bench.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"IRIS IWSN sensor nodes\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotary machine simulator\",\"sensors\":\"NR\",\"signals\":\"vibration (presumed from rotary machine MCM; not explicitly stated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

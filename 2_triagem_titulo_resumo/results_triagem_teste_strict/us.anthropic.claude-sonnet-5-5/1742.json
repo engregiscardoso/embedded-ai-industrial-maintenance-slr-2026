@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C3",
+  "justification": "The system is a worker-safety helmet that monitors environmental and physiological parameters. It does not monitor machine health or perform fault diagnosis or prognosis, so the title's mention of predictive maintenance is not supported. The abstract describes threshold-based alerts and a voice module, with no AI/ML model implemented.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (worker safety helmet, not machinery)",
+  "sensors": "DHT11, MQ3, MQ135, IR sensor, MPU6050 accelerometer, DFROBOT DF2301Q voice module",
+  "signals": "temperature, humidity, alcohol, air quality, acceleration, voice commands",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:37:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1842,
+  "output_tokens": 373,
+  "article_id": "1742",
+  "doi": "10.1109/ICACRS67045.2025.11324312",
+  "title": "A Smart Helmet System for Predictive Maintenance and Safety Monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C3\",\"justification\":\"The system is a worker-safety helmet that monitors environmental and physiological parameters. It does not monitor machine health or perform fault diagnosis or prognosis, so the title's mention of predictive maintenance is not supported. The abstract describes threshold-based alerts and a voice module, with no AI/ML model implemented.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (worker safety helmet, not machinery)\",\"sensors\":\"DHT11, MQ3, MQ135, IR sensor, MPU6050 accelerometer, DFROBOT DF2301Q voice module\",\"signals\":\"temperature, humidity, alcohol, air quality, acceleration, voice commands\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

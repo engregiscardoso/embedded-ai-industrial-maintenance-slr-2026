@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper addresses industrial predictive maintenance (RUL/failure prediction, maintenance scheduling) with deep learning models: a VAE with federated learning at edge nodes and a transformer in the cloud. Edge-level VAE anomaly filtering and local training count as edge AI, and the text mentions local inference. Data origin is only described as 'industrial datasets' and no edge hardware is specified, so C4 is weak and C5 and C6 are NR; none is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "NR",
+  "monitored_equipment": "generic industrial machines/equipment",
+  "sensors": "multi-modal sensors (models not given)",
+  "signals": "vibration, current, pressure, temperature",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "669",
+  "title": "predictive maintenance management using deep learning and iot-cloud platforms in industrial systems",
+  "file": "Predictive_Maintenance_Management_Using_Deep_Learning_and_IoT-Cloud_Platforms_in_Industrial_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. RESULT",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 18551,
+  "truncated": false,
+  "input_tokens": 8051,
+  "output_tokens": 359,
+  "usage": {
+    "input_tokens": 8051,
+    "output_tokens": 359,
+    "estimated_cost_usd": 0.019692,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper addresses industrial predictive maintenance (RUL/failure prediction, maintenance scheduling) with deep learning models: a VAE with federated learning at edge nodes and a transformer in the cloud. Edge-level VAE anomaly filtering and local training count as edge AI, and the text mentions local inference. Data origin is only described as 'industrial datasets' and no edge hardware is specified, so C4 is weak and C5 and C6 are NR; none is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic industrial machines/equipment\",\"sensors\":\"multi-modal sensors (models not given)\",\"signals\":\"vibration, current, pressure, temperature\",\"maintenance_type\":\"BOTH\"}"
+}

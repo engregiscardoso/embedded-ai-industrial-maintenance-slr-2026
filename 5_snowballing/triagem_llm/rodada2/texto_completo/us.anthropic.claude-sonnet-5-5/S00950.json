@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study performs motor fault diagnosis, including unknown faults, with a CNN-based encoder and incremental learning. Inference and retraining run on a Raspberry Pi 4B edge node, with inference time 2.09 ms and model size 0.5 MB. Data come from a physical BLDC motor test rig with real injected faults, and the paper appears in IEEE Internet of Things Journal.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (edge node); STM32F407 MCU used for data acquisition",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "Brushless DC motor (BLDCM) with bearing, rotor, phase and Hall sensor faults",
+  "sensors": "ADXL1001 accelerometer, three Fluke 80i-110s current probes, AD7606 ADC",
+  "signals": "vibration, three-phase current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00950",
+  "title": "unknown fault diagnosis of motors based on incremental learning and edge computing",
+  "file": "S00950 - unknown fault diagnosis of motors based on incremental learning and edge computing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. EXPERIMENTAL SETUP AND EC SYSTEM DESIGN",
+    "results: IV. EXPERIMENTAL RESULT AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 58404,
+  "truncated": false,
+  "input_tokens": 24470,
+  "output_tokens": 413,
+  "usage": {
+    "input_tokens": 24470,
+    "output_tokens": 413,
+    "estimated_cost_usd": 0.05307,
+    "latency_s": 4.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study performs motor fault diagnosis, including unknown faults, with a CNN-based encoder and incremental learning. Inference and retraining run on a Raspberry Pi 4B edge node, with inference time 2.09 ms and model size 0.5 MB. Data come from a physical BLDC motor test rig with real injected faults, and the paper appears in IEEE Internet of Things Journal.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B (edge node); STM32F407 MCU used for data acquisition\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Brushless DC motor (BLDCM) with bearing, rotor, phase and Hall sensor faults\",\"sensors\":\"ADXL1001 accelerometer, three Fluke 80i-110s current probes, AD7606 ADC\",\"signals\":\"vibration, three-phase current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

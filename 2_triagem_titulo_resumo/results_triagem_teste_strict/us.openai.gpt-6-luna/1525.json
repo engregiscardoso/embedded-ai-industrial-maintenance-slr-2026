@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR), C4 (NOT_MET)",
+  "justification": "The abstract describes a low-cost onboard device that sends vehicle telemetry to a cloud server, where processing is explicitly performed; it does not indicate that AI/ML models run locally. Although anomaly detection and failure prediction are stated, no implemented AI/ML model is identified.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Low-cost onboard Legacy Internet of Vehicles (IoV) device; specific hardware NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Legacy cars / vehicle engine",
+  "sensors": "OBD-II; specific sensors or models NR",
+  "signals": "Engine temperature; other telemetry signals NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:10:29-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1098,
+  "output_tokens": 898,
+  "article_id": "1525",
+  "doi": "10.1109/ETFA65518.2025.11205787",
+  "title": "Intelligent Maintenance System for Legacy Vehicles",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NR), C4 (NOT_MET)\",\"justification\":\"The abstract describes a low-cost onboard device that sends vehicle telemetry to a cloud server, where processing is explicitly performed; it does not indicate that AI/ML models run locally. Although anomaly detection and failure prediction are stated, no implemented AI/ML model is identified.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Low-cost onboard Legacy Internet of Vehicles (IoV) device; specific hardware NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Legacy cars / vehicle engine\",\"sensors\":\"OBD-II; specific sensors or models NR\",\"signals\":\"Engine temperature; other telemetry signals NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

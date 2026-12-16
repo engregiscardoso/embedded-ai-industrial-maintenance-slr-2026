@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies federated RL with an LSTM to gear fault diagnosis, using a real public Kaggle vibration dataset. However, it is only simulated with 3 clients. Edge deployment is mentioned only generically (local models 'usually' run on edge services), with no embedded or edge hardware or on-device inference shown. Maintenance is also secondary, since the stated focus is quality control. The conclusion even says 'if implemented'.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "gearbox (broken tooth vs healthy)",
+  "sensors": "4 accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "624",
+  "title": "adaptive quality management in industry 4.0 using a federated reinforcement learning framework",
+  "file": "adaptive quality management in industry 40 using a federated reinforcement learning framework.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. POLICY-BASED REINFORCEMENT LEARNING",
+    "results: VII. RESULTS AND DISCUSSIONS",
+    "conclusion: VIII.CONCLUSION"
+  ],
+  "chars_sent": 14264,
+  "truncated": false,
+  "input_tokens": 6234,
+  "output_tokens": 333,
+  "usage": {
+    "input_tokens": 6234,
+    "output_tokens": 333,
+    "estimated_cost_usd": 0.015798,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies federated RL with an LSTM to gear fault diagnosis, using a real public Kaggle vibration dataset. However, it is only simulated with 3 clients. Edge deployment is mentioned only generically (local models 'usually' run on edge services), with no embedded or edge hardware or on-device inference shown. Maintenance is also secondary, since the stated focus is quality control. The conclusion even says 'if implemented'.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"gearbox (broken tooth vs healthy)\",\"sensors\":\"4 accelerometers\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

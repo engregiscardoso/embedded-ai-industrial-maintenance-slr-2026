@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper detects single and combined faults (broken rotor bars, bearing defects, unbalance) in induction motors on an experimental bench. An entropy-fused ANN runs on an FPGA (Spartan-3 / Cyclone II), with real vibration signals used for validation. The ANN was trained offline in Matlab, partly on synthetic entropy values drawn from real-signal statistics, but validation used real signals.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "FPGA: Xilinx Spartan-3 3S1000 and Altera Cyclone II EP2C35",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "1-hp three-phase induction motor (WEG), with broken rotor bars, bearing outer-race defect, unbalance",
+  "sensors": "MEMS triaxial accelerometer LIS3L02AS4, ADC ADS7841",
+  "signals": "3-axis vibration during startup transient",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00553",
+  "title": "fpga-based entropy neural processor for online detection of multiple combined faults on induction motors",
+  "file": "S00553 - fpga-based entropy neural processor for online detection of multiple combined faults on induction motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Experimental setup",
+    "results: 4. Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 15873,
+  "truncated": false,
+  "input_tokens": 6630,
+  "output_tokens": 427,
+  "usage": {
+    "input_tokens": 6630,
+    "output_tokens": 427,
+    "estimated_cost_usd": 0.01753,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper detects single and combined faults (broken rotor bars, bearing defects, unbalance) in induction motors on an experimental bench. An entropy-fused ANN runs on an FPGA (Spartan-3 / Cyclone II), with real vibration signals used for validation. The ANN was trained offline in Matlab, partly on synthetic entropy values drawn from real-signal statistics, but validation used real signals.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"FPGA: Xilinx Spartan-3 3S1000 and Altera Cyclone II EP2C35\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1-hp three-phase induction motor (WEG), with broken rotor bars, bearing outer-race defect, unbalance\",\"sensors\":\"MEMS triaxial accelerometer LIS3L02AS4, ADC ADS7841\",\"signals\":\"3-axis vibration during startup transient\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

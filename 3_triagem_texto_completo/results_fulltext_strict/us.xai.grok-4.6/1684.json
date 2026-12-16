@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study explicitly simulates FL clients with the Flower framework on a standard Intel i7-1355U workstation rather than deploying any models on embedded, microcontroller or other resource-constrained hardware; inference therefore does not run at the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "vehicle ignition/powertrain (DTC P0300 misfire)",
+  "sensors": "OBD-II (coolant/intake/ambient temperature, MAP, MAF, RPM, fuel trims, throttle, etc.)",
+  "signals": "OBD parameters (temperature, pressure, engine speed, fuel level/trim, vehicle speed)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:10:12-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1684",
+  "title": "Resource-Efficient Federated Learning for Failure Prediction: A Case Study from the Automotive Industry",
+  "file": "Resource-Efficient_Federated_Learning_for_Failure_Prediction_A_Case_Study_from_the_Automotive_Industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: 1657 ISBN 979-8-3315-5837-6",
+    "method: II. TECHNOLOGICAL CONTEXTUALIZATION",
+    "method: III. MATERIALS AND METHODS",
+    "method: V. CHALLENGES AND FUTURE WORK",
+    "conclusion: VI. CONCLUSIONS"
+  ],
+  "chars_sent": 37063,
+  "truncated": false,
+  "input_tokens": 8068,
+  "output_tokens": 3369,
+  "usage": {
+    "input_tokens": 8068,
+    "output_tokens": 3369,
+    "estimated_cost_usd": 0.039985,
+    "latency_s": 36.5
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The study explicitly simulates FL clients with the Flower framework on a standard Intel i7-1355U workstation rather than deploying any models on embedded, microcontroller or other resource-constrained hardware; inference therefore does not run at the edge.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"vehicle ignition/powertrain (DTC P0300 misfire)\",\n \"sensors\": \"OBD-II (coolant/intake/ambient temperature, MAP, MAF, RPM, fuel trims, throttle, etc.)\",\n \"signals\": \"OBD parameters (temperature, pressure, engine speed, fuel level/trim, vehicle speed)\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

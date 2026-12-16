@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4, C5",
+  "justification": "The study addresses predictive maintenance (RUL) with a neural network trained via federated split learning, so C1-C3 are met. However, the experiments are simulated with PySyft virtual workers, with no actual embedded hardware reported, so C4 is not demonstrated. The C-MAPSS dataset is simulated engine degradation data, so C5 is violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Raspberry Pi-class single-board computers only mentioned conceptually; experiments used PySyft virtual workers)",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft turbofan engines (C-MAPSS FD001)",
+  "sensors": "21 sensors from C-MAPSS plus 3 operating settings (simulated)",
+  "signals": "multivariate sensor time series (engine degradation)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1996",
+  "title": "Privacy-Aware Resource Sharing in Cross-Device Federated Model Training for Collaborative Predictive Maintenance",
+  "file": "privacy-aware resource sharing in cross-device federated model training for collaborative predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. SplitPred: PROPOSED ARCHITECTURE",
+    "method: VII. FUTURE SCOPE",
+    "results: V. PERFORMANCE EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 44703,
+  "truncated": false,
+  "input_tokens": 16975,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 16975,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.03783,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4, C5\",\"justification\":\"The study addresses predictive maintenance (RUL) with a neural network trained via federated split learning, so C1-C3 are met. However, the experiments are simulated with PySyft virtual workers, with no actual embedded hardware reported, so C4 is not demonstrated. The C-MAPSS dataset is simulated engine degradation data, so C5 is violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Raspberry Pi-class single-board computers only mentioned conceptually; experiments used PySyft virtual workers)\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"aircraft turbofan engines (C-MAPSS FD001)\",\"sensors\":\"21 sensors from C-MAPSS plus 3 operating settings (simulated)\",\"signals\":\"multivariate sensor time series (engine degradation)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

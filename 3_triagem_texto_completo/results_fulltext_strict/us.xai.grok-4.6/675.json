@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4, C5",
+  "justification": "The architecture mentions edge computing only at a high level while all preprocessing, feature extraction and ML model deployment occur on the cloud platform; edge is explicitly listed as future work. Validation uses exclusively a synthetic dataset modeled after a milling machine.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "milling machine",
+  "sensors": "temperature, vibration",
+  "signals": "temperature, vibration, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:09:33-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "675",
+  "title": "predictive maintenance for industry 4.0 using iot and machine learning",
+  "file": "predictive maintenance for industry 40 using iot and machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. CASE STUDY",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19152,
+  "truncated": false,
+  "input_tokens": 4535,
+  "output_tokens": 2781,
+  "usage": {
+    "input_tokens": 4535,
+    "output_tokens": 2781,
+    "estimated_cost_usd": 0.028332,
+    "latency_s": 23.4
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4, C5\",\n  \"justification\": \"The architecture mentions edge computing only at a high level while all preprocessing, feature extraction and ML model deployment occur on the cloud platform; edge is explicitly listed as future work. Validation uses exclusively a synthetic dataset modeled after a milling machine.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"NOT_MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"milling machine\",\n  \"sensors\": \"temperature, vibration\",\n  \"signals\": \"temperature, vibration, rotational speed, torque, tool wear\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

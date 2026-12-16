@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The paper proposes a lightweight ShuffleNet V2 for bearing fault diagnosis and validates it on the real CWRU and Paderborn benches, so C1, C2, C3 and C5 are met. However, no inference or deployment on embedded or edge hardware is reported. Training and testing ran on a workstation with an RTX2080ti GPU, and model size is the only link to constrained devices, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU and Paderborn test rigs; train running gear as motivation)",
+  "sensors": "accelerometer (CWRU drive-end); Paderborn vibration sensor 336c04",
+  "signals": "vibration (converted to STFT time-frequency images)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01287",
+  "title": "lightweight convolutional neural network and its application in rolling bearing fault diagnosis under variable working conditions",
+  "file": "S01287 - lightweight convolutional neural network and its application in rolling bearing fault diagnosis under variable working conditions.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Details of the Proposed Method",
+    "results: 4. Experimental Verification and Analysis",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 37637,
+  "truncated": false,
+  "input_tokens": 15471,
+  "output_tokens": 392,
+  "usage": {
+    "input_tokens": 15471,
+    "output_tokens": 392,
+    "estimated_cost_usd": 0.034862,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The paper proposes a lightweight ShuffleNet V2 for bearing fault diagnosis and validates it on the real CWRU and Paderborn benches, so C1, C2, C3 and C5 are met. However, no inference or deployment on embedded or edge hardware is reported. Training and testing ran on a workstation with an RTX2080ti GPU, and model size is the only link to constrained devices, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU and Paderborn test rigs; train running gear as motivation)\",\"sensors\":\"accelerometer (CWRU drive-end); Paderborn vibration sensor 336c04\",\"signals\":\"vibration (converted to STFT time-frequency images)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

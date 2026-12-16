@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Raspberry Pi is used only as a gateway to collect sensor data and forward it via MQTT; the trained ML models are uploaded to and run on a cloud server for inference and real-time monitoring. Inference therefore occurs exclusively in the cloud, not on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC electrical motor",
+  "sensors": "3-axis accelerometer, current sensor, ambient and object temperature sensors",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:02:52-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1119",
+  "title": "an iot and machine learning-based predictive maintenance system for electrical motors",
+  "file": "an iot and machine learning-based predictive maintenance system for electrical motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 4. PROPOSED SYSTEM DESIGN",
+    "results: 5. RESULTS AND DISCUSSION",
+    "conclusion: 6. CONCLUSIONS"
+  ],
+  "chars_sent": 12066,
+  "truncated": false,
+  "input_tokens": 3450,
+  "output_tokens": 2061,
+  "usage": {
+    "input_tokens": 3450,
+    "output_tokens": 2061,
+    "estimated_cost_usd": 0.021193,
+    "latency_s": 14.1
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Raspberry Pi is used only as a gateway to collect sensor data and forward it via MQTT; the trained ML models are uploaded to and run on a cloud server for inference and real-time monitoring. Inference therefore occurs exclusively in the cloud, not on embedded or edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"AC electrical motor\",\n  \"sensors\": \"3-axis accelerometer, current sensor, ambient and object temperature sensors\",\n  \"signals\": \"vibration, current, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

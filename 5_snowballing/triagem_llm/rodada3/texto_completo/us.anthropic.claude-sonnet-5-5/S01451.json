@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The paper proposes a lightweight CNN-attention model (VSFD-Net) for bearing fault diagnosis, validated on real test-bench data. However, training and testing ran on a Xeon CPU with a TITAN V GPU workstation and a host computer. No embedded, edge or microcontroller deployment is reported; 'lightweight' is shown only through parameter and FLOP counts.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings on variable-speed test rigs (SpectraQuest MFS-MG, Ottawa dataset)",
+  "sensors": "PCB 352C33 piezoelectric accelerometers, NI 9234 acquisition card",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01451",
+  "title": "a new lightweight fault diagnosis framework towards variable speed rolling bearings",
+  "file": "S01451 - a new lightweight fault diagnosis framework towards variable speed rolling bearings.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. TROUBLESHOOTING METHODS",
+    "method: III. THE PROPOSED LIGHTWEIGHT TROUBLESHOOTING FRAMEWORK",
+    "method: IV. EXPERIMENTAL CASES",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 48145,
+  "truncated": false,
+  "input_tokens": 17964,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 17964,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.039708,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The paper proposes a lightweight CNN-attention model (VSFD-Net) for bearing fault diagnosis, validated on real test-bench data. However, training and testing ran on a Xeon CPU with a TITAN V GPU workstation and a host computer. No embedded, edge or microcontroller deployment is reported; 'lightweight' is shown only through parameter and FLOP counts.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings on variable-speed test rigs (SpectraQuest MFS-MG, Ottawa dataset)\",\"sensors\":\"PCB 352C33 piezoelectric accelerometers, NI 9234 acquisition card\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

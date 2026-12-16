@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is industrial (sucker-rod pumping), maintenance-focused and uses ML on real field data. However, no embedded or edge deployment is reported: the reasoning layer runs on GPT-5.2 through a cloud API, and the Hybrid-LAX classifier is only described as lightweight, with no device deployment or inference measurements. Real-time application is left as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "sucker-rod pumping units (oilfield wells)",
+  "sensors": "NR (dynamometer card, operational parameters such as current, power, torque, pressure)",
+  "signals": "dynamometer-card images, 35 operational parameters (current, power, torque, casing/oil pressure, liquid production)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:43:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01826",
+  "title": "a multimodal knowledge augmented framework for transforming fault identification into engineering diagnosis",
+  "file": "S01826 - a multimodal knowledge augmented framework for transforming fault identification into engineering diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "method: 4 Data preparation and experimental setup",
+    "results: 5 Results and discussion",
+    "results: 6 Case analysis",
+    "conclusion: 7 Conclusions"
+  ],
+  "chars_sent": 81418,
+  "truncated": false,
+  "input_tokens": 30344,
+  "output_tokens": 382,
+  "usage": {
+    "input_tokens": 30344,
+    "output_tokens": 382,
+    "estimated_cost_usd": 0.064508,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is industrial (sucker-rod pumping), maintenance-focused and uses ML on real field data. However, no embedded or edge deployment is reported: the reasoning layer runs on GPT-5.2 through a cloud API, and the Hybrid-LAX classifier is only described as lightweight, with no device deployment or inference measurements. Real-time application is left as future work.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"sucker-rod pumping units (oilfield wells)\",\"sensors\":\"NR (dynamometer card, operational parameters such as current, power, torque, pressure)\",\"signals\":\"dynamometer-card images, 35 operational parameters (current, power, torque, casing/oil pressure, liquid production)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

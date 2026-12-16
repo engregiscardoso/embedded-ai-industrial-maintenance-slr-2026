@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The system is an agricultural IoT soil temperature and moisture monitor (ESP8266, DHT22, Node-RED), not industrial machine maintenance. It has no predictive maintenance or fault diagnosis focus, and no AI/ML model is implemented; the three-class moisture classification appears to be simple thresholding.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "WeMos ESP8266",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Soil/crop field (agriculture), not industrial equipment",
+  "sensors": "DHT22, Soil Moisture Hygrometer",
+  "signals": "temperature, soil moisture",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:20:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1984,
+  "output_tokens": 339,
+  "article_id": "S00718",
+  "doi": "10.35957/mdp-sc.v4i1.11100",
+  "title": "Implementasi Node-RED pada Sistem Pemantauan Suhu dan Kelembapan Tanah dalam Pengelolaan Tanaman",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The system is an agricultural IoT soil temperature and moisture monitor (ESP8266, DHT22, Node-RED), not industrial machine maintenance. It has no predictive maintenance or fault diagnosis focus, and no AI/ML model is implemented; the three-class moisture classification appears to be simple thresholding.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"WeMos ESP8266\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Soil/crop field (agriculture), not industrial equipment\",\"sensors\":\"DHT22, Soil Moisture Hygrometer\",\"signals\":\"temperature, soil moisture\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The title and abstract describe an AI-driven predictive maintenance framework explicitly using Google Cloud AI platform for model training, cloud-based processing, real-time analytics, and data management. No reference is made to embedded/edge devices, on-device inference, TinyML, or local execution of the ML models (Random Forest, XGBoost, ANN). C1-C3 are MET from the industrial IIoT predictive maintenance focus with implemented models, but cloud-only inference violates C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "refining machines",
+  "sensors": "NR",
+  "signals": "vibration, temperature, rotational speed, wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:45:43-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1296,
+  "output_tokens": 256,
+  "article_id": "187",
+  "doi": "10.1109/ICSCSS69635.2026.11645932",
+  "title": "ai-driven predictive maintenance framework for industrial iot systems using google cloud",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"The title and abstract describe an AI-driven predictive maintenance framework explicitly using Google Cloud AI platform for model training, cloud-based processing, real-time analytics, and data management. No reference is made to embedded/edge devices, on-device inference, TinyML, or local execution of the ML models (Random Forest, XGBoost, ANN). C1-C3 are MET from the industrial IIoT predictive maintenance focus with implemented models, but cloud-only inference violates C4.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"refining machines\",\n  \"sensors\": \"NR\",\n  \"signals\": \"vibration, temperature, rotational speed, wear\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

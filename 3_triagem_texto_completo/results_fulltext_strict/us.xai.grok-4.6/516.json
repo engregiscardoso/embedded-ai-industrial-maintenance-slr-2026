@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper centers on an industrial IoT framework for predictive maintenance, RUL estimation and anomaly detection, implements LSTM, Autoencoder and Isolation Forest models, and reports comparative inference results on Jetson-class edge hardware versus cloud. Data origin is not stated as exclusively simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Jetson-class",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "turbofan, bearing, pump",
+  "sensors": "temperature, vibration, pressure, energy consumption, current",
+  "signals": "temperature, vibration, pressure, current, energy",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:44:49-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "516",
+  "title": "scalable iot framework for predictive maintenance and anomaly detection",
+  "file": "scalable iot framework for predictive maintenance and anomaly detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 16496,
+  "truncated": false,
+  "input_tokens": 4584,
+  "output_tokens": 4596,
+  "usage": {
+    "input_tokens": 4584,
+    "output_tokens": 4596,
+    "estimated_cost_usd": 0.040418,
+    "latency_s": 42.4
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4\",\n \"justification\": \"The paper centers on an industrial IoT framework for predictive maintenance, RUL estimation and anomaly detection, implements LSTM, Autoencoder and Isolation Forest models, and reports comparative inference results on Jetson-class edge hardware versus cloud. Data origin is not stated as exclusively simulated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Jetson-class\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"turbofan, bearing, pump\",\n \"sensors\": \"temperature, vibration, pressure, energy consumption, current\",\n \"signals\": \"temperature, vibration, pressure, current, energy\",\n \"maintenance_type\": \"BOTH\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is industrial (linear guides in CNC machines), maintenance-focused (wear prediction and RUL support) and implements ML on the real NIST dataset. However, training and inference ran on an Intel Core i7 CPU with an NVIDIA RTX GPU. There is no edge, embedded or on-device deployment, only a remark that the model is 'lightweight' and that future work may embed it in shop-floor PHM. Edge inference is therefore not shown, and the text implies server/workstation inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Intel Core i7 CPU + NVIDIA RTX GPU workstation)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "linear guideway (CNC machine tool linear axis)",
+  "sensors": "inertial sensors on the trolley (accelerometer, gyroscope); micrometer for wear profile",
+  "signals": "vibration (acceleration, angular velocity) and wear profile",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00506",
+  "title": "ai-driven wear prediction for linear guides with physical constraints toward resilient manufacturing systems",
+  "file": "S00506 - AI-driven wear prediction for linear guides with physical constraints toward resilient manufacturing systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "results: (1) Profile analysis",
+    "results: 3. Experiments and results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 67572,
+  "truncated": false,
+  "input_tokens": 26188,
+  "output_tokens": 428,
+  "usage": {
+    "input_tokens": 26188,
+    "output_tokens": 428,
+    "estimated_cost_usd": 0.056656,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is industrial (linear guides in CNC machines), maintenance-focused (wear prediction and RUL support) and implements ML on the real NIST dataset. However, training and inference ran on an Intel Core i7 CPU with an NVIDIA RTX GPU. There is no edge, embedded or on-device deployment, only a remark that the model is 'lightweight' and that future work may embed it in shop-floor PHM. Edge inference is therefore not shown, and the text implies server/workstation inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Intel Core i7 CPU + NVIDIA RTX GPU workstation)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"linear guideway (CNC machine tool linear axis)\",\"sensors\":\"inertial sensors on the trolley (accelerometer, gyroscope); micrometer for wear profile\",\"signals\":\"vibration (acceleration, angular velocity) and wear profile\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

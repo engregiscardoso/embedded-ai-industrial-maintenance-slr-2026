@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements an MLP fault classifier on an ESP32 for vibration-based detection on a physical 5V DC motor testbed and couples it to AR-guided maintenance procedures, satisfying industrial-maintenance context, implemented edge AI, and real-bench validation. C6 venue/date is not stated in the provided text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "5V DC fan motor",
+  "sensors": "ADXL345 accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:47:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "543",
+  "title": "a proof-of-concept framework for maintenance 4.0: from data collection to augmented reality-guided operations",
+  "file": "A_Proof-of-Concept_Framework_for_Maintenance_4.0_From_Data_Collection_to_Augmented_Reality-Guided_Operations.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED FRAMEWORK",
+    "method: IV. CASE STUDY IMPLEMENTATION",
+    "method: V. CASE STUDY IMPLEMENTATION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 22782,
+  "truncated": false,
+  "input_tokens": 4601,
+  "output_tokens": 2286,
+  "usage": {
+    "input_tokens": 4601,
+    "output_tokens": 2286,
+    "estimated_cost_usd": 0.02521,
+    "latency_s": 21.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The paper implements an MLP fault classifier on an ESP32 for vibration-based detection on a physical 5V DC motor testbed and couples it to AR-guided maintenance procedures, satisfying industrial-maintenance context, implemented edge AI, and real-bench validation. C6 venue/date is not stated in the provided text.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"ESP32\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"5V DC fan motor\",\n  \"sensors\": \"ADXL345 accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

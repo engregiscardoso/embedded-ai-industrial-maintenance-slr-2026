@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The classification models run on the Azure cloud (Custom Vision). The Raspberry Pi only makes the cleaning decision from the cloud response, so AI inference is not local. The study is about predictive maintenance of solar panels, but the edge part is only acquisition and decision logic.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi (local processing unit, decision logic only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "photovoltaic solar panels (dust deposition)",
+  "sensors": "NR (camera implied)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:06:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1968,
+  "output_tokens": 299,
+  "article_id": "526",
+  "doi": "10.3390/su17219412",
+  "title": "distributed iot-based predictive maintenance framework for solar panels using cloud machine learning in industry 4.0",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The classification models run on the Azure cloud (Custom Vision). The Raspberry Pi only makes the cleaning decision from the cloud response, so AI inference is not local. The study is about predictive maintenance of solar panels, but the edge part is only acquisition and decision logic.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi (local processing unit, decision logic only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"photovoltaic solar panels (dust deposition)\",\"sensors\":\"NR (camera implied)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

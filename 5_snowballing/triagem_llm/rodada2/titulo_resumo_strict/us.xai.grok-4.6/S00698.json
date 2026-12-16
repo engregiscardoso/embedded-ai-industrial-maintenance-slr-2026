@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper addresses industrial bearing fault diagnosis with implemented ML (MK-KNN + ESSGAT) and real data, so C1–C3 and C5 are MET. However, the title and abstract give no indication of embedded, edge, on-device, TinyML or constrained-hardware inference, so C4 is NR. Per the decision rule, C4 NR is not itself an exclusion reason, but wait: the rule says INCLUDE when C1–C3 MET and none of C4–C6 is NOT_MET. C4 is NR not NOT_MET. Re-read: EXCLUDE if C1, C2 or C3 is NR. C4 NR is allowed for INCLUDE. Conflict: I initially said EXCLUDE for C4 NR incorrectly. Recheck C4 instruction: Mark MET when title/abstract indicates edge/embedded/on-device/TinyML/microcontroller/edge gateway. Mark NOT_MET only when clear inference is only cloud/server. Otherwise NR. Decision: INCLUDE when C1 C2 C3 MET and none of C4 C5 C6 is NOT_MET. So this should be INCLUDE. C6 is NR (publication type/year/language not stated in abstract). NR on C4 C5 C6 does not exclude. C5 is actually MET (public bearing dataset and self-constructed high-speed train axle box bearings). So INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing (high-speed train axle box bearings)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:10:52-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1119,
+  "output_tokens": 456,
+  "article_id": "S00698",
+  "doi": "10.1016/j.isatra.2024.09.029",
+  "title": "A simulation data-driven semi-supervised framework based on MK-KNN graph and ESSGAT for bearing fault diagnosis",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NR)\",\n  \"justification\": \"The paper addresses industrial bearing fault diagnosis with implemented ML (MK-KNN + ESSGAT) and real data, so C1–C3 and C5 are MET. However, the title and abstract give no indication of embedded, edge, on-device, TinyML or constrained-hardware inference, so C4 is NR. Per the decision rule, C4 NR is not itself an exclusion reason, but wait: the rule says INCLUDE when C1–C3 MET and none of C4–C6 is NOT_MET. C4 is NR not NOT_MET. Re-read: EXCLUDE if C1, C2 or C3 is NR. C4 NR is allowed for INCLUDE. Conflict: I initially said EXCLUDE for C4 NR incorrectly. Recheck C4 instruction: Mark MET when title/abstract indicates edge/embedded/on-device/TinyML/microcontroller/edge gateway. Mark NOT_MET only when clear inference is only cloud/server. Otherwise NR. Decision: INCLUDE when C1 C2 C3 MET and none of C4 C5 C6 is NOT_MET. So this should be INCLUDE. C6 is NR (publication type/year/language not stated in abstract). NR on C4 C5 C6 does not exclude. C5 is actually MET (public bearing dataset and self-constructed high-speed train axle box bearings). So INCLUDE.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing (high-speed train axle box bearings)\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

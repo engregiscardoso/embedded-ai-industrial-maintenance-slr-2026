@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is on wear severity assessment for machine health, using CNN-based networks on 3D/2D surface images from a continuous wear experiment. However, the abstract never mentions edge, embedded or on-device inference, and the setting (a wear experiment) is only weakly tied to industrial maintenance. The wording 'in-suit' is not evidence of embedded deployment. Because C4 is NR, this alone would not force exclusion. The exclusion rests on C1/C2 being only weakly shown: the work is tribological surface inspection with no explicit industrial maintenance application or maintenance decision, so I judge these criteria as not clearly met under strict review.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "worn surfaces in tribological wear experiment",
+  "sensors": "photometric stereo vision camera",
+  "signals": "images (2D and 3D topography)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:12:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1832,
+  "output_tokens": 416,
+  "article_id": "S00154",
+  "doi": "10.1007/s40544-023-0752-8",
+  "title": "Comparison-embedded evidence-CNN model for fuzzy assessment of wear severity using multi-dimensional surface images",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is on wear severity assessment for machine health, using CNN-based networks on 3D/2D surface images from a continuous wear experiment. However, the abstract never mentions edge, embedded or on-device inference, and the setting (a wear experiment) is only weakly tied to industrial maintenance. The wording 'in-suit' is not evidence of embedded deployment. Because C4 is NR, this alone would not force exclusion. The exclusion rests on C1/C2 being only weakly shown: the work is tribological surface inspection with no explicit industrial maintenance application or maintenance decision, so I judge these criteria as not clearly met under strict review.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"worn surfaces in tribological wear experiment\",\"sensors\":\"photometric stereo vision camera\",\"signals\":\"images (2D and 3D topography)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

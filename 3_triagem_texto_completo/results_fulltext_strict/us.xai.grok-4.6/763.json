@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "ESP32 is used solely for sensor acquisition and MQTT transmission; ML models (SVM, KNN, Random Forest) are trained and executed exclusively on the cloud (ThingSpeak) for classification and alerts. The text explicitly places analysis and inference in the cloud, so the edge component is only data collection.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR",
+  "sensors": "temperature, pressure, vibration, humidity",
+  "signals": "temperature, pressure, vibration, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:23:07-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "763",
+  "title": "industrial iot architecture for equipment health monitoring and predictive fault detection using ml models",
+  "file": "industrial iot architecture for equipment health monitoring and predictive fault detection using ml models.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "results: IV. EXPERIMENTS AND RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 14329,
+  "truncated": false,
+  "input_tokens": 3531,
+  "output_tokens": 2476,
+  "usage": {
+    "input_tokens": 3531,
+    "output_tokens": 2476,
+    "estimated_cost_usd": 0.02411,
+    "latency_s": 18.2
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"ESP32 is used solely for sensor acquisition and MQTT transmission; ML models (SVM, KNN, Random Forest) are trained and executed exclusively on the cloud (ThingSpeak) for classification and alerts. The text explicitly places analysis and inference in the cloud, so the edge component is only data collection.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"ESP32\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"temperature, pressure, vibration, humidity\",\n  \"signals\": \"temperature, pressure, vibration, humidity\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

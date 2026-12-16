@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study was deployed at an injection molding company (OLI), where mold failure prediction and maintenance recommendations are the central focus. Isolation forest and GFT models run on Raspberry Pi 4 edge devices, and the data were collected from real shop-floor machines. It is a peer-reviewed Applied Sciences article from 2023.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 (Balena OS, Docker microservices)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Injection molds on injection molding machines (IMMs)",
+  "sensors": "IMM built-in sensors via EUROMAP 63 (10 of 123 parameters used); retrofitted BME280 on the feed hopper, not used for health assessment",
+  "signals": "Process parameters (cycle time, stroke position at cushion, injection time, pressure, heater temperature, plasticizing volume, clamping force) sampled at 1 Hz and aggregated in 5-min windows; temperature and humidity",
+  "maintenance_type": "PRESCRIPTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00271",
+  "title": "using intelligent edge devices for predictive maintenance on injection molds",
+  "file": "S00271 - using intelligent edge devices for predictive maintenance on injection molds.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Use Case",
+    "method: 4. Proposed Architecture",
+    "method: 5. GFTs and Anomaly Detection for PdM",
+    "results: 6. Results and Discussion",
+    "conclusion: 7. Conclusions"
+  ],
+  "chars_sent": 53320,
+  "truncated": false,
+  "input_tokens": 18735,
+  "output_tokens": 460,
+  "usage": {
+    "input_tokens": 18735,
+    "output_tokens": 460,
+    "estimated_cost_usd": 0.04207,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study was deployed at an injection molding company (OLI), where mold failure prediction and maintenance recommendations are the central focus. Isolation forest and GFT models run on Raspberry Pi 4 edge devices, and the data were collected from real shop-floor machines. It is a peer-reviewed Applied Sciences article from 2023.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 (Balena OS, Docker microservices)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Injection molds on injection molding machines (IMMs)\",\"sensors\":\"IMM built-in sensors via EUROMAP 63 (10 of 123 parameters used); retrofitted BME280 on the feed hopper, not used for health assessment\",\"signals\":\"Process parameters (cycle time, stroke position at cushion, injection time, pressure, heater temperature, plasticizing volume, clamping force) sampled at 1 Hz and aggregated in 5-min windows; temperature and humidity\",\"maintenance_type\":\"PRESCRIPTIVE\"}"
+}

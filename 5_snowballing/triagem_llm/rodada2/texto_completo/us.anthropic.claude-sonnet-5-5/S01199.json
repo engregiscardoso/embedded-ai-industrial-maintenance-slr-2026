@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study uses the real MetroPT-3 industrial air compressor dataset for fault detection in predictive maintenance. It implements a TinyML edge classifier plus an XGBoost cloud model with uncertainty-based routing, so inference runs locally for confident windows. No embedded hardware was measured and the latencies are proxies, but C4 is MET under the lenient rule because the edge/TinyML inference is described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial air compressor (MetroPT-3)",
+  "sensors": "pressure, oil temperature, motor current, reservoir and system-state sensors (models NR)",
+  "signals": "pressure, temperature, current, system-state (multivariate time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01199",
+  "title": "cloud-assisted tinyml for uncertainty-aware fault detection in resource-constrained iot sensor streams",
+  "file": "S01199 - cloud-assisted tinyml for uncertainty-aware fault detection in resource-constrained iot sensor streams.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EVALUATION STRATEGY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 26481,
+  "truncated": false,
+  "input_tokens": 10715,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 10715,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.02511,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study uses the real MetroPT-3 industrial air compressor dataset for fault detection in predictive maintenance. It implements a TinyML edge classifier plus an XGBoost cloud model with uncertainty-based routing, so inference runs locally for confident windows. No embedded hardware was measured and the latencies are proxies, but C4 is MET under the lenient rule because the edge/TinyML inference is described.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial air compressor (MetroPT-3)\",\"sensors\":\"pressure, oil temperature, motor current, reservoir and system-state sensors (models NR)\",\"signals\":\"pressure, temperature, current, system-state (multivariate time series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

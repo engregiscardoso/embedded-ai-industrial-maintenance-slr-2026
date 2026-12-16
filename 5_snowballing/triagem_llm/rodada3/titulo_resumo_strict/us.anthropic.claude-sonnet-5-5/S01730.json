@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study addresses fault diagnosis (open-switch and current sensor faults) in NPC inverters with a GAN and a lightweight CNN. The abstract does not state that inference runs on embedded or edge hardware; it only says the network is lightweight. Validation uses a hardware-in-the-loop platform, which is not clearly real physical equipment. C4 and C5 cannot be confirmed, but the decision rests on C1: the industrial context is not explicit, since power electronics inverters are not clearly tied to industry or manufacturing. Under the strict rule, the unverified industrial context and the lack of any edge deployment justify exclusion.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "three-level NPC inverter",
+  "sensors": "current sensors",
+  "signals": "current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:25:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1941,
+  "output_tokens": 390,
+  "article_id": "S01730",
+  "doi": "10.1109/tie.2026.3672838",
+  "title": "Open-Switch and Current Sensor Faults Diagnosis in Three-Level NPC Inverters Under Small Samples",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study addresses fault diagnosis (open-switch and current sensor faults) in NPC inverters with a GAN and a lightweight CNN. The abstract does not state that inference runs on embedded or edge hardware; it only says the network is lightweight. Validation uses a hardware-in-the-loop platform, which is not clearly real physical equipment. C4 and C5 cannot be confirmed, but the decision rests on C1: the industrial context is not explicit, since power electronics inverters are not clearly tied to industry or manufacturing. Under the strict rule, the unverified industrial context and the lack of any edge deployment justify exclusion.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"three-level NPC inverter\",\"sensors\":\"current sensors\",\"signals\":\"current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

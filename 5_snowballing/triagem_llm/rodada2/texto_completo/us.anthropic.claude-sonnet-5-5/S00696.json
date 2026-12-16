@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a fault diagnosis of an industrial robot using a GNN with knowledge distillation (C1-C3 met) on real fault-injection data. The authors state that all experiments ran on a high-performance server and that the model has not been tested on an edge device, with deployment left for future work (e.g., FPGA). Inference therefore ran on a server, not on edge hardware, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "six-axis industrial robot (reducers and motors)",
+  "sensors": "Hall element in the servo driver (feedback current)",
+  "signals": "motor q-axis feedback current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:44:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00696",
+  "title": "a multi-scale graph pyramid attention network with knowledge distillation towards edge computing robotic fault diagnosis",
+  "file": "S00696 - a multi-scale graph pyramid attention network with knowledge distillation towards edge computing robotic fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "method: 4. Experimental setup",
+    "results: 5. Experimental results",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 46108,
+  "truncated": false,
+  "input_tokens": 17643,
+  "output_tokens": 340,
+  "usage": {
+    "input_tokens": 17643,
+    "output_tokens": 340,
+    "estimated_cost_usd": 0.038686,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a fault diagnosis of an industrial robot using a GNN with knowledge distillation (C1-C3 met) on real fault-injection data. The authors state that all experiments ran on a high-performance server and that the model has not been tested on an edge device, with deployment left for future work (e.g., FPGA). Inference therefore ran on a server, not on edge hardware, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"six-axis industrial robot (reducers and motors)\",\"sensors\":\"Hall element in the servo driver (feedback current)\",\"signals\":\"motor q-axis feedback current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

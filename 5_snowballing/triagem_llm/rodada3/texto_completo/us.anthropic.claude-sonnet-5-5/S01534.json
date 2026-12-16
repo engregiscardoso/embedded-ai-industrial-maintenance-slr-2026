@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper applies a lightweight CNN (TinyLSN) to acoustic-emission leak detection and localization in offshore platform pipelines, a structural-health-monitoring and fault-detection task. The model is deployed on an STM32H7B3I-DK MCU with measured 3.417 ms latency. Data come from a physical lab test bench with real offshore platform noise, plus a public real dataset.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H7B3I-DK (ARM Cortex-M7 280 MHz, 1.4 MB SRAM, 2 MB flash)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "offshore platform pipeline valves (leak localization across ten valve locations)",
+  "sensors": "R15 piezoelectric acoustic emission sensors, PCI-2 DAQ; accelerometers in public dataset",
+  "signals": "acoustic emission (also vibration/acceleration in the public dataset)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01534",
+  "title": "tinylsn: a lightweight network for real-time marine pipeline leakage detection in iot systems",
+  "file": "S01534 - tinylsn a lightweight network for real-time marine pipeline leakage detection in iot systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: V. NETWORK PROTOCOLS AND FUTURE RESEARCH PERSPECTIVES",
+    "results: III. EXPERIMENTAL DESIGN AND EVALUATION FRAMEWORK",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 53393,
+  "truncated": false,
+  "input_tokens": 20329,
+  "output_tokens": 435,
+  "usage": {
+    "input_tokens": 20329,
+    "output_tokens": 435,
+    "estimated_cost_usd": 0.045008,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper applies a lightweight CNN (TinyLSN) to acoustic-emission leak detection and localization in offshore platform pipelines, a structural-health-monitoring and fault-detection task. The model is deployed on an STM32H7B3I-DK MCU with measured 3.417 ms latency. Data come from a physical lab test bench with real offshore platform noise, plus a public real dataset.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H7B3I-DK (ARM Cortex-M7 280 MHz, 1.4 MB SRAM, 2 MB flash)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"offshore platform pipeline valves (leak localization across ten valve locations)\",\"sensors\":\"R15 piezoelectric acoustic emission sensors, PCI-2 DAQ; accelerometers in public dataset\",\"signals\":\"acoustic emission (also vibration/acceleration in the public dataset)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

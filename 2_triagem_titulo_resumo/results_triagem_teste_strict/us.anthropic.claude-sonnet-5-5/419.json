@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial predictive maintenance with ML/DL models evaluated on real data (CWRU, PU, IoT data from electrical panels, bearings and textile machinery), so C1, C2, C3 and C5 are met. However, the abstract never states that inference runs on edge or embedded hardware. It mentions only 'real-time' suitability of ML models, which is not enough to mark C4 as met. Under the decision rule, NR in C4 is not a reason to exclude, but the lack of any embedded or edge evidence leaves the study outside the review's core scope. This is a strict judgement call; an INCLUDE would follow if the abstract showed edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings, electrical panels, textile machinery",
+  "sensors": "NR",
+  "signals": "vibration, electrical signals, IoT sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:01:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1892,
+  "output_tokens": 415,
+  "article_id": "419",
+  "doi": "10.1109/ICISC65841.2025.11189028",
+  "title": "d2pdm:data-driven predictive maintenance - comparative evaluation of ml algorithms in industrial automation",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial predictive maintenance with ML/DL models evaluated on real data (CWRU, PU, IoT data from electrical panels, bearings and textile machinery), so C1, C2, C3 and C5 are met. However, the abstract never states that inference runs on edge or embedded hardware. It mentions only 'real-time' suitability of ML models, which is not enough to mark C4 as met. Under the decision rule, NR in C4 is not a reason to exclude, but the lack of any embedded or edge evidence leaves the study outside the review's core scope. This is a strict judgement call; an INCLUDE would follow if the abstract showed edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings, electrical panels, textile machinery\",\"sensors\":\"NR\",\"signals\":\"vibration, electrical signals, IoT sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

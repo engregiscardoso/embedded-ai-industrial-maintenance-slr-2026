@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study targets industrial equipment and semiconductor process anomaly detection and degradation prediction for proactive maintenance. It uses real data from a factory chiller motor, Paderborn and SECOM, and applies ML models with pruning and quantization. The abstract says the compressed model 'can be realized by edge devices, such as Raspberry Pi', which points to edge deployment but does not clearly show that inference was run on one.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (stated as a feasible target)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "factory chiller host motor, bearings (Paderborn), semiconductor process (SECOM)",
+  "sensors": "NR",
+  "signals": "current, vibration, semiconductor process sensor data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:19:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1892,
+  "output_tokens": 366,
+  "article_id": "S00307",
+  "doi": "10.3390/app14051708",
+  "title": "Pruning Quantized Unsupervised Meta-Learning DegradingNet Solution for Industrial Equipment and Semiconductor Process Anomaly Detection and Prediction",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study targets industrial equipment and semiconductor process anomaly detection and degradation prediction for proactive maintenance. It uses real data from a factory chiller motor, Paderborn and SECOM, and applies ML models with pruning and quantization. The abstract says the compressed model 'can be realized by edge devices, such as Raspberry Pi', which points to edge deployment but does not clearly show that inference was run on one.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi (stated as a feasible target)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"factory chiller host motor, bearings (Paderborn), semiconductor process (SECOM)\",\"sensors\":\"NR\",\"signals\":\"current, vibration, semiconductor process sensor data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

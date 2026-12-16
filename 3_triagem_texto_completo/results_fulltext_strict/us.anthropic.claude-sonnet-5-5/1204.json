@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets motor/hammer-mill monitoring in soybean processing, using lab-bench motors for the proof of concept. It implements NanoEdge ML anomaly detection and a CNN on an STM32 Cortex-M4 (STWIN), running on-device inference. It reports accuracies (98.95% for the ML model, 95-98% for the CNN) on real vibration data from the bench; the peer-review status of the Frontiers publication is not stated in the text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STWIN SensorTile Wireless Industrial Node (STM32 Arm Cortex-M4 MCU)",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motors (hammer mill motor, lab-bench motors)",
+  "sensors": "3-axis MEMS accelerometer (STWIN), temperature sensor",
+  "signals": "vibration (acceleration), temperature, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1204",
+  "title": "an intelligent real-time edge processing maintenance system for industrial manufacturing, control, and diagnostic",
+  "file": "an intelligent real-time edge processing maintenance system for industrial manufacturing, control, and diagnostic.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: 1 INTRODUCTION",
+    "method: 2 EVOLUTION OF THE PREDICTIVE AND PRESCRIPTIVE MAINTENANCE IN INDUSTRY 5.0 APPLICATIONS",
+    "method: 3 INTELLIGENT REAL-TIME EDGE PROCESSING MAINTENANCE SYSTEM ARCHITECTURE AND DESIGN",
+    "method: 4 EDGE INTELLIGENCE INTEGRATION",
+    "method: 5 EXPERIMENTAL SETUP"
+  ],
+  "chars_sent": 61199,
+  "truncated": false,
+  "input_tokens": 21670,
+  "output_tokens": 418,
+  "usage": {
+    "input_tokens": 21670,
+    "output_tokens": 418,
+    "estimated_cost_usd": 0.04752,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper targets motor/hammer-mill monitoring in soybean processing, using lab-bench motors for the proof of concept. It implements NanoEdge ML anomaly detection and a CNN on an STM32 Cortex-M4 (STWIN), running on-device inference. It reports accuracies (98.95% for the ML model, 95-98% for the CNN) on real vibration data from the bench; the peer-review status of the Frontiers publication is not stated in the text.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STWIN SensorTile Wireless Industrial Node (STM32 Arm Cortex-M4 MCU)\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric motors (hammer mill motor, lab-bench motors)\",\"sensors\":\"3-axis MEMS accelerometer (STWIN), temperature sensor\",\"signals\":\"vibration (acceleration), temperature, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

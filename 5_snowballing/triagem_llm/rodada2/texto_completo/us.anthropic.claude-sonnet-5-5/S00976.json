@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is industrial fault diagnosis of harmonic drives using GNNs with knowledge distillation, with real data from the Paderborn bench and a robot test rig. However, all training and evaluation ran on a workstation with an RTX 4070 GPU. Lightweighting was assessed only through parameters and FLOPs, with no deployment on any embedded or edge device. Edge deployment is explicitly left as future work, so no edge inference is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "harmonic drive (industrial robot flexible component test rig) and rolling bearings (Paderborn)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00976",
+  "title": "a diagnostic framework for harmonic drives based on dynamic graph data augmentation and adaptive knowledge distillation for graphs",
+  "file": "S00976 - a diagnostic framework for harmonic drives based on dynamic graph data augmentation and adaptive knowledge distillation for graphs.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODS",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 64493,
+  "truncated": false,
+  "input_tokens": 27410,
+  "output_tokens": 361,
+  "usage": {
+    "input_tokens": 27410,
+    "output_tokens": 361,
+    "estimated_cost_usd": 0.05843,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is industrial fault diagnosis of harmonic drives using GNNs with knowledge distillation, with real data from the Paderborn bench and a robot test rig. However, all training and evaluation ran on a workstation with an RTX 4070 GPU. Lightweighting was assessed only through parameters and FLOPs, with no deployment on any embedded or edge device. Edge deployment is explicitly left as future work, so no edge inference is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"harmonic drive (industrial robot flexible component test rig) and rolling bearings (Paderborn)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

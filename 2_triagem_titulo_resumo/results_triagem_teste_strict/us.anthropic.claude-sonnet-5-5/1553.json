@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper meets C1-C3: it addresses RUL estimation for a pressurized water reactor feed pump with an online KLMS-based learning model. However, the abstract never mentions edge, embedded or on-device deployment. Reduced computational complexity via vector quantization is not evidence of embedded inference, and the strict reading treats this as insufficient. Under the stated rule, C4 NR does not by itself exclude, so the decision is borderline and rests on the lack of any embedded/edge indication.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "feed pump of a pressurized water reactor (nuclear power equipment)",
+  "sensors": "NR",
+  "signals": "time series degradation signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:30:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2067,
+  "output_tokens": 358,
+  "article_id": "1553",
+  "doi": "10.3901/JME.2025.04.302",
+  "title": "Evolvable Remaining Useful Life Estimation of Nuclear Power Equipment Under Human-cyber-physical Collaboration, [人-信息-物理协同下核电设备可演进式剩余寿命估计]",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper meets C1-C3: it addresses RUL estimation for a pressurized water reactor feed pump with an online KLMS-based learning model. However, the abstract never mentions edge, embedded or on-device deployment. Reduced computational complexity via vector quantization is not evidence of embedded inference, and the strict reading treats this as insufficient. Under the stated rule, C4 NR does not by itself exclude, so the decision is borderline and rests on the lack of any embedded/edge indication.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"feed pump of a pressurized water reactor (nuclear power equipment)\",\"sensors\":\"NR\",\"signals\":\"time series degradation signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

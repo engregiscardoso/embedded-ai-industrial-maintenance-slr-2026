@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies a CNN-based fault diagnosis method (LM-CNN) to manufacturing equipment in a cloud manufacturing/IIoT setting, evaluated on bearing faults from the CWRU dataset. Training happens in the cloud, then the model is pruned and distilled and deployed to edge devices (Intel i5 edge computers) for scene-specific real-time diagnosis. The data are real public bearing data, so no criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge devices with Intel i5-8500 CPU, 24 GB RAM (four edge nodes) plus a cloud server",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU test rig)",
+  "sensors": "accelerometer (drive end, 12 kHz)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:42:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00642",
+  "title": "lm-cnn: a cloud-edge collaborative method for adaptive fault diagnosis with label sampling space enlarging",
+  "file": "S00642 - lm-cnn a cloud-edge collaborative method for adaptive fault diagnosis with label sampling space enlarging.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. LABEL-SPLIT MULTIPLE-INPUTS CONVOLUTIONAL NEURAL NETWORK-BASED FAULT DIAGNOSIS",
+    "method: IV. CLOUD-EDGE COLLABORATIVE FRAMEWORK FOR LM-CNN-BASED ADAPTIVE FAULT DIAGNOSIS",
+    "method: V. INDUSTRIAL CASE STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 42532,
+  "truncated": false,
+  "input_tokens": 16642,
+  "output_tokens": 396,
+  "usage": {
+    "input_tokens": 16642,
+    "output_tokens": 396,
+    "estimated_cost_usd": 0.037244,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies a CNN-based fault diagnosis method (LM-CNN) to manufacturing equipment in a cloud manufacturing/IIoT setting, evaluated on bearing faults from the CWRU dataset. Training happens in the cloud, then the model is pruned and distilled and deployed to edge devices (Intel i5 edge computers) for scene-specific real-time diagnosis. The data are real public bearing data, so no criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge devices with Intel i5-8500 CPU, 24 GB RAM (four edge nodes) plus a cloud server\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU test rig)\",\"sensors\":\"accelerometer (drive end, 12 kHz)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

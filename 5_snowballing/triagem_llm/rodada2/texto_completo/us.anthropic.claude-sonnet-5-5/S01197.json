@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The study targets fault detection in electronic circuits (comparators and operational amplifiers) rather than the maintenance of industrial machines. Industrial motors, SCADA and BMS appear only as possible integration targets and were not evaluated. The KNN, ANN and LSTM models run on a Zynq-7000 FPGA, but the data are largely simulated (MATLAB/Simulink, HSPICE) with limited physical testing, and the text is inconsistent, for example mentioning PV failures. C1 and C2 are therefore not clearly met.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx Zynq-7000 FPGA (XC7Z020)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "comparators and operational amplifiers (electronic circuits)",
+  "sensors": "magnetic current transducers (20 kHz), voltage sensors (10-bit ADC, 50 kHz)",
+  "signals": "voltage, current, temperature (simulated), delay, noise",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01197",
+  "title": "ai-powered early fault detection system in electronic circuits",
+  "file": "S01197 - ai-powered early fault detection system in electronic circuits.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Empirical part",
+    "results: 4. Statistical Analysis of Results",
+    "conclusion: 5. Conclusion and Recommendations"
+  ],
+  "chars_sent": 30758,
+  "truncated": false,
+  "input_tokens": 11517,
+  "output_tokens": 449,
+  "usage": {
+    "input_tokens": 11517,
+    "output_tokens": 449,
+    "estimated_cost_usd": 0.027524,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The study targets fault detection in electronic circuits (comparators and operational amplifiers) rather than the maintenance of industrial machines. Industrial motors, SCADA and BMS appear only as possible integration targets and were not evaluated. The KNN, ANN and LSTM models run on a Zynq-7000 FPGA, but the data are largely simulated (MATLAB/Simulink, HSPICE) with limited physical testing, and the text is inconsistent, for example mentioning PV failures. C1 and C2 are therefore not clearly met.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx Zynq-7000 FPGA (XC7Z020)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"comparators and operational amplifiers (electronic circuits)\",\"sensors\":\"magnetic current transducers (20 kHz), voltage sensors (10-bit ADC, 50 kHz)\",\"signals\":\"voltage, current, temperature (simulated), delay, noise\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

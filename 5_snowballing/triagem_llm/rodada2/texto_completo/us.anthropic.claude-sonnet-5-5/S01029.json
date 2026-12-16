@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Motor commutation angle error detection on a physical test bench (brushless servomotor) using ML models (DT, RF, GB, SVM, MLP) deployed on an Arduino Nano 33 BLE Sense with measured inference time and memory. Real experimental data are used. The work is predictive maintenance/fault detection in an industrial setting.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE Sense (Arm Cortex-M4F 64 MHz, 1 MB flash, 256 kB RAM)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "EBM-Papst ECI 63.40 K4 brushless servomotor (commutation angle error from Hall sensor misalignment)",
+  "sensors": "motor current, torque and rotational speed sensors (models not given), 20 kHz sampling",
+  "signals": "current, torque, rotational speed (frequency-domain features of torque/current)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01029",
+  "title": "physics-informed intelligent motor fault detection",
+  "file": "S01029 - physics-informed intelligent motor fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGIES",
+    "method: III. EXPERIMENTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 24042,
+  "truncated": false,
+  "input_tokens": 10711,
+  "output_tokens": 429,
+  "usage": {
+    "input_tokens": 10711,
+    "output_tokens": 429,
+    "estimated_cost_usd": 0.025712,
+    "latency_s": 5.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Motor commutation angle error detection on a physical test bench (brushless servomotor) using ML models (DT, RF, GB, SVM, MLP) deployed on an Arduino Nano 33 BLE Sense with measured inference time and memory. Real experimental data are used. The work is predictive maintenance/fault detection in an industrial setting.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Nano 33 BLE Sense (Arm Cortex-M4F 64 MHz, 1 MB flash, 256 kB RAM)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"EBM-Papst ECI 63.40 K4 brushless servomotor (commutation angle error from Hall sensor misalignment)\",\"sensors\":\"motor current, torque and rotational speed sensors (models not given), 20 kHz sampling\",\"signals\":\"current, torque, rotational speed (frequency-domain features of torque/current)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers manufacturing fault classification and predictive maintenance with a federated CNN-LSTM, and it evaluates on public real datasets (CMAPSS, MIMII, PHM Milling). It mentions restricted computing resources, but it never states that inference runs on embedded or edge hardware. Maintenance is one of several decision-support scenarios, which weakens C2. The paper's main contribution is a privacy and explainability framework, not embedded deployment. Under the strict reading, the edge criterion is not shown and C2 is only partly met, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "milling tools, turbofan engines (CMAPSS), industrial machines (MIMII), steel plates, semiconductor process (SECOM)",
+  "sensors": "NR",
+  "signals": "vibration, acoustic, process signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:25:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2032,
+  "output_tokens": 412,
+  "article_id": "1426",
+  "doi": "10.1007/s44443-026-01000-1",
+  "title": "Privacy-preserving explainable AI framework for SME decision support using federated CNN-LSTM learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers manufacturing fault classification and predictive maintenance with a federated CNN-LSTM, and it evaluates on public real datasets (CMAPSS, MIMII, PHM Milling). It mentions restricted computing resources, but it never states that inference runs on embedded or edge hardware. Maintenance is one of several decision-support scenarios, which weakens C2. The paper's main contribution is a privacy and explainability framework, not embedded deployment. Under the strict reading, the edge criterion is not shown and C2 is only partly met, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"milling tools, turbofan engines (CMAPSS), industrial machines (MIMII), steel plates, semiconductor process (SECOM)\",\"sensors\":\"NR\",\"signals\":\"vibration, acoustic, process signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

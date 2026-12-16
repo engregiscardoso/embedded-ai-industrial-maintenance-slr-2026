@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses abnormal sound defects in automotive engines for predictive maintenance, and also covers in-plant quality inspection. It implements ML models (pruned ResNet18 and lightweight XGBoost) on a self-constructed dataset plus the open SEMFault-2024 dataset. It targets resource-constrained on-board edge devices, but the abstract does not name the deployment hardware, so C4 is only weakly supported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "automobile engine (including a 2.0T diesel engine)",
+  "sensors": "NR (audio microphone, thermal imaging camera and vibration visualization images implied)",
+  "signals": "audio, thermal images, vibration visualization images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:27:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2528,
+  "output_tokens": 372,
+  "article_id": "1480",
+  "doi": "10.3390/electronics15071406",
+  "title": "Research on the Diagnosis of Abnormal Sound Defects in Automobile Engines Based on Fusion of Multi-Modal Images and Audio",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses abnormal sound defects in automotive engines for predictive maintenance, and also covers in-plant quality inspection. It implements ML models (pruned ResNet18 and lightweight XGBoost) on a self-constructed dataset plus the open SEMFault-2024 dataset. It targets resource-constrained on-board edge devices, but the abstract does not name the deployment hardware, so C4 is only weakly supported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"automobile engine (including a 2.0T diesel engine)\",\"sensors\":\"NR (audio microphone, thermal imaging camera and vibration visualization images implied)\",\"signals\":\"audio, thermal images, vibration visualization images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

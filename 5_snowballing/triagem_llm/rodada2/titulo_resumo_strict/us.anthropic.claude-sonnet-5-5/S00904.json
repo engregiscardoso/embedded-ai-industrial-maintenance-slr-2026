@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The work targets security anomaly detection on the automotive CAN bus (cyberattacks) and is not about industrial machine maintenance. Industry is mentioned only as a generic application domain, and there is no equipment health monitoring, fault diagnosis or prognosis. The autoencoder does run on Intel Loihi neuromorphic hardware, so C3 and C4 are met.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Intel Loihi spiking neuromorphic processor",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Automotive CAN bus / ECUs",
+  "sensors": "NR",
+  "signals": "CAN bus messages",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:28:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2044,
+  "output_tokens": 333,
+  "article_id": "S00904",
+  "doi": "10.1109/ijcnn60899.2024.10651224",
+  "title": "Unsupervised Anomaly Detection for Automotive CAN Bus on the Intel Loihi",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The work targets security anomaly detection on the automotive CAN bus (cyberattacks) and is not about industrial machine maintenance. Industry is mentioned only as a generic application domain, and there is no equipment health monitoring, fault diagnosis or prognosis. The autoencoder does run on Intel Loihi neuromorphic hardware, so C3 and C4 are met.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Intel Loihi spiking neuromorphic processor\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Automotive CAN bus / ECUs\",\"sensors\":\"NR\",\"signals\":\"CAN bus messages\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

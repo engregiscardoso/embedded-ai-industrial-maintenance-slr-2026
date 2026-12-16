@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The study focuses on predictive maintenance and implements an LSTM fault-classification model with edge computing for vehicle engines. However, it explicitly states that the dataset uses fake sensor data, so validation is not shown with real equipment, bench, or public real-world data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "CPU in a car (specific device not reported)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "vehicle engine",
+  "sensors": "engine temperature, RPM, fuel efficiency, tri-axial vibration, torque, and power output (models NR)",
+  "signals": "temperature, RPM, fuel efficiency, vibration, torque, and power output",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:25:52-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1458",
+  "title": "Intelligent Engine Fault Detection Using LSTM and Edge Computing for Automotive Industry",
+  "file": "intelligent engine fault detection using lstm and edge computing for automotive industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODS AND MATERIALS",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 25534,
+  "truncated": false,
+  "input_tokens": 6086,
+  "output_tokens": 465,
+  "usage": {
+    "input_tokens": 6086,
+    "output_tokens": 465,
+    "estimated_cost_usd": 0.000841,
+    "latency_s": 4.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The study focuses on predictive maintenance and implements an LSTM fault-classification model with edge computing for vehicle engines. However, it explicitly states that the dataset uses fake sensor data, so validation is not shown with real equipment, bench, or public real-world data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"CPU in a car (specific device not reported)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"vehicle engine\",\"sensors\":\"engine temperature, RPM, fuel efficiency, tri-axial vibration, torque, and power output (models NR)\",\"signals\":\"temperature, RPM, fuel efficiency, vibration, torque, and power output\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

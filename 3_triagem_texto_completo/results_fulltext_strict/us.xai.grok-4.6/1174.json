@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates multiple ML models (RF, XGB, MLP, SVR, autoencoders) for RUL prediction and failure alerting on real IoT sensor data from a consumer-goods manufacturing assembly line, with PdM as the explicit central objective. Inference hardware is not described as edge/embedded (nor as exclusively cloud), so C4 is NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "consumer-hygiene production/assembly lines",
+  "sensors": "IoT sensors (weight, speed, temperature, electric current, vacuum, air pressure)",
+  "signals": "weight, speed, temperature, current, vacuum, air pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:11:09-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1174",
+  "title": "remaining useful lifetime prediction for predictive maintenance in manufacturing",
+  "file": "remaining useful lifetime prediction for predictive maintenance in manufacturing.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "results: 3. Methods & analysis",
+    "results: 4. Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 54924,
+  "truncated": false,
+  "input_tokens": 13556,
+  "output_tokens": 2568,
+  "usage": {
+    "input_tokens": 13556,
+    "output_tokens": 2568,
+    "estimated_cost_usd": 0.046772,
+    "latency_s": 20.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates multiple ML models (RF, XGB, MLP, SVR, autoencoders) for RUL prediction and failure alerting on real IoT sensor data from a consumer-goods manufacturing assembly line, with PdM as the explicit central objective. Inference hardware is not described as edge/embedded (nor as exclusively cloud), so C4 is NR and does not trigger exclusion.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"consumer-hygiene production/assembly lines\",\n  \"sensors\": \"IoT sensors (weight, speed, temperature, electric current, vacuum, air pressure)\",\n  \"signals\": \"weight, speed, temperature, current, vacuum, air pressure\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The results section explicitly states that the dataset consists of falsified/fake sensor data created to simulate engine failures, and the limitations confirm exclusive use of fake data rather than physical equipment or real measurements. This makes C5 NOT_MET and requires exclusion under the decision rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "car/vehicle engine",
+  "sensors": "temperature, RPM, fuel efficiency, tri-axial vibration, torque, power output",
+  "signals": "temperature, RPM, fuel efficiency, vibration, torque, power, operating modes",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:52:05-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1458",
+  "title": "Intelligent Engine Fault Detection Using LSTM and Edge Computing for Automotive Industry",
+  "file": "intelligent engine fault detection using lstm and edge computing for automotive industry.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODS AND MATERIALS",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 25534,
+  "truncated": false,
+  "input_tokens": 6092,
+  "output_tokens": 3633,
+  "usage": {
+    "input_tokens": 6092,
+    "output_tokens": 3633,
+    "estimated_cost_usd": 0.03738,
+    "latency_s": 23.4
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C5\",\n \"justification\": \"The results section explicitly states that the dataset consists of falsified/fake sensor data created to simulate engine failures, and the limitations confirm exclusive use of fake data rather than physical equipment or real measurements. This makes C5 NOT_MET and requires exclusion under the decision rule.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NOT_MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"simulated\",\n \"monitored_equipment\": \"car/vehicle engine\",\n \"sensors\": \"temperature, RPM, fuel efficiency, tri-axial vibration, torque, power output\",\n \"signals\": \"temperature, RPM, fuel efficiency, vibration, torque, power, operating modes\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

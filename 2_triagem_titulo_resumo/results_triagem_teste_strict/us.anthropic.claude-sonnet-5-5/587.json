@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The abstract describes a Kafka/Spark stream-processing and ML pipeline architecture for industrial IoT predictive maintenance. It does not indicate that inference runs on embedded or edge hardware; the architecture reads as server or cluster based. It also gives no evidence of validation on real data or of a specific maintained asset, and the ML evaluation is generic. C4 is unclear and leans toward NOT_MET because Kafka/Spark infrastructure is typically server or cloud based, so the study is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:08:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1786,
+  "output_tokens": 341,
+  "article_id": "587",
+  "doi": "10.3390/s25092945",
+  "title": "end-to-end architecture for real-time iot analytics and predictive maintenance using stream processing and ml pipelines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The abstract describes a Kafka/Spark stream-processing and ML pipeline architecture for industrial IoT predictive maintenance. It does not indicate that inference runs on embedded or edge hardware; the architecture reads as server or cluster based. It also gives no evidence of validation on real data or of a specific maintained asset, and the ML evaluation is generic. C4 is unclear and leans toward NOT_MET because Kafka/Spark infrastructure is typically server or cloud based, so the study is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

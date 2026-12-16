@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper frames predictive maintenance of lithium-ion battery systems in EV and ESS industries as the core application and implements a multi-task PIRetNet model that is trained and evaluated for joint RUL, SoC and SoH prediction. Validation uses real public experimental datasets (NASA PCoE and TRI); edge/embedded deployment and publication venue/year are unreported but not contradicted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "lithium-ion battery cells",
+  "sensors": "current, voltage, temperature",
+  "signals": "current, voltage, temperature, rest voltage, cycle index",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:51:42-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1452",
+  "title": "Physics-Informed RetNet for Joint Battery RUL, SoC, and SoH Prediction",
+  "file": "physics-informed retnet for joint battery rul soc and soh prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULTS AND DISCUSSIONS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17784,
+  "truncated": false,
+  "input_tokens": 5091,
+  "output_tokens": 2782,
+  "usage": {
+    "input_tokens": 5091,
+    "output_tokens": 2782,
+    "estimated_cost_usd": 0.029561,
+    "latency_s": 17.9
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper frames predictive maintenance of lithium-ion battery systems in EV and ESS industries as the core application and implements a multi-task PIRetNet model that is trained and evaluated for joint RUL, SoC and SoH prediction. Validation uses real public experimental datasets (NASA PCoE and TRI); edge/embedded deployment and publication venue/year are unreported but not contradicted.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"lithium-ion battery cells\",\n \"sensors\": \"current, voltage, temperature\",\n \"signals\": \"current, voltage, temperature, rest voltage, cycle index\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

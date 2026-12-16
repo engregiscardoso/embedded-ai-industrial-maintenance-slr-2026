@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study monitors nozzle clogging on a modified material-extrusion 3D printer, implements PCA and k-means for fault classification, and identifies predictive maintenance as an objective. A microcontroller is reported for data acquisition, but the abstract does not state where inference occurs; this is NR rather than evidence of non-compliance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Microcontroller (used for data acquisition; model and inference role NR)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Creality Ender 3 material-extrusion 3D printer; nozzle clogging",
+  "sensors": "Stepper motor current sensor and encoder",
+  "signals": "Stepper motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:23:01-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1045,
+  "output_tokens": 570,
+  "article_id": "484",
+  "doi": "10.1115/IMECE2025-165793",
+  "title": "a method for algorithmic fault detection in material extrusion additive manufacturing via stepper motor current",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The study monitors nozzle clogging on a modified material-extrusion 3D printer, implements PCA and k-means for fault classification, and identifies predictive maintenance as an objective. A microcontroller is reported for data acquisition, but the abstract does not state where inference occurs; this is NR rather than evidence of non-compliance.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Microcontroller (used for data acquisition; model and inference role NR)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"Creality Ender 3 material-extrusion 3D printer; nozzle clogging\",\n  \"sensors\": \"Stepper motor current sensor and encoder\",\n  \"signals\": \"Stepper motor current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

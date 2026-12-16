@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (water pumps), centered on predictive maintenance, and implements a type-2 fuzzy XAI model that it compares with other ML models on real field data. However, the abstract does not say that inference runs on embedded or edge hardware. It only mentions hardware placed at real-world locations, probably for data acquisition. Under the stated rule, C4 NR is not by itself a reason to exclude, so the strict decision is a borderline call.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "water pumps",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:22:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2024,
+  "output_tokens": 317,
+  "article_id": "926",
+  "doi": "10.1109/TAI.2023.3279808",
+  "title": "a type-2 fuzzy-based explainable ai system for predictive maintenance within the water pumping industry",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (water pumps), centered on predictive maintenance, and implements a type-2 fuzzy XAI model that it compares with other ML models on real field data. However, the abstract does not say that inference runs on embedded or edge hardware. It only mentions hardware placed at real-world locations, probably for data acquisition. Under the stated rule, C4 NR is not by itself a reason to exclude, so the strict decision is a borderline call.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"water pumps\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

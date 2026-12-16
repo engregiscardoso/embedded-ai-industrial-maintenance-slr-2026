@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study applies a deep feedforward network to diagnose IGBT open-circuit faults in industrial three-phase PWM rectifiers, so C1, C2 and C3 are met. Online diagnosis experiments suggest real hardware data, but the abstract does not say where inference runs (embedded or edge), so C4 is NR. Since no criterion is NOT_MET, the record is included.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "three-phase PWM rectifier (IGBTs)",
+  "sensors": "NR",
+  "signals": "transient phase current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:06:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1834,
+  "output_tokens": 317,
+  "article_id": "S01297",
+  "doi": "10.1016/j.isatra.2020.01.023",
+  "title": "Fault diagnosis for three-phase PWM rectifier based on deep feedforward network with transient synthetic features",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study applies a deep feedforward network to diagnose IGBT open-circuit faults in industrial three-phase PWM rectifiers, so C1, C2 and C3 are met. Online diagnosis experiments suggest real hardware data, but the abstract does not say where inference runs (embedded or edge), so C4 is NR. Since no criterion is NOT_MET, the record is included.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"three-phase PWM rectifier (IGBTs)\",\"sensors\":\"NR\",\"signals\":\"transient phase current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

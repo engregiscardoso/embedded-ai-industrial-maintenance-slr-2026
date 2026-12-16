@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 only weakly indicated",
+  "justification": "The study applies LSTM-attention models to real industrial embosser data from Sofidel to predict faults for predictive maintenance. The architecture was chosen small because the 'final networks would be deployed on edge machines with limited computational resources', but training and evaluation ran on a cloud service and no edge deployment was tested. C4 is therefore only weakly supported and is not marked NOT_MET, so the paper is included.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "paper embosser of an industrial printing machine (Sofidel)",
+  "sensors": "IoT sensors for force, pressure, piston position, roll speed and distance, glue viscosity (34 features; models NR)",
+  "signals": "force, pressure, position, speed and other process time-series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00224",
+  "title": "an ews-lstm-based deep learning early warning system for industrial machine fault prediction",
+  "file": "S00224 - an ews-lstm-based deep learning early warning system for industrial machine fault prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Research Design",
+    "results: 4. The Case Study Phases and Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 59310,
+  "truncated": false,
+  "input_tokens": 23489,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 23489,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.050878,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 only weakly indicated\",\"justification\":\"The study applies LSTM-attention models to real industrial embosser data from Sofidel to predict faults for predictive maintenance. The architecture was chosen small because the 'final networks would be deployed on edge machines with limited computational resources', but training and evaluation ran on a cloud service and no edge deployment was tested. C4 is therefore only weakly supported and is not marked NOT_MET, so the paper is included.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"paper embosser of an industrial printing machine (Sofidel)\",\"sensors\":\"IoT sensors for force, pressure, piston position, roll speed and distance, glue viscosity (34 features; models NR)\",\"signals\":\"force, pressure, position, speed and other process time-series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

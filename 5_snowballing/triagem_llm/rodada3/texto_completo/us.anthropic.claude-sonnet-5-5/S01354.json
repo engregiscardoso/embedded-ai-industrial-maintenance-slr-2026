@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C5",
+  "justification": "The paper describes a CNN-based edge architecture for switchgear partial discharge diagnosis, but it reports no implementation details, dataset, experiments or results. The text only proposes and discusses the method, so C3 is not met (no actual implementation) and C5 shows no real-data validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "switchgear (substation switch equipment)",
+  "sensors": "ultrasonic partial discharge sensors",
+  "signals": "ultrasonic acoustic signals (time-frequency spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01354",
+  "title": "research on intelligent diagnosis of switch partial discharge based on power internet of things",
+  "file": "S01354 - research on intelligent diagnosis of switch partial discharge based on power internet of things.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. ULTRASONIC PARTIAL DISCHARGE DIAGNOSIS BASED ON CONVOLUTIONAL NEURAL NETWORK",
+    "method: IV. EDGE COMPUTING ORIENTED TO PARTIAL DISCHARGE DIAGNOSIS OF SWITCHGEAR",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 19910,
+  "truncated": false,
+  "input_tokens": 7562,
+  "output_tokens": 309,
+  "usage": {
+    "input_tokens": 7562,
+    "output_tokens": 309,
+    "estimated_cost_usd": 0.018214,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C5\",\"justification\":\"The paper describes a CNN-based edge architecture for switchgear partial discharge diagnosis, but it reports no implementation details, dataset, experiments or results. The text only proposes and discusses the method, so C3 is not met (no actual implementation) and C5 shows no real-data validation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"switchgear (substation switch equipment)\",\"sensors\":\"ultrasonic partial discharge sensors\",\"signals\":\"ultrasonic acoustic signals (time-frequency spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

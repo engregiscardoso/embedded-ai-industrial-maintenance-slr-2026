@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The DBSCAN clustering, PCA and feature extraction run after transmission on a proprietary server/web application with PostgreSQL storage; the self-sustainable IoT nodes perform only sparse acquisition and wireless communication, with no on-device or local inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial, real bench",
+  "monitored_equipment": "three-phase industrial electric motors (11 kW, 55 kW, 160 kW)",
+  "sensors": "IIS3DWB vibrometer, SPH6611LR5H MEMS microphone, DRV5055 Hall-effect sensors",
+  "signals": "vibration, acoustic, magnetic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:13:32-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "908",
+  "title": "unsupervised predictive maintenance on industrial electric motors based on self-sustainable iot wireless sensor nodes",
+  "file": "Unsupervised_Predictive_Maintenance_on_Industrial_Electric_Motors_Based_on_Self-Sustainable_IoT_Wireless_Sensor_Nodes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. CASE STUDY",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 24339,
+  "truncated": false,
+  "input_tokens": 6117,
+  "output_tokens": 3808,
+  "usage": {
+    "input_tokens": 6117,
+    "output_tokens": 3808,
+    "estimated_cost_usd": 0.03859,
+    "latency_s": 25.8
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4\",\n \"justification\": \"The DBSCAN clustering, PCA and feature extraction run after transmission on a proprietary server/web application with PostgreSQL storage; the self-sustainable IoT nodes perform only sparse acquisition and wireless communication, with no on-device or local inference.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"real industrial, real bench\",\n \"monitored_equipment\": \"three-phase industrial electric motors (11 kW, 55 kW, 160 kW)\",\n \"sensors\": \"IIS3DWB vibrometer, SPH6611LR5H MEMS microphone, DRV5055 Hall-effect sensors\",\n \"signals\": \"vibration, acoustic, magnetic\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

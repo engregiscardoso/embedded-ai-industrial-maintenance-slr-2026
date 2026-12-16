@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study predicts condenser fouling in a chiller as a predictive-maintenance measure using an implemented recurrent spiking neural network. The model is implemented on an FPGA for edge operation and is evaluated with sensor data from controlled experiments involving a physically obstructed condenser.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA accelerator on a reconfigurable circuit",
+  "inference_location": "edge",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "Chiller condenser",
+  "sensors": "Pressure and temperature sensors; models NR",
+  "signals": "Pressure and temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:59:45-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1070,
+  "output_tokens": 646,
+  "article_id": "S00402",
+  "doi": "10.1109/smc58881.2025.11342629",
+  "title": "Toward Chiller Condenser Fouling Factor Prediction using Spiking EdgeAI",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study predicts condenser fouling in a chiller as a predictive-maintenance measure using an implemented recurrent spiking neural network. The model is implemented on an FPGA for edge operation and is evaluated with sensor data from controlled experiments involving a physically obstructed condenser.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA accelerator on a reconfigurable circuit\",\"inference_location\":\"edge\",\"training_location\":\"device\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Chiller condenser\",\"sensors\":\"Pressure and temperature sensors; models NR\",\"signals\":\"Pressure and temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

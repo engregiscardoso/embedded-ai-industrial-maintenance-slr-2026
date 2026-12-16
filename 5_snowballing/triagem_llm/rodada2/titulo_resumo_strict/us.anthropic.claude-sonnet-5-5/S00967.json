@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies CNN-LSTM for fault identification in power systems, which is an industrial context with AI implemented. However, nothing in the abstract indicates edge or embedded deployment, and the 'big data' framing suggests server-side processing. Because C4 is NR and not NOT_MET, the exclusion rests on the weak evidence that the study is a power-grid fault classification rather than equipment maintenance on embedded hardware; C2 is only partly met (fault detection) and the equipment is unspecified.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "power system (unspecified)",
+  "sensors": "NR",
+  "signals": "historical fault records, real-time monitoring data, environmental factors",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:31:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1737,
+  "output_tokens": 360,
+  "article_id": "S00967",
+  "doi": "10.1016/j.procs.2025.04.209",
+  "title": "Intelligent Fault Identification System Integrating Artificial Intelligence and Power Big Data",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies CNN-LSTM for fault identification in power systems, which is an industrial context with AI implemented. However, nothing in the abstract indicates edge or embedded deployment, and the 'big data' framing suggests server-side processing. Because C4 is NR and not NOT_MET, the exclusion rests on the weak evidence that the study is a power-grid fault classification rather than equipment maintenance on embedded hardware; C2 is only partly met (fault detection) and the equipment is unspecified.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"power system (unspecified)\",\"sensors\":\"NR\",\"signals\":\"historical fault records, real-time monitoring data, environmental factors\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

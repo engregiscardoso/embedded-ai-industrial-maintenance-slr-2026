@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study proposes a multimodal acoustic-vibration CNN/ResNet model for bearing fault diagnosis on a real test rig. Training and testing ran on a desktop PC with an Intel i5 CPU and an NVIDIA GPU, and no embedded or edge deployment was done. Depthwise separable convolution is used only to reduce computational complexity. The only deployment mention is a general remark about resource-constrained environments, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (workstation with Intel i5-13490F and NVIDIA GPU used for experiments)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing (deep groove ball bearing) on a test rig",
+  "sensors": "BSWA MPA416 acoustic array sensors (16), accelerometer, PAK MKII-SC42 data acquisition",
+  "signals": "acoustic and vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:38:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01629",
+  "title": "a multi-branch convolution and dynamic weighting method for bearing fault diagnosis based on acoustic–vibration information fusion",
+  "file": "S01629 - a multi-branch convolution and dynamic weighting method for bearing fault diagnosis based on acoustic–vibration information fusion.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "method: 3. Case Study",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 52959,
+  "truncated": false,
+  "input_tokens": 20496,
+  "output_tokens": 419,
+  "usage": {
+    "input_tokens": 20496,
+    "output_tokens": 419,
+    "estimated_cost_usd": 0.045182,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study proposes a multimodal acoustic-vibration CNN/ResNet model for bearing fault diagnosis on a real test rig. Training and testing ran on a desktop PC with an Intel i5 CPU and an NVIDIA GPU, and no embedded or edge deployment was done. Depthwise separable convolution is used only to reduce computational complexity. The only deployment mention is a general remark about resource-constrained environments, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (workstation with Intel i5-13490F and NVIDIA GPU used for experiments)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing (deep groove ball bearing) on a test rig\",\"sensors\":\"BSWA MPA416 acoustic array sensors (16), accelerometer, PAK MKII-SC42 data acquisition\",\"signals\":\"acoustic and vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses tool wear monitoring on CNC milling machines using an implemented physics-informed Transformer (PMT/MBRU) trained and validated on real PHM 2010, NASA milling, and experimental machining data. C1–C3 are therefore MET; C4 is not stated (workstation GPU training only, no edge/embedded claim) and is not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "milling cutter / end mill (CNC milling machine)",
+  "sensors": "cutting force, vibration, acoustic emission",
+  "signals": "force, vibration, acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:53:52-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1479",
+  "title": "Physics-informed data-driven framework for tool wear monitoring with limited samples: Mechanism-embedded learning",
+  "file": "physics-informed data-driven framework for tool wear monitoring with limited samples mechanism-embedded learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Physical-informed data-driven tool wear monitoring method",
+    "method: 4. Experimental setup and data processing",
+    "results: 5. Results and discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 77928,
+  "truncated": false,
+  "input_tokens": 16551,
+  "output_tokens": 2726,
+  "usage": {
+    "input_tokens": 16551,
+    "output_tokens": 2726,
+    "estimated_cost_usd": 0.054404,
+    "latency_s": 17.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper addresses tool wear monitoring on CNC milling machines using an implemented physics-informed Transformer (PMT/MBRU) trained and validated on real PHM 2010, NASA milling, and experimental machining data. C1–C3 are therefore MET; C4 is not stated (workstation GPU training only, no edge/embedded claim) and is not a reason to exclude.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"milling cutter / end mill (CNC milling machine)\",\n \"sensors\": \"cutting force, vibration, acoustic emission\",\n \"signals\": \"force, vibration, acoustic emission\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

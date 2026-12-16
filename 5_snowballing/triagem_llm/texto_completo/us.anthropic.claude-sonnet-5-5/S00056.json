@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1, C2, C3 and C5: it detects anomalies in a KUKA industrial robot using a SWCVAE trained on normal data, validated on real robot data with injected collisions. The text never says where inference runs and mentions no edge or embedded hardware. 'Real-time/online' detection is claimed only for a model loaded on an unspecified machine. Under the stated rule NR in C4 does not by itself force exclusion, but an edge/embedded review would not include a paper with no embedded or edge component, so I exclude it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "KUKA KR6R 900 SIXX industrial robot (six joints)",
+  "sensors": "joint angle encoders and a current sensor, with data read from the robot controller via PLC (Siemens S7-1200)",
+  "signals": "joint angles and joint currents (12-dimensional multivariate time series at 33.3 Hz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00056",
+  "title": "unsupervised anomaly detection of industrial robots using sliding-window convolutional variational autoencoder",
+  "file": "S00056 - unsupervised anomaly detection of industrial robots using sliding-window convolutional variational autoencoder.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. METHODOLOGY",
+    "method: V. EXPERIMENTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 33511,
+  "truncated": false,
+  "input_tokens": 14342,
+  "output_tokens": 434,
+  "usage": {
+    "input_tokens": 14342,
+    "output_tokens": 434,
+    "estimated_cost_usd": 0.033024,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1, C2, C3 and C5: it detects anomalies in a KUKA industrial robot using a SWCVAE trained on normal data, validated on real robot data with injected collisions. The text never says where inference runs and mentions no edge or embedded hardware. 'Real-time/online' detection is claimed only for a model loaded on an unspecified machine. Under the stated rule NR in C4 does not by itself force exclusion, but an edge/embedded review would not include a paper with no embedded or edge component, so I exclude it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"KUKA KR6R 900 SIXX industrial robot (six joints)\",\"sensors\":\"joint angle encoders and a current sensor, with data read from the robot controller via PLC (Siemens S7-1200)\",\"signals\":\"joint angles and joint currents (12-dimensional multivariate time series at 33.3 Hz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

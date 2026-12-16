@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A TinyML lightweight model is deployed on edge devices of rail vehicles to recognize operational states in real time from acceleration and tilt data, within a PHM and predictive maintenance framing. Experiments were run in a real metro environment. Maintenance is somewhat secondary, since the model recognizes operational states and fault detection is only mentioned as a possible extension, but the PHM/condition-monitoring focus is acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (low-cost IoT edge devices, TinyML)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "rail vehicle (metro)",
+  "sensors": "accelerometer, tilt angle sensor",
+  "signals": "vibration/acceleration, tilt angle",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:19:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1936,
+  "output_tokens": 364,
+  "article_id": "S00685",
+  "doi": "10.1109/jiot.2024.3405356",
+  "title": "Multidimensional Edge Perception Model for Rail Vehicle Operational States Based on Artificial Intelligence of Things",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A TinyML lightweight model is deployed on edge devices of rail vehicles to recognize operational states in real time from acceleration and tilt data, within a PHM and predictive maintenance framing. Experiments were run in a real metro environment. Maintenance is somewhat secondary, since the model recognizes operational states and fault detection is only mentioned as a possible extension, but the PHM/condition-monitoring focus is acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (low-cost IoT edge devices, TinyML)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"rail vehicle (metro)\",\"sensors\":\"accelerometer, tilt angle sensor\",\"signals\":\"vibration/acceleration, tilt angle\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

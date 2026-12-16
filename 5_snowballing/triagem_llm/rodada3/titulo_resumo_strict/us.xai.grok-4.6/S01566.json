@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract describes a deep-learning NAS and quantization method for bearing fault diagnosis on electric motors using a custom vibration and temperature dataset, so industrial context, maintenance-centered diagnosis, and implemented AI are explicit. Edge/embedded deployment is not stated, only a tiny quantized model, so C4 is NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor bearings",
+  "sensors": "vibration sensor, bearing housing temperature sensor",
+  "signals": "vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T17:14:36-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1077,
+  "output_tokens": 1708,
+  "article_id": "S01566",
+  "doi": "10.1088/2631-8695/acd625",
+  "title": "Efficient bearing fault diagnosis with neural network search and parameter quantization based on vibration and temperature",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The abstract describes a deep-learning NAS and quantization method for bearing fault diagnosis on electric motors using a custom vibration and temperature dataset, so industrial context, maintenance-centered diagnosis, and implemented AI are explicit. Edge/embedded deployment is not stated, only a tiny quantized model, so C4 is NR and does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"electric motor bearings\",\n  \"sensors\": \"vibration sensor, bearing housing temperature sensor\",\n  \"signals\": \"vibration, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

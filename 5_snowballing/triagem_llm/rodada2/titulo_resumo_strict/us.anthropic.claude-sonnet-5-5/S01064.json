@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about bearing fault diagnosis in rotating machinery with a deep transfer learning model, validated on CWRU and a PT500mini test bed. It is industrial and maintenance-focused, with AI implemented and real data. However, the abstract never mentions edge, embedded or on-device inference, so the embedded/edge criterion is not shown and the paper is not a clear fit for an Embedded/Edge AI review. By the strict decision rule, C4 NR alone would not exclude, but nothing in the abstract suggests embedded deployment, so I exclude on a strict reading.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings in rotating machinery",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:35:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1931,
+  "output_tokens": 375,
+  "article_id": "S01064",
+  "doi": "10.1109/tcyb.2026.3662702",
+  "title": "DSMDTN: A Data-Selective Multiscale Dual Transfer Network for Fault Diagnosis of Key Components in Rotating Machinery",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about bearing fault diagnosis in rotating machinery with a deep transfer learning model, validated on CWRU and a PT500mini test bed. It is industrial and maintenance-focused, with AI implemented and real data. However, the abstract never mentions edge, embedded or on-device inference, so the embedded/edge criterion is not shown and the paper is not a clear fit for an Embedded/Edge AI review. By the strict decision rule, C4 NR alone would not exclude, but nothing in the abstract suggests embedded deployment, so I exclude on a strict reading.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings in rotating machinery\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

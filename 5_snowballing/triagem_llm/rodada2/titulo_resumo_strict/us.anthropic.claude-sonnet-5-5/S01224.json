@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight CNN for bearing fault diagnosis (C1, C2, C3 met) and validates on the CWRU and HUST public datasets (C5 met). However, the abstract only says 'reduced computational complexity' and gives a parameter count. It does not state deployment or inference on embedded or edge hardware. Because the model is lightweight in design but not shown running on constrained hardware, the edge/embedded focus of the review is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings in rotating machinery",
+  "sensors": "NR",
+  "signals": "vibration (CWT scalograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1944,
+  "output_tokens": 341,
+  "article_id": "S01224",
+  "doi": "10.36001/ijphm.2026.v17i2.4757",
+  "title": "Enhanced Lightweight Multi-scale CNN with Resonance-dominant Frequency-band Learning for Robust Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight CNN for bearing fault diagnosis (C1, C2, C3 met) and validates on the CWRU and HUST public datasets (C5 met). However, the abstract only says 'reduced computational complexity' and gives a parameter count. It does not state deployment or inference on embedded or edge hardware. Because the model is lightweight in design but not shown running on constrained hardware, the edge/embedded focus of the review is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings in rotating machinery\",\"sensors\":\"NR\",\"signals\":\"vibration (CWT scalograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

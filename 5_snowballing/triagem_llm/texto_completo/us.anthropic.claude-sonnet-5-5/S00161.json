@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The paper applies object detection networks (YOLOv8, YOLOv5, DETR, Faster R-CNN) to real ultrasonic B-scan images of rail defects. Training and inference ran on a workstation with an RTX 3090 GPU. No embedded or edge deployment is described, and the edge/real-time claims are only about inference speed on that GPU. Detection also targets rail infrastructure inspection rather than equipment health monitoring on an edge device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (RTX 3090 GPU workstation only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "railway rails (internal defects)",
+  "sensors": "GCT-8C ultrasonic rail flaw detector (9 channels: 0°, 37°, 70° probes)",
+  "signals": "ultrasonic B-scan images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00161",
+  "title": "automated identification and localization of rail internal defects based on object detection networks",
+  "file": "S00161 - automated identification and localization of rail internal defects based on object detection networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Data Preparation",
+    "method: 3. Methodology",
+    "method: 4. Experiment",
+    "results: 5. Results and Discuss",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 57858,
+  "truncated": false,
+  "input_tokens": 21475,
+  "output_tokens": 404,
+  "usage": {
+    "input_tokens": 21475,
+    "output_tokens": 404,
+    "estimated_cost_usd": 0.04699,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The paper applies object detection networks (YOLOv8, YOLOv5, DETR, Faster R-CNN) to real ultrasonic B-scan images of rail defects. Training and inference ran on a workstation with an RTX 3090 GPU. No embedded or edge deployment is described, and the edge/real-time claims are only about inference speed on that GPU. Detection also targets rail infrastructure inspection rather than equipment health monitoring on an edge device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (RTX 3090 GPU workstation only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"railway rails (internal defects)\",\"sensors\":\"GCT-8C ultrasonic rail flaw detector (9 channels: 0°, 37°, 70° probes)\",\"signals\":\"ultrasonic B-scan images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

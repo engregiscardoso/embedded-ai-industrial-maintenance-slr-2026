@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The abstract describes SVM-based anomaly detection on UAV sensor data accelerated on an FPGA, so embedded inference is likely (C4) and ML is implemented (C3). However, maintenance is only mentioned generically (condition monitoring, diagnostics, prognostics). The UAV application is not clearly an industrial maintenance context, so C1 and C2 are not shown.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA-based vector processor",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "UAV (unmanned aerial vehicle) sensor data",
+  "sensors": "NR",
+  "signals": "UAV sensor data (unspecified)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:17:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1785,
+  "output_tokens": 329,
+  "article_id": "S01545",
+  "doi": "10.1109/i2mtc.2018.8409583",
+  "title": "UAV sensor data anomaly detection using predictor with uncertainty estimation and its acceleration on FPGA",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The abstract describes SVM-based anomaly detection on UAV sensor data accelerated on an FPGA, so embedded inference is likely (C4) and ML is implemented (C3). However, maintenance is only mentioned generically (condition monitoring, diagnostics, prognostics). The UAV application is not clearly an industrial maintenance context, so C1 and C2 are not shown.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA-based vector processor\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"UAV (unmanned aerial vehicle) sensor data\",\"sensors\":\"NR\",\"signals\":\"UAV sensor data (unspecified)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

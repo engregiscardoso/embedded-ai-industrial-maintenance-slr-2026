@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work implements a K-means anomaly detector on Arduino edge hardware for vibration-based condition monitoring of a three-phase induction motor with a real motor-mounted accelerometer and held-out normal/unbalanced-load recordings. Industrial motor control plus local inference is the core contribution; C6 is not stated in the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino R1 WiFi (inference); also Arduino GIGA, Nicla Sense ME, OPTA PLC",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor",
+  "sensors": "Arduino Nicla Sense ME tri-axial accelerometer",
+  "signals": "vibration (tri-axial acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T16:05:00-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1169,
+  "output_tokens": 1753,
+  "article_id": "S00543",
+  "doi": "10.1109/icate72085.2026.11804984",
+  "title": "An Edge Artificial Intelligence and Internet of Things-Driven Smart Motor Control and Vibration Diagnostic System Powered by Dual-Board Hardware Architecture",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"The work implements a K-means anomaly detector on Arduino edge hardware for vibration-based condition monitoring of a three-phase induction motor with a real motor-mounted accelerometer and held-out normal/unbalanced-load recordings. Industrial motor control plus local inference is the core contribution; C6 is not stated in the abstract.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Arduino R1 WiFi (inference); also Arduino GIGA, Nicla Sense ME, OPTA PLC\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"three-phase induction motor\",\n  \"sensors\": \"Arduino Nicla Sense ME tri-axial accelerometer\",\n  \"signals\": \"vibration (tri-axial acceleration)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

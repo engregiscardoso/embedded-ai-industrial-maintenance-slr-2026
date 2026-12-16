@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study covers SHM of composite laminates for impact damage using RF and ANN models trained on lab impact-test data. The models were run offline on a workstation, with data recorded by an NI-DAQ. No embedded, edge, or on-device inference is reported, and the 'real-time' remark is only generic. Industrial context (C1) is weak, since it is a lab coupon study with an aerospace motivation. The maintenance focus (C2) is partial: it is SHM and impact localization, with predictive maintenance only as an aspiration.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "CFRP and GFRP composite laminates (jet engine smart skin concept)",
+  "sensors": "Embedded piezoelectric 5A1 ceramic sensors (10x10x0.2 mm, Smart Material); load cells FUTEK LCM375 and PACEline CFW; NI USB-6363 DAQ",
+  "signals": "Piezoelectric peak voltage, impact force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1038",
+  "title": "feasibility of in-situ health monitoring for composite structure with embedded piezoelectric sensor networks",
+  "file": "feasibility of in-situ health monitoring for composite structure with embedded piezoelectric sensor networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. EMBEDDED PIEZOELECTRIC SENSORS IN COMPOSITE STRUCTURE",
+    "method: 3. IMPACT TEST ON SENSOR-EMBEDDED COMPOSITE STRUCTURE",
+    "results: 4. MACHINE LEARNING ALGORITHM DEVELOPMENT AND VALIDATION",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 35580,
+  "truncated": false,
+  "input_tokens": 13432,
+  "output_tokens": 453,
+  "usage": {
+    "input_tokens": 13432,
+    "output_tokens": 453,
+    "estimated_cost_usd": 0.031394,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study covers SHM of composite laminates for impact damage using RF and ANN models trained on lab impact-test data. The models were run offline on a workstation, with data recorded by an NI-DAQ. No embedded, edge, or on-device inference is reported, and the 'real-time' remark is only generic. Industrial context (C1) is weak, since it is a lab coupon study with an aerospace motivation. The maintenance focus (C2) is partial: it is SHM and impact localization, with predictive maintenance only as an aspiration.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CFRP and GFRP composite laminates (jet engine smart skin concept)\",\"sensors\":\"Embedded piezoelectric 5A1 ceramic sensors (10x10x0.2 mm, Smart Material); load cells FUTEK LCM375 and PACEline CFW; NI USB-6363 DAQ\",\"signals\":\"Piezoelectric peak voltage, impact force\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3, C5 (NR); C4 not shown",
+  "justification": "The paper describes an AR/IoT dashboard concept in which sensor data go to an edge processor and unspecified ML models predict failures. It names no ML model, training procedure, dataset or edge hardware. The results come from \"case studies and industrial simulations\" with generic comparison tables, so it does not show that ML was actually implemented or that real data were used. C3 therefore cannot be confirmed as MET, and under the decision rule that excludes the paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC machines, conveyor belts, industrial pumps, robotic arms (generic)",
+  "sensors": "NR",
+  "signals": "temperature, vibration, energy consumption, operational load, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "609",
+  "title": "applications of augmented reality (ar) immersion iot dashboards: immediate industrial equipment status monitoring and forecasting maintenance approaches",
+  "file": "Applications_of_Augmented_Reality_AR_Immersion_IoT_Dashboards_Immediate_Industrial_Equipment_Status_Monitoring_and_Forecasting_Maintenance_Approaches.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. SYSTEM IMPLEMENTATION",
+    "results: 4. RESULT AND DISCUSSION:",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 21845,
+  "truncated": false,
+  "input_tokens": 8489,
+  "output_tokens": 371,
+  "usage": {
+    "input_tokens": 8489,
+    "output_tokens": 371,
+    "estimated_cost_usd": 0.020688,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3, C5 (NR); C4 not shown\",\"justification\":\"The paper describes an AR/IoT dashboard concept in which sensor data go to an edge processor and unspecified ML models predict failures. It names no ML model, training procedure, dataset or edge hardware. The results come from \\\"case studies and industrial simulations\\\" with generic comparison tables, so it does not show that ML was actually implemented or that real data were used. C3 therefore cannot be confirmed as MET, and under the decision rule that excludes the paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"CNC machines, conveyor belts, industrial pumps, robotic arms (generic)\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, energy consumption, operational load, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

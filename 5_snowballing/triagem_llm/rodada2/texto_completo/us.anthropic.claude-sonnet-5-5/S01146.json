@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about bearing fault diagnosis with real data from the Ottawa test bench, so C1, C2, C3 and C5 are met. Inference ran only on a workstation (i7-10700K CPU and RTX 3080 GPU). The authors state that full embedded deployment has not been done and is left as future work, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (workstation Intel i7-10700K + NVIDIA RTX 3080 only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (ER16K, University of Ottawa test bench; CWRU bearings)",
+  "sensors": "accelerometer (model not given)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01146",
+  "title": "physics-informed end-to-end fault diagnosis for rolling bearings under time-varying speed and variable load via multi-constraint ivmd and dual-branch sparse attention network",
+  "file": "S01146 - physics-informed end-to-end fault diagnosis for rolling bearings under time-varying speed and variable load via multi-constraint ivmd and dual-branch .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Basic theory",
+    "method: 3. Diagnostic procedure of physics-informed end-to-end fault diagnosis",
+    "results: 4. Experimental validation",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 75833,
+  "truncated": false,
+  "input_tokens": 32400,
+  "output_tokens": 346,
+  "usage": {
+    "input_tokens": 32400,
+    "output_tokens": 346,
+    "estimated_cost_usd": 0.06826,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about bearing fault diagnosis with real data from the Ottawa test bench, so C1, C2, C3 and C5 are met. Inference ran only on a workstation (i7-10700K CPU and RTX 3080 GPU). The authors state that full embedded deployment has not been done and is left as future work, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (workstation Intel i7-10700K + NVIDIA RTX 3080 only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (ER16K, University of Ottawa test bench; CWRU bearings)\",\"sensors\":\"accelerometer (model not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

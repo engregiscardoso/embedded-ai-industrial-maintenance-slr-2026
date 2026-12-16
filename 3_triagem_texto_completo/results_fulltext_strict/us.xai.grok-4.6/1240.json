@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses TTF/RUL prognosis of ion-mill etching tools in semiconductor manufacturing using an implemented TCN-DANN transfer-learning model evaluated on the real 2018 PHM IME industrial dataset. C4 is not stated (experiments run on a GPU workstation) and is therefore NR, which does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "ion mill etching tool (flowcool system)",
+  "sensors": "voltage, pressure, gas flow and other process/operating sensors (six CM variables)",
+  "signals": "time-series condition-monitoring (voltage, pressure, gas flow) and operating-condition data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:22:33-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1240",
+  "title": "two-stage transfer learning for fault prognosis of ion mill etching process",
+  "file": "two-stage transfer learning for fault prognosis of ion mill etching process.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. PROPOSED METHOD",
+    "method: V. EXPERIMENTAL STUDY",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 30800,
+  "truncated": false,
+  "input_tokens": 7810,
+  "output_tokens": 2343,
+  "usage": {
+    "input_tokens": 7810,
+    "output_tokens": 2343,
+    "estimated_cost_usd": 0.032646,
+    "latency_s": 18.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses TTF/RUL prognosis of ion-mill etching tools in semiconductor manufacturing using an implemented TCN-DANN transfer-learning model evaluated on the real 2018 PHM IME industrial dataset. C4 is not stated (experiments run on a GPU workstation) and is therefore NR, which does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"ion mill etching tool (flowcool system)\",\n  \"sensors\": \"voltage, pressure, gas flow and other process/operating sensors (six CM variables)\",\n  \"signals\": \"time-series condition-monitoring (voltage, pressure, gas flow) and operating-condition data\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a full intelligent O&M system for industrial cigarette sorting cabinets, with Boosting-LSTM health prediction, Weibull thresholds, and RAG-based repair-plan generation, validated on 36 real factory machines. Hybrid edge-cloud inference is used, with XGBoost running locally on NVIDIA Jetson Xavier NX.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "vertical cigarette sorting cabinets",
+  "sensors": "MEMS accelerometers, FLIR A500 thermal cameras, acoustic emission sensors",
+  "signals": "vibration, thermal, acoustic emission",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:06:01-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1623",
+  "title": "Research on Intelligent Maintenance System for Vertical Cigarette Sorting Cabinets Based on Large Language Models",
+  "file": "research on intelligent maintenance system for vertical cigarette sorting cabinets based on large language models.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MULTIMODAL PERCEPTION AND HYBRID MODELING",
+    "results: IV. SYSTEM VALIDATION AND ECONOMIC EVALUATION",
+    "conclusion: V. CONCLUSION AND OUTLOOK"
+  ],
+  "chars_sent": 20102,
+  "truncated": false,
+  "input_tokens": 5056,
+  "output_tokens": 2037,
+  "usage": {
+    "input_tokens": 5056,
+    "output_tokens": 2037,
+    "estimated_cost_usd": 0.024567,
+    "latency_s": 12.5
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements a full intelligent O&M system for industrial cigarette sorting cabinets, with Boosting-LSTM health prediction, Weibull thresholds, and RAG-based repair-plan generation, validated on 36 real factory machines. Hybrid edge-cloud inference is used, with XGBoost running locally on NVIDIA Jetson Xavier NX.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NVIDIA Jetson Xavier NX\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"vertical cigarette sorting cabinets\",\n  \"sensors\": \"MEMS accelerometers, FLIR A500 thermal cameras, acoustic emission sensors\",\n  \"signals\": \"vibration, thermal, acoustic emission\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

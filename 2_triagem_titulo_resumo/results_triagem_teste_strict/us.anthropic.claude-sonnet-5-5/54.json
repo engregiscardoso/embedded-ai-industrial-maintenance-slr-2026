@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The abstract covers IIoT fault diagnosis and predictive maintenance with CNN-LSTM and anomaly detection models, so C1, C2 and C3 are met. It says nothing about where inference runs (edge, embedded or cloud). The low-power protocols concern communication, not on-device AI. Under the rules NR in C4 or C5 is not a reason to exclude, but the abstract gives no evidence of edge inference, and the data may be simulated. I judge the embedded/edge focus insufficiently demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "generic industrial assets (IIoT)",
+  "sensors": "NR",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "54",
+  "doi": "10.1109/ICMLAS67792.2026.11483683",
+  "title": "a multi-protocol digital twin framework for intelligent fault diagnosis in industrial iot using hybrid deep learning and low-power routing techniques"
+}

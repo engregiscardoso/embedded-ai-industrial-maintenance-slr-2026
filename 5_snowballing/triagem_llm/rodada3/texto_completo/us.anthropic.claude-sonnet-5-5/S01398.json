@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies knowledge-distilled CNN fault diagnosis to an RV reducer (industrial robot component) test bench and a rotating-machinery bearing bench, using real vibration data. The models were deployed and tested on an ADLINK MCM embedded platform (Intel Atom x7-E3950), so inference runs on constrained hardware. Peer-reviewed journal (Meas. Sci. Technol. 2023).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ADLINK MCM with Intel Atom x7-E3950",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "RV reducer (sun/planet gear wear) and rolling bearings (NU204 ECP) on rotating machinery test bench",
+  "sensors": "PCB 603C01 accelerometer, NI9234 acquisition card",
+  "signals": "vibration (STFT time-frequency images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:31:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01398",
+  "title": "network lightweight method based on knowledge distillation is applied to rv reducer fault diagnosis",
+  "file": "S01398 - network lightweight method based on knowledge distillation is applied to rv reducer fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Introduction to relevant theory",
+    "method: 3. Construction of network model",
+    "results: 4. Experiments and results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 37988,
+  "truncated": false,
+  "input_tokens": 15654,
+  "output_tokens": 409,
+  "usage": {
+    "input_tokens": 15654,
+    "output_tokens": 409,
+    "estimated_cost_usd": 0.035398,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies knowledge-distilled CNN fault diagnosis to an RV reducer (industrial robot component) test bench and a rotating-machinery bearing bench, using real vibration data. The models were deployed and tested on an ADLINK MCM embedded platform (Intel Atom x7-E3950), so inference runs on constrained hardware. Peer-reviewed journal (Meas. Sci. Technol. 2023).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ADLINK MCM with Intel Atom x7-E3950\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"RV reducer (sun/planet gear wear) and rolling bearings (NU204 ECP) on rotating machinery test bench\",\"sensors\":\"PCB 603C01 accelerometer, NI9234 acquisition card\",\"signals\":\"vibration (STFT time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

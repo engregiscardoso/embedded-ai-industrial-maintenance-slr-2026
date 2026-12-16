@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A TinyML autoencoder (MOA) detects faults (broken blade) in a USB fan on an experimental bench. It runs inference on an Arduino Nano 33 BLE Sense using real accelerometer and gyroscope data. The industrial context is weak (a USB fan bench, with industrial use mentioned only as potential), but physical test benches are accepted under C1.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE Sense",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "USB fan (broken blade fault)",
+  "sensors": "Onboard accelerometer and gyroscope of the Arduino Nano 33 BLE Sense (IMU)",
+  "signals": "vibration (3-axis accelerometer and 3-axis gyroscope)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00905",
+  "title": "modified overcomplete autoencoder for anomaly detection based on tinyml",
+  "file": "S00905 - modified overcomplete autoencoder for anomaly detection based on tinyml.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED SOLUTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS",
+    "results: V. DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 17947,
+  "truncated": false,
+  "input_tokens": 7730,
+  "output_tokens": 381,
+  "usage": {
+    "input_tokens": 7730,
+    "output_tokens": 381,
+    "estimated_cost_usd": 0.01927,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A TinyML autoencoder (MOA) detects faults (broken blade) in a USB fan on an experimental bench. It runs inference on an Arduino Nano 33 BLE Sense using real accelerometer and gyroscope data. The industrial context is weak (a USB fan bench, with industrial use mentioned only as potential), but physical test benches are accepted under C1.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Nano 33 BLE Sense\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"USB fan (broken blade fault)\",\"sensors\":\"Onboard accelerometer and gyroscope of the Arduino Nano 33 BLE Sense (IMU)\",\"signals\":\"vibration (3-axis accelerometer and 3-axis gyroscope)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

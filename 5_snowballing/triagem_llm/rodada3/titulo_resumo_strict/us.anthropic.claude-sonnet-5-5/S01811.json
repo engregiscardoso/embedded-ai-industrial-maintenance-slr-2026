@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study covers pump-valve diagnosis and anomaly detection in a steelmaking industrial water circuit (C1, C2). PCX-Net is implemented as a lightweight attention network and deployed as INT8 on an edge target, with 29.6 ms P95 latency and 420 KB model size (C3, C4). Validation uses 145,000 field windows plus a 30-day online record (C5), which counts as real industrial data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (INT8 edge target, device not specified)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "pump-valve station (circulating-water system in steelmaking secondary cooling)",
+  "sensors": "vibration, current, temperature, pressure, acoustic sensors, PLC state (models NR)",
+  "signals": "vibration, current, temperature, pressure, acoustic, PLC state",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1915,
+  "output_tokens": 402,
+  "article_id": "S01811",
+  "doi": "10.1117/12.3132356",
+  "title": "Anomaly detection and explainable intelligent diagnosis for multisource measurement and control signals via physical-consistency-aware edge networks",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study covers pump-valve diagnosis and anomaly detection in a steelmaking industrial water circuit (C1, C2). PCX-Net is implemented as a lightweight attention network and deployed as INT8 on an edge target, with 29.6 ms P95 latency and 420 KB model size (C3, C4). Validation uses 145,000 field windows plus a 30-day online record (C5), which counts as real industrial data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (INT8 edge target, device not specified)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"pump-valve station (circulating-water system in steelmaking secondary cooling)\",\"sensors\":\"vibration, current, temperature, pressure, acoustic sensors, PLC state (models NR)\",\"signals\":\"vibration, current, temperature, pressure, acoustic, PLC state\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

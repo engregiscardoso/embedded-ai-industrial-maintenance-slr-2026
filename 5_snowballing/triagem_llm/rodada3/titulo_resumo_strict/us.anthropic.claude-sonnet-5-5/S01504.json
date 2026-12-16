@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper diagnoses ITSC faults in PMSMs with a lightweight transformer (C1, C2, C3 met). The abstract reports only a small model (0.156M parameters, 1.77M FLOPs) and does not state deployment or inference on edge or embedded hardware. Lightweight design alone does not show embedded inference, but C4 NR is not by itself a reason to exclude. Under the strict rule, C1-C3 are met and no criterion is NOT_MET, so this should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "PMSM (permanent magnet synchronous motor)",
+  "sensors": "NR",
+  "signals": "dq-axis currents (time and frequency domain)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:15:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1928,
+  "output_tokens": 692,
+  "article_id": "S01504",
+  "doi": "10.1109/tie.2025.3579108",
+  "title": "Time-Frequency Domain Lightweight Dual-Branch MSCFormer for PMSM ITSC Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper diagnoses ITSC faults in PMSMs with a lightweight transformer (C1, C2, C3 met). The abstract reports only a small model (0.156M parameters, 1.77M FLOPs) and does not state deployment or inference on edge or embedded hardware. Lightweight design alone does not show embedded inference, but C4 NR is not by itself a reason to exclude. Under the strict rule, C1-C3 are met and no criterion is NOT_MET, so this should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"PMSM (permanent magnet synchronous motor)\",\"sensors\":\"NR\",\"signals\":\"dq-axis currents (time and frequency domain)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: the justification above contradicts the decision field. Applying the decision rule correctly, the final output is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study diagnoses interturn short-circuit faults in PMSMs with an implemented lightweight dual-branch transformer, evaluated experimentally (99.79% accuracy). C4, C5 and C6 are not reported, but none is NOT_MET, so the paper is retained.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"PMSM (permanent magnet synchronous motor)\",\"sensors\":\"NR\",\"signals\":\"dq-axis currents (time and frequency domain)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

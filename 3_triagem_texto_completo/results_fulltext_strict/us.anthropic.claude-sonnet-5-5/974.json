@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The paper describes an IoT/BLE sensor, MQTT, Node-RED dashboard and SQL monitoring system. It reports no implemented ML model, only mentions machine learning generically, and no embedded or edge inference. Results only compare manual inspection time and staffing before and after the system, so there is no evaluation of diagnosis or prediction.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "water production plant machinery (pumps, valves, motors)",
+  "sensors": "BLE IoT sensors (models not given)",
+  "signals": "temperature, pressure, vibration, fluid level (generic)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "974",
+  "title": "a development of an oee for machineries health monitoring in water production plant for specific community areas case study: water production plant unit, department of logistics engineering, engineering faculty rajamangala university of technology rattanakosin (rmutr)",
+  "file": "a development of an oee for machineries health monitoring in water prod.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 METHODOLOGY",
+    "method: 3 DATA COLLECTION",
+    "conclusion: 4 CONCLUSION"
+  ],
+  "chars_sent": 28107,
+  "truncated": false,
+  "input_tokens": 11226,
+  "output_tokens": 338,
+  "usage": {
+    "input_tokens": 11226,
+    "output_tokens": 338,
+    "estimated_cost_usd": 0.025832,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The paper describes an IoT/BLE sensor, MQTT, Node-RED dashboard and SQL monitoring system. It reports no implemented ML model, only mentions machine learning generically, and no embedded or edge inference. Results only compare manual inspection time and staffing before and after the system, so there is no evaluation of diagnosis or prediction.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"water production plant machinery (pumps, valves, motors)\",\"sensors\":\"BLE IoT sensors (models not given)\",\"signals\":\"temperature, pressure, vibration, fluid level (generic)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

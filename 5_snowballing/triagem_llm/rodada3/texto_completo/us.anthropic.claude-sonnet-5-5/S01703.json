@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is about industrial tool wear segmentation from real machining images (C1, C2, C3 met). Training and all experiments ran on a server with an RTX 5090 GPU and a desktop CPU. No edge or embedded deployment was implemented; the paper only says the model could be deployed on industrial GPUs or CPU monitoring stations, and measures FPS on the server CPU/GPU. This does not show inference on resource-constrained hardware, so the embedded/edge criterion is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "cutting tool (machining tool wear)",
+  "sensors": "camera (3840x2160 resolution)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01703",
+  "title": "multi-scale context prediction for tool wear recognition with low-quality images",
+  "file": "S01703 - multi-scale context prediction for tool wear recognition with low-quality images.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Methods",
+    "method: 3 Experiments",
+    "conclusion: 4 Conclusion"
+  ],
+  "chars_sent": 25006,
+  "truncated": false,
+  "input_tokens": 11143,
+  "output_tokens": 352,
+  "usage": {
+    "input_tokens": 11143,
+    "output_tokens": 352,
+    "estimated_cost_usd": 0.025806,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is about industrial tool wear segmentation from real machining images (C1, C2, C3 met). Training and all experiments ran on a server with an RTX 5090 GPU and a desktop CPU. No edge or embedded deployment was implemented; the paper only says the model could be deployed on industrial GPUs or CPU monitoring stations, and measures FPS on the server CPU/GPU. This does not show inference on resource-constrained hardware, so the embedded/edge criterion is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"cutting tool (machining tool wear)\",\"sensors\":\"camera (3840x2160 resolution)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

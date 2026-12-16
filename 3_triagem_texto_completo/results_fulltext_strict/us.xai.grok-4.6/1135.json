@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Raspberry Pi 4 is used solely as an IIoT edge node for vibration data acquisition and MQTT transfer to a server/database; all CNN training and testing occur in MATLAB on a GeForce RTX 3080 GPU, and the authors state that on-edge inference is planned only as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 8GB (acquisition only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Machinery Fault Simulator (motor, shaft, ER-12K bearings)",
+  "sensors": "KX122 MEMS 3-axis accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:05:07-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1135",
+  "title": "identification of inability states of rotating machinery subsystems using industrial iot and convolutional neural network - initial research",
+  "file": "Identification-of-Inability-States-of-Rotating-Machinery-Subsystems-Using-Industrial-IoT-and-Convolutional-Neural-Network--Initial-Research_2023_University-North (1).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 3 IIOT SYSTEM DESIGN",
+    "method: 4 EXPERIMENTAL SETUP",
+    "results: 5 RESULTS AND DISCUSSION",
+    "conclusion: 6 CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 25248,
+  "truncated": false,
+  "input_tokens": 6971,
+  "output_tokens": 2704,
+  "usage": {
+    "input_tokens": 6971,
+    "output_tokens": 2704,
+    "estimated_cost_usd": 0.033183,
+    "latency_s": 17.7
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Raspberry Pi 4 is used solely as an IIoT edge node for vibration data acquisition and MQTT transfer to a server/database; all CNN training and testing occur in MATLAB on a GeForce RTX 3080 GPU, and the authors state that on-edge inference is planned only as future work.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi 4 8GB (acquisition only)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"Machinery Fault Simulator (motor, shaft, ER-12K bearings)\",\n  \"sensors\": \"KX122 MEMS 3-axis accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

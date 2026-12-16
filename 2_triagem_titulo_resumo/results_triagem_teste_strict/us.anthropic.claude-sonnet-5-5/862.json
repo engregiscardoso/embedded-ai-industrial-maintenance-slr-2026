@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial coal wagon loading system with an STM32F446RE running a CNN on-device for adaptive PID tuning and predictive fault detection, with experimental trials on a physical setup. Maintenance (fault detection) is only part of the focus alongside loading control, but it is explicitly implemented and evaluated, so it is borderline acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32F446RE microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "coal wagon loading system with conveyor belt and load cells",
+  "sensors": "Zemic H3-C3 load cells with HX711 ADC",
+  "signals": "weight/load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:19:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1801,
+  "output_tokens": 333,
+  "article_id": "862",
+  "doi": "10.1109/IETACS68750.2025.11385778",
+  "title": "ai augmented iot framework for precision coal wagon loading using stm32 and cloud based weight control",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial coal wagon loading system with an STM32F446RE running a CNN on-device for adaptive PID tuning and predictive fault detection, with experimental trials on a physical setup. Maintenance (fault detection) is only part of the focus alongside loading control, but it is explicitly implemented and evaluated, so it is borderline acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32F446RE microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"coal wagon loading system with conveyor belt and load cells\",\"sensors\":\"Zemic H3-C3 load cells with HX711 ADC\",\"signals\":\"weight/load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

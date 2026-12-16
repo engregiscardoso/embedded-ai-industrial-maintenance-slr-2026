@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A CNN for BLDC motor fault diagnosis from vibration signals is trained on a desktop and run for inference on a Raspberry Pi 3 with an STM32 MCU acquisition board. Validation uses a physical motor test rig with eight motors in healthy and faulty states. The work is fault diagnosis on industrial motors, so C1 and C2 are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 Model B (ARM CPU) with STM32F407 MCU and Max1300 ADC",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Brushless DC motors (healthy, Hall sensor fault, rotor unbalance, bearing inner/outer raceway faults)",
+  "sensors": "Accelerometer CA-YD-1182 (SINOCERA)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00039",
+  "title": "in situ motor fault diagnosis using enhanced convolutional neural network in an embedded system",
+  "file": "S00039 - in situ motor fault diagnosis using enhanced convolutional neural network in an embedded system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. ALGORITHMS",
+    "method: V. METHOD EFFICIENCY AND ROBUSTNESS",
+    "conclusion: VI. CONCLUSION REMARKS"
+  ],
+  "chars_sent": 35853,
+  "truncated": false,
+  "input_tokens": 14524,
+  "output_tokens": 400,
+  "usage": {
+    "input_tokens": 14524,
+    "output_tokens": 400,
+    "estimated_cost_usd": 0.033048,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A CNN for BLDC motor fault diagnosis from vibration signals is trained on a desktop and run for inference on a Raspberry Pi 3 with an STM32 MCU acquisition board. Validation uses a physical motor test rig with eight motors in healthy and faulty states. The work is fault diagnosis on industrial motors, so C1 and C2 are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 Model B (ARM CPU) with STM32F407 MCU and Max1300 ADC\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Brushless DC motors (healthy, Hall sensor fault, rotor unbalance, bearing inner/outer raceway faults)\",\"sensors\":\"Accelerometer CA-YD-1182 (SINOCERA)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

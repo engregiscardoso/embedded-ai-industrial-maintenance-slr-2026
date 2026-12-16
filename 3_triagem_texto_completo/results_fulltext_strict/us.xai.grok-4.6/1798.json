@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper addresses industrial fault diagnostics of electrical machines with implemented neural-network models evaluated on real experimental data, satisfying C1–C3 and C5. However, the text explicitly states that trained models detect faults on the cloud in real time, while Teensy and Raspberry Pi perform only acquisition, local storage and forwarding; edge inference is described as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Teensy microcontroller, Raspberry Pi",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "analog sensors",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:21:25-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1798",
+  "title": "Development and Utilization of Synthetic Signals for Fault Diagnostics of Electrical Machines",
+  "file": "development and utilization of synthetic signals for fault diagnostics of electrical machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "conclusion: III. CONCLUSION"
+  ],
+  "chars_sent": 25249,
+  "truncated": false,
+  "input_tokens": 5888,
+  "output_tokens": 3075,
+  "usage": {
+    "input_tokens": 5888,
+    "output_tokens": 3075,
+    "estimated_cost_usd": 0.033249,
+    "latency_s": 19.7
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The paper addresses industrial fault diagnostics of electrical machines with implemented neural-network models evaluated on real experimental data, satisfying C1–C3 and C5. However, the text explicitly states that trained models detect faults on the cloud in real time, while Teensy and Raspberry Pi perform only acquisition, local storage and forwarding; edge inference is described as future work.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Teensy microcontroller, Raspberry Pi\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"induction motor\",\n  \"sensors\": \"analog sensors\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

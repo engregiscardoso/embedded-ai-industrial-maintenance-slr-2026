@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates Random Forest, KNN and logistic regression classifiers on data collected from a physical diesel generator to predict normal operation versus potential issues for predictive maintenance. Diesel generators constitute industrial equipment and the text references Industry 4.0 and industrial systems. Edge/cloud analysis is mentioned but the precise inference hardware is not detailed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "diesel generator",
+  "sensors": "electronic governor (voltage, current, temperature, fuel)",
+  "signals": "voltage, current, temperature, frequency, engine speed, fuel consumption",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:20:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1793",
+  "title": "Design and Implementation of Real Time Monitoring System of Diesel Generator using IoT",
+  "file": "design and implementation of real time monitoring system of diesel generator using iot.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. NEED FOR MONITORING",
+    "method: IV. MACHINE LEARNING IN EQUIPMENT MAINTENANCE",
+    "method: V. EXPERIMENTAL METHODOLOGY",
+    "results: VI. RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 38464,
+  "truncated": false,
+  "input_tokens": 7784,
+  "output_tokens": 6256,
+  "usage": {
+    "input_tokens": 7784,
+    "output_tokens": 6256,
+    "estimated_cost_usd": 0.058414,
+    "latency_s": 54.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates Random Forest, KNN and logistic regression classifiers on data collected from a physical diesel generator to predict normal operation versus potential issues for predictive maintenance. Diesel generators constitute industrial equipment and the text references Industry 4.0 and industrial systems. Edge/cloud analysis is mentioned but the precise inference hardware is not detailed.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"diesel generator\",\n  \"sensors\": \"electronic governor (voltage, current, temperature, fuel)\",\n  \"signals\": \"voltage, current, temperature, frequency, engine speed, fuel consumption\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

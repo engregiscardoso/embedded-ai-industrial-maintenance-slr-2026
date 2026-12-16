@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The framework is an industrial predictive maintenance system using RL and random forest, with maintenance recommendations. However, it ends in cloud deployment with dashboard analytics, and the abstract shows no edge or embedded inference. Inference therefore appears to run in the cloud, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "operational and condition-monitoring data via MQTT",
+  "maintenance_type": "PRESCRIPTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:49:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1902,
+  "output_tokens": 286,
+  "article_id": "106",
+  "doi": "10.1109/ICDCECE68961.2026.11646015",
+  "title": "adaptive feature refined and domain-aware reinforcement learning based predictive maintenance for smart manufacturing and industry 4.0",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The framework is an industrial predictive maintenance system using RL and random forest, with maintenance recommendations. However, it ends in cloud deployment with dashboard analytics, and the abstract shows no edge or embedded inference. Inference therefore appears to run in the cloud, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"operational and condition-monitoring data via MQTT\",\"maintenance_type\":\"PRESCRIPTIVE\"}"
+}

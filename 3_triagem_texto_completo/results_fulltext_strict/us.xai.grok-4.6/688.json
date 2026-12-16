@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses predictive maintenance of industrial equipment in an Industry 5.0 / IIoT setting and implements PSO, reinforcement learning and Bayesian optimization that are executed and evaluated on a public industrial sensor dataset. Edge/embedded execution of the models is not described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial machines / equipment (various types)",
+  "sensors": "temperature, vibration, pressure, rotation speed, power consumption",
+  "signals": "temperature, vibration, pressure, rotation, power",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:11:29-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "688",
+  "title": "human-centric iot-driven digital twins in predictive maintenance for optimizing industry 5.0",
+  "file": "human-centric iot-driven digital twins in predictive maintenance for optimizing industry 50.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM ARCHITECTURE",
+    "method: IV. METHODOLOGY",
+    "results: Step 4: Combining Results with PSO, RL and Bayesian",
+    "results: VI. RESULTS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 28036,
+  "truncated": false,
+  "input_tokens": 6148,
+  "output_tokens": 3784,
+  "usage": {
+    "input_tokens": 6148,
+    "output_tokens": 3784,
+    "estimated_cost_usd": 0.0385,
+    "latency_s": 35.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses predictive maintenance of industrial equipment in an Industry 5.0 / IIoT setting and implements PSO, reinforcement learning and Bayesian optimization that are executed and evaluated on a public industrial sensor dataset. Edge/embedded execution of the models is not described.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"industrial machines / equipment (various types)\",\n  \"sensors\": \"temperature, vibration, pressure, rotation speed, power consumption\",\n  \"signals\": \"temperature, vibration, pressure, rotation, power\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

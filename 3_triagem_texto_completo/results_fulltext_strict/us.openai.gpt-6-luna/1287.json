@@ -1,0 +1,49 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study evaluates CNC machine health monitoring and classification of spindle unbalance and tailstock misalignment using implemented machine-learning classifiers on actual machine data. The classifiers are deployed on an edge server connected to the machine; peer-review and publication date are not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge server; IoT device and NI CompactRIO data acquisition systems are also described",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC turning machine, including spindle and tailstock",
+  "sensors": "Accelerometer used for classification; other testbed sensors include electric current sensors, temperature sensors, and an acoustic emission sensor; models NR",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:19:56-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1287",
+  "title": "machine performance monitoring and fault classification using vibration frequency analysis",
+  "file": "Machine_Performance_Monitoring_and_Fault_Classification_using_Vibration_Frequency_Analysis.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: II. DATA COLLECTION AND FEATURE EXTRACTION",
+    "results: Machine Performance Monitoring and Fault Classification using Vibration Frequency Analysis"
+  ],
+  "chars_sent": 18362,
+  "truncated": false,
+  "input_tokens": 4518,
+  "output_tokens": 541,
+  "usage": {
+    "input_tokens": 4518,
+    "output_tokens": 541,
+    "estimated_cost_usd": 0.000722,
+    "latency_s": 5.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study evaluates CNC machine health monitoring and classification of spindle unbalance and tailstock misalignment using implemented machine-learning classifiers on actual machine data. The classifiers are deployed on an edge server connected to the machine; peer-review and publication date are not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge server; IoT device and NI CompactRIO data acquisition systems are also described\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC turning machine, including spindle and tailstock\",\"sensors\":\"Accelerometer used for classification; other testbed sensors include electric current sensors, temperature sensors, and an acoustic emission sensor; models NR\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

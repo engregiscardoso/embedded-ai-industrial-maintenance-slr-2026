@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study addresses insulator string defect detection in power IIoT and is an industrial equipment condition monitoring context. However, the defect detection model runs on the cloud side. The UAV side only runs a low-cost direction estimation, so the main AI inference is not on embedded or edge hardware (C4 NOT_MET). The C3 and C5 evidence is also limited.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "insulator strings (power transmission line)",
+  "sensors": "UAV camera",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:08:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1805,
+  "output_tokens": 302,
+  "article_id": "S01328",
+  "doi": "10.1109/jiot.2020.3039226",
+  "title": "A Cloud Edge Collaborative Intelligence Method of Insulator String Defect Detection for Power IIoT",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study addresses insulator string defect detection in power IIoT and is an industrial equipment condition monitoring context. However, the defect detection model runs on the cloud side. The UAV side only runs a low-cost direction estimation, so the main AI inference is not on embedded or edge hardware (C4 NOT_MET). The C3 and C5 evidence is also limited.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"insulator strings (power transmission line)\",\"sensors\":\"UAV camera\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

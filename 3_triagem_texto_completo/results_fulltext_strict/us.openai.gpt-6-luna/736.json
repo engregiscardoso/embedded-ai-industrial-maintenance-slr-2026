@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (NR),C5,C6",
+  "justification": "The study evaluates implemented online ML models for predictive maintenance of an EVS fan using data from a cement manufacturing plant. It states that the approach is suitable for edge deployment, but does not report that inference actually ran on embedded or edge hardware; this is NR, not a stated violation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "EVS fan system",
+  "sensors": "Two vibration sensors; power, speed, pressure, flow-rate, and temperature measurements are also listed; sensor models NR",
+  "signals": "Vibration, power consumption, speed, pressure, flow rate, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:07-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "736",
+  "title": "online learning for sustainable predictive maintenance in dynamic industrial environments: a case study in cement manufacturing",
+  "file": "online learning for sustainable predictive maintenance in dynamic industrial environments a case study in cement manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "method: 5 Theoretical and practical implications",
+    "results: 4 Results and analysis",
+    "conclusion: 6 Conclusion and perspectives"
+  ],
+  "chars_sent": 25834,
+  "truncated": false,
+  "input_tokens": 6148,
+  "output_tokens": 666,
+  "usage": {
+    "input_tokens": 6148,
+    "output_tokens": 666,
+    "estimated_cost_usd": 0.000948,
+    "latency_s": 6.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (NR),C5,C6\",\"justification\":\"The study evaluates implemented online ML models for predictive maintenance of an EVS fan using data from a cement manufacturing plant. It states that the approach is suitable for edge deployment, but does not report that inference actually ran on embedded or edge hardware; this is NR, not a stated violation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"EVS fan system\",\"sensors\":\"Two vibration sensors; power, speed, pressure, flow-rate, and temperature measurements are also listed; sensor models NR\",\"signals\":\"Vibration, power consumption, speed, pressure, flow rate, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

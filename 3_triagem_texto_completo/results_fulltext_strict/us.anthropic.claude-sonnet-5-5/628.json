@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The framework targets predictive maintenance and anomaly detection with edge AI in an industrial context. However, validation was done in a simulation testbed with synthetic data streams (Unity-generated, injected anomalies) alongside unspecified 'real-world' datasets. The conclusion states the simulation was constrained to predefined datasets. There is no physical deployment and the edge hardware is generic ('if Jetson'). Real-data validation is therefore not clearly shown, and the stated edge deployment is only partly evidenced.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (generic industrial edge devices with CPU/GPU; NVIDIA Jetson mentioned only as an example)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Simulated conveyor systems, robotic arms and inspection stations (generic industrial machinery)",
+  "sensors": "Vibration, temperature, pressure, proximity sensors, LiDAR / 3D depth cameras (no models given)",
+  "signals": "Vibration, temperature, pressure, operational status, LiDAR point clouds",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "628",
+  "title": "adaptive digital twin systems with ar interaction for resilient and sustainable industrial operations",
+  "file": "Adaptive_Digital_Twin_Systems_with_AR_Interaction_for_Resilient_and_Sustainable_Industrial_Operations.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RECENT WORKS",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: IV. IMPLEMENTATION DETAILS",
+    "method: V. EXPERIMENTAL SETUP"
+  ],
+  "chars_sent": 34685,
+  "truncated": false,
+  "input_tokens": 14647,
+  "output_tokens": 468,
+  "usage": {
+    "input_tokens": 14647,
+    "output_tokens": 468,
+    "estimated_cost_usd": 0.033974,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The framework targets predictive maintenance and anomaly detection with edge AI in an industrial context. However, validation was done in a simulation testbed with synthetic data streams (Unity-generated, injected anomalies) alongside unspecified 'real-world' datasets. The conclusion states the simulation was constrained to predefined datasets. There is no physical deployment and the edge hardware is generic ('if Jetson'). Real-data validation is therefore not clearly shown, and the stated edge deployment is only partly evidenced.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (generic industrial edge devices with CPU/GPU; NVIDIA Jetson mentioned only as an example)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Simulated conveyor systems, robotic arms and inspection stations (generic industrial machinery)\",\"sensors\":\"Vibration, temperature, pressure, proximity sensors, LiDAR / 3D depth cameras (no models given)\",\"signals\":\"Vibration, temperature, pressure, operational status, LiDAR point clouds\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

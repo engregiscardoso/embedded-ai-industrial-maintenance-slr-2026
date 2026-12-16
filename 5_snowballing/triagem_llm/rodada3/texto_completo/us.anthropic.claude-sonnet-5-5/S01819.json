@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A physical rotating-machinery test bench was used with gradient-boosted trees and other classifiers for fault diagnosis. Inference runs locally on the acquisition workstation, described as the edge, and only results are sent to ThingsBoard. The hardware is a laptop-class workstation rather than a microcontroller, which is weak for C4. The text states 'edge' and 'no raw waveform leaves the edge', so C4 is marked MET under the lenient rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Acquisition workstation (8th-gen quad-core mobile CPU, 16 GB, no GPU) as edge; ESP32 only drives the tower lamp",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Rotor-bearing test rig: 0.37 kW induction motor, shaft, 6204 ZZ ball bearings (bearing contamination, mass unbalance, shaft misalignment)",
+  "sensors": "IMI 603C01 IEPE single-axis accelerometer on motor housing; ADXL335 tri-axial MEMS accelerometer (Adafruit 163) on bearing housing; NI 9234 acquisition module",
+  "signals": "vibration (acceleration integrated to velocity), 25.6 kHz sampling",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:43:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01819",
+  "title": "machine learning condition monitoring systems for rotating machinery fault detection",
+  "file": "S01819 - machine learning condition monitoring systems for rotating machinery fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 2 Materials and methods",
+    "results: 3 Results",
+    "results: 4 Discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 73550,
+  "truncated": false,
+  "input_tokens": 27934,
+  "output_tokens": 539,
+  "usage": {
+    "input_tokens": 27934,
+    "output_tokens": 539,
+    "estimated_cost_usd": 0.061258,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A physical rotating-machinery test bench was used with gradient-boosted trees and other classifiers for fault diagnosis. Inference runs locally on the acquisition workstation, described as the edge, and only results are sent to ThingsBoard. The hardware is a laptop-class workstation rather than a microcontroller, which is weak for C4. The text states 'edge' and 'no raw waveform leaves the edge', so C4 is marked MET under the lenient rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Acquisition workstation (8th-gen quad-core mobile CPU, 16 GB, no GPU) as edge; ESP32 only drives the tower lamp\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Rotor-bearing test rig: 0.37 kW induction motor, shaft, 6204 ZZ ball bearings (bearing contamination, mass unbalance, shaft misalignment)\",\"sensors\":\"IMI 603C01 IEPE single-axis accelerometer on motor housing; ADXL335 tri-axial MEMS accelerometer (Adafruit 163) on bearing housing; NI 9234 acquisition module\",\"signals\":\"vibration (acceleration integrated to velocity), 25.6 kHz sampling\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

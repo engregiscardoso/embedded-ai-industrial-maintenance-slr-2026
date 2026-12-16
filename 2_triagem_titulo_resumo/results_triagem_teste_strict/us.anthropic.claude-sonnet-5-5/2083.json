@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "The sensor network in an Intel fab monitors pump vibration for predictive maintenance, but the analysis relies on FFT, trend analysis and profile comparison on a central server, with no AI/ML model reported. Motes and gateways only acquire and forward data, so inference is not embedded or at the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Battery-powered motes and line-powered gateways (data acquisition and transport only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "pumps and metal infrastructure in an ultra-pure water facility",
+  "sensors": "vibration sensors (201 across 51 nodes), RPM sensor",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:51:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2499,
+  "output_tokens": 343,
+  "article_id": "2083",
+  "doi": "10.1145/1031495.1031567",
+  "title": "Sensor networks in Intel fabrication plants",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"The sensor network in an Intel fab monitors pump vibration for predictive maintenance, but the analysis relies on FFT, trend analysis and profile comparison on a central server, with no AI/ML model reported. Motes and gateways only acquire and forward data, so inference is not embedded or at the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Battery-powered motes and line-powered gateways (data acquisition and transport only)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"pumps and metal infrastructure in an ultra-pure water facility\",\"sensors\":\"vibration sensors (201 across 51 nodes), RPM sensor\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

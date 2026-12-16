@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET)",
+  "justification": "Although the paper frames its work as predictive-maintenance-related, the evaluated task is only to classify whether baggage conveyors are loaded or unloaded; it does not evaluate fault detection, diagnosis, prognosis, or equipment health monitoring. ML models are implemented on local IoT hosts, including a Raspberry Pi, but that does not establish maintenance as the central evaluated focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi and two Docker-container hosts",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial; real bench",
+  "monitored_equipment": "Airport baggage conveyors",
+  "sensors": "Not specified by model; measured variables include electric-motor current and temperature, gearbox-oil temperature, belt speed, and belt centering",
+  "signals": "Current/intensity, temperature, belt speed, belt centering, conveyor operating state, and loaded/unloaded labels",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:17:55-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1236",
+  "title": "a federated learning framework for iot: application to industry 4.0",
+  "file": "A_Federated_Learning_Framework_for_IoT_Application_to_Industry_4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED ARCHITECTURE",
+    "method: V. PROOF OF CONCEPT",
+    "method: VI. EXPERIMENTS",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 36656,
+  "truncated": false,
+  "input_tokens": 9329,
+  "output_tokens": 830,
+  "usage": {
+    "input_tokens": 9329,
+    "output_tokens": 830,
+    "estimated_cost_usd": 0.001348,
+    "latency_s": 7.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NOT_MET)\",\"justification\":\"Although the paper frames its work as predictive-maintenance-related, the evaluated task is only to classify whether baggage conveyors are loaded or unloaded; it does not evaluate fault detection, diagnosis, prognosis, or equipment health monitoring. ML models are implemented on local IoT hosts, including a Raspberry Pi, but that does not establish maintenance as the central evaluated focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi and two Docker-container hosts\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial; real bench\",\"monitored_equipment\":\"Airport baggage conveyors\",\"sensors\":\"Not specified by model; measured variables include electric-motor current and temperature, gearbox-oil temperature, belt speed, and belt centering\",\"signals\":\"Current/intensity, temperature, belt speed, belt centering, conveyor operating state, and loaded/unloaded labels\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

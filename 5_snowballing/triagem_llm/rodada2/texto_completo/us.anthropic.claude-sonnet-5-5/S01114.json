@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A CNN fault-diagnosis model for gearbox/bearing vibration runs on an FPGA-based WSN node (Artix-7 XC7A100T), which is on-device inference in an industrial machinery monitoring context. Validation used real vibration data from the DDS experimental test bench, and the work is a journal paper (IEEE Sensors Journal, 2026).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Artix-7 XC7A100T FPGA on a custom WSN node (ESP32 for wireless communication); compared against STM32H750, i.MX6ULL and i7-13700",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Drivetrain Diagnostics Simulator gearbox (bearing faults: inner race, outer race, rolling element)",
+  "sensors": "accelerometer (model NR); signal chain MAX295 filter, ADA4941 amplifier, AD7766 ADC",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:53:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01114",
+  "title": "array-multiplexed cnn hardware accelerator for end-side fault diagnosis in resource-constrained wireless sensor networks",
+  "file": "S01114 - array-multiplexed cnn hardware accelerator for end-side fault diagnosis in resource-constrained wireless sensor networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "method: IV. EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 36511,
+  "truncated": false,
+  "input_tokens": 14445,
+  "output_tokens": 438,
+  "usage": {
+    "input_tokens": 14445,
+    "output_tokens": 438,
+    "estimated_cost_usd": 0.03327,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A CNN fault-diagnosis model for gearbox/bearing vibration runs on an FPGA-based WSN node (Artix-7 XC7A100T), which is on-device inference in an industrial machinery monitoring context. Validation used real vibration data from the DDS experimental test bench, and the work is a journal paper (IEEE Sensors Journal, 2026).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Artix-7 XC7A100T FPGA on a custom WSN node (ESP32 for wireless communication); compared against STM32H750, i.MX6ULL and i7-13700\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Drivetrain Diagnostics Simulator gearbox (bearing faults: inner race, outer race, rolling element)\",\"sensors\":\"accelerometer (model NR); signal chain MAX295 filter, ADA4941 amplifier, AD7766 ADC\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

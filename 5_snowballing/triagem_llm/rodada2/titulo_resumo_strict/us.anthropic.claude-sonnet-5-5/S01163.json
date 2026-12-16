@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR)",
+  "justification": "The system is an ESP32 and MPU6050 condition-monitoring setup for industrial machines. It uses RMS thresholds and FFT to classify condition as safe, warning or dangerous, and the abstract never mentions an AI or ML model. Without a stated AI/ML component, C3 is not shown, so the paper is excluded under the strict rule.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller with MPU6050 accelerometer",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial machines (multiple machines)",
+  "sensors": "MPU6050 triaxial accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1817,
+  "output_tokens": 329,
+  "article_id": "S01163",
+  "doi": "10.1109/iceccc70334.2026.11633152",
+  "title": "Real-Time Vibration Detection and Signal Analysis of Machines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NR)\",\"justification\":\"The system is an ESP32 and MPU6050 condition-monitoring setup for industrial machines. It uses RMS thresholds and FFT to classify condition as safe, warning or dangerous, and the abstract never mentions an AI or ML model. Without a stated AI/ML component, C3 is not shown, so the paper is excluded under the strict rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller with MPU6050 accelerometer\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial machines (multiple machines)\",\"sensors\":\"MPU6050 triaxial accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

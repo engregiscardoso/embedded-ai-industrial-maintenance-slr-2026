@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The text frames an Industry 4.0/AIoT platform and explicitly validates it on a predictive-maintenance use case that performs real-time health assessment and predictive analysis of a target device. AutoML pipelines together with CNN, logistic-regression and LSTM models are trained and scored (up to 99 %). MCU-class edge hardware is described for on-device inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "MCU-class general-purpose edge module (microcontroller)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "NR",
+  "sensors": "MEMS microphones, 6-axis IMU, capacitive/band-gap sensor",
+  "signals": "acoustic, motion/vibration, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:52:32-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "393",
+  "title": "tiremo: an end-to-end aiot system design to enable intelligence over connectivity",
+  "file": "Tiremo_An_End-to-End_AIoT_System_Design_to_Enable_Intelligence_Over_Connectivity.pdf",
+  "sections_status": "sections | NOISY",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: Tiremo: An End-to-End AIoT System Design to Enable Intelligence Over Connectivity",
+    "method: II. RELATED ORKS",
+    "results: EMETHODS AND RESULTS",
+    "results: DISCUSSION",
+    "conclusion: CONCLUSION"
+  ],
+  "chars_sent": 10243,
+  "truncated": false,
+  "input_tokens": 3240,
+  "output_tokens": 4941,
+  "usage": {
+    "input_tokens": 3240,
+    "output_tokens": 4941,
+    "estimated_cost_usd": 0.039739,
+    "latency_s": 34.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The text frames an Industry 4.0/AIoT platform and explicitly validates it on a predictive-maintenance use case that performs real-time health assessment and predictive analysis of a target device. AutoML pipelines together with CNN, logistic-regression and LSTM models are trained and scored (up to 99 %). MCU-class edge hardware is described for on-device inference.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"MCU-class general-purpose edge module (microcontroller)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"MEMS microphones, 6-axis IMU, capacitive/band-gap sensor\",\n  \"signals\": \"acoustic, motion/vibration, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

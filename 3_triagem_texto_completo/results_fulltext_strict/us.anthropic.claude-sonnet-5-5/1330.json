@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies RF/GBM/XGBM to real log files from woodworking machines for predictive maintenance (C1, C2, C3 met). Inference runs as a nightly batch in a Big Data (Spark) environment with Azure ML Studio, so it is server/cloud-based with no edge or embedded deployment (C4 not met).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "woodworking cutting machine (Biesse), bearing/machine-down events",
+  "sensors": "NR (machine PLC and log files)",
+  "signals": "machine log-file events and errors (e.g., overcurrent, tools, PLC, inverter)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1330",
+  "title": "an event based machine learning framework for predictive maintenance in industry 4.0",
+  "file": "an event based machine learning framework for predictive maintenance in industry 40.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: INTRODUCTION",
+    "method: AN EVENT BASED MACHINE LEARNING FRAMEWORK FOR PREDICTIVE MAINTENANCE IN INDUSTRY 4.0",
+    "method: EXPERIMENTAL PHASE",
+    "method: Model deploy",
+    "results: Results",
+    "conclusion: CONCLUSIONS"
+  ],
+  "chars_sent": 22609,
+  "truncated": false,
+  "input_tokens": 8581,
+  "output_tokens": 342,
+  "usage": {
+    "input_tokens": 8581,
+    "output_tokens": 342,
+    "estimated_cost_usd": 0.020582,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies RF/GBM/XGBM to real log files from woodworking machines for predictive maintenance (C1, C2, C3 met). Inference runs as a nightly batch in a Big Data (Spark) environment with Azure ML Studio, so it is server/cloud-based with no edge or embedded deployment (C4 not met).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"woodworking cutting machine (Biesse), bearing/machine-down events\",\"sensors\":\"NR (machine PLC and log files)\",\"signals\":\"machine log-file events and errors (e.g., overcurrent, tools, PLC, inverter)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract describes unsupervised ML (cycle detection and clustering) on manufacturing data in a cyber-physical system and mentions predictive maintenance and fault detection. However, it never states that inference runs on embedded or edge hardware. Under the strict rule, C2 is only weakly supported because maintenance is stated as a final demonstration. Because C4 is NR, this alone would not exclude, but C2 is borderline, so I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:32:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1607,
+  "output_tokens": 316,
+  "article_id": "1168",
+  "doi": "10.1007/978-3-031-28694-0_10",
+  "title": "cycle detection and clustering for cyber physical systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract describes unsupervised ML (cycle detection and clustering) on manufacturing data in a cyber-physical system and mentions predictive maintenance and fault detection. However, it never states that inference runs on embedded or edge hardware. Under the strict rule, C2 is only weakly supported because maintenance is stated as a final demonstration. Because C4 is NR, this alone would not exclude, but C2 is borderline, so I exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

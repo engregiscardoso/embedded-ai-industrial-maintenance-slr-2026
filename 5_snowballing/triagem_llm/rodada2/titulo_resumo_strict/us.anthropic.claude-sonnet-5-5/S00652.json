@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies an improved DenseNet to sound signals for conveyor belt longitudinal tear (fault) detection in an industrial setting, so C1-C3 are met. However, the abstract does not say whether inference runs on embedded or edge hardware. It mentions only 'real-time performance', so C4 is NR. Under the decision rule, NR on C4 alone is not grounds for exclusion, but the core criteria must be clearly visible. I judge C2 as only partly met: fault detection is central, though maintenance is not framed explicitly. Overall the evidence for the embedded/edge focus of the review is absent, so I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "belt conveyor / conveyor belt",
+  "sensors": "NR (sound/microphone implied)",
+  "signals": "acoustic (dynamic MFCC features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:17:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1900,
+  "output_tokens": 784,
+  "article_id": "S00652",
+  "doi": "10.1109/access.2022.3224430",
+  "title": "Sound-Based Improved DenseNet Conveyor Belt Longitudinal Tear Detection",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies an improved DenseNet to sound signals for conveyor belt longitudinal tear (fault) detection in an industrial setting, so C1-C3 are met. However, the abstract does not say whether inference runs on embedded or edge hardware. It mentions only 'real-time performance', so C4 is NR. Under the decision rule, NR on C4 alone is not grounds for exclusion, but the core criteria must be clearly visible. I judge C2 as only partly met: fault detection is central, though maintenance is not framed explicitly. Overall the evidence for the embedded/edge focus of the review is absent, so I exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"belt conveyor / conveyor belt\",\"sensors\":\"NR (sound/microphone implied)\",\"signals\":\"acoustic (dynamic MFCC features)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the stated decision rule, C1, C2 and C3 are all MET and none of C4, C5, C6 is NOT_MET, so the decision should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Conveyor belt longitudinal tear detection is an industrial fault-detection task using an improved DenseNet on sound MFCC features, with experimental results reported (95.42% accuracy). Edge/embedded deployment (C4), data origin (C5) and publication details (C6) are not stated, so they are NR, which does not trigger exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"belt conveyor / conveyor belt\",\"sensors\":\"NR (sound pickup implied)\",\"signals\":\"acoustic (dynamic MFCC features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

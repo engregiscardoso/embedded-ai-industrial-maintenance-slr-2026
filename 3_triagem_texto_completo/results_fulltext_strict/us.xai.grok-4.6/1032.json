@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper addresses RUL prediction (prognosis) of bearings and an industrial slurry pump in IIoT/PHM settings using an implemented TCN-based GSAN model evaluated on three real experimental/industrial datasets. No statement indicates that inference occurs only in the cloud, so C4 is not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing, slurry pump",
+  "sensors": "accelerometer, velocity sensor",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:55:01-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1032",
+  "title": "a graph-embedded subdomain adaptation approach for remaining useful life prediction of industrial iot systems",
+  "file": "a graph-embedded subdomain adaptation approach for remaining useful life prediction of industrial iot systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. CASE STUDY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 40013,
+  "truncated": false,
+  "input_tokens": 10162,
+  "output_tokens": 1707,
+  "usage": {
+    "input_tokens": 10162,
+    "output_tokens": 1707,
+    "estimated_cost_usd": 0.033623,
+    "latency_s": 10.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper addresses RUL prediction (prognosis) of bearings and an industrial slurry pump in IIoT/PHM settings using an implemented TCN-based GSAN model evaluated on three real experimental/industrial datasets. No statement indicates that inference occurs only in the cloud, so C4 is not violated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"bearing, slurry pump\",\n  \"sensors\": \"accelerometer, velocity sensor\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

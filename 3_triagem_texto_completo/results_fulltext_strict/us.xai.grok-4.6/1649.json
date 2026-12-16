@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The implemented and evaluated task is only CNN regression of rotational speed from acoustic spectrograms on a test bench. Predictive maintenance, anomaly detection and equipment health monitoring are explicitly framed as the broader/future objective and are not performed or evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Finder Opta™ PLC (ST STM32H747XI dual-core ARM Cortex-M)",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating shaft with radial ball bearings driven by asynchronous electric motor",
+  "sensors": "electret microphone (ARCELI GY-MAX4466), inductive proximity sensor",
+  "signals": "acoustic, magnetic pulses (speed)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:08:09-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1649",
+  "title": "Integrating Machine Learning for Predictive Maintenance on Resource-Constrained PLCs: A Feasibility Study",
+  "file": "Integrating-Machine-Learning-for-Predictive-Maintenance-on-ResourceConstrained-PLCs-A-Feasibility-Study_2025_Multidisciplinary-Digital-Publishing-Institute-MDPI.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Experiment Setup",
+    "method: 3. Methods and Case Study",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 29121,
+  "truncated": false,
+  "input_tokens": 6692,
+  "output_tokens": 2835,
+  "usage": {
+    "input_tokens": 6692,
+    "output_tokens": 2835,
+    "estimated_cost_usd": 0.033433,
+    "latency_s": 20.3
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C2\",\n \"justification\": \"The implemented and evaluated task is only CNN regression of rotational speed from acoustic spectrograms on a test bench. Predictive maintenance, anomaly detection and equipment health monitoring are explicitly framed as the broader/future objective and are not performed or evaluated.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"NOT_MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Finder Opta™ PLC (ST STM32H747XI dual-core ARM Cortex-M)\",\n \"inference_location\": \"device\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"rotating shaft with radial ball bearings driven by asynchronous electric motor\",\n \"sensors\": \"electret microphone (ARCELI GY-MAX4466), inductive proximity sensor\",\n \"signals\": \"acoustic, magnetic pulses (speed)\",\n \"maintenance_type\": \"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The study is an edge-based ML anomaly detector on a real CNC machine (C1, C3, C4, C5 met). Its purpose is detecting cyberattacks on control signals, not maintenance, diagnosis, prognosis or equipment health monitoring, so C2 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Embedded edge machine with a small GPU (specific model NR)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Commercial-grade CNC machine with FPGA controller",
+  "sensors": "NR",
+  "signals": "FPGA controller control signal pulses",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:36:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1948,
+  "output_tokens": 312,
+  "article_id": "S01077",
+  "doi": "10.1109/acsacw69556.2025.00013",
+  "title": "Towards Autonomous Edge-based Machine Learning and Anomaly Detection for Manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The study is an edge-based ML anomaly detector on a real CNC machine (C1, C3, C4, C5 met). Its purpose is detecting cyberattacks on control signals, not maintenance, diagnosis, prognosis or equipment health monitoring, so C2 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Embedded edge machine with a small GPU (specific model NR)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Commercial-grade CNC machine with FPGA controller\",\"sensors\":\"NR\",\"signals\":\"FPGA controller control signal pulses\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements a transformer with multi-head attention for bearing fault detection and classification on CWRU and MFPT vibration datasets from motor test benches, with maintenance/health monitoring as the explicit central application. C4 is only NR (workstation PC development and latency measurement; no edge/embedded claim or cloud-only inference).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:31:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "8",
+  "title": "transformer with multi-head attention mechanism for bearing fault detection",
+  "file": "transformer with multi-head attention mechanism for bearing fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Transformer with a multi-head attention mechanism",
+    "method: 3. The proposed methodology",
+    "method: 4. Application on bearing dataset",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 51669,
+  "truncated": false,
+  "input_tokens": 11626,
+  "output_tokens": 2678,
+  "usage": {
+    "input_tokens": 11626,
+    "output_tokens": 2678,
+    "estimated_cost_usd": 0.043252,
+    "latency_s": 19.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements a transformer with multi-head attention for bearing fault detection and classification on CWRU and MFPT vibration datasets from motor test benches, with maintenance/health monitoring as the explicit central application. C4 is only NR (workstation PC development and latency measurement; no edge/embedded claim or cloud-only inference).\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing\",\n  \"sensors\": \"accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

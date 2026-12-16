@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper proposes a lightweight wavelet-based CNN for bearing fault diagnosis, which satisfies C1, C2 and C3. It is validated on real bearing datasets (CWRU, locomotive and variable-speed bearings). The abstract only says the network has fewer parameters and never states deployment or inference on embedded or edge hardware, so C4 is NR. Under the decision rule NR on C4 alone does not force exclusion, but the strict reading of the review's embedded focus supports exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing (locomotive bearing, CWRU, variable speed bearing)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:13:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1979,
+  "output_tokens": 364,
+  "article_id": "S01450",
+  "doi": "10.1088/1361-6501/ad457f",
+  "title": "A lightweight dynamic dual-damped wavelet-based convolutional neural network for interpretable bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper proposes a lightweight wavelet-based CNN for bearing fault diagnosis, which satisfies C1, C2 and C3. It is validated on real bearing datasets (CWRU, locomotive and variable-speed bearings). The abstract only says the network has fewer parameters and never states deployment or inference on embedded or edge hardware, so C4 is NR. Under the decision rule NR on C4 alone does not force exclusion, but the strict reading of the review's embedded focus supports exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearing (locomotive bearing, CWRU, variable speed bearing)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

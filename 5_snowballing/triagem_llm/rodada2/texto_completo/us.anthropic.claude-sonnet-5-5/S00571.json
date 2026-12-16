@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The proposed architecture runs the diagnosis software on a server fed by a database of logged vibration data, so inference is server-side and no embedded or edge hardware is used. The decision tree was trained and validated on the real NASA/IMS run-to-failure bearing data, so C1, C2, C3 and C5 are met, but C4 fails.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (Rexnord ZA-2115) on a run-to-failure test rig",
+  "sensors": "PCB 353B33 quartz ICP accelerometers",
+  "signals": "vibration (envelope spectrum features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00571",
+  "title": "towards online bearing fault detection using envelope analysis of vibration signal and decision tree classification algorithm",
+  "file": "S00571 - towards online bearing fault detection using envelope analysis of vibration signal and decision tree classification algorithm.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DESIGN ASPECT OF AN ONLINE DATA-DRIVEN FAULT DIAGNOSIS SYSTEM",
+    "method: III. FAULT DETECTION AND CLASSIFICATION ALGORITHM",
+    "results: IV. EXPERIMENTAL RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 21472,
+  "truncated": false,
+  "input_tokens": 8703,
+  "output_tokens": 336,
+  "usage": {
+    "input_tokens": 8703,
+    "output_tokens": 336,
+    "estimated_cost_usd": 0.020766,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The proposed architecture runs the diagnosis software on a server fed by a database of logged vibration data, so inference is server-side and no embedded or edge hardware is used. The decision tree was trained and validated on the real NASA/IMS run-to-failure bearing data, so C1, C2, C3 and C5 are met, but C4 fails.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (Rexnord ZA-2115) on a run-to-failure test rig\",\"sensors\":\"PCB 353B33 quartz ICP accelerometers\",\"signals\":\"vibration (envelope spectrum features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

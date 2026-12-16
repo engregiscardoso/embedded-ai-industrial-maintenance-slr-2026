@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study targets fault detection in industrial induction motors using STFT of current and thermogram features, classified with SVM and kNN. The system is implemented on a Xilinx PYNQ Z2 FPGA-microprocessor board, which is embedded hardware. Real data validation is implied by the motor faults (bearing, broken rotor bar) but is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx PYNQ Z2 (FPGA + microprocessor)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor",
+  "sensors": "current sensor, infrared thermography camera",
+  "signals": "electric current (STFT), infrared thermograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:27:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1862,
+  "output_tokens": 341,
+  "article_id": "S00873",
+  "doi": "10.3390/s24082653",
+  "title": "FPGA-Microprocessor Based Sensor for Faults Detection in Induction Motors Using Time-Frequency and Machine Learning Methods",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study targets fault detection in industrial induction motors using STFT of current and thermogram features, classified with SVM and kNN. The system is implemented on a Xilinx PYNQ Z2 FPGA-microprocessor board, which is embedded hardware. Real data validation is implied by the motor faults (bearing, broken rotor bar) but is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx PYNQ Z2 (FPGA + microprocessor)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"current sensor, infrared thermography camera\",\"signals\":\"electric current (STFT), infrared thermograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

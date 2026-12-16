@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study addresses motor fault detection for predictive maintenance in manufacturing, using vibration data from wireless sensors and a PCA-based model with T2/SPE statistics. However, the system is described as a cloud-based condition monitoring system, so inference runs in the cloud and not on embedded or edge hardware, which makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "motor",
+  "sensors": "wireless vibration sensors",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:07:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1680,
+  "output_tokens": 293,
+  "article_id": "S01314",
+  "doi": "10.1016/j.promfg.2020.07.002",
+  "title": "Development and Application of a Method for Real Time Motor Fault Detection",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study addresses motor fault detection for predictive maintenance in manufacturing, using vibration data from wireless sensors and a PCA-based model with T2/SPE statistics. However, the system is described as a cloud-based condition monitoring system, so inference runs in the cloud and not on embedded or edge hardware, which makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motor\",\"sensors\":\"wireless vibration sensors\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

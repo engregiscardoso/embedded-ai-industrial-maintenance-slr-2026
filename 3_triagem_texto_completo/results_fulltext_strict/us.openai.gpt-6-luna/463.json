@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The study explicitly states that validation uses a synthetically generated dataset, and its conclusion notes that the models were trained on synthetic data. Although predictive inspection scheduling and implemented ML classifiers are central, the required validation with real data is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "Structural steel beam",
+  "sensors": "NR",
+  "signals": "Humidity, temperature, load",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:17-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "463",
+  "title": "a hybrid physical-machine learning framework for predictive inspection scheduling in integrated bim-iot environments",
+  "file": "a hybrid physical-machine learning framework for predictive inspection scheduling in integrated bim-iot environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Research Objectives",
+    "method: 4. Materials and methods",
+    "method: 5. Experiments Preparation",
+    "results: 6. Results and discussion",
+    "conclusion: 7. Conclusions"
+  ],
+  "chars_sent": 25094,
+  "truncated": false,
+  "input_tokens": 6483,
+  "output_tokens": 645,
+  "usage": {
+    "input_tokens": 6483,
+    "output_tokens": 645,
+    "estimated_cost_usd": 0.000971,
+    "latency_s": 5.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5 (NOT_MET)\",\"justification\":\"The study explicitly states that validation uses a synthetically generated dataset, and its conclusion notes that the models were trained on synthetic data. Although predictive inspection scheduling and implemented ML classifiers are central, the required validation with real data is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Structural steel beam\",\"sensors\":\"NR\",\"signals\":\"Humidity, temperature, load\",\"maintenance_type\":\"BOTH\"}"
+}

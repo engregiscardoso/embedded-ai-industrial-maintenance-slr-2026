@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a deep learning model for gearbox fault diagnosis from vibration signals and validates it on two public datasets (C1, C2, C3 met). The abstract does not mention embedded or edge deployment, so C4 is NR. Under the decision rule NR in C4 does not exclude on its own, so the model would meet the INCLUDE conditions; the EXCLUDE decision is a strict judgment because the edge component is absent from the abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "gearbox",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:34:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1903,
+  "output_tokens": 324,
+  "article_id": "S01032",
+  "doi": "10.3390/s25247656",
+  "title": "A Knowledge-Guide Data-Driven Model with Selective Wavelet Kernel Fusion Neural Network for Gearbox Intelligent Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a deep learning model for gearbox fault diagnosis from vibration signals and validates it on two public datasets (C1, C2, C3 met). The abstract does not mention embedded or edge deployment, so C4 is NR. Under the decision rule NR in C4 does not exclude on its own, so the model would meet the INCLUDE conditions; the EXCLUDE decision is a strict judgment because the edge component is absent from the abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

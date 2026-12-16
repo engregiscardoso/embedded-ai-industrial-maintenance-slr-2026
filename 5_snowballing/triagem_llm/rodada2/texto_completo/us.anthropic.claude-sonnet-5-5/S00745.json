@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets industrial electric motor drives with CNN fault classification and autoencoder anomaly detection, which count as implemented ML for condition monitoring and predictive maintenance. The models are stated to run on an edge device (embedded processor or industrial gateway). The data are described as experimental and simulated without further detail, so C5 is not clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Unspecified edge device (embedded processor, industrial gateway, or microcontroller-based unit)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial electric motor drive (bearing, rotor, stator, thermal faults)",
+  "sensors": "Vibration, stator current, temperature, and speed sensors (models not given)",
+  "signals": "Vibration, current, temperature, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00745",
+  "title": "edge-ai enabled real-time condition monitoring and adaptive control of industrial electric motor drives",
+  "file": "S00745 - edge-ai enabled real-time condition monitoring and adaptive control of industrial electric motor drives.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. METHODOLOGY",
+    "results: Predictive Control of Performance optimization",
+    "results: 4. RESULTS AND DISCUSSION",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 26472,
+  "truncated": false,
+  "input_tokens": 9776,
+  "output_tokens": 379,
+  "usage": {
+    "input_tokens": 9776,
+    "output_tokens": 379,
+    "estimated_cost_usd": 0.023342,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets industrial electric motor drives with CNN fault classification and autoencoder anomaly detection, which count as implemented ML for condition monitoring and predictive maintenance. The models are stated to run on an edge device (embedded processor or industrial gateway). The data are described as experimental and simulated without further detail, so C5 is not clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Unspecified edge device (embedded processor, industrial gateway, or microcontroller-based unit)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial electric motor drive (bearing, rotor, stator, thermal faults)\",\"sensors\":\"Vibration, stator current, temperature, and speed sensors (models not given)\",\"signals\":\"Vibration, current, temperature, rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

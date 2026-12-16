@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial pipeline structural health monitoring and leak detection application using deep learning (ResNet, VGG, MobileNet plus PPSM) on real laboratory testbed vibration data. However, all training and inference ran on a desktop workstation (Ryzen 9800X3D, RTX 4080). No deployment on embedded or edge hardware was done. The 'lightweight' claim (263K parameters, under 5 ms per sample) was measured on that workstation, so the edge requirement is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (workstation with AMD Ryzen 7 9800X3D, RTX 4080 GPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "laboratory-scale water pipe network (branched and looped) with leaks",
+  "sensors": "NR (vibration sensors, models not given)",
+  "signals": "vibration (51.2 kHz)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01755",
+  "title": "pipeline posterior scoring module for out-of-distribution detection via attachable uncertainty quantification",
+  "file": "S01755 - pipeline posterior scoring module for out-of-distribution detection via attachable uncertainty quantification.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Problem formulation",
+    "method: 3. Proposed method",
+    "results: 4. Dataset and evaluation",
+    "results: 5. Experimental validation",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 54406,
+  "truncated": false,
+  "input_tokens": 24576,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 24576,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.053402,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial pipeline structural health monitoring and leak detection application using deep learning (ResNet, VGG, MobileNet plus PPSM) on real laboratory testbed vibration data. However, all training and inference ran on a desktop workstation (Ryzen 9800X3D, RTX 4080). No deployment on embedded or edge hardware was done. The 'lightweight' claim (263K parameters, under 5 ms per sample) was measured on that workstation, so the edge requirement is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (workstation with AMD Ryzen 7 9800X3D, RTX 4080 GPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"laboratory-scale water pipe network (branched and looped) with leaks\",\"sensors\":\"NR (vibration sensors, models not given)\",\"signals\":\"vibration (51.2 kHz)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

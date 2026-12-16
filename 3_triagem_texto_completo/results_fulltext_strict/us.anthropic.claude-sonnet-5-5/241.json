@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is a proof-of-concept hybrid LLM/SLM multi-agent framework for prescriptive maintenance, tested on offline public Kaggle datasets. The ML models (RF, regression, Isolation Forest) run on a workstation. Only the SLM agents (Qwen3:4B via Ollama) run locally. They handle tactical decisions such as preprocessing strategy, and no embedded or edge device hosts the maintenance inference. The orchestrator LLM runs in the cloud, and no edge hardware is evaluated. Data origin is also doubtful (Kaggle datasets, possibly synthetic).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Generic manufacturing machines (Kaggle Smart Manufacturing Maintenance Dataset and 6G-enabled manufacturing dataset)",
+  "sensors": "NR",
+  "signals": "temperature, vibration, pressure, acoustic level, power consumption, network latency/packet loss",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "241",
+  "title": "hybrid agentic ai and multi-agent systems in smart manufacturing",
+  "file": "hybrid agentic ai and multi-agent systems in smart manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Result and discussion",
+    "conclusion: 5. Conclusion, limitation, and future work"
+  ],
+  "chars_sent": 49387,
+  "truncated": false,
+  "input_tokens": 17660,
+  "output_tokens": 459,
+  "usage": {
+    "input_tokens": 17660,
+    "output_tokens": 459,
+    "estimated_cost_usd": 0.03991,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is a proof-of-concept hybrid LLM/SLM multi-agent framework for prescriptive maintenance, tested on offline public Kaggle datasets. The ML models (RF, regression, Isolation Forest) run on a workstation. Only the SLM agents (Qwen3:4B via Ollama) run locally. They handle tactical decisions such as preprocessing strategy, and no embedded or edge device hosts the maintenance inference. The orchestrator LLM runs in the cloud, and no edge hardware is evaluated. Data origin is also doubtful (Kaggle datasets, possibly synthetic).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Generic manufacturing machines (Kaggle Smart Manufacturing Maintenance Dataset and 6G-enabled manufacturing dataset)\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, pressure, acoustic level, power consumption, network latency/packet loss\",\"maintenance_type\":\"BOTH\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study evaluates bearing fault diagnosis for condition monitoring using trained CNN models and reports deployment experiments on an NVIDIA Jetson edge platform. It uses the named CWRU dataset; spectral preprocessing is outside the accelerated inference engine, but the CNN backend is deployed on the edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson platform",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Bearing",
+  "sensors": "Drive-end (DE) and fan-end (FE) vibration sensors; models NR",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:14:47-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1139,
+  "output_tokens": 994,
+  "article_id": "S01176",
+  "doi": "10.1109/mmar70562.2026.11667889",
+  "title": "Edge Deployment of Cross-Sensor Bearing Fault Diagnosis: Accuracy–Cost Trade-Offs in Signal Representation",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study evaluates bearing fault diagnosis for condition monitoring using trained CNN models and reports deployment experiments on an NVIDIA Jetson edge platform. It uses the named CWRU dataset; spectral preprocessing is outside the accelerated inference engine, but the CNN backend is deployed on the edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson platform\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Bearing\",\"sensors\":\"Drive-end (DE) and fan-end (FE) vibration sensors; models NR\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

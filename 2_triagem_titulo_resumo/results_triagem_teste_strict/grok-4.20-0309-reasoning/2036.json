@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NOT_MET), C4 (NOT_MET)",
+  "justification": "The abstract centers on IIoT-based worker activity recognition for productivity monitoring and KPI computation in a meat processing plant, explicitly contrasting it with predictive maintenance of machines. AI-based classification of activities is performed in cloud servers after edge-based data capture only. This violates C2 (maintenance not the focus) and C4 (inference not on embedded/edge hardware).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "wearable sensors with edge computers (data capture only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR",
+  "sensors": "wearable accelerometer and gyroscope",
+  "signals": "acceleration, gyroscopic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-27T00:23:40-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1371,
+  "output_tokens": 248,
+  "article_id": "2036",
+  "doi": "10.1109/ICDCS.2019.00139",
+  "title": "An industrial IoT solution for evaluating workers' performance via activity recognition",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2 (NOT_MET), C4 (NOT_MET)\",\n  \"justification\": \"The abstract centers on IIoT-based worker activity recognition for productivity monitoring and KPI computation in a meat processing plant, explicitly contrasting it with predictive maintenance of machines. AI-based classification of activities is performed in cloud servers after edge-based data capture only. This violates C2 (maintenance not the focus) and C4 (inference not on embedded/edge hardware).\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"NOT_MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"wearable sensors with edge computers (data capture only)\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"wearable accelerometer and gyroscope\",\n  \"signals\": \"acceleration, gyroscopic\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

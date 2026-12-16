@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study is an industrial predictive maintenance system with AI models deployed on edge nodes, so C1-C4 are met. However, it is validated on the Tennessee Eastman dataset, which is a simulated process and not data from physical equipment, so C5 is NOT_MET. This is a strict reading; the abstract calls the dataset 'public' but does not say it is real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "Chemical process plant (Tennessee Eastman process)",
+  "sensors": "NR",
+  "signals": "process variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:45:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1931,
+  "output_tokens": 306,
+  "article_id": "1945",
+  "doi": "10.1109/TII.2021.3091774",
+  "title": "Empowering IoT Predictive Maintenance Solutions with AI: A Distributed System for Manufacturing Plant-Wide Monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study is an industrial predictive maintenance system with AI models deployed on edge nodes, so C1-C4 are met. However, it is validated on the Tennessee Eastman dataset, which is a simulated process and not data from physical equipment, so C5 is NOT_MET. This is a strict reading; the abstract calls the dataset 'public' but does not say it is real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Chemical process plant (Tennessee Eastman process)\",\"sensors\":\"NR\",\"signals\":\"process variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

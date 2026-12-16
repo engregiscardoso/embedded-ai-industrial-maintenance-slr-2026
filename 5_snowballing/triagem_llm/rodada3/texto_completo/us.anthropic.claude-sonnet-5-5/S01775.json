@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper is an industrial fault diagnosis study (MIMII acoustic dataset) that implements a learnable wavelet network with an SVM. All training and evaluation ran on an NVIDIA RTX 2080Ti GPU workstation. Edge deployment is only mentioned as 'feasibility' based on 136 parameters, and the 0.61 s inference time was measured on that GPU, so no embedded or edge inference was actually implemented or tested.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "valves, pumps, fans, slide rails (MIMII dataset)",
+  "sensors": "8-channel microphone array (first channel used)",
+  "signals": "acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:42:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01775",
+  "title": "learnable wavelet convolution and sparsity-enhanced feature extraction for unsupervised interpretable fault diagnosis in mechanical systems",
+  "file": "S01775 - learnable wavelet convolution and sparsity-enhanced feature extraction for unsupervised interpretable fault diagnosis in mechanical systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Theoretical Foundation",
+    "method: 3 Methodology",
+    "method: 4 Experiments and Verification",
+    "results: 5 Discussion and Comparative Analysis",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 79987,
+  "truncated": false,
+  "input_tokens": 31057,
+  "output_tokens": 356,
+  "usage": {
+    "input_tokens": 31057,
+    "output_tokens": 356,
+    "estimated_cost_usd": 0.065674,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper is an industrial fault diagnosis study (MIMII acoustic dataset) that implements a learnable wavelet network with an SVM. All training and evaluation ran on an NVIDIA RTX 2080Ti GPU workstation. Edge deployment is only mentioned as 'feasibility' based on 136 parameters, and the 0.61 s inference time was measured on that GPU, so no embedded or edge inference was actually implemented or tested.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"valves, pumps, fans, slide rails (MIMII dataset)\",\"sensors\":\"8-channel microphone array (first channel used)\",\"signals\":\"acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

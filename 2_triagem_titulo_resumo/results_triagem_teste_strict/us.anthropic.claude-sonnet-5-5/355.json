@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study implements a CNN-Transformer to predict the lifetime of electromagnetic relay contacts, validated on a surge-load durability dataset, which addresses predictive maintenance of an electromechanical component. Embedded deployment is only suggested by the 8.7 ms/sample inference speed ('enabling deployment in embedded systems'), so C4 is NR. This is not grounds for exclusion. The industrial context is aerospace/space manufacturing, which is borderline but acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electromagnetic relay contacts (AgSnO2)",
+  "sensors": "NR",
+  "signals": "surge-load durability/arc discharge contact degradation data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:59:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2054,
+  "output_tokens": 364,
+  "article_id": "355",
+  "doi": "10.1140/epjs/s11734-026-02203-3",
+  "title": "cnn-transformer-based lifetime prediction and degradation modeling of electromagnetic relay contacts for aerospace materials",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study implements a CNN-Transformer to predict the lifetime of electromagnetic relay contacts, validated on a surge-load durability dataset, which addresses predictive maintenance of an electromechanical component. Embedded deployment is only suggested by the 8.7 ms/sample inference speed ('enabling deployment in embedded systems'), so C4 is NR. This is not grounds for exclusion. The industrial context is aerospace/space manufacturing, which is borderline but acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electromagnetic relay contacts (AgSnO2)\",\"sensors\":\"NR\",\"signals\":\"surge-load durability/arc discharge contact degradation data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The abstract states that the NodeMCU handles on-site data acquisition and transmission, while machine-learning prediction and anomaly detection run in backend infrastructure. Thus, the embedded hardware is used for data acquisition, not AI inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NodeMCU microcontroller (data acquisition and transmission)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Lathe machines",
+  "sensors": "IIoT sensors; models not specified",
+  "signals": "Vibration, temperature, RPM, power draw",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:24:23-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1018,
+  "output_tokens": 503,
+  "article_id": "500",
+  "doi": "10.1109/PuneCon67554.2025.11379705",
+  "title": "digital twins for msme sector",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The abstract states that the NodeMCU handles on-site data acquisition and transmission, while machine-learning prediction and anomaly detection run in backend infrastructure. Thus, the embedded hardware is used for data acquisition, not AI inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NodeMCU microcontroller (data acquisition and transmission)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Lathe machines\",\"sensors\":\"IIoT sensors; models not specified\",\"signals\":\"Vibration, temperature, RPM, power draw\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

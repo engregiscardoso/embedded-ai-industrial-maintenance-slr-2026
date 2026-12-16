@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The models were trained and evaluated on a workstation (AMD Ryzen 7, 32 GB RAM). No inference was run on an edge or embedded device. Edge suitability is only claimed ('suitable for edge environments') and embedded deployment is left to future work, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "aluminum electrolytic capacitors in SMPS",
+  "sensors": "HIOKI LCR 3536 meter",
+  "signals": "ESR, impedance, capacitance (LCR measurements, 4 Hz-8 MHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "796",
+  "title": "modl-cm: metaheuristic-optimized deep learning frameworks for iot-based condition monitoring",
+  "file": "modl-cm metaheuristic-optimized deep learning frameworks for iot-based condition monitoring.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: (text before the first heading)",
+    "method: II. PROPOSED METHODOLOGY",
+    "method: III. THE DATA ACQUISITION PROCESS",
+    "results: IV. RESULTS AND DISCUSSION"
+  ],
+  "chars_sent": 24569,
+  "truncated": false,
+  "input_tokens": 10820,
+  "output_tokens": 327,
+  "usage": {
+    "input_tokens": 10820,
+    "output_tokens": 327,
+    "estimated_cost_usd": 0.02491,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The models were trained and evaluated on a workstation (AMD Ryzen 7, 32 GB RAM). No inference was run on an edge or embedded device. Edge suitability is only claimed ('suitable for edge environments') and embedded deployment is left to future work, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"aluminum electrolytic capacitors in SMPS\",\"sensors\":\"HIOKI LCR 3536 meter\",\"signals\":\"ESR, impedance, capacitance (LCR measurements, 4 Hz-8 MHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

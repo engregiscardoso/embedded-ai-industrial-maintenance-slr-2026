@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "An ADALINE neural network runs as an IP-core coprocessor on an Artix-7 FPGA sensor node, estimating vibration harmonics for unbalance fault diagnosis. It was tested on a physical rotating-machine test rig with an ADXL345 accelerometer. The AI is a simple single-layer network with online LMS adaptation, but it is implemented on embedded hardware with real bench data, so the criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Digilent Cmod A7 (Xilinx Artix-7 XC7A35T FPGA) with MicroBlaze soft processor and ADALINE IP-core coprocessor, nRF24L01+ radio",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real bench",
+  "monitored_equipment": "Rotating machine test rig (asynchronous motor, shaft, disc, self-aligning bearings) with induced unbalance fault",
+  "sensors": "ADXL345 3-axis MEMS accelerometer",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00784",
+  "title": "fpga implementation of a wireless sensor node with a built-in adaline neural network coprocessor for vibration analysis and fault diagnosis in machine condition monitoring",
+  "file": "S00784 - fpga implementation of a wireless sensor node with a built-in adaline neural network coprocessor for vibration analysis and fault diagnosis in machine.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. ADALINE for harmonics estimation",
+    "method: 3. The proposed ADALINE and its FPGA implementation",
+    "method: 4. The architecture of the designed node",
+    "results: 5. Node implementation, testing and validation",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 48417,
+  "truncated": false,
+  "input_tokens": 17648,
+  "output_tokens": 451,
+  "usage": {
+    "input_tokens": 17648,
+    "output_tokens": 451,
+    "estimated_cost_usd": 0.039806,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"An ADALINE neural network runs as an IP-core coprocessor on an Artix-7 FPGA sensor node, estimating vibration harmonics for unbalance fault diagnosis. It was tested on a physical rotating-machine test rig with an ADXL345 accelerometer. The AI is a simple single-layer network with online LMS adaptation, but it is implemented on embedded hardware with real bench data, so the criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Digilent Cmod A7 (Xilinx Artix-7 XC7A35T FPGA) with MicroBlaze soft processor and ADALINE IP-core coprocessor, nRF24L01+ radio\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Rotating machine test rig (asynchronous motor, shaft, disc, self-aligning bearings) with induced unbalance fault\",\"sensors\":\"ADXL345 3-axis MEMS accelerometer\",\"signals\":\"vibration (acceleration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study deploys a K-means anomaly detector and a NN classifier on a Raspberry Pi Pico microcontroller (TinyML) to detect AC motor temperature anomalies for predictive maintenance. Data were collected from a real motor on an experimental bench with a thermocouple. The industrial context is a lab motor setup, and the paper claims industrial applicability.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi Pico microcontroller with MAX31855 breakout and K-type thermocouple",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC motor (casing temperature)",
+  "sensors": "K-type thermocouple with MAX31855 breakout board",
+  "signals": "temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1125",
+  "title": "anomaly detection in the temperature of an ac motor using embedded machine learning",
+  "file": "ANOMALY-DETECTION-IN-THE-TEMPERATURE-OF-AN-AC-MOTOR-USING-EMBEDDED-MACHINE-LEARNING_2023_Penerbit-UTM-Press.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1.0 INTRODUCTION",
+    "method: 2.0 METHODOLOGY",
+    "results: 3.0 RESULTS AND DISCUSSION",
+    "conclusion: 4.0 CONCLUSION"
+  ],
+  "chars_sent": 18228,
+  "truncated": false,
+  "input_tokens": 7589,
+  "output_tokens": 357,
+  "usage": {
+    "input_tokens": 7589,
+    "output_tokens": 357,
+    "estimated_cost_usd": 0.018748,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study deploys a K-means anomaly detector and a NN classifier on a Raspberry Pi Pico microcontroller (TinyML) to detect AC motor temperature anomalies for predictive maintenance. Data were collected from a real motor on an experimental bench with a thermocouple. The industrial context is a lab motor setup, and the paper claims industrial applicability.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi Pico microcontroller with MAX31855 breakout and K-type thermocouple\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC motor (casing temperature)\",\"sensors\":\"K-type thermocouple with MAX31855 breakout board\",\"signals\":\"temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

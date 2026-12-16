@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The LSTM-based predictive maintenance system for vehicles stores, analyzes and predicts in the cloud, so inference is clearly cloud-only and not embedded or edge. The IoT sensors only acquire data. Also, the automotive vehicle context is only marginally industrial.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "vehicle engine",
+  "sensors": "engine temperature, oil pressure, vibration sensors (IoT)",
+  "signals": "temperature, pressure, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:40:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1998,
+  "output_tokens": 296,
+  "article_id": "1816",
+  "doi": "10.1109/ICICEC62498.2024.10808613",
+  "title": "Cloud-Enabled Predictive Vehicle Health Monitoring and Maintenance with LSTM Networks for Time-Series Analysis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The LSTM-based predictive maintenance system for vehicles stores, analyzes and predicts in the cloud, so inference is clearly cloud-only and not embedded or edge. The IoT sensors only acquire data. Also, the automotive vehicle context is only marginally industrial.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"vehicle engine\",\"sensors\":\"engine temperature, oil pressure, vibration sensors (IoT)\",\"signals\":\"temperature, pressure, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about inter-turn fault diagnosis in induction motors (C1, C2). A small neural classifier is trained on Clarke-trajectory features (C3), and data come from a laboratory test bench (C5). The abstract describes the method as lightweight but never says inference runs on an embedded or edge device, so C4 is NR. Under the decision rule NR in C4 is not grounds for exclusion on its own, but lightweight alone does not show embedded deployment. Strictly, C1, C2 and C3 are MET and no criterion is NOT_MET, so the rule points to INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor (stator inter-turn short-circuit)",
+  "sensors": "NR (current sensors implied)",
+  "signals": "three-phase stator current (Clarke trajectory)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1787,
+  "output_tokens": 766,
+  "article_id": "S01229",
+  "doi": "10.1109/access.2026.3753349",
+  "title": "Lightweight Inter-Turn Fault Diagnosis in Induction Motors Using Clarke Features",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about inter-turn fault diagnosis in induction motors (C1, C2). A small neural classifier is trained on Clarke-trajectory features (C3), and data come from a laboratory test bench (C5). The abstract describes the method as lightweight but never says inference runs on an embedded or edge device, so C4 is NR. Under the decision rule NR in C4 is not grounds for exclusion on its own, but lightweight alone does not show embedded deployment. Strictly, C1, C2 and C3 are MET and no criterion is NOT_MET, so the rule points to INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (stator inter-turn short-circuit)\",\"sensors\":\"NR (current sensors implied)\",\"signals\":\"three-phase stator current (Clarke trajectory)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection to the decision field: applying the rule strictly (C1, C2, C3 MET and none of C4, C5, C6 NOT_MET), the final decision is INCLUDE.\n\n```json\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Inter-turn fault diagnosis in induction motors is an industrial maintenance task, and a small neural classifier is actually trained and evaluated on real laboratory data. Embedded or edge inference is not stated (C4 NR), but NR is not an exclusion reason.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor (stator inter-turn short-circuit)\",\"sensors\":\"NR (current sensors implied)\",\"signals\":\"three-phase stator current (Clarke trajectory)\",\"maintenance_type\":\"PREDICTIVE\"}\n```"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper presents a domain-specific tool for building deep learning models on imbalanced IoT data, with a case study on motor malfunction detection at Schneider Electric (industrial, fault detection, ML). The abstract does not mention embedded or edge inference, though that alone would not exclude it. C2 is only weakly shown, since the focus is on the model-creation tool and not on maintenance itself, and the real-data validation is not stated clearly. The case study is anomaly/fault detection, so C2 is borderline MET, but the abstract lacks any edge deployment evidence. Under a strict reading the core focus is a generic ML tool, so I exclude it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "motor",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:42:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1835,
+  "output_tokens": 384,
+  "article_id": "1862",
+  "doi": "10.1109/SMARTCOMP61445.2024.00048",
+  "title": "A Domain-Specific Tool for the Creation of Machine Learning Models with Imbalanced Datasets",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper presents a domain-specific tool for building deep learning models on imbalanced IoT data, with a case study on motor malfunction detection at Schneider Electric (industrial, fault detection, ML). The abstract does not mention embedded or edge inference, though that alone would not exclude it. C2 is only weakly shown, since the focus is on the model-creation tool and not on maintenance itself, and the real-data validation is not stated clearly. The case study is anomaly/fault detection, so C2 is borderline MET, but the abstract lacks any edge deployment evidence. Under a strict reading the core focus is a generic ML tool, so I exclude it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"motor\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies online As-HMM health assessment and RUL estimation to ball bearings on the FEMTO dataset and its own run-to-failure testbed, so the industrial context and maintenance focus are met. The C++ model was executed on a CMAI embedded SoC (Zynq ZU3, Cortex-A53), with execution times and instruction-level performance measured on the device. Data were streamed from stored CSV files, which simulates online operation, but the data themselves are real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "CMAI compute node: Xilinx Zynq UltraScale+ ZU3 SoC, quad-core Cortex-A53 (single core used)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "ball bearings (Eco 60042RS on a bench with a Bosch servomotor; FEMTO bearings)",
+  "sensors": "IMI 607A61 accelerometer, thermocouple, load sensor",
+  "signals": "vibration (bearing fundamental frequency amplitudes BPFO, BPFI, BSF, FTF), temperature, force",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:53:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1214",
+  "title": "asymmetric hmms for online ball-bearing health assessments",
+  "file": "Asymmetric_HMMs_for_Online_Ball-Bearing_Health_Assessments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 66815,
+  "truncated": false,
+  "input_tokens": 26816,
+  "output_tokens": 472,
+  "usage": {
+    "input_tokens": 26816,
+    "output_tokens": 472,
+    "estimated_cost_usd": 0.058352,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies online As-HMM health assessment and RUL estimation to ball bearings on the FEMTO dataset and its own run-to-failure testbed, so the industrial context and maintenance focus are met. The C++ model was executed on a CMAI embedded SoC (Zynq ZU3, Cortex-A53), with execution times and instruction-level performance measured on the device. Data were streamed from stored CSV files, which simulates online operation, but the data themselves are real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"CMAI compute node: Xilinx Zynq UltraScale+ ZU3 SoC, quad-core Cortex-A53 (single core used)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"ball bearings (Eco 60042RS on a bench with a Bosch servomotor; FEMTO bearings)\",\"sensors\":\"IMI 607A61 accelerometer, thermocouple, load sensor\",\"signals\":\"vibration (bearing fundamental frequency amplitudes BPFO, BPFI, BSF, FTF), temperature, force\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

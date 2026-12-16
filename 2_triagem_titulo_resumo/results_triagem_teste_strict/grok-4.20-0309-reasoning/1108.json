@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The title and abstract focus on tool flank wear prediction as predictive maintenance in machining using an LSTM neural network developed and evaluated for accuracy on spindle motor current and dynamometer data from physical drilling tests. Industrial manufacturing context is explicit, with data collected via industrial edge device and the technique proposed for real-time implementation on it. No criteria are NOT_MET; C4 is MET due to explicit edge device indication and deployment discussion, while C5/C6 are compatible (real bench data; peer-reviewed Elsevier paper).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "industrial edge device",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "machine tool (drilling)",
+  "sensors": "spindle motor current sensor, rotary dynamometer",
+  "signals": "current, force, torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:18:44-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1292,
+  "output_tokens": 271,
+  "article_id": "1108",
+  "doi": "10.1016/j.procir.2023.06.083",
+  "title": "tool flank wear prediction using high-frequency machine data from industrial edge device",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The title and abstract focus on tool flank wear prediction as predictive maintenance in machining using an LSTM neural network developed and evaluated for accuracy on spindle motor current and dynamometer data from physical drilling tests. Industrial manufacturing context is explicit, with data collected via industrial edge device and the technique proposed for real-time implementation on it. No criteria are NOT_MET; C4 is MET due to explicit edge device indication and deployment discussion, while C5/C6 are compatible (real bench data; peer-reviewed Elsevier paper).\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"industrial edge device\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"machine tool (drilling)\",\n  \"sensors\": \"spindle motor current sensor, rotary dynamometer\",\n  \"signals\": \"current, force, torque\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

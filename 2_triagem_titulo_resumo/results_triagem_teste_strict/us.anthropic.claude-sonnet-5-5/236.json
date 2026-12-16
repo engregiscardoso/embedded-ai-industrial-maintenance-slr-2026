@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The project is an educational TinyML demonstration monitoring the acoustic state of a household dishwasher. It is not set in an industrial context, and it does not address maintenance, fault detection or equipment health; it only classifies operating states. The AI (logistic regression) does run on a microcontroller.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Nano RP2040 Connect (ARM Cortex-M0+, 264 kB SRAM)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "household dishwasher",
+  "sensors": "microphone (onboard)",
+  "signals": "acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T14:54:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1755,
+  "output_tokens": 319,
+  "article_id": "236",
+  "doi": "10.1145/3746467.3801538",
+  "title": "illustrating tinyml on microcontrollers with an acoustic monitoring project",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The project is an educational TinyML demonstration monitoring the acoustic state of a household dishwasher. It is not set in an industrial context, and it does not address maintenance, fault detection or equipment health; it only classifies operating states. The AI (logistic regression) does run on a microcontroller.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Nano RP2040 Connect (ARM Cortex-M0+, 264 kB SRAM)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"household dishwasher\",\"sensors\":\"microphone (onboard)\",\"signals\":\"acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract describes induction-motor fault identification in an industrial predictive-maintenance context and reports a tested backpropagation neural network with 95% success. It mentions an ATmega16 for displaying sensor data but does not specify where neural-network inference or training occurs; these are NR rather than grounds for exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ATmega16 microcontroller (used for displaying data; inference role not specified)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "two vibration sensors: accelerometer1 and accelerometer2",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:51:39-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 966,
+  "output_tokens": 510,
+  "article_id": "1307",
+  "doi": "10.1109/ICoSTA48221.2020.1570615779",
+  "title": "faults identification of induction motor based on vibration using backpropagation neural network",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The abstract describes induction-motor fault identification in an industrial predictive-maintenance context and reports a tested backpropagation neural network with 95% success. It mentions an ATmega16 for displaying sensor data but does not specify where neural-network inference or training occurs; these are NR rather than grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ATmega16 microcontroller (used for displaying data; inference role not specified)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"two vibration sensors: accelerometer1 and accelerometer2\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

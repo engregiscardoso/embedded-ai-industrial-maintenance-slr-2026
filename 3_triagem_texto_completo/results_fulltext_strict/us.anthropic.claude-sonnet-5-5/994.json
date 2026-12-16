@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The work is an industrial IoT motor/machinery fault diagnosis demo (predictive maintenance) that uses a DNN AI chip (NoC-DNN) with PYNQ-ZU FPGA for edge inference on vibration signals from wireless sensors. The data come from a physical micro demo field with motors, and no criterion is clearly violated. The text is a demo paper, so peer-review status and quantitative results are not detailed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx PYNQ-ZU (ARM CPU + FPGA) with self-developed NoC-DNN AI chip; ADI Voyager wireless CbM sensors",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "motors / rotating machinery (multi-component)",
+  "sensors": "ADI Voyager wireless CbM vibration sensors (SmartMesh Dust Network)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "994",
+  "title": "noc ai chip integration for industrial iot fault diagnosis and notification system",
+  "file": "NoC_AI_Chip_Integration_for_Industrial_IoT_Fault_Diagnosis_and_Notification_System.pdf",
+  "sections_status": "partial_no_conclusion | SHORT",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: 2024 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)",
+    "method: II. WORK DESCRIPTION",
+    "method: III. VISITOR EXPERIENCE"
+  ],
+  "chars_sent": 4203,
+  "truncated": false,
+  "input_tokens": 2987,
+  "output_tokens": 417,
+  "usage": {
+    "input_tokens": 2987,
+    "output_tokens": 417,
+    "estimated_cost_usd": 0.010144,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The work is an industrial IoT motor/machinery fault diagnosis demo (predictive maintenance) that uses a DNN AI chip (NoC-DNN) with PYNQ-ZU FPGA for edge inference on vibration signals from wireless sensors. The data come from a physical micro demo field with motors, and no criterion is clearly violated. The text is a demo paper, so peer-review status and quantitative results are not detailed.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx PYNQ-ZU (ARM CPU + FPGA) with self-developed NoC-DNN AI chip; ADI Voyager wireless CbM sensors\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motors / rotating machinery (multi-component)\",\"sensors\":\"ADI Voyager wireless CbM vibration sensors (SmartMesh Dust Network)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

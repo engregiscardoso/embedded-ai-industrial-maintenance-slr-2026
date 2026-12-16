@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study compares ML models (XGBoost, RF, SVM, LSTM, ANN) for predictive maintenance on IIoT sensor data, which meets C1 to C3. However, it never deploys or runs inference on embedded or edge hardware; edge computing is mentioned only as future work, and inference time is reported only qualitatively (fast/slow). The strict reading is that the embedded/edge focus is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "critical industrial machinery (unspecified; jet engine model mentioned)",
+  "sensors": "vibration, temperature, pressure sensors (models NR)",
+  "signals": "vibration, temperature, pressure time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "605",
+  "title": "enhancing predictive maintenance in industrial iot: comparative analysis of machine learning models for fault detection and performance optimization",
+  "file": "enhancing predictive maintenance in industrial iot comparative analysis of machine learning models for fault detection a.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. Introduction",
+    "method: III. Methodology",
+    "results: IV. Comparative Analysis of Machine Learning Models",
+    "conclusion: V. Conclusion"
+  ],
+  "chars_sent": 12497,
+  "truncated": false,
+  "input_tokens": 5586,
+  "output_tokens": 355,
+  "usage": {
+    "input_tokens": 5586,
+    "output_tokens": 355,
+    "estimated_cost_usd": 0.014722,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study compares ML models (XGBoost, RF, SVM, LSTM, ANN) for predictive maintenance on IIoT sensor data, which meets C1 to C3. However, it never deploys or runs inference on embedded or edge hardware; edge computing is mentioned only as future work, and inference time is reported only qualitatively (fast/slow). The strict reading is that the embedded/edge focus is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"critical industrial machinery (unspecified; jet engine model mentioned)\",\"sensors\":\"vibration, temperature, pressure sensors (models NR)\",\"signals\":\"vibration, temperature, pressure time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

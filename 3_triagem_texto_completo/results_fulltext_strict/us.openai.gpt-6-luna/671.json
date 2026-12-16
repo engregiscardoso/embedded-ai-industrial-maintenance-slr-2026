@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates implemented ML models for predicting downtime of machines at a semiconductor manufacturing facility using facility-derived operational data. Its deployment architecture explicitly places trained-model inference on edge devices; the text does not identify an edge device actually used in experiments.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Semiconductor manufacturing machines, including lithography systems, etching equipment, and inspection tools",
+  "sensors": "Temperature, pressure, vibration, and electrical current are listed as dataset variables; specific sensor models NR",
+  "signals": "Machine downtime records; temperature, pressure, vibration, and electrical current are listed as dataset variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:26-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "671",
+  "title": "predictive maintenance in semiconductor manufacturing: comparative analysis of machine learning models for downtime reduction",
+  "file": "predictive maintenance in semiconductor manufacturing comparative analysis of machine learning models for downtime reduction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Result",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 75844,
+  "truncated": false,
+  "input_tokens": 16007,
+  "output_tokens": 1227,
+  "usage": {
+    "input_tokens": 16007,
+    "output_tokens": 1227,
+    "estimated_cost_usd": 0.002214,
+    "latency_s": 10.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates implemented ML models for predicting downtime of machines at a semiconductor manufacturing facility using facility-derived operational data. Its deployment architecture explicitly places trained-model inference on edge devices; the text does not identify an edge device actually used in experiments.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Semiconductor manufacturing machines, including lithography systems, etching equipment, and inspection tools\",\"sensors\":\"Temperature, pressure, vibration, and electrical current are listed as dataset variables; specific sensor models NR\",\"signals\":\"Machine downtime records; temperature, pressure, vibration, and electrical current are listed as dataset variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

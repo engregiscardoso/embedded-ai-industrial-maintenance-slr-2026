@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The proposed IoT architecture explicitly transmits sensor data via Wi-Fi controllers to the cloud, where trained ML models perform cleaning, analysis, RUL estimation and failure prediction. Mentions of TinyML/edge and Edge Impulse are generic or pertain to an unrelated traffic-prediction example and do not show local inference for the PdM models.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing, textile knitting machine, electrical panel, conveyor",
+  "sensors": "temperature, vibration, current, voltage, oil/gas level",
+  "signals": "vibration, current, voltage, temperature, time-series",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:30:22-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "419",
+  "title": "d2pdm:data-driven predictive maintenance - comparative evaluation of ml algorithms in industrial automation",
+  "file": "d2pdmdata-driven predictive maintenance - comparative evaluation of ml algorithms in industrial automation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED WORK",
+    "results: IV. RESULT ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 21166,
+  "truncated": false,
+  "input_tokens": 4946,
+  "output_tokens": 5577,
+  "usage": {
+    "input_tokens": 4946,
+    "output_tokens": 5577,
+    "estimated_cost_usd": 0.047689,
+    "latency_s": 36.7
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The proposed IoT architecture explicitly transmits sensor data via Wi-Fi controllers to the cloud, where trained ML models perform cleaning, analysis, RUL estimation and failure prediction. Mentions of TinyML/edge and Edge Impulse are generic or pertain to an unrelated traffic-prediction example and do not show local inference for the PdM models.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing, textile knitting machine, electrical panel, conveyor\",\n  \"sensors\": \"temperature, vibration, current, voltage, oil/gas level\",\n  \"signals\": \"vibration, current, voltage, temperature, time-series\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

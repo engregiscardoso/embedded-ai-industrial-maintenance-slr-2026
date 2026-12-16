@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets Industry 4.0 manufacturing machinery and implements a CNN-BLSTM model that is trained and evaluated for multi-class fault diagnosis/prognosis (permanent, intermittent, transient) on the real MIMII industrial machine-sound dataset, making predictive maintenance the central evaluated contribution. C4 is unreported rather than contradicted, C5 uses a public real-machine dataset, and the venue is a 2024 English journal article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "actuators, compressors, sliding rails, turbines",
+  "sensors": "NR",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:44:59-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "947",
+  "title": "machine learning based fault-oriented predictive maintenance in industry 4.0",
+  "file": "machine learning based fault-oriented predictive maintenance in industry 40.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 CNN and BLSTM",
+    "method: 4 Proposed strategy",
+    "results: 5 Evaluation report",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 34448,
+  "truncated": false,
+  "input_tokens": 8366,
+  "output_tokens": 2970,
+  "usage": {
+    "input_tokens": 8366,
+    "output_tokens": 2970,
+    "estimated_cost_usd": 0.038007,
+    "latency_s": 18.7
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper targets Industry 4.0 manufacturing machinery and implements a CNN-BLSTM model that is trained and evaluated for multi-class fault diagnosis/prognosis (permanent, intermittent, transient) on the real MIMII industrial machine-sound dataset, making predictive maintenance the central evaluated contribution. C4 is unreported rather than contradicted, C5 uses a public real-machine dataset, and the venue is a 2024 English journal article.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"actuators, compressors, sliding rails, turbines\",\n \"sensors\": \"NR\",\n \"signals\": \"acoustic\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

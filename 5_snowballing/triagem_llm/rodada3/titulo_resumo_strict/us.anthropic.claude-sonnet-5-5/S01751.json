@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies DARTS-designed neural networks to fault diagnosis of cascaded H-bridge multilevel inverters. It reports edge deployment on a Jetson Orin Nano with low-latency inference. The abstract does not say whether the data are real or simulated, so C5 is NR, which does not exclude the paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin Nano",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Cascaded H-bridge multilevel inverter (power semiconductor devices)",
+  "sensors": "NR",
+  "signals": "NR (likely inverter output voltage/current)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:26:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1918,
+  "output_tokens": 333,
+  "article_id": "S01751",
+  "doi": "10.3390/ai7060208",
+  "title": "Multilevel Inverter Fault Diagnosis Using Differentiable Architecture Search for Edge Deployment",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies DARTS-designed neural networks to fault diagnosis of cascaded H-bridge multilevel inverters. It reports edge deployment on a Jetson Orin Nano with low-latency inference. The abstract does not say whether the data are real or simulated, so C5 is NR, which does not exclude the paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Orin Nano\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Cascaded H-bridge multilevel inverter (power semiconductor devices)\",\"sensors\":\"NR\",\"signals\":\"NR (likely inverter output voltage/current)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

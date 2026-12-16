@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A 1D-CNN classifies BLDC motor faults (normal, imbalance, misalignment, bearing wear) from accelerometer data collected on an experimental bench, and inference runs locally on a Raspberry Pi 4. Predictive maintenance is the central focus and the data are real bench measurements. The paper gives few quantitative details (about 92% accuracy, no latency figures), but no criterion is clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (with ADXL345 accelerometer, OLED display)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BLDC motor (imbalance, misalignment, bearing wear)",
+  "sensors": "ADXL345 tri-axial accelerometer",
+  "signals": "vibration (time-domain, X/Y/Z axes)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:45:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00743",
+  "title": "vibration-based predictive maintenance for motors using edge ai",
+  "file": "S00743 - vibration-based predictive maintenance for motors using edge ai.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROBLEM STATEMENT",
+    "method: IV. SYSTEM ARCHITECTURE",
+    "method: V. CNN MODEL AND DATA PROCESSING METHODOLOGY",
+    "results: VI. RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 20314,
+  "truncated": false,
+  "input_tokens": 8496,
+  "output_tokens": 398,
+  "usage": {
+    "input_tokens": 8496,
+    "output_tokens": 398,
+    "estimated_cost_usd": 0.020972,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A 1D-CNN classifies BLDC motor faults (normal, imbalance, misalignment, bearing wear) from accelerometer data collected on an experimental bench, and inference runs locally on a Raspberry Pi 4. Predictive maintenance is the central focus and the data are real bench measurements. The paper gives few quantitative details (about 92% accuracy, no latency figures), but no criterion is clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (with ADXL345 accelerometer, OLED display)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BLDC motor (imbalance, misalignment, bearing wear)\",\"sensors\":\"ADXL345 tri-axial accelerometer\",\"signals\":\"vibration (time-domain, X/Y/Z axes)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies deep learning anomaly detection to real thermal images from an operational CSP plant, supporting maintenance. However, the abstract never says the model runs on embedded or edge hardware; 'deployed' on unseen data is not specific enough. C1, C2, C3 and C5 are met. Because C4 is NR rather than NOT_MET, the rule would not by itself exclude, but this is a strict review and edge inference is not visible, so the record is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CSP solar receivers",
+  "sensors": "infrared cameras",
+  "signals": "thermal images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:39:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2102,
+  "output_tokens": 333,
+  "article_id": "1778",
+  "doi": "10.1145/3637528.3671623",
+  "title": "Detecting Abnormal Operations in Concentrated Solar Power Plants from Irregular Sequences of Thermal Images",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies deep learning anomaly detection to real thermal images from an operational CSP plant, supporting maintenance. However, the abstract never says the model runs on embedded or edge hardware; 'deployed' on unseen data is not specific enough. C1, C2, C3 and C5 are met. Because C4 is NR rather than NOT_MET, the rule would not by itself exclude, but this is a strict review and edge inference is not visible, so the record is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CSP solar receivers\",\"sensors\":\"infrared cameras\",\"signals\":\"thermal images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

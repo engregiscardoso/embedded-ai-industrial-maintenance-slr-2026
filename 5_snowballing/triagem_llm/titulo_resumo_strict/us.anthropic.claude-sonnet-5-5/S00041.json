@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A CNN-based prognosis system for fault detection in machining is deployed on a fog layer, so inference runs locally near the shop floor, with training in the cloud. It was validated in a UK machining company, which gives real industrial data. Maintenance is the focus through prognosis and fault detection, though it is paired with process optimization.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (fog layer nodes, unspecified)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "machining process / machine tools (UK machining company)",
+  "sensors": "NR",
+  "signals": "monitored machining signals (unspecified)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:07:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2005,
+  "output_tokens": 317,
+  "article_id": "S00041",
+  "doi": "10.1016/j.jmsy.2019.05.003",
+  "title": "Fog computing and convolutional neural network enabled prognosis for machining process optimization",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A CNN-based prognosis system for fault detection in machining is deployed on a fog layer, so inference runs locally near the shop floor, with training in the cloud. It was validated in a UK machining company, which gives real industrial data. Maintenance is the focus through prognosis and fault detection, though it is paired with process optimization.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (fog layer nodes, unspecified)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"machining process / machine tools (UK machining company)\",\"sensors\":\"NR\",\"signals\":\"monitored machining signals (unspecified)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C4",
+  "justification": "The paper addresses process monitoring and fault detection in IIoT clusters (penicillin fermentation, multiphase flow), which is not equipment maintenance or health monitoring. Experiments ran on a GPU server with no embedded or edge hardware, and the 'edge' appears only as a conceptual federated client tier. Maintenance is not the central focus, and edge inference is not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (experiments on server with Xeon CPU and RTX2080Ti GPUs)",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "penicillin fermentation process; multiphase flow facility",
+  "sensors": "NR (process variables, 24 variables via Delta V SCADA)",
+  "signals": "process variables (flow rates, levels, etc.)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00196",
+  "title": "federated episodic learning to extrapolate unseen from seen conditions for industrial iot monitoring",
+  "file": "S00196 - federated episodic learning to extrapolate unseen from seen conditions for industrial iot monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. CASE STUDY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 61871,
+  "truncated": false,
+  "input_tokens": 24224,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 24224,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.052308,
+    "latency_s": 4.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C4\",\"justification\":\"The paper addresses process monitoring and fault detection in IIoT clusters (penicillin fermentation, multiphase flow), which is not equipment maintenance or health monitoring. Experiments ran on a GPU server with no embedded or edge hardware, and the 'edge' appears only as a conceptual federated client tier. Maintenance is not the central focus, and edge inference is not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (experiments on server with Xeon CPU and RTX2080Ti GPUs)\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"penicillin fermentation process; multiphase flow facility\",\"sensors\":\"NR (process variables, 24 variables via Delta V SCADA)\",\"signals\":\"process variables (flow rates, levels, etc.)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

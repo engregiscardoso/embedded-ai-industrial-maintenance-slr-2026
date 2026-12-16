@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study develops and evaluates a trained Perceiver IO model for anomaly detection on real vibration recordings from railway switches and crossings, with predictive maintenance as the application. It specifies that the encoder and anomaly detector perform on-device inference at the edge; although hardware testing is future work, this explicit edge-inference design meets C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Arduino Nano 33 BLE Sense Rev2 is proposed for future testing, not reported as used)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Railway switches and crossing systems",
+  "sensors": "Accelerometers; model NR",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:25-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "719",
+  "title": "perceiver io model for efficient vibration signal compression and anomaly detection",
+  "file": "Perceiver_IO_Model_for_Efficient_Vibration_Signal_Compression_and_Anomaly_Detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 50110,
+  "truncated": false,
+  "input_tokens": 10657,
+  "output_tokens": 723,
+  "usage": {
+    "input_tokens": 10657,
+    "output_tokens": 723,
+    "estimated_cost_usd": 0.001427,
+    "latency_s": 6.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study develops and evaluates a trained Perceiver IO model for anomaly detection on real vibration recordings from railway switches and crossings, with predictive maintenance as the application. It specifies that the encoder and anomaly detector perform on-device inference at the edge; although hardware testing is future work, this explicit edge-inference design meets C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Arduino Nano 33 BLE Sense Rev2 is proposed for future testing, not reported as used)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Railway switches and crossing systems\",\"sensors\":\"Accelerometers; model NR\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

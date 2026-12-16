@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study uses a SOM deployed on a C2000 microcontroller for abnormal-condition detection in induction motors. The text states that simulations (MATLAB/Simulink) were used to collect data and train the SOM for the proof of concept, and the induction motor results are simulation-only. The only real data shown is a DC motor under normal operation. C5 is therefore NOT_MET, and C2 is weak because there is no real fault validation or maintenance evaluation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Texas Instruments C2000 TMS320F28379D LaunchPad",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Induction motor (AC) and DC motor",
+  "sensors": "NR (analog channels of the C2000 for DC motor data)",
+  "signals": "Rotor speed, phase currents, voltage, electromagnetic torque",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:47:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00853",
+  "title": "a low-cost microcontroller-based normal and abnormal conditions classification model for induction motors using self-organizing feature maps (sofm)",
+  "file": "S00853 - a low-cost microcontroller-based normal and abnormal conditions classification model for induction motors using self-organizing feature maps (sofm).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Electric AC Machines and SOM",
+    "results: 3. Results",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 58793,
+  "truncated": false,
+  "input_tokens": 21563,
+  "output_tokens": 396,
+  "usage": {
+    "input_tokens": 21563,
+    "output_tokens": 396,
+    "estimated_cost_usd": 0.047086,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study uses a SOM deployed on a C2000 microcontroller for abnormal-condition detection in induction motors. The text states that simulations (MATLAB/Simulink) were used to collect data and train the SOM for the proof of concept, and the induction motor results are simulation-only. The only real data shown is a DC motor under normal operation. C5 is therefore NOT_MET, and C2 is weak because there is no real fault validation or maintenance evaluation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Texas Instruments C2000 TMS320F28379D LaunchPad\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Induction motor (AC) and DC motor\",\"sensors\":\"NR (analog channels of the C2000 for DC motor data)\",\"signals\":\"Rotor speed, phase currents, voltage, electromagnetic torque\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

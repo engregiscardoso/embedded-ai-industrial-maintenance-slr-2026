@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper targets predictive maintenance of industrial electric motors (fault classification and RUL) using the RGVBN model, which was implemented and compared against baselines. It states that inference runs locally on an Edge-AI controller and reports edge CPU, memory and latency figures. Validation uses the public EMCoM dataset, which is described as real data. The edge hardware is not specified, and the training location is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (generic Edge-AI controller)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "electric motor",
+  "sensors": "vibration, acoustic, current and temperature sensors (models NR)",
+  "signals": "vibration, acoustic, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:30:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00528",
+  "title": "an edge-ai and iot framework for electric motor predictive maintenance using rgvbn-based sensor fusion and rul prediction",
+  "file": "S00528 - an edge-ai and iot framework for electric motor predictive maintenance using rgvbn-based sensor fusion and rul prediction.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULT AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 32321,
+  "truncated": false,
+  "input_tokens": 11761,
+  "output_tokens": 355,
+  "usage": {
+    "input_tokens": 11761,
+    "output_tokens": 355,
+    "estimated_cost_usd": 0.027072,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper targets predictive maintenance of industrial electric motors (fault classification and RUL) using the RGVBN model, which was implemented and compared against baselines. It states that inference runs locally on an Edge-AI controller and reports edge CPU, memory and latency figures. Validation uses the public EMCoM dataset, which is described as real data. The edge hardware is not specified, and the training location is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (generic Edge-AI controller)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"electric motor\",\"sensors\":\"vibration, acoustic, current and temperature sensors (models NR)\",\"signals\":\"vibration, acoustic, current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

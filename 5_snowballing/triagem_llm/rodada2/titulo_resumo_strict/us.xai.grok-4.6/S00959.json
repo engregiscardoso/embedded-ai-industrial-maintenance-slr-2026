@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract addresses industrial PMSM bearing fault detection with implemented ML models (XGBoost, LightGBM, CatBoost) validated on the real Paderborn University Bearing Dataset and explicitly proposes an edge–fog–cloud architecture focused on an edge-based solution. C1–C3 are therefore met and C4–C6 are not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "PMSM bearing",
+  "sensors": "motor current",
+  "signals": "current (FFT harmonics, Hilbert envelope)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T21:40:43-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1145,
+  "output_tokens": 2041,
+  "article_id": "S00959",
+  "doi": "10.3390/machines13050357",
+  "title": "Streamlined Bearing Fault Detection Using Artificial Intelligence in Permanent Magnet Synchronous Motors",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The abstract addresses industrial PMSM bearing fault detection with implemented ML models (XGBoost, LightGBM, CatBoost) validated on the real Paderborn University Bearing Dataset and explicitly proposes an edge–fog–cloud architecture focused on an edge-based solution. C1–C3 are therefore met and C4–C6 are not violated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"PMSM bearing\",\n  \"sensors\": \"motor current\",\n  \"signals\": \"current (FFT harmonics, Hilbert envelope)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

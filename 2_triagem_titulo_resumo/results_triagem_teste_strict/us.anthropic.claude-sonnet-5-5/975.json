@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The paper presents a digital twin framework for a cobot that claims 'machine health monitoring'. Its evaluation only compares predicted and real joint positions and TCP, which is twinning accuracy and not fault detection, diagnosis or prognosis. Maintenance is therefore not the central evaluated focus. ML/ANN models and edge computing are mentioned, but the abstract gives no detail on them.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "collaborative robot UR10e with RG2 gripper",
+  "sensors": "RealSense D435 depth camera, SICK PIM50 inspection camera, cobot joint sensors",
+  "signals": "joint positions, TCP, images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:24:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1981,
+  "output_tokens": 359,
+  "article_id": "975",
+  "doi": "10.1007/978-981-97-1868-9_74",
+  "title": "a digital twin implementation framework for a collaborative robot based on iso 23247",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The paper presents a digital twin framework for a cobot that claims 'machine health monitoring'. Its evaluation only compares predicted and real joint positions and TCP, which is twinning accuracy and not fault detection, diagnosis or prognosis. Maintenance is therefore not the central evaluated focus. ML/ANN models and edge computing are mentioned, but the abstract gives no detail on them.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"NR\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"collaborative robot UR10e with RG2 gripper\",\"sensors\":\"RealSense D435 depth camera, SICK PIM50 inspection camera, cobot joint sensors\",\"signals\":\"joint positions, TCP, images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

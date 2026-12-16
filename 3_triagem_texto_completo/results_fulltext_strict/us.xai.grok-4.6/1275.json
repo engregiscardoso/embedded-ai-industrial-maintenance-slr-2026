@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper presents a methodology and experimental case study whose central focus is predictive maintenance (bearing fault diagnosis/prognosis) on a physical industrial-style test bench. An ANN classifier is actually trained and evaluated on real acceleration/speed measurements. Inference hardware is not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearing (6205-Z), motor, pump",
+  "sensors": "accelerometer (vibration); speed measurement (unspecified)",
+  "signals": "vibration (acceleration), speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:27:44-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1275",
+  "title": "method of implementing maintenance 4.0 in industry-a case study of an industrial system",
+  "file": "method of implementing maintenance 40 in industry-a case study of an industrial system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHODOLOGY",
+    "method: 3. PROJECT ARCHITECTURE",
+    "method: 4. CASE STUDY",
+    "results: 5. RESULT AND INTERPRETATION",
+    "conclusion: 6. CONCLUSIONS"
+  ],
+  "chars_sent": 29904,
+  "truncated": false,
+  "input_tokens": 7881,
+  "output_tokens": 5088,
+  "usage": {
+    "input_tokens": 7881,
+    "output_tokens": 5088,
+    "estimated_cost_usd": 0.050919,
+    "latency_s": 35.0
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper presents a methodology and experimental case study whose central focus is predictive maintenance (bearing fault diagnosis/prognosis) on a physical industrial-style test bench. An ANN classifier is actually trained and evaluated on real acceleration/speed measurements. Inference hardware is not reported.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"bearing (6205-Z), motor, pump\",\n \"sensors\": \"accelerometer (vibration); speed measurement (unspecified)\",\n \"signals\": \"vibration (acceleration), speed\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

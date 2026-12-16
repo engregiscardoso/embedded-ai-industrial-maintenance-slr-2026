@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper proposes a lightweight CNN for bearing fault diagnosis and validates it on the CWRU dataset and a laboratory test bench, so C1, C2, C3 and C5 are met. However, training and testing were run only on an Intel Core i5 laptop CPU, and no edge, embedded, or constrained-hardware deployment is described. \"Lightweight\" refers only to parameter count. Under the criteria, NR on C4 is not an exclusion reason, but the text gives no sign of any embedded inference. Because the review is specifically about Embedded/Edge AI, the paper is excluded for lacking the embedded focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (rotating machinery)",
+  "sensors": "accelerometer (IMI601A11 in lab; CWRU drive-end accelerometer)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01338",
+  "title": "a novel multiscale lightweight fault diagnosis model based on the idea of adversarial learning",
+  "file": "S01338 - a novel multiscale lightweight fault diagnosis model based on the idea of adversarial learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED MULTISCALE LIGHTWEIGHT FAULT DIAGNOSIS METHOD",
+    "method: IV. EXPERIMENTAL VERIFICATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 48659,
+  "truncated": false,
+  "input_tokens": 17938,
+  "output_tokens": 422,
+  "usage": {
+    "input_tokens": 17938,
+    "output_tokens": 422,
+    "estimated_cost_usd": 0.040096,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper proposes a lightweight CNN for bearing fault diagnosis and validates it on the CWRU dataset and a laboratory test bench, so C1, C2, C3 and C5 are met. However, training and testing were run only on an Intel Core i5 laptop CPU, and no edge, embedded, or constrained-hardware deployment is described. \\\"Lightweight\\\" refers only to parameter count. Under the criteria, NR on C4 is not an exclusion reason, but the text gives no sign of any embedded inference. Because the review is specifically about Embedded/Edge AI, the paper is excluded for lacking the embedded focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (rotating machinery)\",\"sensors\":\"accelerometer (IMI601A11 in lab; CWRU drive-end accelerometer)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

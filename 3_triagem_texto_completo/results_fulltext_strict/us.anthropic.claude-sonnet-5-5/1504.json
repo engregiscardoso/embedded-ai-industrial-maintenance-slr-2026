@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about fault diagnosis (maintenance) on industrial vibration data using traditional ML classifiers (C1-C3 met) and public bench datasets (CWRU, MAFAULDA). However, all experiments ran on an M1 laptop-class CPU. Edge deployment is only suggested as a possibility and future work, and no embedded or edge device was used, so C4 is not met in practice.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (experiments on an M1 quad-core processor with 16 GB RAM)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU) and rotating machinery fault simulator (MAFAULDA)",
+  "sensors": "accelerometers (CWRU); vibration, acoustic and tachometer sensors (MAFAULDA)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1504",
+  "title": "Adaptive Segmentation of IIoT Time Series Data via Change Point Detection for Machinery Fault Classification",
+  "file": "adaptive segmentation of iiot time series data via change point detection for machinery fault classification.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. NUMERICAL EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 39112,
+  "truncated": false,
+  "input_tokens": 14285,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 14285,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.03244,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about fault diagnosis (maintenance) on industrial vibration data using traditional ML classifiers (C1-C3 met) and public bench datasets (CWRU, MAFAULDA). However, all experiments ran on an M1 laptop-class CPU. Edge deployment is only suggested as a possibility and future work, and no embedded or edge device was used, so C4 is not met in practice.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (experiments on an M1 quad-core processor with 16 GB RAM)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU) and rotating machinery fault simulator (MAFAULDA)\",\"sensors\":\"accelerometers (CWRU); vibration, acoustic and tachometer sensors (MAFAULDA)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

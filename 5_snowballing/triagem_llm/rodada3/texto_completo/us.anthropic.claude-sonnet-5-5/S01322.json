@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ESP32 node only acquires the signal, computes the FFT and extracts harmonic features. The logistic regression and neural network were trained and run in Python/Keras on the data sent to the cloud, so ML inference does not run on the embedded device. This fails C4 (edge part is only acquisition and pre-processing).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller with MMA8451Q accelerometer (FFT and feature extraction only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "BLDC electric bicycle motor (350 W) on an experimental apparatus with unbalance, load and obstruction faults",
+  "sensors": "NXP MMA8451Q triaxial MEMS accelerometer; LM393 infrared optocoupler speed sensor",
+  "signals": "vibration (acceleration FFT harmonics), rotation speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01322",
+  "title": "low-cost mems accelerometer network for rotating machine vibration diagnostics",
+  "file": "S01322 - low-cost mems accelerometer network for rotating machine vibration diagnostics.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: Experimental Apparatus",
+    "results: Experimental Results",
+    "conclusion: Conclusion"
+  ],
+  "chars_sent": 29584,
+  "truncated": false,
+  "input_tokens": 11783,
+  "output_tokens": 402,
+  "usage": {
+    "input_tokens": 11783,
+    "output_tokens": 402,
+    "estimated_cost_usd": 0.027586,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ESP32 node only acquires the signal, computes the FFT and extracts harmonic features. The logistic regression and neural network were trained and run in Python/Keras on the data sent to the cloud, so ML inference does not run on the embedded device. This fails C4 (edge part is only acquisition and pre-processing).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 microcontroller with MMA8451Q accelerometer (FFT and feature extraction only)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BLDC electric bicycle motor (350 W) on an experimental apparatus with unbalance, load and obstruction faults\",\"sensors\":\"NXP MMA8451Q triaxial MEMS accelerometer; LM393 infrared optocoupler speed sensor\",\"signals\":\"vibration (acceleration FFT harmonics), rotation speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

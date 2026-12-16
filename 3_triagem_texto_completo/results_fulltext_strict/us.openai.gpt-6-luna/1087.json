@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study predicts remaining life of a CNC tap for industrial maintenance, trains and evaluates an AT-LSTM model, and deploys inference on a Linux-based edge controller. Validation uses spindle-load data collected from a physical FANUC CNC machine, and the article is presented as a 2024 IEEE conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Linux-based edge controller; hardware components listed include 4G DTU, Wi-Fi, acquisition ports, and ESP07S module",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine tool, specifically T11 tap",
+  "sensors": "NR (spindle-load data obtained via the CNC machine Ethernet port; no invasive sensor installed)",
+  "signals": "spindle load",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:12:12-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1087",
+  "title": "tool remaining life prediction based on edge computing and at-lstm recurrent neural network",
+  "file": "Tool_remaining_life_prediction_based_on_edge_computing_and_AT-LSTM_recurrent_neural_network.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PREDICTION MODEL OF TOOL REMAINING USEFUL LIFE",
+    "results: III. EXPERIMENTS & ANALYSIS",
+    "results: IV. DISCUSSION"
+  ],
+  "chars_sent": 17362,
+  "truncated": false,
+  "input_tokens": 4417,
+  "output_tokens": 459,
+  "usage": {
+    "input_tokens": 4417,
+    "output_tokens": 459,
+    "estimated_cost_usd": 0.000671,
+    "latency_s": 4.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study predicts remaining life of a CNC tap for industrial maintenance, trains and evaluates an AT-LSTM model, and deploys inference on a Linux-based edge controller. Validation uses spindle-load data collected from a physical FANUC CNC machine, and the article is presented as a 2024 IEEE conference paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Linux-based edge controller; hardware components listed include 4G DTU, Wi-Fi, acquisition ports, and ESP07S module\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine tool, specifically T11 tap\",\"sensors\":\"NR (spindle-load data obtained via the CNC machine Ethernet port; no invasive sensor installed)\",\"signals\":\"spindle load\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

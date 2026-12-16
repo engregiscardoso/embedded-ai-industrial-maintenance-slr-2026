@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "Title indicates edge-based industrial systems with FL (CFL, FedPer, AC-PFL) using LSTM for RUL prediction to optimize maintenance (C1-C3 MET). Abstract evaluates on C-MAPSS FD004 turbofan engine dataset, which is simulated/synthetic data, violating C5. No hardware details given for embedded/edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T18:13:48-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1301,
+  "output_tokens": 227,
+  "article_id": "630",
+  "doi": "10.1109/ICCIT68739.2025.11491433",
+  "title": "adaptive clustered personalized federated learning for non-iid remaining useful life prediction in edge-based industrial systems",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5 (NOT_MET)\",\n  \"justification\": \"Title indicates edge-based industrial systems with FL (CFL, FedPer, AC-PFL) using LSTM for RUL prediction to optimize maintenance (C1-C3 MET). Abstract evaluates on C-MAPSS FD004 turbofan engine dataset, which is simulated/synthetic data, violating C5. No hardware details given for embedded/edge inference.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"edge\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"turbofan engine\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

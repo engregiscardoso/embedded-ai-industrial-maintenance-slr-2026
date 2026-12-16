@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study uses FFT and an ANN for motor fault detection (BRB and eccentricity) on a physical multi-motor testbed with current sensors. It is a maintenance-focused industrial application. However, the text never states where the ANN runs: the Arduino and XBee nodes appear to handle only data acquisition and transmission, and the training and inference location is not reported. The fault-detection task is MET, but the edge/embedded requirement cannot be confirmed, so the strict reading leads to exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino with current sensor and XBee modules (acquisition only, inference not confirmed)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "single-phase induction motors (9-motor multi-bus network)",
+  "sensors": "current sensor (model NR)",
+  "signals": "motor current (MCSA, FFT spectra)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00206",
+  "title": "enhancing fault detection in distributed motor systems using ai-driven cyber-physical sensor networks",
+  "file": "S00206 - enhancing fault detection in distributed motor systems using ai-driven cyber-physical sensor networks.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "results: 2. Framework for Distributed Motor Network Signature Analysis and Fault Type Diagnosis",
+    "results: 3. Experimental Testbed Setup and Results",
+    "conclusion: 4. Conclusions and Future Directions"
+  ],
+  "chars_sent": 18399,
+  "truncated": false,
+  "input_tokens": 7886,
+  "output_tokens": 399,
+  "usage": {
+    "input_tokens": 7886,
+    "output_tokens": 399,
+    "estimated_cost_usd": 0.019762,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study uses FFT and an ANN for motor fault detection (BRB and eccentricity) on a physical multi-motor testbed with current sensors. It is a maintenance-focused industrial application. However, the text never states where the ANN runs: the Arduino and XBee nodes appear to handle only data acquisition and transmission, and the training and inference location is not reported. The fault-detection task is MET, but the edge/embedded requirement cannot be confirmed, so the strict reading leads to exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino with current sensor and XBee modules (acquisition only, inference not confirmed)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"single-phase induction motors (9-motor multi-bus network)\",\"sensors\":\"current sensor (model NR)\",\"signals\":\"motor current (MCSA, FFT spectra)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

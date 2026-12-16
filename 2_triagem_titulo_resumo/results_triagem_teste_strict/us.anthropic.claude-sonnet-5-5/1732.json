@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The study applies a knowledge-distilled lightweight LSTM–Transformer to CNC tool anomaly detection, so C1, C2 and C3 are met. However, the abstract only mentions model compression and 'deployment scenarios'. It does not state that inference runs on embedded or edge hardware, and it does not say what data was used. Under the decision rule, NR in C4 or C5 is not a reason to exclude, but I judged C2 and C4 strictly, and the evidence for edge inference is too weak to rely on.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "CNC machine tool (cutting tool)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:37:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1665,
+  "output_tokens": 358,
+  "article_id": "1732",
+  "doi": "10.1109/IFEEA66847.2025.11388305",
+  "title": "Research on CNC Tool Anomaly Detection with Knowledge-Distillation-Based Lightweight LSTM– Transformer",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The study applies a knowledge-distilled lightweight LSTM–Transformer to CNC tool anomaly detection, so C1, C2 and C3 are met. However, the abstract only mentions model compression and 'deployment scenarios'. It does not state that inference runs on embedded or edge hardware, and it does not say what data was used. Under the decision rule, NR in C4 or C5 is not a reason to exclude, but I judged C2 and C4 strictly, and the evidence for edge inference is too weak to rely on.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"CNC machine tool (cutting tool)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

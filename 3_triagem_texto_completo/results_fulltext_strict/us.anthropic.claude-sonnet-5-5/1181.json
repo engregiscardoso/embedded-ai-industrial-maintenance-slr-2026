@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies unsupervised ML (IQR, Isolation Forest, Elliptic Envelope) to real sensor data from an e-coating plant for anomaly detection. However, it never mentions edge, embedded or on-device inference, and models were trained and tested offline. Maintenance is only a future application, so C2 is weak. Since C4 is not shown, the paper cannot be included.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "e-coating plant (ultrafiltration, circulation/heating radiator, paint tank)",
+  "sensors": "flowmeter FM1, pressure sensors PE1-PE4, temperature sensors TP1-TP2",
+  "signals": "flow, pressure, temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:52:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1181",
+  "title": "unsupervised machine learning approach for anomaly detection in e-coating plant",
+  "file": "unsupervised machine learning approach for anomaly detection in e-coating plant.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PLANT DESCRIPTION",
+    "method: IV. UNSUPERVISED MACHINE LEARNING ALGORITHMS FOR DETECTING PLANT ANOMALIES",
+    "method: V. COMPARISON OF THE ANOMALY DETECTION CAPABILITIES OF EACH OF THE ALGORITHMS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 20915,
+  "truncated": false,
+  "input_tokens": 8574,
+  "output_tokens": 369,
+  "usage": {
+    "input_tokens": 8574,
+    "output_tokens": 369,
+    "estimated_cost_usd": 0.020838,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies unsupervised ML (IQR, Isolation Forest, Elliptic Envelope) to real sensor data from an e-coating plant for anomaly detection. However, it never mentions edge, embedded or on-device inference, and models were trained and tested offline. Maintenance is only a future application, so C2 is weak. Since C4 is not shown, the paper cannot be included.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"e-coating plant (ultrafiltration, circulation/heating radiator, paint tank)\",\"sensors\":\"flowmeter FM1, pressure sensors PE1-PE4, temperature sensors TP1-TP2\",\"signals\":\"flow, pressure, temperature\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

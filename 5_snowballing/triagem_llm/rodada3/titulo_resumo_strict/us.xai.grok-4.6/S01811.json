@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The work targets pump-valve diagnosis in a steelmaking circulating-water plant, implements PCX-Net with reported field metrics versus a Transformer baseline, and deploys an INT8 edge model (420 KB, 29.6 ms P95) on real same-site industrial windows plus online records.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "pump-valve stations (circulating-water pumps)",
+  "sensors": "vibration, current, temperature, pressure, acoustic, PLC state",
+  "signals": "vibration, current, temperature, pressure, acoustic, PLC state",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T19:15:13-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1183,
+  "output_tokens": 1450,
+  "article_id": "S01811",
+  "doi": "10.1117/12.3132356",
+  "title": "Anomaly detection and explainable intelligent diagnosis for multisource measurement and control signals via physical-consistency-aware edge networks",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The work targets pump-valve diagnosis in a steelmaking circulating-water plant, implements PCX-Net with reported field metrics versus a Transformer baseline, and deploys an INT8 edge model (420 KB, 29.6 ms P95) on real same-site industrial windows plus online records.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"pump-valve stations (circulating-water pumps)\",\n \"sensors\": \"vibration, current, temperature, pressure, acoustic, PLC state\",\n \"signals\": \"vibration, current, temperature, pressure, acoustic, PLC state\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

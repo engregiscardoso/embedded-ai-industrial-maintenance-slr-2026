@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A physical induction-motor test bench is used for predictive-maintenance fault and anomaly detection, with SVM and RF actually trained and evaluated on real vibration data. The Raspberry Pi 3B is described as an edge device for model deployment, so C4 is accepted as MET even though on-device inference is not explicitly evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 3B with MPU-6050",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (1 hp, 0.75 kW, 2800 rpm) with induced imbalance and looseness",
+  "sensors": "MPU-6050 tri-axis accelerometer (300 Hz sampling)",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00274",
+  "title": "supervised learning approaches for vibration analysis and anomaly detection in rotating machines",
+  "file": "S00274 - supervised learning approaches for vibration analysis and anomaly detection in rotating machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SOFTWARE AND HARDWARE MODEL",
+    "method: IV. PROPOSED METHODOLOGY",
+    "results: V. PERFORMANCE ANALYSIS AND RESULTS TABLE III",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 17639,
+  "truncated": false,
+  "input_tokens": 7914,
+  "output_tokens": 369,
+  "usage": {
+    "input_tokens": 7914,
+    "output_tokens": 369,
+    "estimated_cost_usd": 0.019518,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A physical induction-motor test bench is used for predictive-maintenance fault and anomaly detection, with SVM and RF actually trained and evaluated on real vibration data. The Raspberry Pi 3B is described as an edge device for model deployment, so C4 is accepted as MET even though on-device inference is not explicitly evaluated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 3B with MPU-6050\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (1 hp, 0.75 kW, 2800 rpm) with induced imbalance and looseness\",\"sensors\":\"MPU-6050 tri-axis accelerometer (300 Hz sampling)\",\"signals\":\"vibration (acceleration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

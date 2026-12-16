@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study centers on deep-learning fault prediction and fault classification for industrial chemical-process CPS, using sensory data collected at a chemical plant. Training and evaluation use a local CPU/GPU computer without a cloud server, but the text does not establish deployment on embedded or edge hardware; this is NR, not evidence that inference runs only in the cloud/server.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Chemical-plant process units; specific equipment not identified",
+  "sensors": "40 fixed sensors; models not reported",
+  "signals": "Temperature, flow rate, pressure, level, and Boolean process-state variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:16:03-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1201",
+  "title": "deep learning-based fault prediction in wireless sensor network embedded cyber-physical systems for industrial processes",
+  "file": "Deep_Learning-Based_Fault_Prediction_in_Wireless_Sensor_Network_Embedded_Cyber-Physical_Systems_for_Industrial_Processes.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CASE STUDY",
+    "method: III. MODIFIED LSTM UNIT WITH MULTI-LOOKBACK INPUTS",
+    "method: IV. THE PROPOSED CURNET",
+    "results: V. PERFORMANCE EVALUATIONS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 54336,
+  "truncated": false,
+  "input_tokens": 14341,
+  "output_tokens": 1429,
+  "usage": {
+    "input_tokens": 14341,
+    "output_tokens": 1429,
+    "estimated_cost_usd": 0.002149,
+    "latency_s": 12.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study centers on deep-learning fault prediction and fault classification for industrial chemical-process CPS, using sensory data collected at a chemical plant. Training and evaluation use a local CPU/GPU computer without a cloud server, but the text does not establish deployment on embedded or edge hardware; this is NR, not evidence that inference runs only in the cloud/server.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Chemical-plant process units; specific equipment not identified\",\"sensors\":\"40 fixed sensors; models not reported\",\"signals\":\"Temperature, flow rate, pressure, level, and Boolean process-state variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

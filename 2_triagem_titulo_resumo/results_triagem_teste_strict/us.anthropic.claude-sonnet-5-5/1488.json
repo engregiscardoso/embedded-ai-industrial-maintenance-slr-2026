@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is set in industrial logistics workshops and centers on predictive maintenance and health diagnosis. It reports a mechanism-data dual-driven model with 73.2% fault prediction accuracy, so C1-C3 are plausibly met. However, the 'edge perception' tier looks like data acquisition only, with analysis done at the platform tier (Flink), so it is unclear that inference runs on edge hardware. Under strict reading the edge inference is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "key logistics equipment in logistics workshops",
+  "sensors": "multimodal sensors (not specified)",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:27:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1896,
+  "output_tokens": 344,
+  "article_id": "1488",
+  "doi": "10.1145/3804601.3804763",
+  "title": "Research on Health Diagnosis Technology of Key Logistics Equipment Based on 5G Technology",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is set in industrial logistics workshops and centers on predictive maintenance and health diagnosis. It reports a mechanism-data dual-driven model with 73.2% fault prediction accuracy, so C1-C3 are plausibly met. However, the 'edge perception' tier looks like data acquisition only, with analysis done at the platform tier (Flink), so it is unclear that inference runs on edge hardware. Under strict reading the edge inference is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"key logistics equipment in logistics workshops\",\"sensors\":\"multimodal sensors (not specified)\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

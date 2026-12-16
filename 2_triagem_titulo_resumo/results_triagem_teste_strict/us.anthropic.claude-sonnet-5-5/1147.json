@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study predicts RUL of turbojet engines with association rules to improve CMMS software, using the NASA dataset. C1, C2 and C3 are met, but nothing in the abstract indicates edge or embedded inference; the work is CMMS software-centric. Under the stated rule, C4 NR does not by itself exclude, but the core review topic (embedded/edge AI) is not evidenced, so a strict reviewer would exclude. Strictly by the decision rule this would be INCLUDE, though the absence of any edge element makes it a weak fit.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbojet engines",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:31:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1866,
+  "output_tokens": 352,
+  "article_id": "1147",
+  "doi": "10.18280/ria.370128",
+  "title": "improving existing cmms software packages using association rules",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study predicts RUL of turbojet engines with association rules to improve CMMS software, using the NASA dataset. C1, C2 and C3 are met, but nothing in the abstract indicates edge or embedded inference; the work is CMMS software-centric. Under the stated rule, C4 NR does not by itself exclude, but the core review topic (embedded/edge AI) is not evidenced, so a strict reviewer would exclude. Strictly by the decision rule this would be INCLUDE, though the absence of any edge element makes it a weak fit.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbojet engines\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

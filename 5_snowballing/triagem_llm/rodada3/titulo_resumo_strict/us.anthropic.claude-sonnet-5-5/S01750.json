@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is on rolling bearing fault diagnosis in industrial systems with an implemented lightweight deep model, tested on three public datasets. Edge devices are mentioned only as motivation (limited resources). The abstract reports no deployment or inference on embedded hardware, only low parameter count and FLOPs, so C4 is not demonstrated. The strict rule makes this borderline, but C4 NR alone does not exclude, so the lightweight design for edge devices supports inclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:26:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1877,
+  "output_tokens": 332,
+  "article_id": "S01750",
+  "doi": "10.1109/tim.2026.3701209",
+  "title": "LMQBDANet: A Lightweight Rolling Bearing Fault Diagnosis Model With Multiscale Quadratic and Broadcast Denoising Attention",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is on rolling bearing fault diagnosis in industrial systems with an implemented lightweight deep model, tested on three public datasets. Edge devices are mentioned only as motivation (limited resources). The abstract reports no deployment or inference on embedded hardware, only low parameter count and FLOPs, so C4 is not demonstrated. The strict rule makes this borderline, but C4 NR alone does not exclude, so the lightweight design for edge devices supports inclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

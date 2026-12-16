@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NOT_MET)",
+  "justification": "The implemented RUL approach uses an exponential degradation model fitted with least squares and PCA; the text does not establish that an AI/ML model was actually implemented. Although the abstract mentions an evolutionary algorithm, its implementation is not described or evaluated in the provided sections.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Local/edge data platform (specific device not reported)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CO2 evaporator in a Greek brewery",
+  "sensors": "Metering sensors; sensor models not reported",
+  "signals": "Heated-oil outlet temperature, gasified-CO2 outlet temperature, gasified-CO2 outlet pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:46:15-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1869",
+  "title": "Cost -Oriented Predictive Maintenance using Exponential Degradation Modelling: Application on Manufacturing Industries",
+  "file": "cost -oriented predictive maintenance using exponential degradation modelling application on manufacturing industries.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. REMAINING USEFUL LIFE ESTIMATION",
+    "method: IV. CASE STUDY",
+    "results: III. COST ANALYSIS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 31362,
+  "truncated": false,
+  "input_tokens": 8202,
+  "output_tokens": 782,
+  "usage": {
+    "input_tokens": 8202,
+    "output_tokens": 782,
+    "estimated_cost_usd": 0.001211,
+    "latency_s": 7.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NOT_MET)\",\"justification\":\"The implemented RUL approach uses an exponential degradation model fitted with least squares and PCA; the text does not establish that an AI/ML model was actually implemented. Although the abstract mentions an evolutionary algorithm, its implementation is not described or evaluated in the provided sections.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Local/edge data platform (specific device not reported)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CO2 evaporator in a Greek brewery\",\"sensors\":\"Metering sensors; sensor models not reported\",\"signals\":\"Heated-oil outlet temperature, gasified-CO2 outlet temperature, gasified-CO2 outlet pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

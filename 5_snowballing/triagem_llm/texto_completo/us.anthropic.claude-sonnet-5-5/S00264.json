@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study covers wind turbine blade inspection and damage assessment, which is structural health monitoring and fault detection in the energy industry. YOLOv7 and DeepLabV3+ run on a Jetson AGX Orin onboard the UAV, and the data are real field images from wind farms plus public datasets. C6 is not stated but is not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson AGX Orin on DJI Matrice 300 RTK UAV",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine blades",
+  "sensors": "DJI Zenmuse H20T camera (20MP visual, radiometric thermal)",
+  "signals": "images (high-resolution aerial RGB)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00264",
+  "title": "a vision-based deep learning framework for autonomous inspection and damage assessment of wind turbine blades using unmanned aerial vehicles",
+  "file": "S00264 - A Vision-Based Deep Learning Framework for Autonomous Inspection and Damage Assessment of Wind Turbine Blades Using Unmanned Aerial Vehicles.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. METHODOLOGY",
+    "results: 4. RESULTS AND DISCUSSION",
+    "conclusion: 5. CONCLUSION"
+  ],
+  "chars_sent": 26512,
+  "truncated": false,
+  "input_tokens": 10549,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 10549,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.024738,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study covers wind turbine blade inspection and damage assessment, which is structural health monitoring and fault detection in the energy industry. YOLOv7 and DeepLabV3+ run on a Jetson AGX Orin onboard the UAV, and the data are real field images from wind farms plus public datasets. C6 is not stated but is not violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson AGX Orin on DJI Matrice 300 RTK UAV\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbine blades\",\"sensors\":\"DJI Zenmuse H20T camera (20MP visual, radiometric thermal)\",\"signals\":\"images (high-resolution aerial RGB)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

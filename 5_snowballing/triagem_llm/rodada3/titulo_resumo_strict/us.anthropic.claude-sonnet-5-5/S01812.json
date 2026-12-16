@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1",
+  "justification": "The application is autonomous electric vehicle powertrain health monitoring, which is an automotive context rather than industry, manufacturing, IIoT or maintenance of industrial machines. Although it uses bench-level motor testing and FPGA-based neural network inference, the industrial context (C1) is not clearly shown, so the strict rule leads to exclusion.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (reconfigurable, dynamic partial reconfiguration)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "EV traction motor, inverter, battery pack",
+  "sensors": "electrical, thermal and mechanical sensors (models NR)",
+  "signals": "electrical, thermal, mechanical",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1988,
+  "output_tokens": 347,
+  "article_id": "S01812",
+  "doi": "10.1109/i-smac70384.2026.11747419",
+  "title": "AI-Enabled Reconfigurable FPGA Digital Twin for Real-Time Autonomous Electric Vehicle Powertrain Health Monitoring",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1\",\"justification\":\"The application is autonomous electric vehicle powertrain health monitoring, which is an automotive context rather than industry, manufacturing, IIoT or maintenance of industrial machines. Although it uses bench-level motor testing and FPGA-based neural network inference, the industrial context (C1) is not clearly shown, so the strict rule leads to exclusion.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA (reconfigurable, dynamic partial reconfiguration)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"EV traction motor, inverter, battery pack\",\"sensors\":\"electrical, thermal and mechanical sensors (models NR)\",\"signals\":\"electrical, thermal, mechanical\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

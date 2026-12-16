@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a 1D-CNN for rolling bearing fault diagnosis, so maintenance and AI are covered. However, the abstract only says 'lightweight' and does not state deployment or inference on embedded or edge hardware. Industrial context is implied by the bearing application but not explicit, and the data origin is not stated. The decision rule excludes when C1 is NR.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration (FFT frequency-domain, phasor magnitude/phase)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:10:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1968,
+  "output_tokens": 317,
+  "article_id": "S01372",
+  "doi": "10.3390/s22155793",
+  "title": "Bearing Fault Diagnosis Using Lightweight and Robust One-Dimensional Convolution Neural Network in the Frequency Domain",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a 1D-CNN for rolling bearing fault diagnosis, so maintenance and AI are covered. However, the abstract only says 'lightweight' and does not state deployment or inference on embedded or edge hardware. Industrial context is implied by the bearing application but not explicit, and the data origin is not stated. The decision rule excludes when C1 is NR.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration (FFT frequency-domain, phasor magnitude/phase)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

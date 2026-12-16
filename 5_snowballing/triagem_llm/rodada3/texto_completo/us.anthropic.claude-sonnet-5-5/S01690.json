@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is in an industrial motor context (laboratory test bench) and applies a lightweight CNN to stray flux data for fault classification. However, all training and inference ran on a laptop (i9 CPU with RTX 4060 GPU in Matlab), and no embedded or edge deployment was implemented. 'Lightweight' refers only to model size, and an online system is left as future work, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation (laptop PC, not edge)",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor (1 hp, 6-pole) with bearing, rotor bar, misalignment, unbalance and loose bolt faults",
+  "sensors": "three-axis magnetometer DM1422AGMV (stray flux); Fluke i300 current clamp",
+  "signals": "stray magnetic flux, stator current (time-frequency images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01690",
+  "title": "investigation on the use of 2d-dost on time–frequency representations of stray flux signals for induction motor fault classification using a lightweight cnn model",
+  "file": "S01690 - investigation on the use of 2d-dost on time–frequency representations of stray flux signals for induction motor fault classification using a lightweig.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 56246,
+  "truncated": false,
+  "input_tokens": 25268,
+  "output_tokens": 417,
+  "usage": {
+    "input_tokens": 25268,
+    "output_tokens": 417,
+    "estimated_cost_usd": 0.054706,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is in an industrial motor context (laboratory test bench) and applies a lightweight CNN to stray flux data for fault classification. However, all training and inference ran on a laptop (i9 CPU with RTX 4060 GPU in Matlab), and no embedded or edge deployment was implemented. 'Lightweight' refers only to model size, and an online system is left as future work, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation (laptop PC, not edge)\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor (1 hp, 6-pole) with bearing, rotor bar, misalignment, unbalance and loose bolt faults\",\"sensors\":\"three-axis magnetometer DM1422AGMV (stray flux); Fluke i300 current clamp\",\"signals\":\"stray magnetic flux, stator current (time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

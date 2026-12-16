@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "ANN (MLP and CNN) interturn short-circuit fault detection in a PMSM is implemented on an AURIX TC397 microcontroller, with inference times reported. It is tested on an experimental configurable multi-phase PMSM bench, which covers the industrial/automotive context and real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Infineon AURIX TC397 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Dual three-phase permanent magnet synchronous motor (PMSM)",
+  "sensors": "NR",
+  "signals": "NR (presumably motor electrical signals)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:26:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1825,
+  "output_tokens": 319,
+  "article_id": "S00861",
+  "doi": "10.1109/iecon51785.2023.10312642",
+  "title": "Implementation of ANN for PMSM Interturn Short-Circuit Detection in the Embedded System",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"ANN (MLP and CNN) interturn short-circuit fault detection in a PMSM is implemented on an AURIX TC397 microcontroller, with inference times reported. It is tested on an experimental configurable multi-phase PMSM bench, which covers the industrial/automotive context and real data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Infineon AURIX TC397 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Dual three-phase permanent magnet synchronous motor (PMSM)\",\"sensors\":\"NR\",\"signals\":\"NR (presumably motor electrical signals)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

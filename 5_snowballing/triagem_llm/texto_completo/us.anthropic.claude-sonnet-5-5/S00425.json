@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial predictive-maintenance application (quilting machines) with implemented XGBoost and Bayesian Network models on real telemetry. However, data go through a Particle gateway to a cloud/platform where inference runs. The text states that real-time constraints in embedded systems are yet to be evaluated and lists edge-level inference as future work, so no edge or embedded inference is shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (sensors with a Particle gateway used only for acquisition)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "multi-needle quilting machines",
+  "sensors": "ADXL345, DHT21, SCT013, PMS5003",
+  "signals": "vibration, temperature, electrical current, particulate matter",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00425",
+  "title": "smartflow-pdm: a hybrid framework using differential degradation features for industrial predictive maintenance",
+  "file": "S00425 - smartflow-pdm a hybrid framework using differential degradation features for industrial predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY AND SYSTEM ARCHITECTURE",
+    "conclusion: V. CONCLUSIONS AND FUTURE DIRECTIONS"
+  ],
+  "chars_sent": 23466,
+  "truncated": false,
+  "input_tokens": 9815,
+  "output_tokens": 360,
+  "usage": {
+    "input_tokens": 9815,
+    "output_tokens": 360,
+    "estimated_cost_usd": 0.02323,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial predictive-maintenance application (quilting machines) with implemented XGBoost and Bayesian Network models on real telemetry. However, data go through a Particle gateway to a cloud/platform where inference runs. The text states that real-time constraints in embedded systems are yet to be evaluated and lists edge-level inference as future work, so no edge or embedded inference is shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (sensors with a Particle gateway used only for acquisition)\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"multi-needle quilting machines\",\"sensors\":\"ADXL345, DHT21, SCT013, PMS5003\",\"signals\":\"vibration, temperature, electrical current, particulate matter\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

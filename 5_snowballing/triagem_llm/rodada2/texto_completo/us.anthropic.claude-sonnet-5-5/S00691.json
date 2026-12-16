@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "An XGBoost crack-severity classifier for wind turbine blade structural health monitoring runs fully onboard a Cortex-M4F sensor node (TI CC2652P), using 3 kB RAM and 35 kB Flash. It was validated on real wind-tunnel experimental bench data from 40 MEMS barometers, and accuracy, latency and energy were measured on the device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Aerosense sensor node with TI CC2652P (ARM Cortex-M4F, 48 MHz, 80 kB RAM, 352 kB flash)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "wind turbine blade (airfoil section on a cantilever with artificial crack, wind tunnel)",
+  "sensors": "40 LPS27HHW MEMS barometers (STMicroelectronics); 5 accelerometers in the dataset but not used by the model",
+  "signals": "barometric pressure (aerodynamic), 100 Hz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:44:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00691",
+  "title": "tiny on-device structural health monitoring for wind turbines using mems pressure sensors",
+  "file": "S00691 - tiny on-device structural health monitoring for wind turbines using mems pressure sensors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DATASET",
+    "method: IV. BLADE DAMAGE DETECTION MODEL",
+    "results: V. EXPERIMENTAL RESULTS",
+    "results: VI. DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 31434,
+  "truncated": false,
+  "input_tokens": 13175,
+  "output_tokens": 446,
+  "usage": {
+    "input_tokens": 13175,
+    "output_tokens": 446,
+    "estimated_cost_usd": 0.03081,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"An XGBoost crack-severity classifier for wind turbine blade structural health monitoring runs fully onboard a Cortex-M4F sensor node (TI CC2652P), using 3 kB RAM and 35 kB Flash. It was validated on real wind-tunnel experimental bench data from 40 MEMS barometers, and accuracy, latency and energy were measured on the device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Aerosense sensor node with TI CC2652P (ARM Cortex-M4F, 48 MHz, 80 kB RAM, 352 kB flash)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"wind turbine blade (airfoil section on a cantilever with artificial crack, wind tunnel)\",\"sensors\":\"40 LPS27HHW MEMS barometers (STMicroelectronics); 5 accelerometers in the dataset but not used by the model\",\"signals\":\"barometric pressure (aerodynamic), 100 Hz\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

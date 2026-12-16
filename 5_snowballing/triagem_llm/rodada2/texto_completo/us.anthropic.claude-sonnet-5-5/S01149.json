@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "LiteGKD is a graph-distillation model for equipment health prediction (RUL) that is deployed and measured on a Raspberry Pi 4B and a Jetson Nano, with end-to-end latency and energy reported. It is validated on public real datasets (C-MAPSS and PHM 2012 bearings). C-MAPSS is a simulation dataset, but PHM 2012 is real bench data, so C5 is met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (CPU-only); NVIDIA Jetson Nano also named for edge measurement",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (C-MAPSS) and rolling bearings (PHM 2012)",
+  "sensors": "NR",
+  "signals": "multivariate sensor channels (14 C-MAPSS sensors); vibration features (RMS, kurtosis, etc.) from PHM 2012",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01149",
+  "title": "a lightweight graph knowledge distillation framework for real-time equipment health prediction on edge devices",
+  "file": "S01149 - a lightweight graph knowledge distillation framework for real-time equipment health prediction on edge devices.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Problem Formulation",
+    "method: 4 Proposed Methodology",
+    "method: 5 Experiments",
+    "results: 6 Discussion",
+    "conclusion: 7 Conclusions"
+  ],
+  "chars_sent": 73507,
+  "truncated": false,
+  "input_tokens": 31982,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 31982,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.068214,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"LiteGKD is a graph-distillation model for equipment health prediction (RUL) that is deployed and measured on a Raspberry Pi 4B and a Jetson Nano, with end-to-end latency and energy reported. It is validated on public real datasets (C-MAPSS and PHM 2012 bearings). C-MAPSS is a simulation dataset, but PHM 2012 is real bench data, so C5 is met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B (CPU-only); NVIDIA Jetson Nano also named for edge measurement\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (C-MAPSS) and rolling bearings (PHM 2012)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor channels (14 C-MAPSS sensors); vibration features (RMS, kurtosis, etc.) from PHM 2012\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

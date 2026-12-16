@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3",
+  "justification": "The work proposes a predictive-maintenance framework and compares electrical parameters under normal vs locked-rotor conditions on a physical fan, but no AI/ML model is implemented; machine-learning anomaly detection is stated only as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 5, PZEM-004T",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC fan motor",
+  "sensors": "PZEM-004T AC power monitoring module",
+  "signals": "voltage, current, active power, energy, frequency, power factor",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T19:26:19-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1194,
+  "output_tokens": 1863,
+  "article_id": "S01829",
+  "doi": "10.1109/cpese71175.2026.11809481",
+  "title": "A Low-Cost, Non-Intrusive Predictive Maintenance Framework Based on Electrical Signal Monitoring for AC Fan Motors",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C3\",\n  \"justification\": \"The work proposes a predictive-maintenance framework and compares electrical parameters under normal vs locked-rotor conditions on a physical fan, but no AI/ML model is implemented; machine-learning anomaly detection is stated only as future work.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"NOT_MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi 5, PZEM-004T\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"AC fan motor\",\n  \"sensors\": \"PZEM-004T AC power monitoring module\",\n  \"signals\": \"voltage, current, active power, energy, frequency, power factor\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

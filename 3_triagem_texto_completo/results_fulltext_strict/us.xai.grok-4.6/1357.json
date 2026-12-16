@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper targets industrial IoT predictive maintenance with implemented LSTM autoencoder screening on a Raspberry Pi 4, cloud LSTM verification, and LLM diagnostic agents that also recommend actions. Evaluation uses the public CATS telemetry benchmark and reports quantitative detection results; hybrid local inference is explicit.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR",
+  "sensors": "multivariate IoT sensors (examples: temperature, vibration, humidity); CATS 17-channel telemetry via daqhats",
+  "signals": "multivariate time-series (telemetry, control commands, environmental stimuli)",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:46:04-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1357",
+  "title": "ECLAD: An Edge-Cloud Collaborative Agentic Framework for Interpretable Anomaly Detection in Predictive Maintenance",
+  "file": "eclad an edge-cloud collaborative agentic framework for interpretable anomaly detection in predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Framework",
+    "method: 3 Implementation",
+    "method: 6 Ethical Use of Data and Informed Consent",
+    "results: 4 Demonstration and Results",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 16635,
+  "truncated": false,
+  "input_tokens": 4323,
+  "output_tokens": 4229,
+  "usage": {
+    "input_tokens": 4323,
+    "output_tokens": 4229,
+    "estimated_cost_usd": 0.037422,
+    "latency_s": 32.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper targets industrial IoT predictive maintenance with implemented LSTM autoencoder screening on a Raspberry Pi 4, cloud LSTM verification, and LLM diagnostic agents that also recommend actions. Evaluation uses the public CATS telemetry benchmark and reports quantitative detection results; hybrid local inference is explicit.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi 4 Model B\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"multivariate IoT sensors (examples: temperature, vibration, humidity); CATS 17-channel telemetry via daqhats\",\n  \"signals\": \"multivariate time-series (telemetry, control commands, environmental stimuli)\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

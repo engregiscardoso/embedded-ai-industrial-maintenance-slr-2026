@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study is framed as edge AI for condition-based monitoring, with fault diagnosis in industrial processes, but validation uses only the simulated Tennessee Eastman process (NIST C++ simulator) with synthetically injected attacks. The text states explicitly that TE is a simulated process and that real plant data is future work, so C5 is NOT_MET. Inference runs on a workstation, with only a latency analysis claimed for gateway-level edge deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (experiments on workstation Intel i7-11800H, RTX A1000; intended for edge gateways)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "Tennessee Eastman chemical process (simulated)",
+  "sensors": "NR (41 measured XMEAS and 11 manipulated variables, simulated, plus network flow features)",
+  "signals": "process variables (flow, temperature, pressure, etc.) and network traffic features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "291",
+  "title": "edgeatten: multi-stage attention for iiot anomaly detection, correction, and diagnosis",
+  "file": "EdgeAtten_Multi-Stage_Attention_for_IIoT_Anomaly_Detection_Correction_and_Diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED SOLUTION",
+    "method: IV. DESIGN OF EXPERIMENT",
+    "results: II. PRELIMINARY ANALYSIS",
+    "results: V. RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 110751,
+  "truncated": false,
+  "input_tokens": 43952,
+  "output_tokens": 424,
+  "usage": {
+    "input_tokens": 43952,
+    "output_tokens": 424,
+    "estimated_cost_usd": 0.092144,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study is framed as edge AI for condition-based monitoring, with fault diagnosis in industrial processes, but validation uses only the simulated Tennessee Eastman process (NIST C++ simulator) with synthetically injected attacks. The text states explicitly that TE is a simulated process and that real plant data is future work, so C5 is NOT_MET. Inference runs on a workstation, with only a latency analysis claimed for gateway-level edge deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (experiments on workstation Intel i7-11800H, RTX A1000; intended for edge gateways)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Tennessee Eastman chemical process (simulated)\",\"sensors\":\"NR (41 measured XMEAS and 11 manipulated variables, simulated, plus network flow features)\",\"signals\":\"process variables (flow, temperature, pressure, etc.) and network traffic features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

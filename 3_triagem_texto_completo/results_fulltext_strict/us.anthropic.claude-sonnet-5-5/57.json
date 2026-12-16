@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper predicts bearing RUL for predictive maintenance in industrial rotating machinery. A lightweight CNN-GRU student model runs on a Jetson Nano at the edge, with confidence-based offloading to the cloud. It is validated on the real run-to-failure XJTU-SY bearing dataset. It does not recommend or optimize maintenance actions, so the type is predictive only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano (4GB, 128-core Maxwell GPU)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (XJTU-SY run-to-failure test bench)",
+  "sensors": "two perpendicular accelerometers (horizontal and vertical), models not given",
+  "signals": "vibration (25.6 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "57",
+  "title": "a lightweight digital twin model for bearing remaining useful life prediction with edge-cloud task offloading",
+  "file": "A_Lightweight_Digital_Twin_Model_for_Bearing_Remaining_Useful_Life_Prediction_with_Edge-Cloud_Task_Offloading.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 17643,
+  "truncated": false,
+  "input_tokens": 7436,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 7436,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.018752,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper predicts bearing RUL for predictive maintenance in industrial rotating machinery. A lightweight CNN-GRU student model runs on a Jetson Nano at the edge, with confidence-based offloading to the cloud. It is validated on the real run-to-failure XJTU-SY bearing dataset. It does not recommend or optimize maintenance actions, so the type is predictive only.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano (4GB, 128-core Maxwell GPU)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (XJTU-SY run-to-failure test bench)\",\"sensors\":\"two perpendicular accelerometers (horizontal and vertical), models not given\",\"signals\":\"vibration (25.6 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies deep learning (CNN, ResNet18, AlexNet, etc.) to real machining chip images for tool wear monitoring, which meets C1, C2, C3 and C5. However, nothing in the title or abstract indicates embedded or edge inference. MobileNetV2 and EfficientNet are mentioned only as compared architectures, so the edge part of the review's core is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "machining tool (tool wear via chip images)",
+  "sensors": "NR (camera images of chips)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:21:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2059,
+  "output_tokens": 319,
+  "article_id": "914",
+  "doi": "10.1109/ACCESS.2024.3443517",
+  "title": "chip analysis for tool wear monitoring in machining: a deep learning approach",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies deep learning (CNN, ResNet18, AlexNet, etc.) to real machining chip images for tool wear monitoring, which meets C1, C2, C3 and C5. However, nothing in the title or abstract indicates embedded or edge inference. MobileNetV2 and EfficientNet are mentioned only as compared architectures, so the edge part of the review's core is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"machining tool (tool wear via chip images)\",\"sensors\":\"NR (camera images of chips)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

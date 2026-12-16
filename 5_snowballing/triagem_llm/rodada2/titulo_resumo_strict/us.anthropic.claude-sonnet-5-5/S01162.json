@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "RUL prediction for condition-based maintenance on C-MAPSS (turbofan engines), with compressed models (KD, QAT) deployed and run on an ESP32-S3 microcontroller with TFLite Micro. Data are a real public benchmark, though C-MAPSS is simulated data; the abstract does not state this explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller (TFLite Micro)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (C-MAPSS FD001)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series (C-MAPSS)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2040,
+  "output_tokens": 335,
+  "article_id": "S01162",
+  "doi": "10.48084/etasr.19973",
+  "title": "Knowledge Distillation and Quantization-Aware Compression for Remaining Useful Life Prediction on Resource-Constrained IoT Devices",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"RUL prediction for condition-based maintenance on C-MAPSS (turbofan engines), with compressed models (KD, QAT) deployed and run on an ESP32-S3 microcontroller with TFLite Micro. Data are a real public benchmark, though C-MAPSS is simulated data; the abstract does not state this explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3 microcontroller (TFLite Micro)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (C-MAPSS FD001)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series (C-MAPSS)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

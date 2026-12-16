@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The paper evaluates an implemented anomaly-detection model for industrial machinery and explicitly reports inference on edge devices, including Jetson Nano, Raspberry Pi 4, and Coral Dev Board, using real-world IIoT machinery datasets. It is presented as an IEEE conference paper, but peer review is not explicitly stated in the provided text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Jetson Nano, Raspberry Pi 4, Coral Dev Board, BeagleBone AI, Orange Pi 5, Jetson Xavier NX, RK3399 Board, LattePanda Delta, UP Squared Pro, Intel NUC i3",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Industrial machinery (specific equipment NR)",
+  "sensors": "Vibration sensors, thermal sensors, acoustic microphones, current meters, airflow controllers",
+  "signals": "Vibration, thermal, acoustic, current, airflow, and other machinery sensor time series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:05:33-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "158",
+  "title": "lightweight edge based anomaly detection framework for real time industrial iot monitoring",
+  "file": "Lightweight_Edge_based_Anomaly_Detection_Framework_for_Real_Time_Industrial_IoT_Monitoring.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. BACKGROUND AND MOTIVATION",
+    "results: IV. EXPERIMENTAL VALIDATION AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 29343,
+  "truncated": false,
+  "input_tokens": 7550,
+  "output_tokens": 1048,
+  "usage": {
+    "input_tokens": 7550,
+    "output_tokens": 1048,
+    "estimated_cost_usd": 0.001279,
+    "latency_s": 9.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The paper evaluates an implemented anomaly-detection model for industrial machinery and explicitly reports inference on edge devices, including Jetson Nano, Raspberry Pi 4, and Coral Dev Board, using real-world IIoT machinery datasets. It is presented as an IEEE conference paper, but peer review is not explicitly stated in the provided text.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Jetson Nano, Raspberry Pi 4, Coral Dev Board, BeagleBone AI, Orange Pi 5, Jetson Xavier NX, RK3399 Board, LattePanda Delta, UP Squared Pro, Intel NUC i3\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Industrial machinery (specific equipment NR)\",\"sensors\":\"Vibration sensors, thermal sensors, acoustic microphones, current meters, airflow controllers\",\"signals\":\"Vibration, thermal, acoustic, current, airflow, and other machinery sensor time series\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

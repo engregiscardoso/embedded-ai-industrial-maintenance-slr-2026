@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C2",
+  "justification": "The study addresses remote anomaly detection over wireless channels, with the sensors transmitting data (coded or uncoded) for processing remotely at the cloud or edge. The AI (PCA and autoencoder) therefore does not run on the resource-constrained device, so C4 is NOT_MET. Maintenance is only a generic motivation and there is no equipment health focus, so C2 is weak.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "vibration and acoustic sensors (generic)",
+  "signals": "vibration, acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:16:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1827,
+  "output_tokens": 322,
+  "article_id": "S00630",
+  "doi": "10.1109/spawc51858.2021.9593188",
+  "title": "Remote Anomaly Detection in Industry 4.0 Using Resource-Constrained Devices",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C2\",\"justification\":\"The study addresses remote anomaly detection over wireless channels, with the sensors transmitting data (coded or uncoded) for processing remotely at the cloud or edge. The AI (PCA and autoencoder) therefore does not run on the resource-constrained device, so C4 is NOT_MET. Maintenance is only a generic motivation and there is no equipment health focus, so C2 is weak.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"vibration and acoustic sensors (generic)\",\"signals\":\"vibration, acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper proposes a lightweight 1D MobileNet for gearbox and bearing fault diagnosis. It is validated on a physical test bench (QPZZ-II) and the public CWRU dataset, and the model is deployed and its inference timed on a Raspberry Pi 4B (~120 ms per prediction). The work is a peer-reviewed Sensors 2022 paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (quad-core 1.5 GHz BCM2711, 1 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox (spur gears) and rolling bearings (CWRU 6205-2RS)",
+  "sensors": "ICP accelerometer 603C01 (100 mV/g) with NI-9234 acquisition card (QPZZ-II); CWRU accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01555",
+  "title": "an improved mobilenet network with wavelet energy and global average pooling for rotating machinery fault diagnosis",
+  "file": "S01555 - an improved mobilenet network with wavelet energy and global average pooling for rotating machinery fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. The Proposed Fault Diagnosis Method",
+    "results: 4. Experimental Analysis and Discussion",
+    "conclusion: 5. Conclusions, Limitations and Future Research"
+  ],
+  "chars_sent": 33044,
+  "truncated": false,
+  "input_tokens": 13338,
+  "output_tokens": 421,
+  "usage": {
+    "input_tokens": 13338,
+    "output_tokens": 421,
+    "estimated_cost_usd": 0.030886,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper proposes a lightweight 1D MobileNet for gearbox and bearing fault diagnosis. It is validated on a physical test bench (QPZZ-II) and the public CWRU dataset, and the model is deployed and its inference timed on a Raspberry Pi 4B (~120 ms per prediction). The work is a peer-reviewed Sensors 2022 paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4B (quad-core 1.5 GHz BCM2711, 1 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (spur gears) and rolling bearings (CWRU 6205-2RS)\",\"sensors\":\"ICP accelerometer 603C01 (100 mV/g) with NI-9234 acquisition card (QPZZ-II); CWRU accelerometers\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

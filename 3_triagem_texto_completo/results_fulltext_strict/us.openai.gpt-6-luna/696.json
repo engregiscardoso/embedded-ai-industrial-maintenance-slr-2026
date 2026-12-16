@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates predictive detection of aging in peristaltic-pump cassettes using trained RNN classifiers on data recorded from physical pump equipment. It deploys and tests the models on four STM32 MCU boards, and the text identifies the article as an accepted IEEE Transactions on Reliability paper from 2024.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F401RE, STM32L4R9AII6, STM32F746NG, and STM32U585AII6Q MCUs on evaluation boards",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Peristaltic pumps and their aging cassettes/tubing",
+  "sensors": "Accelerometers, gyroscope, magnetometer, and microphone (recorded; microphone excluded from model training); LSM6DSOX is named as an example accelerometer",
+  "signals": "Acceleration, angular motion, magnetic-field measurements, and audio (audio recorded but not used for classification)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:58:26-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "696",
+  "title": "predictive maintenance edge artificial intelligence application study using recurrent neural networks for early aging detection in peristaltic pumps",
+  "file": "Predictive_Maintenance_Edge_Artificial_Intelligence_Application_Study_Using_Recurrent_Neural_Networks_for_Early_Aging_Detection_in_Peristaltic_Pumps (1).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHODS",
+    "method: IV. NETWORK TRAINING",
+    "method: V. EDGE AI DEVICE",
+    "results: VI. RESULTS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 53137,
+  "truncated": false,
+  "input_tokens": 12247,
+  "output_tokens": 1084,
+  "usage": {
+    "input_tokens": 12247,
+    "output_tokens": 1084,
+    "estimated_cost_usd": 0.001767,
+    "latency_s": 9.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates predictive detection of aging in peristaltic-pump cassettes using trained RNN classifiers on data recorded from physical pump equipment. It deploys and tests the models on four STM32 MCU boards, and the text identifies the article as an accepted IEEE Transactions on Reliability paper from 2024.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F401RE, STM32L4R9AII6, STM32F746NG, and STM32U585AII6Q MCUs on evaluation boards\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Peristaltic pumps and their aging cassettes/tubing\",\"sensors\":\"Accelerometers, gyroscope, magnetometer, and microphone (recorded; microphone excluded from model training); LSM6DSOX is named as an example accelerometer\",\"signals\":\"Acceleration, angular motion, magnetic-field measurements, and audio (audio recorded but not used for classification)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

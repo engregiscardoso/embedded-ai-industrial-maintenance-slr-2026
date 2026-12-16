@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study addresses PMSM bearing fault diagnosis with reinforcement learning, validated on a self-built experimental platform, so C1, C2, C3 and C5 are met. The abstract mentions 'real-time performance' but never states embedded or edge deployment. C4 is therefore NR. By the decision rule, NR on C4 alone does not exclude, so the decision depends on whether C3 is fully met. C3 is only partly supported: the RL use is described, but it is unclear that the model was actually implemented. I judge it met, which would make this INCLUDE under the rule, but the weak evidence leads me to a strict EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "permanent magnet synchronous motor (bearing)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:14:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1883,
+  "output_tokens": 399,
+  "article_id": "S01468",
+  "doi": "10.1109/tec.2024.3466933",
+  "title": "Increasing Interpretability and Feasibility of Data Driven-Based Unknown Fault Diagnosis in Permanent Magnet Synchronous Motors",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study addresses PMSM bearing fault diagnosis with reinforcement learning, validated on a self-built experimental platform, so C1, C2, C3 and C5 are met. The abstract mentions 'real-time performance' but never states embedded or edge deployment. C4 is therefore NR. By the decision rule, NR on C4 alone does not exclude, so the decision depends on whether C3 is fully met. C3 is only partly supported: the RL use is described, but it is unclear that the model was actually implemented. I judge it met, which would make this INCLUDE under the rule, but the weak evidence leads me to a strict EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"permanent magnet synchronous motor (bearing)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Industry 4.0/manufacturing anomaly detection and condition-based monitoring are the stated application, with TinyML/DNN models trained and deployed for on-device inference on a low-cost embedded system. Validation uses data collected on a physical vibration platform (experimental bench), so C1–C5 are met and C6 is only unspecified.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR",
+  "sensors": "piezoelectric self-powered sensor (SPS); IMU (comparison)",
+  "signals": "vibration (normalized SPS samples)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:59:10-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1199,
+  "output_tokens": 1534,
+  "article_id": "S00668",
+  "doi": "10.1109/ieses53571.2023.10253705",
+  "title": "A Self-Powered Sensing System with Embedded TinyML for Anomaly Detection",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5\",\n  \"justification\": \"Industry 4.0/manufacturing anomaly detection and condition-based monitoring are the stated application, with TinyML/DNN models trained and deployed for on-device inference on a low-cost embedded system. Validation uses data collected on a physical vibration platform (experimental bench), so C1–C5 are met and C6 is only unspecified.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"NR\",\n  \"sensors\": \"piezoelectric self-powered sensor (SPS); IMU (comparison)\",\n  \"signals\": \"vibration (normalized SPS samples)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

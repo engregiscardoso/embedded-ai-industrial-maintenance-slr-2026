@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study is a laboratory model of a production line built from real industrial components. It monitors equipment condition and detects faults (air leak, conveyor stroke, gearbox) for predictive maintenance. A trained MLP neural network (7-10-1) runs on a RevPi edge device (ARM Cortex-A7) with an M5Station ESP32 for preprocessing, and data come from real sensors on the bench.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Revolution Pi (ARM Cortex-A7) and M5Station (ESP32)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Conveyor FM (fluidic muscle vibratory conveyor), pneumatic line, and screw conveyor/scale with DC motor and gearbox on a laboratory production line model",
+  "sensors": "Festo SPTE-P10R-S4-V-2.5K air pressure sensor, RS-WZ3/WZ1 MEMS accelerometer, PDM MEMS microphone, PT100 temperature sensor, SKU086 current meter",
+  "signals": "air pressure, vibration (accelerometer), acoustic (gearbox), temperature, motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00203",
+  "title": "machine condition monitoring system based on edge computing technology",
+  "file": "S00203 - machine condition monitoring system based on edge computing technology.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Materials and Methods",
+    "method: 4. System Proposal",
+    "method: 5. Practical Experiments",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 46778,
+  "truncated": false,
+  "input_tokens": 16365,
+  "output_tokens": 502,
+  "usage": {
+    "input_tokens": 16365,
+    "output_tokens": 502,
+    "estimated_cost_usd": 0.03775,
+    "latency_s": 3.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study is a laboratory model of a production line built from real industrial components. It monitors equipment condition and detects faults (air leak, conveyor stroke, gearbox) for predictive maintenance. A trained MLP neural network (7-10-1) runs on a RevPi edge device (ARM Cortex-A7) with an M5Station ESP32 for preprocessing, and data come from real sensors on the bench.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Revolution Pi (ARM Cortex-A7) and M5Station (ESP32)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Conveyor FM (fluidic muscle vibratory conveyor), pneumatic line, and screw conveyor/scale with DC motor and gearbox on a laboratory production line model\",\"sensors\":\"Festo SPTE-P10R-S4-V-2.5K air pressure sensor, RS-WZ3/WZ1 MEMS accelerometer, PDM MEMS microphone, PT100 temperature sensor, SKU086 current meter\",\"signals\":\"air pressure, vibration (accelerometer), acoustic (gearbox), temperature, motor current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

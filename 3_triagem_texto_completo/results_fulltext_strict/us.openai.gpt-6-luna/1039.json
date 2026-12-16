@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study implements and evaluates federated ML models for maritime predictive maintenance, including gas-turbine condition prediction and ship-engine condition classification, using public datasets and data supplied by a maritime enterprise. Although the workflow describes edge agents, inference on actual edge hardware is not explicitly reported; the experiments are stated to have run on a personal computer.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public and maritime enterprise",
+  "monitored_equipment": "Naval propulsion gas turbine; ship main engine",
+  "sensors": "NR",
+  "signals": "Gas-turbine condition measures; engine features; ship and weather-related data including propulsion power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:10:56-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1039",
+  "title": "federated learning-aided prognostics in the shipping 4.0: principles, workflow, and use cases",
+  "file": "federated learning-aided prognostics in the shipping 40 principles workflow and use cases.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PREDICTIVE MAINTENANCE IN SHIPPING 4.0",
+    "method: III. METHODOLOGY AND USE CASES",
+    "results: IV. RESULTS AND PERFORMANCE EVALUATION",
+    "conclusion: V. CONCLUSION AND FUTURE DIRECTIONS"
+  ],
+  "chars_sent": 71595,
+  "truncated": false,
+  "input_tokens": 15969,
+  "output_tokens": 1366,
+  "usage": {
+    "input_tokens": 15969,
+    "output_tokens": 1366,
+    "estimated_cost_usd": 0.00228,
+    "latency_s": 11.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study implements and evaluates federated ML models for maritime predictive maintenance, including gas-turbine condition prediction and ship-engine condition classification, using public datasets and data supplied by a maritime enterprise. Although the workflow describes edge agents, inference on actual edge hardware is not explicitly reported; the experiments are stated to have run on a personal computer.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public and maritime enterprise\",\"monitored_equipment\":\"Naval propulsion gas turbine; ship main engine\",\"sensors\":\"NR\",\"signals\":\"Gas-turbine condition measures; engine features; ship and weather-related data including propulsion power\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

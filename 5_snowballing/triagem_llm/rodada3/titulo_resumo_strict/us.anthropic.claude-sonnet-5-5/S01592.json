@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses open-circuit faults in inverter IGBT power devices using a multi-module neural network. The model is implemented on an STM32G431RBT6 microcontroller controlling a real inverter, with a computation time of 168.84 µs and a model size of 4.698 kB. Fault diagnosis is the central focus, and the hardware test indicates real equipment data. The industrial context is an inverter power module, which is acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32G431RBT6 microcontroller/DSP",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "inverter IGBT power module (5A, 600V)",
+  "sensors": "NR (phase current measurement)",
+  "signals": "current response to injected voltage space vectors",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:19:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1740,
+  "output_tokens": 364,
+  "article_id": "S01592",
+  "doi": "10.1109/ipemc-ecceasia60879.2024.10567341",
+  "title": "Voltage Injection-Based Fault Diagnosis for Power Devices with Multi-Module Neural Networks",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses open-circuit faults in inverter IGBT power devices using a multi-module neural network. The model is implemented on an STM32G431RBT6 microcontroller controlling a real inverter, with a computation time of 168.84 µs and a model size of 4.698 kB. Fault diagnosis is the central focus, and the hardware test indicates real equipment data. The industrial context is an inverter power module, which is acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32G431RBT6 microcontroller/DSP\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"inverter IGBT power module (5A, 600V)\",\"sensors\":\"NR (phase current measurement)\",\"signals\":\"current response to injected voltage space vectors\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

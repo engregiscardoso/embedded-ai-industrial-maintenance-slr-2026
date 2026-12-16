@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper proposes edge-end collaborative CNN/MBNN inference for fault diagnosis of bearings and gearboxes. The simple branch runs on Raspberry Pi end devices and the complex branch on an x86 edge server. It was validated on public real bench datasets (CWRU bearing and UConn gearbox), so all core criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi (4x Cortex-A72, 2GB) as end devices; x86 edge server (Xeon Silver 4214)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (CWRU) and gearbox (UConn)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01356",
+  "title": "a fast and energy-saving neural network inference method for fault diagnosis of industrial equipment based on edge-end collaboration",
+  "file": "S01356 - a fast and energy-saving neural network inference method for fault diagnosis of industrial equipment based on edge-end collaboration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. THE PROPOSED METHOD",
+    "results: III. EXPERIMENT AND RESULT ANALYSIS",
+    "conclusion: IV. CONCLUSIONS"
+  ],
+  "chars_sent": 19204,
+  "truncated": false,
+  "input_tokens": 7938,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 7938,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.019376,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper proposes edge-end collaborative CNN/MBNN inference for fault diagnosis of bearings and gearboxes. The simple branch runs on Raspberry Pi end devices and the complex branch on an x86 edge server. It was validated on public real bench datasets (CWRU bearing and UConn gearbox), so all core criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi (4x Cortex-A72, 2GB) as end devices; x86 edge server (Xeon Silver 4214)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (CWRU) and gearbox (UConn)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

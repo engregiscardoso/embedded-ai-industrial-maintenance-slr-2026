@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4 NR",
+  "justification": "The study uses an implemented Inception V3 model to detect defects in elevator steel wire ropes, explicitly supporting early detection for maintenance. The text reports images collected from six elevators, but does not state where inference runs or identify embedded/edge hardware; this is NR rather than evidence of cloud-only inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "elevator steel wire ropes",
+  "sensors": "12-megapixel camera",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:58-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "473",
+  "title": "detection of steel wire rope surface defects on elevators: a transfer learning approach",
+  "file": "detection of steel wire rope surface defects on elevators a transfer learning approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results and discussions",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 21862,
+  "truncated": false,
+  "input_tokens": 5453,
+  "output_tokens": 489,
+  "usage": {
+    "input_tokens": 5453,
+    "output_tokens": 489,
+    "estimated_cost_usd": 0.00079,
+    "latency_s": 4.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4 NR\",\"justification\":\"The study uses an implemented Inception V3 model to detect defects in elevator steel wire ropes, explicitly supporting early detection for maintenance. The text reports images collected from six elevators, but does not state where inference runs or identify embedded/edge hardware; this is NR rather than evidence of cloud-only inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"elevator steel wire ropes\",\"sensors\":\"12-megapixel camera\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

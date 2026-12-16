@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study proposes a lightweight CNN (SE-IRCNN) for bearing fault diagnosis and validates it on real IMS and Paderborn bench data. All experiments ran on a PC (i5 CPU, GTX1050ti GPU), and deployment on an embedded platform is listed only as future work. No edge or embedded inference was implemented, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (PC with i5-9300 CPU, GTX1050ti GPU)",
+  "inference_location": "workstation/PC (not edge)",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (IMS test-to-failure rig; Paderborn modular test rig)",
+  "sensors": "PCB 353B33 ICP accelerometers (IMS); Paderborn vibration sensors",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01344",
+  "title": "a rolling bearing fault diagnosis method using novel lightweight neural network",
+  "file": "S01344 - a rolling bearing fault diagnosis method using novel lightweight neural network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Proposed method",
+    "results: 4. Experiments and results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 20827,
+  "truncated": false,
+  "input_tokens": 9200,
+  "output_tokens": 385,
+  "usage": {
+    "input_tokens": 9200,
+    "output_tokens": 385,
+    "estimated_cost_usd": 0.02225,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study proposes a lightweight CNN (SE-IRCNN) for bearing fault diagnosis and validates it on real IMS and Paderborn bench data. All experiments ran on a PC (i5 CPU, GTX1050ti GPU), and deployment on an embedded platform is listed only as future work. No edge or embedded inference was implemented, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (PC with i5-9300 CPU, GTX1050ti GPU)\",\"inference_location\":\"workstation/PC (not edge)\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (IMS test-to-failure rig; Paderborn modular test rig)\",\"sensors\":\"PCB 353B33 ICP accelerometers (IMS); Paderborn vibration sensors\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

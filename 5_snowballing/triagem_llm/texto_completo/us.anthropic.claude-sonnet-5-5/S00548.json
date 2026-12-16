@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about fault detection for industrial machines using an MLP, with federated learning simulated on the AI4I 2020 public dataset. No embedded or edge hardware was used. Edge clients are only simulated through Non-IID data partitioning, and experiments ran in PyTorch on a GPU/workstation. Deployment on constrained hardware is deferred to future work, so there is no evidence of embedded/edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Generic machines (AI4I 2020 milling-machine-like data)",
+  "sensors": "NR",
+  "signals": "Operating variables: rotational speed, torque, tool wear, temperatures",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:30:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00548",
+  "title": "risk-aware and fair client selection for federated machine fault detection in edge-enabled mechanical systems",
+  "file": "S00548 - Risk-Aware and Fair Client Selection for Federated Machine Fault Detection in Edge-Enabled Mechanical Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Method",
+    "results: 4. Experiments and Results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 39720,
+  "truncated": false,
+  "input_tokens": 14291,
+  "output_tokens": 348,
+  "usage": {
+    "input_tokens": 14291,
+    "output_tokens": 348,
+    "estimated_cost_usd": 0.032062,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about fault detection for industrial machines using an MLP, with federated learning simulated on the AI4I 2020 public dataset. No embedded or edge hardware was used. Edge clients are only simulated through Non-IID data partitioning, and experiments ran in PyTorch on a GPU/workstation. Deployment on constrained hardware is deferred to future work, so there is no evidence of embedded/edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Generic machines (AI4I 2020 milling-machine-like data)\",\"sensors\":\"NR\",\"signals\":\"Operating variables: rotational speed, torque, tool wear, temperatures\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

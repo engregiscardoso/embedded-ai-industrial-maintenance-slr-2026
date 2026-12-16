@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies ensemble ML models to SCADA data for wind turbine blade icing diagnosis, which is an industrial maintenance setting. Edge deployment is only stated as a future possibility ('can be efficiently deployed'), and no embedded or edge implementation or evaluation is reported. Under the strict reading, C4 is not demonstrated. Because C4 is NR rather than NOT_MET, this is a borderline case, but the weak edge evidence leads to exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine blades (icing)",
+  "sensors": "SCADA data",
+  "signals": "SCADA operational variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:32:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1957,
+  "output_tokens": 346,
+  "article_id": "S00995",
+  "doi": "10.1109/access.2025.3605222",
+  "title": "Energy-Efficient Wind Turbine Operation via Multi-Class Blade Icing Recognition Using Mutual-Information Feature Selection and Ensemble Methods",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies ensemble ML models to SCADA data for wind turbine blade icing diagnosis, which is an industrial maintenance setting. Edge deployment is only stated as a future possibility ('can be efficiently deployed'), and no embedded or edge implementation or evaluation is reported. Under the strict reading, C4 is not demonstrated. Because C4 is NR rather than NOT_MET, this is a borderline case, but the weak edge evidence leads to exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wind turbine blades (icing)\",\"sensors\":\"SCADA data\",\"signals\":\"SCADA operational variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

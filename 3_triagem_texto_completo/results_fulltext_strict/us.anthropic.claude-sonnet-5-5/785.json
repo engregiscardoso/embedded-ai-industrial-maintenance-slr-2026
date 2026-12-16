@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The SM-AI framework is described only at a conceptual level, with generic equations and no concrete model implementation, and no embedded hardware is reported. Edge processing is mentioned generically and as future work, and the evaluation uses a Kaggle tool-wear dataset (AI4I-like) described in a 'simulation environment' with simulated maintenance decisions. Results (98.32%, 96.78%) are not tied to a specific implemented model, and the text states that the edge part is only pre-processing, with training and analytics in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "milling tool / spindle (generic manufacturing machines)",
+  "sensors": "NR",
+  "signals": "vibration, temperature, pressure, rotational speed (generic)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "785",
+  "title": "integrating machine learning and iot for real-time pdm in industrial ecosystems: a case study analysis",
+  "file": "integrating machine learning and iot for real-time pdm in industrial ecosystems a case study analysis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "method: x a[n vh ]: Ga[g vbs ] + 4 adf[l bxa ]. (23)",
+    "results: Industrial Ecosystems: A Case Study Analysis",
+    "results: 4 Result and Discussion",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 47096,
+  "truncated": false,
+  "input_tokens": 19492,
+  "output_tokens": 386,
+  "usage": {
+    "input_tokens": 19492,
+    "output_tokens": 386,
+    "estimated_cost_usd": 0.042844,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The SM-AI framework is described only at a conceptual level, with generic equations and no concrete model implementation, and no embedded hardware is reported. Edge processing is mentioned generically and as future work, and the evaluation uses a Kaggle tool-wear dataset (AI4I-like) described in a 'simulation environment' with simulated maintenance decisions. Results (98.32%, 96.78%) are not tied to a specific implemented model, and the text states that the edge part is only pre-processing, with training and analytics in the cloud.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"milling tool / spindle (generic manufacturing machines)\",\"sensors\":\"NR\",\"signals\":\"vibration, temperature, pressure, rotational speed (generic)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4,C6 NR",
+  "justification": "The study evaluates an implemented LSTM autoencoder for anomaly detection in industrial aquaculture pumps, explicitly framed as predictive maintenance. It reports real pump vibration data and a compact TensorFlow Lite model, but says embedded runtime was not evaluated, so on-device inference is not established.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "IoT development kit used for vibration data acquisition; model execution on it was not evaluated",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial; real public",
+  "monitored_equipment": "Industrial aquaculture pumps; IMS bearing dataset",
+  "sensors": "Three-axis MEMS accelerometer",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:20:24-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1137,
+  "output_tokens": 610,
+  "article_id": "S01237",
+  "doi": "10.1109/controlo67943.2026.11772132",
+  "title": "Anomaly Detection on Vibration Bearing Data Using AutoEncoder",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4,C6 NR\",\"justification\":\"The study evaluates an implemented LSTM autoencoder for anomaly detection in industrial aquaculture pumps, explicitly framed as predictive maintenance. It reports real pump vibration data and a compact TensorFlow Lite model, but says embedded runtime was not evaluated, so on-device inference is not established.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"IoT development kit used for vibration data acquisition; model execution on it was not evaluated\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial; real public\",\"monitored_equipment\":\"Industrial aquaculture pumps; IMS bearing dataset\",\"sensors\":\"Three-axis MEMS accelerometer\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C2",
+  "justification": "The paper proposes an improved YOLOv11 for detecting brake chain anomalies in freight train images, using a real self-built image dataset. It is a safety/inspection task, and the abstract does not clearly frame it as equipment maintenance (diagnosis or health monitoring). It also reports no embedded or edge deployment, only a 12.9 ms inference time and a 'lightweight' claim. C2 is therefore not clearly met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "freight train brake/lock chains",
+  "sensors": "linear array camera",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:23:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1794,
+  "output_tokens": 328,
+  "article_id": "S01673",
+  "doi": "10.4018/ijiit.386138",
+  "title": "Enhanced YOLOv11 for Image-Based Anomaly Detection in Freight Train Gate Chains",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C2\",\"justification\":\"The paper proposes an improved YOLOv11 for detecting brake chain anomalies in freight train images, using a real self-built image dataset. It is a safety/inspection task, and the abstract does not clearly frame it as equipment maintenance (diagnosis or health monitoring). It also reports no embedded or edge deployment, only a 12.9 ms inference time and a 'lightweight' claim. C2 is therefore not clearly met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"freight train brake/lock chains\",\"sensors\":\"linear array camera\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

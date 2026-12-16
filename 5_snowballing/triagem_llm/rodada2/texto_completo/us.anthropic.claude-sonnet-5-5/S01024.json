@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper meets the industrial, fault-diagnosis, AI and real-data criteria (bearing test rig plus the Paderborn dataset, ResNet-50 and transformer). However, no embedded or edge deployment is described: two ResNet-50 branches run on a workstation, and embedded deployment is listed only as future work. Because the edge-inference core of the review is not demonstrated, the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing (FAG NJ206 cylindrical roller) on a test rig with a three-phase motor",
+  "sensors": "PCB-622B01 IEPE accelerometer, NI9234 DAQ",
+  "signals": "vibration (25 kHz), converted to 2D matrix images and CWT scalograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01024",
+  "title": "transformer attention-guided dual-path framework for bearing fault diagnosis",
+  "file": "S01024 - transformer attention-guided dual-path framework for bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Technical Foundation",
+    "method: 3. Experimental Setup",
+    "method: 4. Proposed Method",
+    "results: 5. Results and Discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 47029,
+  "truncated": false,
+  "input_tokens": 17526,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 17526,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.038952,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper meets the industrial, fault-diagnosis, AI and real-data criteria (bearing test rig plus the Paderborn dataset, ResNet-50 and transformer). However, no embedded or edge deployment is described: two ResNet-50 branches run on a workstation, and embedded deployment is listed only as future work. Because the edge-inference core of the review is not demonstrated, the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing (FAG NJ206 cylindrical roller) on a test rig with a three-phase motor\",\"sensors\":\"PCB-622B01 IEPE accelerometer, NI9234 DAQ\",\"signals\":\"vibration (25 kHz), converted to 2D matrix images and CWT scalograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

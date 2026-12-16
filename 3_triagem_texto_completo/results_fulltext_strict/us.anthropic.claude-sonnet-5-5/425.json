@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The industrial robotic-arm PHM context (C1), vibration anomaly detection (C2) and implemented deep models (C3) are met. However, the ESP32 edge devices only acquire data and publish it via MQTT to a broker and database, and the deep networks are trained and evaluated offline. The text never says inference runs on the edge, so the edge part is data acquisition only, which fails C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 (data acquisition and MQTT publishing only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial robotic arms (joints, bases, end-effectors)",
+  "sensors": "MEMS accelerometer MPU6886, 3-axis, up to 1 kHz",
+  "signals": "vibration (acceleration), STFT spectrograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "425",
+  "title": "a deep sequential neural network-based approach for abnormal vibration detection in robotic arms",
+  "file": "a deep sequential neural network-based approach for abnormal vibration detection in robotic arms.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. TRAINIG AND OPTIMIZATION",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20064,
+  "truncated": false,
+  "input_tokens": 8844,
+  "output_tokens": 376,
+  "usage": {
+    "input_tokens": 8844,
+    "output_tokens": 376,
+    "estimated_cost_usd": 0.021448,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The industrial robotic-arm PHM context (C1), vibration anomaly detection (C2) and implemented deep models (C3) are met. However, the ESP32 edge devices only acquire data and publish it via MQTT to a broker and database, and the deep networks are trained and evaluated offline. The text never says inference runs on the edge, so the edge part is data acquisition only, which fails C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 (data acquisition and MQTT publishing only)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"industrial robotic arms (joints, bases, end-effectors)\",\"sensors\":\"MEMS accelerometer MPU6886, 3-axis, up to 1 kHz\",\"signals\":\"vibration (acceleration), STFT spectrograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

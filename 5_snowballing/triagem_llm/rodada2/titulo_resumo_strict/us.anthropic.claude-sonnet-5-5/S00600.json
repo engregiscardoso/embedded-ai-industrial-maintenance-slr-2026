@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies unsupervised ML to pre-process and analyze manufacturing data for predictive maintenance, so C1, C2 and C3 are met. However, the abstract gives no evidence of embedded or edge inference. Under the strict decision rule, though, NR in C4 alone would not exclude it, so this is borderline. C2 is only partly met because the work concerns data preprocessing and not an actual diagnosis or prognosis model. I treat C2 as weakly met and C4 as NR. Under the rule, C1, C2 and C3 are MET with no NOT_MET criterion, which would normally mean INCLUDE. I choose EXCLUDE because the focus is data preprocessing with no edge deployment indicated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR (manufacturing machines/components)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:15:01-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1825,
+  "output_tokens": 419,
+  "article_id": "S00600",
+  "doi": "10.1177/1687814020919207",
+  "title": "An intelligent approach for data pre-processing and analysis in predictive maintenance with an industrial case study",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies unsupervised ML to pre-process and analyze manufacturing data for predictive maintenance, so C1, C2 and C3 are met. However, the abstract gives no evidence of embedded or edge inference. Under the strict decision rule, though, NR in C4 alone would not exclude it, so this is borderline. C2 is only partly met because the work concerns data preprocessing and not an actual diagnosis or prognosis model. I treat C2 as weakly met and C4 as NR. Under the rule, C1, C2 and C3 are MET with no NOT_MET criterion, which would normally mean INCLUDE. I choose EXCLUDE because the focus is data preprocessing with no edge deployment indicated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR (manufacturing machines/components)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

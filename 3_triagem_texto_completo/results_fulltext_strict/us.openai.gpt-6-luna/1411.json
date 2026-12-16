@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study evaluates implemented anomaly-detection and fault-classification models for predictive maintenance using public datasets and real HVAC data. It reports on-device inference benchmarks on Raspberry Pi and NVIDIA Jetson platforms; peer-reviewed publication status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4, Raspberry Pi 5, Jetson Nano, Jetson Xavier NX, Jetson Xavier AGX, Jetson AGX Orin",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial; public datasets",
+  "monitored_equipment": "HVAC system, including fan motor and compressor; public benchmarks also include water-treatment systems and other domains",
+  "sensors": "NR",
+  "signals": "HVAC sensor time-series data; specific signal modalities NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:25:17-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1411",
+  "title": "RT-AD: Real-Time Anomaly Detection of Time-Series Data Based on Lightweight Periodic Transformers for Industrial Edge Devices",
+  "file": "RT-AD_Real-Time_Anomaly_Detection_of_Time-Series_Data_Based_on_Lightweight_Periodic_Transformers_for_Industrial_Edge_Devices.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED MODEL: RT-AD",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 21750,
+  "truncated": false,
+  "input_tokens": 6517,
+  "output_tokens": 786,
+  "usage": {
+    "input_tokens": 6517,
+    "output_tokens": 786,
+    "estimated_cost_usd": 0.001045,
+    "latency_s": 6.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study evaluates implemented anomaly-detection and fault-classification models for predictive maintenance using public datasets and real HVAC data. It reports on-device inference benchmarks on Raspberry Pi and NVIDIA Jetson platforms; peer-reviewed publication status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4, Raspberry Pi 5, Jetson Nano, Jetson Xavier NX, Jetson Xavier AGX, Jetson AGX Orin\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial; public datasets\",\"monitored_equipment\":\"HVAC system, including fan motor and compressor; public benchmarks also include water-treatment systems and other domains\",\"sensors\":\"NR\",\"signals\":\"HVAC sensor time-series data; specific signal modalities NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "An STM32H753 MCU runs a DWT feature extraction pipeline and a quantized (X-CUBE-AI, 8-bit PTQ) anomaly detection model for motor fault detection (bearing damage, imbalance, etc.). Real vibration signals were collected from a motor test setup under different loads, so the industrial/bench context, maintenance focus, ML and on-device inference are all shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H753 (Arm Cortex-M7, 480 MHz, 2 MB Flash, 1 MB RAM) with W5500 Ethernet and eMMC storage",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor (faults: overweight, foreign object obstruction, bearing damage, imbalance)",
+  "sensors": "MEMS vibration sensor module, three-axis, RS485 output",
+  "signals": "vibration (1 kHz sampling; FFT and DWT features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:44:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00710",
+  "title": "design of embedded motor diagnostic system based on vibration signal analysis and machine learning",
+  "file": "S00710 - design of embedded motor diagnostic system based on vibration signal analysis and machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 INTRODUCTION",
+    "method: 2 THE SYSTEM FRAMEWORK",
+    "method: 3 CORE METHODS",
+    "results: 4 TEST PLAN AND RESULTS",
+    "conclusion: 5 SUMMARY"
+  ],
+  "chars_sent": 20844,
+  "truncated": false,
+  "input_tokens": 8631,
+  "output_tokens": 436,
+  "usage": {
+    "input_tokens": 8631,
+    "output_tokens": 436,
+    "estimated_cost_usd": 0.021622,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"An STM32H753 MCU runs a DWT feature extraction pipeline and a quantized (X-CUBE-AI, 8-bit PTQ) anomaly detection model for motor fault detection (bearing damage, imbalance, etc.). Real vibration signals were collected from a motor test setup under different loads, so the industrial/bench context, maintenance focus, ML and on-device inference are all shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H753 (Arm Cortex-M7, 480 MHz, 2 MB Flash, 1 MB RAM) with W5500 Ethernet and eMMC storage\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric motor (faults: overweight, foreign object obstruction, bearing damage, imbalance)\",\"sensors\":\"MEMS vibration sensor module, three-axis, RS485 output\",\"signals\":\"vibration (1 kHz sampling; FFT and DWT features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

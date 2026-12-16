@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about acoustic fault classification of electric motors using PLP features and an ANN, so C1-C3 are met. However, the abstract does not say that inference runs on an embedded or edge device. It mentions only 'real-time' diagnosis, so C4 is NR. Under the strict decision rule, the embedded/edge focus of the review is not visible, so this is excluded as not clearly meeting the review's core scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor (rotor unbalance, bearing fault)",
+  "sensors": "microphone (acoustic, model NR)",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:23:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1856,
+  "output_tokens": 335,
+  "article_id": "S01668",
+  "doi": "10.1109/ias62731.2025.11061470",
+  "title": "Perceptual Linear Prediction for Machine Learning-Based Fault Classification in Electric Motors",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about acoustic fault classification of electric motors using PLP features and an ANN, so C1-C3 are met. However, the abstract does not say that inference runs on an embedded or edge device. It mentions only 'real-time' diagnosis, so C4 is NR. Under the strict decision rule, the embedded/edge focus of the review is not visible, so this is excluded as not clearly meeting the review's core scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric motor (rotor unbalance, bearing fault)\",\"sensors\":\"microphone (acoustic, model NR)\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

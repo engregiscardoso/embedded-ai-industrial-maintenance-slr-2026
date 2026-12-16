@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ESP32 nodes and the FreeRTOS central node only acquire and transmit sensor data. The logistic regression model is trained and run in Azure Machine Learning, so inference is in the cloud and the embedded part is data acquisition only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontrollers (sensor nodes and central node) with MCP2515 CAN transceivers",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "generic industrial machine",
+  "sensors": "temperature, voltage, current and vibration sensors (models NR)",
+  "signals": "temperature, voltage, current, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:20:11-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1940,
+  "output_tokens": 318,
+  "article_id": "876",
+  "doi": "10.1109/ICIRCA65293.2025.11089761",
+  "title": "iot- enabled manufacturing system with freertos using can protocol for predictive maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ESP32 nodes and the FreeRTOS central node only acquire and transmit sensor data. The logistic regression model is trained and run in Azure Machine Learning, so inference is in the cloud and the embedded part is data acquisition only.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 microcontrollers (sensor nodes and central node) with MCP2515 CAN transceivers\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic industrial machine\",\"sensors\":\"temperature, voltage, current and vibration sensors (models NR)\",\"signals\":\"temperature, voltage, current, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

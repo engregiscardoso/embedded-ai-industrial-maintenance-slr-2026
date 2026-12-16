@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work addresses bearing fault diagnosis on an induction motor using vibration and phase-current signals classified with DT, k-NN, SVM and AlexNet, so industrial context, maintenance-centred diagnosis and implemented ML are explicit. Edge/embedded deployment is only motivated (low memory/power, real-time) and never stated, hence C4 remains NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor bearing",
+  "sensors": "vibration sensor, current sensors (phase-1, phase-2)",
+  "signals": "vibration, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T16:21:44-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1181,
+  "output_tokens": 1812,
+  "article_id": "S01444",
+  "doi": "10.1080/21642583.2024.2329264",
+  "title": "An efficient method for bearing fault diagnosis",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work addresses bearing fault diagnosis on an induction motor using vibration and phase-current signals classified with DT, k-NN, SVM and AlexNet, so industrial context, maintenance-centred diagnosis and implemented ML are explicit. Edge/embedded deployment is only motivated (low memory/power, real-time) and never stated, hence C4 remains NR and does not trigger exclusion.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"induction motor bearing\",\n  \"sensors\": \"vibration sensor, current sensors (phase-1, phase-2)\",\n  \"signals\": \"vibration, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper proposes and tests an unsupervised online PHM method (anomaly detection, clustering, degradation model, RUL) on current signals from a real packaging machine. The online block (anomaly detection, data partitioning, RUL update) is designed to run at the network edge, with degradation modelling in the cloud. The text does not name an edge device or show a real edge deployment, but the criteria accept edge as stated, so C4 is MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "rotating component (main actuator of a subsystem) of a packaging machine",
+  "sensors": "current sensor (sampled at 500 Hz; model NR)",
+  "signals": "motor current (mA) per machine cycle",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:19:38-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00054",
+  "title": "prognostic health management of production systems. new proposed approach and experimental evidences",
+  "file": "S00054 - prognostic health management of production systems. new proposed approach and experimental evidences.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Prognostics Health Management",
+    "method: 3. IoT-based Industrial Cyber-Physical Systems",
+    "method: 4. The proposed methodology",
+    "method: 5. The case study",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 35101,
+  "truncated": false,
+  "input_tokens": 12804,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 12804,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.029288,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper proposes and tests an unsupervised online PHM method (anomaly detection, clustering, degradation model, RUL) on current signals from a real packaging machine. The online block (anomaly detection, data partitioning, RUL update) is designed to run at the network edge, with degradation modelling in the cloud. The text does not name an edge device or show a real edge deployment, but the criteria accept edge as stated, so C4 is MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"rotating component (main actuator of a subsystem) of a packaging machine\",\"sensors\":\"current sensor (sampled at 500 Hz; model NR)\",\"signals\":\"motor current (mA) per machine cycle\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C5",
+  "justification": "Tiremo is a general-purpose AIoT platform. The only maintenance mention is a predictive maintenance use case on an Empa Electronics device, with no clear maintenance-specific evaluation. The reported results use Kaggle Cancer and IRIS datasets, which are not industrial or maintenance data, so maintenance is not the central, evaluated focus.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "MCU-class general-purpose edge module (model not specified)",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "MEMS microphones (PDM), 6-axis IMU, environmental sensor",
+  "signals": "vibration/motion, acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "393",
+  "title": "tiremo: an end-to-end aiot system design to enable intelligence over connectivity",
+  "file": "Tiremo_An_End-to-End_AIoT_System_Design_to_Enable_Intelligence_Over_Connectivity.pdf",
+  "sections_status": "sections | NOISY",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: Tiremo: An End-to-End AIoT System Design to Enable Intelligence Over Connectivity",
+    "method: II. RELATED ORKS",
+    "results: EMETHODS AND RESULTS",
+    "results: DISCUSSION",
+    "conclusion: CONCLUSION"
+  ],
+  "chars_sent": 10243,
+  "truncated": false,
+  "input_tokens": 5143,
+  "output_tokens": 344,
+  "usage": {
+    "input_tokens": 5143,
+    "output_tokens": 344,
+    "estimated_cost_usd": 0.013726,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C5\",\"justification\":\"Tiremo is a general-purpose AIoT platform. The only maintenance mention is a predictive maintenance use case on an Empa Electronics device, with no clear maintenance-specific evaluation. The reported results use Kaggle Cancer and IRIS datasets, which are not industrial or maintenance data, so maintenance is not the central, evaluated focus.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"MCU-class general-purpose edge module (model not specified)\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"MEMS microphones (PDM), 6-axis IMU, environmental sensor\",\"signals\":\"vibration/motion, acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

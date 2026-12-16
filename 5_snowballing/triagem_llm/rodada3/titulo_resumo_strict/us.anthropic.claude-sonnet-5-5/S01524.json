@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A CNN is trained and deployed on an edge computation board, accelerated with TensorRT, for online open-circuit fault diagnosis of a 3L-ANPC inverter. It is validated experimentally on an inverter-fed PMSM drive. The industrial power-electronics context and the diagnosis focus are satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge computation board (TensorRT-capable, likely NVIDIA Jetson; model not specified)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "3L-ANPC inverter feeding PMSM drive",
+  "sensors": "NR",
+  "signals": "NR (likely inverter output currents/voltages)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1791,
+  "output_tokens": 346,
+  "article_id": "S01524",
+  "doi": "10.1109/tpel.2024.3351911",
+  "title": "Online Open-Circuit Fault Diagnosis for ANPC Inverters Using Edge-Based Lightweight Two-Dimensional CNN",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A CNN is trained and deployed on an edge computation board, accelerated with TensorRT, for online open-circuit fault diagnosis of a 3L-ANPC inverter. It is validated experimentally on an inverter-fed PMSM drive. The industrial power-electronics context and the diagnosis focus are satisfied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge computation board (TensorRT-capable, likely NVIDIA Jetson; model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3L-ANPC inverter feeding PMSM drive\",\"sensors\":\"NR\",\"signals\":\"NR (likely inverter output currents/voltages)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

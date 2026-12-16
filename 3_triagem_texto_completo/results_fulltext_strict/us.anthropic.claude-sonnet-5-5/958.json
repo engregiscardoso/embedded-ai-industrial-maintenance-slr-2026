@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "Tool condition monitoring on a CNC milling machine (predictive maintenance) with k-NN, SVM, RF, a stacked model and a 1D-CNN run in real time on a Raspberry Pi 4 using real experimental piezo sensor data. It is a peer-reviewed conference paper (Procedia Computer Science, 2024).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B 4GB with MCP3008 ADC",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "End mill cutting tool on a 3-axis CNC portal milling machine (tool wear)",
+  "sensors": "DuraAct P876.SP1 piezo surface transducer; MCP3008 ADC",
+  "signals": "Piezo voltage signal (vibration/force-related), sampled at 1 kHz",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "958",
+  "title": "resource-efficient edge ai solution for predictive maintenance",
+  "file": "Resource-efficient Edge AI solution for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Material and methods",
+    "results: 3. Results and discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 22862,
+  "truncated": false,
+  "input_tokens": 8967,
+  "output_tokens": 400,
+  "usage": {
+    "input_tokens": 8967,
+    "output_tokens": 400,
+    "estimated_cost_usd": 0.021934,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"Tool condition monitoring on a CNC milling machine (predictive maintenance) with k-NN, SVM, RF, a stacked model and a 1D-CNN run in real time on a Raspberry Pi 4 using real experimental piezo sensor data. It is a peer-reviewed conference paper (Procedia Computer Science, 2024).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B 4GB with MCP3008 ADC\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"End mill cutting tool on a 3-axis CNC portal milling machine (tool wear)\",\"sensors\":\"DuraAct P876.SP1 piezo surface transducer; MCP3008 ADC\",\"signals\":\"Piezo voltage signal (vibration/force-related), sampled at 1 kHz\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

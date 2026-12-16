@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A binary-weighted Transformer classifies PMSM faults from three-phase current STFT, so the work is fault diagnosis/PHM and AI is implemented. It runs on an FPGA SW/HW co-design with an ARM MPU, which is embedded hardware. The urban air mobility context is borderline for C1, but the abstract refers to industrial deployment and motor health monitoring. Data origin is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA with ARM MPU (SW/HW co-design)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Permanent magnet synchronous motor (PMSM)",
+  "sensors": "Three-phase current sensors",
+  "signals": "Three-phase current (STFT time-frequency representations)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:34:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1835,
+  "output_tokens": 367,
+  "article_id": "S01046",
+  "doi": "10.1109/lsens.2025.3649802",
+  "title": "FPGA Implementation of Binary-Weighted Transformer for Prognostics and Health Management of Permanent Magnet Synchronous Motors Using Current Sensors",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A binary-weighted Transformer classifies PMSM faults from three-phase current STFT, so the work is fault diagnosis/PHM and AI is implemented. It runs on an FPGA SW/HW co-design with an ARM MPU, which is embedded hardware. The urban air mobility context is borderline for C1, but the abstract refers to industrial deployment and motor health monitoring. Data origin is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA with ARM MPU (SW/HW co-design)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Permanent magnet synchronous motor (PMSM)\",\"sensors\":\"Three-phase current sensors\",\"signals\":\"Three-phase current (STFT time-frequency representations)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

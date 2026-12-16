@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements and evaluates ANFIS models for vibration-based anomaly detection as predictive maintenance of slurry pumps in mining operations, using a real industrial dataset of 33,104 samples. Experiments run on a standard Intel i7 MATLAB workstation; edge deployment is stated only as future work, so C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "slurry pump",
+  "sensors": "vibration sensor",
+  "signals": "vibration (displacement, velocity, crest factor, kurtosis, skewness, peak, peak-to-peak)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:04:58-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "238",
+  "title": "hybrid neuro-fuzzy approach for transparent anomaly detection in mining equipment",
+  "file": "hybrid neuro-fuzzy approach for transparent anomaly detection in mining equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Materials and Methods",
+    "results: 4 Results and Analysis",
+    "results: 5 Discussion",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 26099,
+  "truncated": false,
+  "input_tokens": 6679,
+  "output_tokens": 2796,
+  "usage": {
+    "input_tokens": 6679,
+    "output_tokens": 2796,
+    "estimated_cost_usd": 0.033147,
+    "latency_s": 19.4
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements and evaluates ANFIS models for vibration-based anomaly detection as predictive maintenance of slurry pumps in mining operations, using a real industrial dataset of 33,104 samples. Experiments run on a standard Intel i7 MATLAB workstation; edge deployment is stated only as future work, so C4 is NR rather than NOT_MET.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"slurry pump\",\n  \"sensors\": \"vibration sensor\",\n  \"signals\": \"vibration (displacement, velocity, crest factor, kurtosis, skewness, peak, peak-to-peak)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

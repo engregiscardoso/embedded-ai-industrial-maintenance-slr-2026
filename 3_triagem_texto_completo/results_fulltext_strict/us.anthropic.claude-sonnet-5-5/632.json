@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is an IIoT fault prediction study using a temporal knowledge graph and hybrid embedding model, evaluated on a proprietary dataset from a smart manufacturing pilot factory. The abstract mentions 'edge devices', but no embedded or edge hardware, on-device inference, or deployment is described. The evaluation covers only accuracy metrics, with no information on where inference runs. C1, C2 and C3 are met, but C4 is not reported. Under the decision rule, NR in C4 alone does not force exclusion, but the edge claim has no supporting evidence, so I judge the embedded/edge focus not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR (generic IIoT devices in a smart manufacturing pilot factory)",
+  "sensors": "NR",
+  "signals": "NR (maintenance logs, sensor records, equipment manuals)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:10-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "632",
+  "title": "fault prediction method for industrial internet of things based on knowledge graph",
+  "file": "Fault_Prediction_Method_for_Industrial_Internet_of_Things_Based_on_Knowledge_Graph.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 22022,
+  "truncated": false,
+  "input_tokens": 9241,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 9241,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.022732,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is an IIoT fault prediction study using a temporal knowledge graph and hybrid embedding model, evaluated on a proprietary dataset from a smart manufacturing pilot factory. The abstract mentions 'edge devices', but no embedded or edge hardware, on-device inference, or deployment is described. The evaluation covers only accuracy metrics, with no information on where inference runs. C1, C2 and C3 are met, but C4 is not reported. Under the decision rule, NR in C4 alone does not force exclusion, but the edge claim has no supporting evidence, so I judge the embedded/edge focus not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR (generic IIoT devices in a smart manufacturing pilot factory)\",\"sensors\":\"NR\",\"signals\":\"NR (maintenance logs, sensor records, equipment manuals)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies AdaBoostM2 and LSBoost to real data from a 5 MW solar PV plant to classify operating modes and predict output. This supports early detection of inefficiencies and maintenance prioritization, so C1-C3 are borderline but acceptable. The abstract only mentions fast inference (<4 ms/sample) and 'deployable'. It does not say inference runs on edge or embedded hardware, and maintenance is a secondary benefit rather than the central focus (C2 is weak).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "5 MW solar PV power plant",
+  "sensors": "NR",
+  "signals": "global radiation, ambient/module temperature, active power, generating capacity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:24:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2136,
+  "output_tokens": 364,
+  "article_id": "1404",
+  "doi": "10.1109/TIA.2026.3675146",
+  "title": "Solar Cell Power Plant Capacity Monitoring: A Hybrid Approach using Physics-Informed Modeling and Boosted Ensemble Machine Learning Algorithm",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies AdaBoostM2 and LSBoost to real data from a 5 MW solar PV plant to classify operating modes and predict output. This supports early detection of inefficiencies and maintenance prioritization, so C1-C3 are borderline but acceptable. The abstract only mentions fast inference (<4 ms/sample) and 'deployable'. It does not say inference runs on edge or embedded hardware, and maintenance is a secondary benefit rather than the central focus (C2 is weak).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"5 MW solar PV power plant\",\"sensors\":\"NR\",\"signals\":\"global radiation, ambient/module temperature, active power, generating capacity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

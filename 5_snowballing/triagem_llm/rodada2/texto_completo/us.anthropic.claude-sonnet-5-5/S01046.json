@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A binary-weighted Transformer classifies PMSM faults (propeller imbalance, demagnetization) from three-phase current spectrograms. It runs on a ZCU104 FPGA with an ARM Cortex-A53 SW/HW co-design for edge deployment, and data were measured from a physical PMSM test setup. Industrial context is a PMSM test bench for UAM; fault diagnosis/PHM is the central focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Zynq UltraScale+ ZCU104 FPGA with ARM Cortex-A53 MPU and custom 16x16 systolic MM accelerator",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Permanent magnet synchronous motor (UAM propeller motor)",
+  "sensors": "HAH1DRW 900-S/SP5 current sensors (three-phase)",
+  "signals": "three-phase current, converted to STFT spectrograms",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:52:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01046",
+  "title": "fpga implementation of binary-weighted transformer for prognostics and health management of permanent magnet synchronous motors using current sensors",
+  "file": "S01046 - fpga implementation of binary-weighted transformer for prognostics and health management of permanent magnet synchronous motors using current sensors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 14447,
+  "truncated": false,
+  "input_tokens": 7260,
+  "output_tokens": 432,
+  "usage": {
+    "input_tokens": 7260,
+    "output_tokens": 432,
+    "estimated_cost_usd": 0.01884,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A binary-weighted Transformer classifies PMSM faults (propeller imbalance, demagnetization) from three-phase current spectrograms. It runs on a ZCU104 FPGA with an ARM Cortex-A53 SW/HW co-design for edge deployment, and data were measured from a physical PMSM test setup. Industrial context is a PMSM test bench for UAM; fault diagnosis/PHM is the central focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Zynq UltraScale+ ZCU104 FPGA with ARM Cortex-A53 MPU and custom 16x16 systolic MM accelerator\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Permanent magnet synchronous motor (UAM propeller motor)\",\"sensors\":\"HAH1DRW 900-S/SP5 current sensors (three-phase)\",\"signals\":\"three-phase current, converted to STFT spectrograms\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

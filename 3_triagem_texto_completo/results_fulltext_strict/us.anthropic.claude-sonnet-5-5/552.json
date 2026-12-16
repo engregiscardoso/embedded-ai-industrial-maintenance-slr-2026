@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system applies predictive maintenance on factory equipment (CNC machines, pumps, conveyors, robots). Isolation Forest, 1D-CNN and BiLSTM models are implemented and run locally on a Cortex-M7 RTU after TensorFlow Lite quantization. Validation used real factory testbed data, so no criterion is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Modular RTU with ARM Cortex-M7 MCU (480 MHz, 1 MB Flash, 512 KB RAM), optional Edge TPU; fog gateways",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machines, industrial pumps, conveyor belts, assembly robots, turbines and motors (rotating equipment)",
+  "sensors": "vibration sensors, temperature probes, current monitors, microphones (models NR)",
+  "signals": "vibration, temperature, current, acoustic, pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "552",
+  "title": "edge computing-enabled predictive maintenance system with multi-protocol rtu integration for industry 4.0 applications",
+  "file": "edge computing-enabled predictive maintenance system with multi-protocol rtu integration for industry 4.0 applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. MATERIALS AND METHOD",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 42623,
+  "truncated": false,
+  "input_tokens": 15352,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 15352,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.035004,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system applies predictive maintenance on factory equipment (CNC machines, pumps, conveyors, robots). Isolation Forest, 1D-CNN and BiLSTM models are implemented and run locally on a Cortex-M7 RTU after TensorFlow Lite quantization. Validation used real factory testbed data, so no criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Modular RTU with ARM Cortex-M7 MCU (480 MHz, 1 MB Flash, 512 KB RAM), optional Edge TPU; fog gateways\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machines, industrial pumps, conveyor belts, assembly robots, turbines and motors (rotating equipment)\",\"sensors\":\"vibration sensors, temperature probes, current monitors, microphones (models NR)\",\"signals\":\"vibration, temperature, current, acoustic, pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

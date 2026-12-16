@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study addresses predictive maintenance of metro tunnel booster fans in an industrial setting using IoT sensors and ML. However, the ESP32 only acquires data and sends it over ZigBee to a centralised server where the AI/ML processing runs, so inference is server-side and not embedded or edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "tunnel booster fans",
+  "sensors": "vibration, temperature, airflow, current, voltage sensors",
+  "signals": "vibration, temperature, airflow, current, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:27:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "128",
+  "doi": "10.1109/CI2A69097.2026.11577064",
+  "title": "operational intelligence platform for metro tunnel booster fans using ai and iot"
+}

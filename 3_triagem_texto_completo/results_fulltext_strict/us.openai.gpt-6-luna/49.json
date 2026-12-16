@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The embedded PSoC controller performs signal acquisition and analog-to-digital processing, then sends data to a host computer; LabVIEW extracts features and feeds the ANN classifier. The text does not identify the host as an edge or embedded inference device, so the embedded component is limited to data acquisition/processing while AI inference occurs elsewhere.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "PSoC controller (signal acquisition and analog-to-digital processing; not reported as running the ANN)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Ball bearings",
+  "sensors": "MEMS accelerometer (model NR)",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:38-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "49",
+  "title": "smart bearing diagnosis system using mems accelerometer and neural network analysis",
+  "file": "smart bearing diagnosis system using mems accelerometer and neural network analysis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1 Introduction",
+    "method: 2 Experimental Setup and Methodology",
+    "method: 5. System Advantages and Limitations",
+    "results: Smart Bearing Diagnosis System using MEMS Accelerometer and Neural Network Analysis",
+    "results: 3 RESULTS AND DISCUSSION",
+    "results: 4. Validation and Practical Applications",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 23815,
+  "truncated": false,
+  "input_tokens": 5738,
+  "output_tokens": 1102,
+  "usage": {
+    "input_tokens": 5738,
+    "output_tokens": 1102,
+    "estimated_cost_usd": 0.001125,
+    "latency_s": 9.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The embedded PSoC controller performs signal acquisition and analog-to-digital processing, then sends data to a host computer; LabVIEW extracts features and feeds the ANN classifier. The text does not identify the host as an edge or embedded inference device, so the embedded component is limited to data acquisition/processing while AI inference occurs elsewhere.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"PSoC controller (signal acquisition and analog-to-digital processing; not reported as running the ANN)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Ball bearings\",\"sensors\":\"MEMS accelerometer (model NR)\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

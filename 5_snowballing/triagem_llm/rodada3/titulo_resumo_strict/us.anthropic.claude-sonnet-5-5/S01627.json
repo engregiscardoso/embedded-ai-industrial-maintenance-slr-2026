@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial setting (oil and gas induction motors) and centers on fault diagnosis and RUL prediction using implemented CNN-LSTM and Transformer models, so C1-C3 are met. However, the abstract never mentions edge, embedded or on-device inference. Real-time application is only listed as future work. The strict reading of the decision rule is therefore that it cannot be included, although C4 is NR and not NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "large induction motors (oil and gas pumps, compressors, drilling equipment)",
+  "sensors": "winding temperature sensors",
+  "signals": "winding temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:21:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1882,
+  "output_tokens": 345,
+  "article_id": "S01627",
+  "doi": "10.1109/isct62336.2024.10791291",
+  "title": "Early Warning Forecasting of Large Induction Motor in the Oil and Gas Industry from Deep Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial setting (oil and gas induction motors) and centers on fault diagnosis and RUL prediction using implemented CNN-LSTM and Transformer models, so C1-C3 are met. However, the abstract never mentions edge, embedded or on-device inference. Real-time application is only listed as future work. The strict reading of the decision rule is therefore that it cannot be included, although C4 is NR and not NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"large induction motors (oil and gas pumps, compressors, drilling equipment)\",\"sensors\":\"winding temperature sensors\",\"signals\":\"winding temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

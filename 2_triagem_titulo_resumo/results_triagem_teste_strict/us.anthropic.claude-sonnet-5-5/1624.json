@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial IIoT context, focuses on predictive maintenance (fault detection and RUL), and implements ML (RF/AdaBoost ensemble). However, the abstract never says the inference runs on an edge or embedded device. It describes only IIoT sensor data collection and ML classification, so the embedded/edge requirement is not shown. Under a strict reading it is not clearly an edge AI study.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (generic industrial machines/critical components)",
+  "sensors": "IIoT-enabled sensors (unspecified)",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:32:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2156,
+  "output_tokens": 331,
+  "article_id": "1624",
+  "doi": "10.1109/ISED67359.2025.11404955",
+  "title": "Intelligent IIoT-driven Machine Fault Diagnosis and Lifespan Forecasting: Advancing Predictive Maintenance in Industry",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial IIoT context, focuses on predictive maintenance (fault detection and RUL), and implements ML (RF/AdaBoost ensemble). However, the abstract never says the inference runs on an edge or embedded device. It describes only IIoT sensor data collection and ML classification, so the embedded/edge requirement is not shown. Under a strict reading it is not clearly an edge AI study.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (generic industrial machines/critical components)\",\"sensors\":\"IIoT-enabled sensors (unspecified)\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

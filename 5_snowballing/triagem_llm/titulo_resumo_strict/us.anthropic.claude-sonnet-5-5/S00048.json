@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract presents an ML-based concept drift detection method for predictive maintenance of industrial radial fans, tested on synthetic data and a real-world case study. It never says where inference runs (no edge, embedded or on-device deployment is mentioned). Under the strict decision rule this is not enough to include, although C4 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial radial fans",
+  "sensors": "NR",
+  "signals": "condition monitoring data streams",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:08:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1803,
+  "output_tokens": 297,
+  "article_id": "S00048",
+  "doi": "10.1016/j.cie.2019.106031",
+  "title": "Machine learning based concept drift detection for predictive maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract presents an ML-based concept drift detection method for predictive maintenance of industrial radial fans, tested on synthetic data and a real-world case study. It never says where inference runs (no edge, embedded or on-device deployment is mentioned). Under the strict decision rule this is not enough to include, although C4 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial radial fans\",\"sensors\":\"NR\",\"signals\":\"condition monitoring data streams\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

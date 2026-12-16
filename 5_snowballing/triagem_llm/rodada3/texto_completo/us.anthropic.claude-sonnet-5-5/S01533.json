@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A portable edge instrument (PIDI) with an RK3588 SoC runs the RTART transformer for real-time vibration fault diagnosis. It was validated on the public Paderborn bearing dataset and on a real automotive glass production line. The study is on fault diagnosis and the paper is a peer-reviewed IEEE TIM article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Rockchip RK3588 SoC-based PIDI (Cortex-A76/A55 CPU, Mali-G610 GPU), AD7606B ADC",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "bearings (Paderborn 6203 bearings; multi-bearing roller system in automotive glass manufacturing driven by a motor)",
+  "sensors": "IEPE vibration accelerometers (8 channels), AD7606B 16-bit ADC at 40 kS/s",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01533",
+  "title": "a novel portable edge-intelligent system for cross-individual fault diagnosis",
+  "file": "S01533 - a novel portable edge-intelligent system for cross-individual fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PORTABLE EDGE-INTELLIGENT SYSTEM",
+    "method: III. STRUCTURE OF RTART MODEL",
+    "method: IV. EXPERIMENT",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 44501,
+  "truncated": false,
+  "input_tokens": 18023,
+  "output_tokens": 424,
+  "usage": {
+    "input_tokens": 18023,
+    "output_tokens": 424,
+    "estimated_cost_usd": 0.040286,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A portable edge instrument (PIDI) with an RK3588 SoC runs the RTART transformer for real-time vibration fault diagnosis. It was validated on the public Paderborn bearing dataset and on a real automotive glass production line. The study is on fault diagnosis and the paper is a peer-reviewed IEEE TIM article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Rockchip RK3588 SoC-based PIDI (Cortex-A76/A55 CPU, Mali-G610 GPU), AD7606B ADC\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"bearings (Paderborn 6203 bearings; multi-bearing roller system in automotive glass manufacturing driven by a motor)\",\"sensors\":\"IEPE vibration accelerometers (8 channels), AD7606B 16-bit ADC at 40 kS/s\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

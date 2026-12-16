@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a lightweight CNN for bearing fault diagnosis and validates it on public CWRU, Paderborn and Southeast University data, but all training and testing ran on a desktop GPU (RTX2060). No inference was run on an embedded or edge device. It reports only FLOPs and parameter counts and mentions deployment potential, so there is no embedded or edge inference to evaluate.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (rotating machinery test rigs)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:41:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00618",
+  "title": "lefe-net: a lightweight efficient feature extraction network with strong robustness for bearing fault diagnosis",
+  "file": "S00618 - lefe-net a lightweight efficient feature extraction network with strong robustness for bearing fault diagnosis.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: III. EXPERIMENTAL VALIDATION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 39073,
+  "truncated": false,
+  "input_tokens": 15821,
+  "output_tokens": 319,
+  "usage": {
+    "input_tokens": 15821,
+    "output_tokens": 319,
+    "estimated_cost_usd": 0.034832,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a lightweight CNN for bearing fault diagnosis and validates it on public CWRU, Paderborn and Southeast University data, but all training and testing ran on a desktop GPU (RTX2060). No inference was run on an embedded or edge device. It reports only FLOPs and parameter counts and mentions deployment potential, so there is no embedded or edge inference to evaluate.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (rotating machinery test rigs)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

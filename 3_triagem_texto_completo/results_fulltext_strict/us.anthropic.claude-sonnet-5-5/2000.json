@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper targets bearing fault detection for predictive maintenance of a drivetrain, tested on a physical mini motor test bench. A random forest runs on the PYNQ-Z2 FPGA (PL unit) with an on-board Hilbert transform. Data are real vibration signals from faulty bearings, collected with the ADcmXL3021 sensor.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Xilinx PYNQ-Z2 FPGA (Zynq) with ADcmXL3021 vibration sensor",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings in a mini motor drivetrain system",
+  "sensors": "ADcmXL3021 three-axis vibration sensor (baseline: accelerometers with ADLINK USB-2405 DAQ)",
+  "signals": "vibration (envelope spectrum via Hilbert transform)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "2000",
+  "title": "Embedded Bearing Fault Detection Platform Design for the Drivetrain System in the Future Industry 4.0 Era",
+  "file": "embedded bearing fault detection platform design for the drivetrain system in the future industry 40 era.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. EMBEDDED BEARING FAULT DETECTION PLATFORM DESIGN",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20638,
+  "truncated": false,
+  "input_tokens": 8405,
+  "output_tokens": 406,
+  "usage": {
+    "input_tokens": 8405,
+    "output_tokens": 406,
+    "estimated_cost_usd": 0.02087,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper targets bearing fault detection for predictive maintenance of a drivetrain, tested on a physical mini motor test bench. A random forest runs on the PYNQ-Z2 FPGA (PL unit) with an on-board Hilbert transform. Data are real vibration signals from faulty bearings, collected with the ADcmXL3021 sensor.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Xilinx PYNQ-Z2 FPGA (Zynq) with ADcmXL3021 vibration sensor\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings in a mini motor drivetrain system\",\"sensors\":\"ADcmXL3021 three-axis vibration sensor (baseline: accelerometers with ADLINK USB-2405 DAQ)\",\"signals\":\"vibration (envelope spectrum via Hilbert transform)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

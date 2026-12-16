@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract describes implemented ML classifiers (RF, XGBoost, LightGBM, SVM, MLP) for multiclass fault diagnosis of rotary compressors using real triaxial vibration measurements, which satisfies industrial context, maintenance-centered evaluation, and actual AI use. On-device execution is only stated as suitability of XGBoost, not as performed inference, so C4 is NR and does not trigger exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotary compressor",
+  "sensors": "ADXL345 triaxial accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T21:57:43-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1184,
+  "output_tokens": 3282,
+  "article_id": "S01004",
+  "doi": "10.1109/qpain66474.2025.11171877",
+  "title": "Comparative Evaluation of Machine Learning Algorithms for Multiclass Fault Diagnosis of Rotary Compressors Using Triaxial Vibration Signals",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The abstract describes implemented ML classifiers (RF, XGBoost, LightGBM, SVM, MLP) for multiclass fault diagnosis of rotary compressors using real triaxial vibration measurements, which satisfies industrial context, maintenance-centered evaluation, and actual AI use. On-device execution is only stated as suitability of XGBoost, not as performed inference, so C4 is NR and does not trigger exclusion.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"rotary compressor\",\n \"sensors\": \"ADXL345 triaxial accelerometer\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

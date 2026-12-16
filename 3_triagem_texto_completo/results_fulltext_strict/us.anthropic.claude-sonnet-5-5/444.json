@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ESP32 only acquires data and sends it over MQTT. FFT and Random Forest classification run in Python on a PC/server (local HiveMQ broker on a PC), so inference is not on the edge device. The paper lists on-device optimization and edge computing as future work, even though the title says \"IoT-edge\".",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 (data acquisition and transmission only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Draw Texturing Yarn (DTY) machine spindles",
+  "sensors": "ADXL345 accelerometer",
+  "signals": "vibration (3-axis acceleration, FFT features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "444",
+  "title": "smart vibration sensing and predictive analytics for intelligent textile manufacturing: an iot-edge and machine learning method",
+  "file": "smart vibration sensing and predictive analytics for intelligent textile manufacturing an iot-edge and machine learning .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methods",
+    "results: 3. Results and Discussion",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 35835,
+  "truncated": false,
+  "input_tokens": 13901,
+  "output_tokens": 334,
+  "usage": {
+    "input_tokens": 13901,
+    "output_tokens": 334,
+    "estimated_cost_usd": 0.031142,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ESP32 only acquires data and sends it over MQTT. FFT and Random Forest classification run in Python on a PC/server (local HiveMQ broker on a PC), so inference is not on the edge device. The paper lists on-device optimization and edge computing as future work, even though the title says \\\"IoT-edge\\\".\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 (data acquisition and transmission only)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Draw Texturing Yarn (DTY) machine spindles\",\"sensors\":\"ADXL345 accelerometer\",\"signals\":\"vibration (3-axis acceleration, FFT features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

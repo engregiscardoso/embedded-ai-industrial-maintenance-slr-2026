@@ -1,0 +1,49 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study uses a CNC turning testbed to classify spindle unbalance and tailstock misalignment from vibration FFT features with RF, KNN and SVM. The models are deployed on an edge server connected to the machine through an IoT device, and the evaluation uses actual machine data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Edge server connected via IoT device; NI CompactRIO data acquisition",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC turning machine (spindle, tailstock)",
+  "sensors": "Accelerometer (single one used; testbed also has current, temperature and acoustic emission sensors)",
+  "signals": "vibration (FFT frequency features, RMS)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1287",
+  "title": "machine performance monitoring and fault classification using vibration frequency analysis",
+  "file": "Machine_Performance_Monitoring_and_Fault_Classification_using_Vibration_Frequency_Analysis.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: II. DATA COLLECTION AND FEATURE EXTRACTION",
+    "results: Machine Performance Monitoring and Fault Classification using Vibration Frequency Analysis"
+  ],
+  "chars_sent": 18362,
+  "truncated": false,
+  "input_tokens": 7408,
+  "output_tokens": 345,
+  "usage": {
+    "input_tokens": 7408,
+    "output_tokens": 345,
+    "estimated_cost_usd": 0.018266,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study uses a CNC turning testbed to classify spindle unbalance and tailstock misalignment from vibration FFT features with RF, KNN and SVM. The models are deployed on an edge server connected to the machine through an IoT device, and the evaluation uses actual machine data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Edge server connected via IoT device; NI CompactRIO data acquisition\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC turning machine (spindle, tailstock)\",\"sensors\":\"Accelerometer (single one used; testbed also has current, temperature and acoustic emission sensors)\",\"signals\":\"vibration (FFT frequency features, RMS)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

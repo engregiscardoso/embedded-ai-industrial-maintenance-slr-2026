@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about fault diagnosis in a milling machine using AE signals and transfer learning, with real laboratory test-bench data. However, all experiments ran on a Windows workstation (Intel CPU, GTX 1050 GPU, 32GB RAM), and no embedded or edge deployment is reported. 'Real-time' is claimed only from the 0.04 ms per-sample inference time on that workstation, which does not show edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "milling machine (tool, bearing, gear)",
+  "sensors": "MISTRAS R15I-AST AE sensors, NI-9223 DAQ",
+  "signals": "acoustic emission (scalograms/spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "703",
+  "title": "advanced fault diagnosis in milling machines using acoustic emission and transfer learning",
+  "file": "Advanced Fault Diagnosis in Milling Machines Using Acoustic Emission and Transfer Learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHOD",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 44248,
+  "truncated": false,
+  "input_tokens": 16098,
+  "output_tokens": 367,
+  "usage": {
+    "input_tokens": 16098,
+    "output_tokens": 367,
+    "estimated_cost_usd": 0.035866,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about fault diagnosis in a milling machine using AE signals and transfer learning, with real laboratory test-bench data. However, all experiments ran on a Windows workstation (Intel CPU, GTX 1050 GPU, 32GB RAM), and no embedded or edge deployment is reported. 'Real-time' is claimed only from the 0.04 ms per-sample inference time on that workstation, which does not show edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"milling machine (tool, bearing, gear)\",\"sensors\":\"MISTRAS R15I-AST AE sensors, NI-9223 DAQ\",\"signals\":\"acoustic emission (scalograms/spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

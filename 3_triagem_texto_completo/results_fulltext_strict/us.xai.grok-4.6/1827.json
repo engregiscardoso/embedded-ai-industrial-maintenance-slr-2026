@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The paper proposes neural-network predictive maintenance for marine propulsion but explicitly validates only via simulations, computational models that 'mimic real-world events', and a tiny illustrative table; no data from physical equipment or industrial environments is described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F767ZI (ARM Cortex-M7), ESP32",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "marine propulsion system (engine, bearings, shafts, propellers, hydraulic/fuel circuits)",
+  "sensors": "vibration, temperature, pressure, fluid-level, speed, flow, proximity, inertial",
+  "signals": "vibration, temperature, pressure, fluid flow/levels, speed, inertial",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:23:47-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1827",
+  "title": "Marine Propulsion Health Monitoring: Integrating Neural Networks and IoT Sensor Fusion in Predictive Maintenance",
+  "file": "marine propulsion health monitoring integrating neural networks and iot sensor fusion in predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED SYSTEM",
+    "results: IV. RESULTS AND DISCUSSIONS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 24499,
+  "truncated": false,
+  "input_tokens": 5414,
+  "output_tokens": 3809,
+  "usage": {
+    "input_tokens": 5414,
+    "output_tokens": 3809,
+    "estimated_cost_usd": 0.03705,
+    "latency_s": 31.6
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The paper proposes neural-network predictive maintenance for marine propulsion but explicitly validates only via simulations, computational models that 'mimic real-world events', and a tiny illustrative table; no data from physical equipment or industrial environments is described.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"STM32F767ZI (ARM Cortex-M7), ESP32\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"marine propulsion system (engine, bearings, shafts, propellers, hydraulic/fuel circuits)\",\n  \"sensors\": \"vibration, temperature, pressure, fluid-level, speed, flow, proximity, inertial\",\n  \"signals\": \"vibration, temperature, pressure, fluid flow/levels, speed, inertial\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The study uses TinyML on an ESP32 to detect microplastic polymer types in liquids. This is environmental/material monitoring, not industrial machine maintenance, and it involves no fault detection, diagnosis, prognosis or equipment health monitoring. C3 and C4 are met, but C1 and C2 are not.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller with LED and LDR",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR (liquid samples for microplastic detection)",
+  "sensors": "LED light source and LDR (light-dependent resistor)",
+  "signals": "light intensity (optical)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:25:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1840,
+  "output_tokens": 334,
+  "article_id": "S01734",
+  "doi": "10.1109/icsadl67539.2026.11451919",
+  "title": "Hybrid TinyML Sensor Detection for Microplastics",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The study uses TinyML on an ESP32 to detect microplastic polymer types in liquids. This is environmental/material monitoring, not industrial machine maintenance, and it involves no fault detection, diagnosis, prognosis or equipment health monitoring. C3 and C4 are met, but C1 and C2 are not.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller with LED and LDR\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"NR (liquid samples for microplastic detection)\",\"sensors\":\"LED light source and LDR (light-dependent resistor)\",\"signals\":\"light intensity (optical)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

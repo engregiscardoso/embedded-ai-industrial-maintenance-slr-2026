@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study focuses on centrifugal-pump fault diagnostics, evaluates five machine-learning algorithms, and explicitly frames the diagnostics in an Edge-IIoT context. Validation uses a physical ADXL345 sensor and pump data acquired with a reference accelerometer; publication details are not reported in the title or abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Physical ADXL345 accelerometer used for experimental validation; ADXL345 and ADXL357 are also represented as virtual profiles",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Centrifugal pump",
+  "sensors": "ADXL345; virtual ADXL345 and ADXL357 profiles; reference Wilcoxon 786B-10 piezoelectric accelerometer",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T13:20:54-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1165,
+  "output_tokens": 1204,
+  "article_id": "S00487",
+  "doi": "10.3390/machines14101113",
+  "title": "A Parametric Sensor Digital Twin Framework for Virtual Benchmarking of Mems Accelerometers in Edge-Iiot Pump Diagnostics",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study focuses on centrifugal-pump fault diagnostics, evaluates five machine-learning algorithms, and explicitly frames the diagnostics in an Edge-IIoT context. Validation uses a physical ADXL345 sensor and pump data acquired with a reference accelerometer; publication details are not reported in the title or abstract.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Physical ADXL345 accelerometer used for experimental validation; ADXL345 and ADXL357 are also represented as virtual profiles\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Centrifugal pump\",\"sensors\":\"ADXL345; virtual ADXL345 and ADXL357 profiles; reference Wilcoxon 786B-10 piezoelectric accelerometer\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

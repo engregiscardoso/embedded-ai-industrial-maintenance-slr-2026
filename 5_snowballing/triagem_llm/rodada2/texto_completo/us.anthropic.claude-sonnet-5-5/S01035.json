@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "A TinyML MLP classifies misalignment and looseness faults in a DC motor test bench using real IMU vibration data. The model runs on an Arduino Nano 33 BLE Sense (Cortex-M4F) with TensorFlow Lite, reaching 2 ms inference and 73.19% accuracy on unseen data on-device. The work is a conference paper (EPJ Web of Conferences, AIMACE-2025) framed around predictive maintenance in industrial electromechanical systems.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Nano 33 BLE Sense (ARM Cortex-M4F, 64 MHz, 256 KB RAM, 1 MB flash)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "DC electric motor with coupled load and bearing (mechanical power transmission: misalignment, loose bolts)",
+  "sensors": "LSM9DS1 9-axis IMU (accelerometer, gyroscope, magnetometer) built into the Arduino Nano 33 BLE Sense",
+  "signals": "vibration (acceleration, angular rate, magnetic field) sampled at 100 Hz; time- and frequency-domain features (117 features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01035",
+  "title": "leveraging lightweight ai for anomaly detection in mechanical power transmission at the edge",
+  "file": "S01035 - leveraging lightweight ai for anomaly detection in mechanical power transmission at the edge.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Method",
+    "results: 3 Results and discussion",
+    "conclusion: 4 Conclusion"
+  ],
+  "chars_sent": 19805,
+  "truncated": false,
+  "input_tokens": 8502,
+  "output_tokens": 523,
+  "usage": {
+    "input_tokens": 8502,
+    "output_tokens": 523,
+    "estimated_cost_usd": 0.022234,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"A TinyML MLP classifies misalignment and looseness faults in a DC motor test bench using real IMU vibration data. The model runs on an Arduino Nano 33 BLE Sense (Cortex-M4F) with TensorFlow Lite, reaching 2 ms inference and 73.19% accuracy on unseen data on-device. The work is a conference paper (EPJ Web of Conferences, AIMACE-2025) framed around predictive maintenance in industrial electromechanical systems.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Arduino Nano 33 BLE Sense (ARM Cortex-M4F, 64 MHz, 256 KB RAM, 1 MB flash)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"DC electric motor with coupled load and bearing (mechanical power transmission: misalignment, loose bolts)\",\"sensors\":\"LSM9DS1 9-axis IMU (accelerometer, gyroscope, magnetometer) built into the Arduino Nano 33 BLE Sense\",\"signals\":\"vibration (acceleration, angular rate, magnetic field) sampled at 100 Hz; time- and frequency-domain features (117 features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

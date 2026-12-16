@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper predicts the RUL of a gear shaft (IIoT equipment) with an HSMM trained by EM, validated on real run-to-failure data from the Penn State gearbox test bench. It describes a cloud-edge architecture in which the updated model runs on in-situ embedded processors for real-time RUL prediction, but the case study does not report edge deployment. Treating this as an ML-type probabilistic model and C4 as MET based on the architecture description is a lenient reading.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (embedded processor at edge plane, unspecified)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox gear shaft (Penn State MDTB experiment #15)",
+  "sensors": "single-axis accelerometers (#2, #3) and a triaxial accelerometer; NI data acquisition; speed and torque sensors",
+  "signals": "vibration (GMR residual RMS), torque, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00312",
+  "title": "remaining useful life prediction of iiot equipment using hidden semi-markov model with hyper-erlang sojourn time",
+  "file": "S00312 - remaining useful life prediction of iiot equipment using hidden semi-markov model with hyper-erlang sojourn time.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DEGRADATION MODELING OF HSMM CONSIDERING HYPER-ERLANG DISTRIBUTION",
+    "method: III. ONLINE MONITORING OF GEAR SHAFT AND RUL PREDICTION USING HSMM",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 64785,
+  "truncated": false,
+  "input_tokens": 27948,
+  "output_tokens": 433,
+  "usage": {
+    "input_tokens": 27948,
+    "output_tokens": 433,
+    "estimated_cost_usd": 0.060226,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper predicts the RUL of a gear shaft (IIoT equipment) with an HSMM trained by EM, validated on real run-to-failure data from the Penn State gearbox test bench. It describes a cloud-edge architecture in which the updated model runs on in-situ embedded processors for real-time RUL prediction, but the case study does not report edge deployment. Treating this as an ML-type probabilistic model and C4 as MET based on the architecture description is a lenient reading.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (embedded processor at edge plane, unspecified)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox gear shaft (Penn State MDTB experiment #15)\",\"sensors\":\"single-axis accelerometers (#2, #3) and a triaxial accelerometer; NI data acquisition; speed and torque sensors\",\"signals\":\"vibration (GMR residual RMS), torque, rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

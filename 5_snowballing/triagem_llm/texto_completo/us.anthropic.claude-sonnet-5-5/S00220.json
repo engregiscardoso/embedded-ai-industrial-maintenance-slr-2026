@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses gear faults in a shearer rocker arm using a Swin Transformer and multiscale CNN, a trained AI model. The model is deployed on an edge server in a cloud-edge framework, and it is validated on real test-bench vibration data plus the public Southeast University gear dataset. The edge is a server rather than constrained hardware, and the latency tests simulate task offloading, but the text states that inference runs on the edge.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge server (unspecified); training workstation with Intel i5-13490F and RTX 4060",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Shearer rocker arm spur gear (gearbox)",
+  "sensors": "Acceleration/vibration sensor (608A11 on the Southeast University rig); the framework also mentions voltage, current and temperature sensors",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00220",
+  "title": "intelligent fault diagnosis method for shearer rocker gear based on swin transformer and multiscale convolution parallel integration",
+  "file": "S00220 - intelligent fault diagnosis method for shearer rocker gear based on swin transformer and multiscale convolution parallel integration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. METHOD",
+    "results: IV. EXPERIMENTAL VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 57277,
+  "truncated": false,
+  "input_tokens": 21684,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 21684,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.047438,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses gear faults in a shearer rocker arm using a Swin Transformer and multiscale CNN, a trained AI model. The model is deployed on an edge server in a cloud-edge framework, and it is validated on real test-bench vibration data plus the public Southeast University gear dataset. The edge is a server rather than constrained hardware, and the latency tests simulate task offloading, but the text states that inference runs on the edge.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge server (unspecified); training workstation with Intel i5-13490F and RTX 4060\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Shearer rocker arm spur gear (gearbox)\",\"sensors\":\"Acceleration/vibration sensor (608A11 on the Southeast University rig); the framework also mentions voltage, current and temperature sensors\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

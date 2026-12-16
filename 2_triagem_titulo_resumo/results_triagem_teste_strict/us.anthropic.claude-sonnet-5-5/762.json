@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The abstract describes a predictive maintenance system for industrial machinery that uses logistic regression for failure detection and a random forest regressor for remaining useful life (R2=0.997), with alerts ranked by urgency. The inputs (temperature, rotational speed, torque, tool wear) suggest a known predictive maintenance dataset, but the abstract does not state where inference runs, so C4 is NR. C5 and C6 are also NR, and NR in C4, C5 or C6 does not justify exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (tool wear, torque, rotational speed; likely machining equipment)",
+  "sensors": "NR",
+  "signals": "temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:15:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1702,
+  "output_tokens": 377,
+  "article_id": "762",
+  "doi": "10.1109/ICFT66708.2025.11336695",
+  "title": "industrial machine maintenance and monitoring system",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The abstract describes a predictive maintenance system for industrial machinery that uses logistic regression for failure detection and a random forest regressor for remaining useful life (R2=0.997), with alerts ranked by urgency. The inputs (temperature, rotational speed, torque, tool wear) suggest a known predictive maintenance dataset, but the abstract does not state where inference runs, so C4 is NR. C5 and C6 are also NR, and NR in C4, C5 or C6 does not justify exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (tool wear, torque, rotational speed; likely machining equipment)\",\"sensors\":\"NR\",\"signals\":\"temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

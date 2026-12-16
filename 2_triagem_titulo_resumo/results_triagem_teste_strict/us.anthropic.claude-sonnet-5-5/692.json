@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study runs a TinyML model on an ESP32-S3 microcontroller for anomaly detection and predictive maintenance of lathe machines in Industry 4.0, with pruning and quantization applied. Energy parameters were captured from real lathe machines. The model detects safe versus abnormal states, so AI is implemented and runs on-device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "lathe machines",
+  "sensors": "PZEM-004T energy sensor",
+  "signals": "electrical energy parameters (current, voltage, power)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:12:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1806,
+  "output_tokens": 323,
+  "article_id": "692",
+  "doi": "10.1109/ICCCMLA66092.2025.11580760",
+  "title": "an optimized edge-ai approach for industrial predictive maintenance",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study runs a TinyML model on an ESP32-S3 microcontroller for anomaly detection and predictive maintenance of lathe machines in Industry 4.0, with pruning and quantization applied. Energy parameters were captured from real lathe machines. The model detects safe versus abnormal states, so AI is implemented and runs on-device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"lathe machines\",\"sensors\":\"PZEM-004T energy sensor\",\"signals\":\"electrical energy parameters (current, voltage, power)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

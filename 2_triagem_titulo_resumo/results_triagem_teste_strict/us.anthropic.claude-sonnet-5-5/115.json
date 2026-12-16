@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study applies supervised ensemble models (XGBoost, CatBoost, AdaBoost) to predictive fault detection in WSNs. However, it is analyzed in MATLAB with no embedded or edge deployment, and it uses NSL-KDD and KDD Cup99 network-intrusion datasets as simulation of failures rather than data from physical equipment. Together these mean the maintenance and real-data requirements are not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:49:43-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1817,
+  "output_tokens": 318,
+  "article_id": "115",
+  "doi": "10.1109/ICVADV67766.2026.11469842",
+  "title": "predictive maintainance in leveraging superivsed machine learning for wireless sensor netowrks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study applies supervised ensemble models (XGBoost, CatBoost, AdaBoost) to predictive fault detection in WSNs. However, it is analyzed in MATLAB with no embedded or edge deployment, and it uses NSL-KDD and KDD Cup99 network-intrusion datasets as simulation of failures rather than data from physical equipment. Together these mean the maintenance and real-data requirements are not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

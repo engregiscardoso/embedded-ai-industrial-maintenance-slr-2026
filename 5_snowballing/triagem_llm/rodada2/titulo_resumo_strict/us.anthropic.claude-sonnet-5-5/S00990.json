@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1",
+  "justification": "The study targets UAV onboard fault detection, not industrial, manufacturing or IIoT equipment maintenance. It is a health-monitoring and fault-detection framework (C2 met) with LSTM autoencoder and Isolation Forest on Raspberry Pi 4 and Jetson Nano (C3, C4 met), but the UAV flight context does not satisfy the industrial context criterion.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4, NVIDIA Jetson Nano",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "UAV (PX4 flight controller)",
+  "sensors": "NR",
+  "signals": "UAV flight telemetry (PX4 logs)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:32:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1917,
+  "output_tokens": 346,
+  "article_id": "S00990",
+  "doi": "10.3390/s25164944",
+  "title": "Edge-Based Real-Time Fault Detection in UAV Systems via B-Spline Telemetry Reconstruction and Lightweight Hybrid AI",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1\",\"justification\":\"The study targets UAV onboard fault detection, not industrial, manufacturing or IIoT equipment maintenance. It is a health-monitoring and fault-detection framework (C2 met) with LSTM autoencoder and Isolation Forest on Raspberry Pi 4 and Jetson Nano (C3, C4 met), but the UAV flight context does not satisfy the industrial context criterion.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4, NVIDIA Jetson Nano\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"UAV (PX4 flight controller)\",\"sensors\":\"NR\",\"signals\":\"UAV flight telemetry (PX4 logs)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

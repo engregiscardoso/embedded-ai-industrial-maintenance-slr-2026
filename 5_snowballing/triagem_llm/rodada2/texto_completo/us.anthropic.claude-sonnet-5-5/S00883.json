@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper diagnoses PMSM faults (demagnetization, bearing fault, inter-turn short) with a deep-learning WTMI model on a physical experimental platform. Inference runs on an edge computer (Torch, Python) with online tests on real motors, and training is done on a desktop. It is a peer-reviewed IEEE Sensors Journal paper from 2024.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge computer (8 GB RAM, 5 V supply, mobile power capable; model not specified) with MCP3424 ADC",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "PMSM (permanent magnet synchronous motor) with load motor; faults: local demagnetization, outer-race bearing fault, inter-turn short",
+  "sensors": "Magnetic sensor (F23, COLIY), MCP3424 AD circuit",
+  "signals": "magnetic signal (1-D time series, 5 kHz sampling)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00883",
+  "title": "fast online fault diagnosis for pmsm based on adaptation model",
+  "file": "S00883 - fast online fault diagnosis for pmsm based on adaptation model.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: III. EXPERIMENTAL PLATFORM INTRODUCTION",
+    "method: II. PROPOSED METHOD",
+    "results: IV. EXPERIMENTAL ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 28657,
+  "truncated": false,
+  "input_tokens": 11678,
+  "output_tokens": 431,
+  "usage": {
+    "input_tokens": 11678,
+    "output_tokens": 431,
+    "estimated_cost_usd": 0.027666,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper diagnoses PMSM faults (demagnetization, bearing fault, inter-turn short) with a deep-learning WTMI model on a physical experimental platform. Inference runs on an edge computer (Torch, Python) with online tests on real motors, and training is done on a desktop. It is a peer-reviewed IEEE Sensors Journal paper from 2024.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge computer (8 GB RAM, 5 V supply, mobile power capable; model not specified) with MCP3424 ADC\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"PMSM (permanent magnet synchronous motor) with load motor; faults: local demagnetization, outer-race bearing fault, inter-turn short\",\"sensors\":\"Magnetic sensor (F23, COLIY), MCP3424 AD circuit\",\"signals\":\"magnetic signal (1-D time series, 5 kHz sampling)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

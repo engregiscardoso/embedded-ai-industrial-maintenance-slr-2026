@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper evaluates early warning of machine errors in a live industrial production line using real sensor and PLC data. It implements a feature-drift alarm method and also reports an evaluated J48 decision-tree classifier; the system uses an industrial Raspberry Pi controller at the machine site, and the paper is identified as a 2020 IEEE conference publication.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Industrial Raspberry Pi 3 (Hilscher NetPi)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Production machine on a live production line; specific machine type NR",
+  "sensors": "Temperature and vibration sensors are mentioned; sensor models NR",
+  "signals": "Temperature, vibration, electrical current, and other sensor/PLC variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:51:13-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "2020",
+  "title": "Predicting Machine Errors based on Adaptive Sensor Data Drifts in a Real World Industrial Setup",
+  "file": "predicting machine errors based on adaptive sensor data drifts in a real world industrial setup.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM STATE AND GOAL",
+    "method: IV. METHOD FOR AN ERROR PREDICTION IN AN UNKNOWN INDUSTRIAL SYSTEM",
+    "method: VI. ANALYSING THE FEATURE DRIFT FOR ERROR PREDICTION",
+    "results: V. REAL WORLD PILOT STUDY FOR DATA COLLECTION AND ANALYSIS",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 38508,
+  "truncated": false,
+  "input_tokens": 8495,
+  "output_tokens": 1564,
+  "usage": {
+    "input_tokens": 8495,
+    "output_tokens": 1564,
+    "estimated_cost_usd": 0.001632,
+    "latency_s": 13.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper evaluates early warning of machine errors in a live industrial production line using real sensor and PLC data. It implements a feature-drift alarm method and also reports an evaluated J48 decision-tree classifier; the system uses an industrial Raspberry Pi controller at the machine site, and the paper is identified as a 2020 IEEE conference publication.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Industrial Raspberry Pi 3 (Hilscher NetPi)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Production machine on a live production line; specific machine type NR\",\"sensors\":\"Temperature and vibration sensors are mentioned; sensor models NR\",\"signals\":\"Temperature, vibration, electrical current, and other sensor/PLC variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The STM32 only acquires and filters the vibration signal and sends it over the serial port to a host computer, where FFT, training and recognition take place. This is the 'edge only for data acquisition' case, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 microcontroller (data acquisition only)",
+  "inference_location": "workstation",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "motor",
+  "sensors": "ADXL335 accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:16:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1702,
+  "output_tokens": 271,
+  "article_id": "S00627",
+  "doi": "10.1109/icma52036.2021.9512810",
+  "title": "Motor Fault Diagnosis System Based on Single Chip Microcomputer and Artificial Intelligence",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The STM32 only acquires and filters the vibration signal and sends it over the serial port to a host computer, where FFT, training and recognition take place. This is the 'edge only for data acquisition' case, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32 microcontroller (data acquisition only)\",\"inference_location\":\"workstation\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"motor\",\"sensors\":\"ADXL335 accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper designs an embedded system for early fault diagnosis of machines. It uses vibration signals from a test rig, EMD feature extraction and K-NN classification (91.5% accuracy). The embedded focus indicates C4, and the real test-rig data supports C5.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "machine test rig (pulley/belt-type machinery with cracking, offset pulley and wear faults)",
+  "sensors": "NR (vibration sensor)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1732,
+  "output_tokens": 299,
+  "article_id": "S00778",
+  "doi": "10.1109/pgsret.2019.8882726",
+  "title": "System Design for Early Fault Diagnosis of Machines using Vibration Features",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper designs an embedded system for early fault diagnosis of machines. It uses vibration signals from a test rig, EMD feature extraction and K-NN classification (91.5% accuracy). The embedded focus indicates C4, and the real test-rig data supports C5.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"machine test rig (pulley/belt-type machinery with cracking, offset pulley and wear faults)\",\"sensors\":\"NR (vibration sensor)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

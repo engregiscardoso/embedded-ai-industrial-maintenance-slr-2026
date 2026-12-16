@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper tackles acoustic-emission leak location and pattern recognition (structural health monitoring) for offshore oil and gas pipelines. It trains a distilled lightweight CNN and deploys it on an STM32H7B3 MCU, where inference takes 2.54 ms. The data are lab leakage signals from a physical test bench superimposed with real field noise from the Liwan 3-1 platform, plus a public dataset. The paper is a peer-reviewed IEEE TII article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H7B3I-DK board (STM32H7B3LIH6Q, Cortex-M7 at 280 MHz, 1.4 MB SRAM, 2 MB Flash)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "marine oil and gas pipeline (leak location at 10 valves plus a no-leak state)",
+  "sensors": "AE sensors (R15 for field noise); lab AE acquisition system",
+  "signals": "acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:54:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01132",
+  "title": "a novel lightweight distributional knowledge harmonization framework for acoustic emission-based marine pipeline leak pattern recognition",
+  "file": "S01132 - a novel lightweight distributional knowledge harmonization framework for acoustic emission-based marine pipeline leak pattern recognition.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. EXPERIMENTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 46740,
+  "truncated": false,
+  "input_tokens": 18464,
+  "output_tokens": 454,
+  "usage": {
+    "input_tokens": 18464,
+    "output_tokens": 454,
+    "estimated_cost_usd": 0.041468,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper tackles acoustic-emission leak location and pattern recognition (structural health monitoring) for offshore oil and gas pipelines. It trains a distilled lightweight CNN and deploys it on an STM32H7B3 MCU, where inference takes 2.54 ms. The data are lab leakage signals from a physical test bench superimposed with real field noise from the Liwan 3-1 platform, plus a public dataset. The paper is a peer-reviewed IEEE TII article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H7B3I-DK board (STM32H7B3LIH6Q, Cortex-M7 at 280 MHz, 1.4 MB SRAM, 2 MB Flash)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"marine oil and gas pipeline (leak location at 10 valves plus a no-leak state)\",\"sensors\":\"AE sensors (R15 for field noise); lab AE acquisition system\",\"signals\":\"acoustic emission\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

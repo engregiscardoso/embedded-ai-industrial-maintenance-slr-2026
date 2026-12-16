@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study covers IIoT energy and condition monitoring with predictive-maintenance anomaly detection using ML on current sensor data, but the ML code (Python, GenerateLimits.py and ai_code.py) runs on a laptop and Node-RED. The 'Intelligent Edge Sensor Node' only acquires data, and no on-device or edge inference is shown, so the edge part is data acquisition only. The 'ML' is essentially threshold limits computed by averaging, and the machines are a desktop PC, a heater/fan and a server.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Wireless Intelligent Edge Sensor Node and industrial gateway (used for acquisition only); laptop runs the analysis",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "desktop PC, table heater/fan, server (machines monitored via power cords)",
+  "sensors": "three split-core clamp-on 50A current sensors, internal temperature sensor, battery voltage",
+  "signals": "current, temperature, battery voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "2001",
+  "title": "Energy Management and Anomaly Detection in Condition Monitoring for Industrial Internet of Things Using Machine Learning",
+  "file": "energy management and anomaly detection in condition monitoring for industrial internet of things using machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DATA ACQUISITION SYSTEM ARCHITECTURE",
+    "results: III. SENSOR DATA ANALYSIS IN REAL TIME USING MACHINE LEARNING",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 20892,
+  "truncated": false,
+  "input_tokens": 8359,
+  "output_tokens": 449,
+  "usage": {
+    "input_tokens": 8359,
+    "output_tokens": 449,
+    "estimated_cost_usd": 0.021208,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study covers IIoT energy and condition monitoring with predictive-maintenance anomaly detection using ML on current sensor data, but the ML code (Python, GenerateLimits.py and ai_code.py) runs on a laptop and Node-RED. The 'Intelligent Edge Sensor Node' only acquires data, and no on-device or edge inference is shown, so the edge part is data acquisition only. The 'ML' is essentially threshold limits computed by averaging, and the machines are a desktop PC, a heater/fan and a server.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Wireless Intelligent Edge Sensor Node and industrial gateway (used for acquisition only); laptop runs the analysis\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"desktop PC, table heater/fan, server (machines monitored via power cords)\",\"sensors\":\"three split-core clamp-on 50A current sensors, internal temperature sensor, battery voltage\",\"signals\":\"current, temperature, battery voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

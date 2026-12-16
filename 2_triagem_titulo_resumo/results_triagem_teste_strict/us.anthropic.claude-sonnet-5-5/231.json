@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study covers predictive maintenance for additive manufacturing systems, with ML models (XGBoost, MLP, etc.) implemented on multi-sensor data and a digital twin. It does not state where inference runs, and an ESP32-based sensing architecture is mentioned only for data acquisition, so C4 is NR rather than NOT_MET. Data come from a physical sensing setup, but this is not explicitly stated as validation on real equipment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (cameras/sensing nodes; inference hardware not specified)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "additive manufacturing systems (3D printers)",
+  "sensors": "ESP32 cameras, thermal, environmental, mechanical (vibration), smoke/safety sensors (13 attributes)",
+  "signals": "temperature, vibration, smoke, humidity, images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:54:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1991,
+  "output_tokens": 407,
+  "article_id": "231",
+  "doi": "10.3390/automation7040126",
+  "title": "an explainable iot-enabled predictive maintenance framework using digital twin and multi-sensor machine learning",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study covers predictive maintenance for additive manufacturing systems, with ML models (XGBoost, MLP, etc.) implemented on multi-sensor data and a digital twin. It does not state where inference runs, and an ESP32-based sensing architecture is mentioned only for data acquisition, so C4 is NR rather than NOT_MET. Data come from a physical sensing setup, but this is not explicitly stated as validation on real equipment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 (cameras/sensing nodes; inference hardware not specified)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"additive manufacturing systems (3D printers)\",\"sensors\":\"ESP32 cameras, thermal, environmental, mechanical (vibration), smoke/safety sensors (13 attributes)\",\"signals\":\"temperature, vibration, smoke, humidity, images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The paper proposes a federated diagnostic framework for industrial equipment, so C1-C3 are met. However, results are described as 'based on simulation results', and nothing shows that inference runs on embedded or edge hardware. The abstract only mentions edge bandwidth constraints. The simulated validation, with no stated real data, makes C5 unclear at best and leans toward NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "simulated",
+  "monitored_equipment": "industrial equipment (generic)",
+  "sensors": "NR",
+  "signals": "vibration, current, acoustic, thermal",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1760,
+  "output_tokens": 321,
+  "article_id": "S01814",
+  "doi": "10.1109/icact70625.2026.11748643",
+  "title": "Federated Learning for Collaborative Industrial Equipment Diagnostics",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The paper proposes a federated diagnostic framework for industrial equipment, so C1-C3 are met. However, results are described as 'based on simulation results', and nothing shows that inference runs on embedded or edge hardware. The abstract only mentions edge bandwidth constraints. The simulated validation, with no stated real data, makes C5 unclear at best and leans toward NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"edge\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"industrial equipment (generic)\",\"sensors\":\"NR\",\"signals\":\"vibration, current, acoustic, thermal\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

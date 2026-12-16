@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C6",
+  "justification": "El Random Forest se desarrolló y evaluó en Google Colab; el PLC realiza procesamiento local y activa alarmas por umbrales, mientras que los datos se envían al servidor para almacenamiento y análisis, sin evidencia de inferencia del modelo en el dispositivo o en el edge. El texto proporcionado está en español, por lo que no cumple el requisito de publicación en inglés; además, la revisión por pares no se reporta.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NOT_MET"
+  },
+  "embedded_hardware": "PLC Siemens S7-1200; no se indica que ejecute el modelo",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Silos industriales de resina de polipropileno y sus sensores de nivel",
+  "sensors": "Radar Siemens SITRANS LR560; sensor BinMaster de plomada como comparación",
+  "signals": "Nivel y porcentaje de capacidad de resina",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:23-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "821",
+  "title": "intelligent optimization of resin level in industrial silos using radar sensors and random forest algorithms, [optimización inteligente del nivel de resina en silos industriales mediante sensores de radar y algoritmos random forest]",
+  "file": "intelligent optimization of resin level in industrial silos using radar sensors and random forest algorithms optimizacio.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCCION",
+    "method: II. METODOLOGIA",
+    "method: 1. Alcance del modelo predictivo",
+    "method: IV. DISCUSIONES Y CONCLUSIONES",
+    "results: III. RESULTADOS"
+  ],
+  "chars_sent": 29952,
+  "truncated": false,
+  "input_tokens": 7735,
+  "output_tokens": 1053,
+  "usage": {
+    "input_tokens": 7735,
+    "output_tokens": 1053,
+    "estimated_cost_usd": 0.0013,
+    "latency_s": 9.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C6\",\"justification\":\"El Random Forest se desarrolló y evaluó en Google Colab; el PLC realiza procesamiento local y activa alarmas por umbrales, mientras que los datos se envían al servidor para almacenamiento y análisis, sin evidencia de inferencia del modelo en el dispositivo o en el edge. El texto proporcionado está en español, por lo que no cumple el requisito de publicación en inglés; además, la revisión por pares no se reporta.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NOT_MET\"},\"embedded_hardware\":\"PLC Siemens S7-1200; no se indica que ejecute el modelo\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Silos industriales de resina de polipropileno y sus sensores de nivel\",\"sensors\":\"Radar Siemens SITRANS LR560; sensor BinMaster de plomada como comparación\",\"signals\":\"Nivel y porcentaje de capacidad de resina\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper trains a ResNet-152-based CNN on STFT images from a public rotor unbalance dataset. Nothing shows inference on embedded or edge hardware: a computer is attached to the machine for preprocessing, and sending images to a 'pre-programmed microchip' is only mentioned as future work. The model was evaluated on a workstation ('academic-scale machines'), so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating shaft driven by a DC motor (rotor unbalance test bench)",
+  "sensors": "3 vibration sensors M001AC, DT9837 data acquisition device",
+  "signals": "vibration (accelerometer), FFT and STFT features",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:32:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01412",
+  "title": "a new deep learning framework for imbalance detection of a rotating shaft",
+  "file": "S01412 - a new deep learning framework for imbalance detection of a rotating shaft.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. System Overview",
+    "method: 3. Methodology",
+    "method: 4. Proposed Framework",
+    "results: 5. Results",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 45986,
+  "truncated": false,
+  "input_tokens": 17603,
+  "output_tokens": 362,
+  "usage": {
+    "input_tokens": 17603,
+    "output_tokens": 362,
+    "estimated_cost_usd": 0.038826,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper trains a ResNet-152-based CNN on STFT images from a public rotor unbalance dataset. Nothing shows inference on embedded or edge hardware: a computer is attached to the machine for preprocessing, and sending images to a 'pre-programmed microchip' is only mentioned as future work. The model was evaluated on a workstation ('academic-scale machines'), so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating shaft driven by a DC motor (rotor unbalance test bench)\",\"sensors\":\"3 vibration sensors M001AC, DT9837 data acquisition device\",\"signals\":\"vibration (accelerometer), FFT and STFT features\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "A laboratory rig with an induction motor and bearings is used for fault-type classification (diagnosis) with gradient-boosted trees and a 1D CNN, within an IIoT architecture with a ThingsBoard dashboard. Inference runs locally on a laptop-class processor, which is weak evidence of edge deployment, so C4 is NR. This does not exclude the paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "laptop-class processor",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "0.37 kW induction motor with shaft and 6204 ZZ bearings (seeded bearing contamination, unbalance, misalignment)",
+  "sensors": "piezoelectric accelerometer on motor housing; tri-axial MEMS accelerometer on bearing housing",
+  "signals": "vibration (25.6 kHz)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:29:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2277,
+  "output_tokens": 390,
+  "article_id": "S01819",
+  "doi": "10.3389/fmech.2026.1979480",
+  "title": "Machine learning condition monitoring systems for rotating machinery fault detection",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"A laboratory rig with an induction motor and bearings is used for fault-type classification (diagnosis) with gradient-boosted trees and a 1D CNN, within an IIoT architecture with a ThingsBoard dashboard. Inference runs locally on a laptop-class processor, which is weak evidence of edge deployment, so C4 is NR. This does not exclude the paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"laptop-class processor\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"0.37 kW induction motor with shaft and 6204 ZZ bearings (seeded bearing contamination, unbalance, misalignment)\",\"sensors\":\"piezoelectric accelerometer on motor housing; tri-axial MEMS accelerometer on bearing housing\",\"signals\":\"vibration (25.6 kHz)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

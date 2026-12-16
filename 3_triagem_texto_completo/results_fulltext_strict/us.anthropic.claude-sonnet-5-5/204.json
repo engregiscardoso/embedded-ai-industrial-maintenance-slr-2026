@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study ran for 24 months in three manufacturing facilities, with SHM-based predictive maintenance and anomaly detection using RF/SVM/GB ensembles and LSTM. Inference runs on Intel NUC edge nodes (78% of tasks local), and validation used field measurements from physically induced anomalies. Synthetic data was used only for training augmentation, and the structural focus is borderline but is framed as predictive maintenance for industrial equipment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Intel NUC 11 Pro edge nodes (Core i7-1165G7, 32 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Structural members (steel-frame and concrete), machine skids, and equipment supports in manufacturing facilities",
+  "sensors": "Vishay CEA-06-125UW-350 strain gauges, Analog Devices ADXL354C triaxial MEMS accelerometers, Bosch BME680 environmental sensors",
+  "signals": "strain, vibration/acceleration, temperature, humidity, pressure, VOC",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "204",
+  "title": "integration of digital twin technology and industry 4.0 principles for real-time structural health monitoring in smart manufacturing facilities",
+  "file": "integration of digital twin technology and industry 4.0 principles for real-time structural health monitoring in smart manufacturing facilities.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Results and Discussions",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 62089,
+  "truncated": false,
+  "input_tokens": 22477,
+  "output_tokens": 480,
+  "usage": {
+    "input_tokens": 22477,
+    "output_tokens": 480,
+    "estimated_cost_usd": 0.049754,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study ran for 24 months in three manufacturing facilities, with SHM-based predictive maintenance and anomaly detection using RF/SVM/GB ensembles and LSTM. Inference runs on Intel NUC edge nodes (78% of tasks local), and validation used field measurements from physically induced anomalies. Synthetic data was used only for training augmentation, and the structural focus is borderline but is framed as predictive maintenance for industrial equipment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Intel NUC 11 Pro edge nodes (Core i7-1165G7, 32 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Structural members (steel-frame and concrete), machine skids, and equipment supports in manufacturing facilities\",\"sensors\":\"Vishay CEA-06-125UW-350 strain gauges, Analog Devices ADXL354C triaxial MEMS accelerometers, Bosch BME680 environmental sensors\",\"signals\":\"strain, vibration/acceleration, temperature, humidity, pressure, VOC\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

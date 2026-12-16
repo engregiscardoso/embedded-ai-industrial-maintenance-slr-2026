@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements TinyML neural-network inference for motor fault diagnosis on an ESP32 edge device using vibration data collected from a physical Machinery Fault Simulator test bench with real induction motors under multiple fault conditions. Condition monitoring and diagnosis are the central evaluated contribution within an industrial/IIoT setting.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM 32E",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "MEMS accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:47:14-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "972",
+  "title": "a deployable edge computing solution for machine condition monitoring",
+  "file": "A_Deployable_Edge_Computing_Solution_for_Machine_Condition_Monitoring.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM DEVELOPMENT",
+    "results: III. EXPERIMENTAL EVALUATION",
+    "results: IV. RESULTS AND DISCUSSIONS"
+  ],
+  "chars_sent": 27835,
+  "truncated": false,
+  "input_tokens": 6513,
+  "output_tokens": 2531,
+  "usage": {
+    "input_tokens": 6513,
+    "output_tokens": 2531,
+    "estimated_cost_usd": 0.031033,
+    "latency_s": 16.3
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements TinyML neural-network inference for motor fault diagnosis on an ESP32 edge device using vibration data collected from a physical Machinery Fault Simulator test bench with real induction motors under multiple fault conditions. Condition monitoring and diagnosis are the central evaluated contribution within an industrial/IIoT setting.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"ESP32 WROOM 32E\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"induction motor\",\n  \"sensors\": \"MEMS accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

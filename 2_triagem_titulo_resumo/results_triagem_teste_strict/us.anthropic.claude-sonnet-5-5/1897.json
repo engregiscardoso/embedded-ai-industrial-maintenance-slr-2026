@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a KG and an attention-based R-GCN to maintenance planning recommendations for oil drilling equipment, so industrial context, maintenance focus and ML implementation are met. However, the abstract says nothing about embedded or edge inference, and the work looks like server-side modeling. The strict reading of the decision rule treats this as a mismatch with the review's embedded/edge scope, though C4 is formally NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "oil drilling equipment",
+  "sensors": "NR",
+  "signals": "maintenance records/text data (knowledge graph)",
+  "maintenance_type": "PRESCRIPTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:43:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1876,
+  "output_tokens": 330,
+  "article_id": "1897",
+  "doi": "10.1016/j.ress.2022.109068",
+  "title": "Maintenance planning recommendation of complex industrial equipment based on knowledge graph and graph neural network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a KG and an attention-based R-GCN to maintenance planning recommendations for oil drilling equipment, so industrial context, maintenance focus and ML implementation are met. However, the abstract says nothing about embedded or edge inference, and the work looks like server-side modeling. The strict reading of the decision rule treats this as a mismatch with the review's embedded/edge scope, though C4 is formally NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"oil drilling equipment\",\"sensors\":\"NR\",\"signals\":\"maintenance records/text data (knowledge graph)\",\"maintenance_type\":\"PRESCRIPTIVE\"}"
+}

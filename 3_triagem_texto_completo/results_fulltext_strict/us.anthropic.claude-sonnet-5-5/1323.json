@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies ML (regression and classification) to the NASA milling dataset for tool wear and RUL prediction, so C1, C2, C3 and C5 are met. However, it never reports embedded or edge deployment: models are trained and tested offline and no inference hardware is mentioned. The decision rule excludes NR in C4 only if it is NOT_MET, but since the review's core is embedded/edge AI and nothing in the text supports it, the paper is treated as not meeting the review's focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC milling machine cutting tool (Matsuura MC-510V, face milling inserts)",
+  "sensors": "acoustic emission sensors, vibration sensors (table and spindle), spindle motor AC/DC current sensor",
+  "signals": "vibration, acoustic emission, motor current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1323",
+  "title": "machine learning framework for predictive maintenance in milling",
+  "file": "machine learning framework for predictive maintenance in milling.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. WEAR MONITORING FOR MILLING",
+    "method: 3. FRAMEWORK",
+    "results: 4. USE CASE AND RESULTS",
+    "conclusion: 5. CONCLUSIONS AND FUTURE WORKS"
+  ],
+  "chars_sent": 30735,
+  "truncated": false,
+  "input_tokens": 11360,
+  "output_tokens": 404,
+  "usage": {
+    "input_tokens": 11360,
+    "output_tokens": 404,
+    "estimated_cost_usd": 0.02676,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies ML (regression and classification) to the NASA milling dataset for tool wear and RUL prediction, so C1, C2, C3 and C5 are met. However, it never reports embedded or edge deployment: models are trained and tested offline and no inference hardware is mentioned. The decision rule excludes NR in C4 only if it is NOT_MET, but since the review's core is embedded/edge AI and nothing in the text supports it, the paper is treated as not meeting the review's focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC milling machine cutting tool (Matsuura MC-510V, face milling inserts)\",\"sensors\":\"acoustic emission sensors, vibration sensors (table and spindle), spindle motor AC/DC current sensor\",\"signals\":\"vibration, acoustic emission, motor current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

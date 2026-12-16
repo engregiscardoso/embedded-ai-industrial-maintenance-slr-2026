@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper proposes a knowledge-distillation fault diagnosis framework for rotating machinery (gearbox and bearing test benches) in industrial IoT. A CNN student model was trained in the cloud and run for inference on a Jetson Xavier NX edge device, with real vibration data from a gearbox fault simulator and the public DDS dataset. Maintenance focus is fault diagnosis, so predictive maintenance applies.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox (parallel and planetary) and bearings on rotating machinery fault simulators (RMFS, DDS)",
+  "sensors": "accelerometers (x, y, z axes; models not given)",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:36-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00173",
+  "title": "adaptive knowledge distillation-based lightweight intelligent fault diagnosis framework in iot edge computing",
+  "file": "S00173 - adaptive knowledge distillation-based lightweight intelligent fault diagnosis framework in iot edge computing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PRELIMINARY",
+    "method: IV. CASE STUDIES",
+    "method: V. PRACTICAL CONSIDERATIONS AND CHALLENGES",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 59848,
+  "truncated": false,
+  "input_tokens": 22417,
+  "output_tokens": 392,
+  "usage": {
+    "input_tokens": 22417,
+    "output_tokens": 392,
+    "estimated_cost_usd": 0.048754,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper proposes a knowledge-distillation fault diagnosis framework for rotating machinery (gearbox and bearing test benches) in industrial IoT. A CNN student model was trained in the cloud and run for inference on a Jetson Xavier NX edge device, with real vibration data from a gearbox fault simulator and the public DDS dataset. Maintenance focus is fault diagnosis, so predictive maintenance applies.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (parallel and planetary) and bearings on rotating machinery fault simulators (RMFS, DDS)\",\"sensors\":\"accelerometers (x, y, z axes; models not given)\",\"signals\":\"vibration (acceleration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

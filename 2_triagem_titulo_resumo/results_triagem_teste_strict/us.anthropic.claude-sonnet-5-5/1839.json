@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a CNN-BiLSTM-attention model for aircraft engine RUL prediction on C-MAPSS, so industrial context, maintenance focus and AI are met. However, the abstract does not mention embedded or edge deployment. The C-MAPSS dataset is simulated, which makes C5 likely NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "aircraft engine (turbofan)",
+  "sensors": "NR",
+  "signals": "multivariate engine sensor time series (C-MAPSS)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:41:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1895,
+  "output_tokens": 312,
+  "article_id": "1839",
+  "doi": "10.1109/ICMLCA63499.2024.10753728",
+  "title": "Improving Aircraft Engine Remaining Useful Life Prediction Scheme Based on Handcrafted Features and Neural Network Integration",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a CNN-BiLSTM-attention model for aircraft engine RUL prediction on C-MAPSS, so industrial context, maintenance focus and AI are met. However, the abstract does not mention embedded or edge deployment. The C-MAPSS dataset is simulated, which makes C5 likely NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"aircraft engine (turbofan)\",\"sensors\":\"NR\",\"signals\":\"multivariate engine sensor time series (C-MAPSS)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

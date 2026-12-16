@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Lightweight MobileNetV2-based CNN for bearing fault diagnosis is deployed on the K230 edge platform with uint8 quantization and online testing. It uses the CWRU dataset and a private dataset of vibration signals, so the industrial, maintenance, AI and edge criteria are all met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "K230 platform",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration (STFT grayscale time-frequency images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:36:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1987,
+  "output_tokens": 292,
+  "article_id": "S01083",
+  "doi": "10.1109/jsen.2026.3673548",
+  "title": "SEGMN: A Lightweight Model for Bearing Fault Diagnosis on IoT Edge Device",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Lightweight MobileNetV2-based CNN for bearing fault diagnosis is deployed on the K230 edge platform with uint8 quantization and online testing. It uses the CWRU dataset and a private dataset of vibration signals, so the industrial, maintenance, AI and edge criteria are all met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"K230 platform\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration (STFT grayscale time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

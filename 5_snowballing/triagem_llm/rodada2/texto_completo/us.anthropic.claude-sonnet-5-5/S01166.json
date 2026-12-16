@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is an industrial bearing fault diagnosis study with a deep network trained and evaluated on the real CWRU dataset (C1, C2, C3 met). It never mentions embedded, edge, on-device or TinyML deployment, and no inference hardware is reported. The text only briefly says the pipeline is unsuited to online real-time diagnosis. Without any edge or embedded component, the work does not fit an Embedded/Edge AI review, so I exclude it despite the NR status of C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing (CWRU drive-end 6205-2RS)",
+  "sensors": "NR",
+  "signals": "vibration (with artificially added Gaussian noise)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01166",
+  "title": "continuous fmd-net: a physics-driven algorithm-unrolling network with spatio-temporal dual sparsity for adaptive fault diagnosis",
+  "file": "S01166 - continuous fmd-net a physics-driven algorithm-unrolling network with spatio-temporal dual sparsity for adaptive fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Continuous Feature Mode Decomposition Network",
+    "method: 4. Comparative Experiments",
+    "results: 3. Experimental Results and Analysis",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 37822,
+  "truncated": false,
+  "input_tokens": 14934,
+  "output_tokens": 370,
+  "usage": {
+    "input_tokens": 14934,
+    "output_tokens": 370,
+    "estimated_cost_usd": 0.033568,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is an industrial bearing fault diagnosis study with a deep network trained and evaluated on the real CWRU dataset (C1, C2, C3 met). It never mentions embedded, edge, on-device or TinyML deployment, and no inference hardware is reported. The text only briefly says the pipeline is unsuited to online real-time diagnosis. Without any edge or embedded component, the work does not fit an Embedded/Edge AI review, so I exclude it despite the NR status of C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing (CWRU drive-end 6205-2RS)\",\"sensors\":\"NR\",\"signals\":\"vibration (with artificially added Gaussian noise)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

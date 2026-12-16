@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The system was deployed in a real plastic injection factory. Machine condition monitoring and abnormal event detection run on an edge node (Terasic DE2-115 with camera) using TensorFlow Lite, with federated learning at the fog and cloud layers. Maintenance focus is somewhat borderline because the work is machine status monitoring and abnormal-event detection from PLC panel images, but it does address fault/abnormal event detection and adjustment suggestions.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Terasic DE2-115 board with Pcam 5C camera",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "plastic injection machines (PLC control panel screens)",
+  "sensors": "Pcam 5C camera (1080p, 30 fps)",
+  "signals": "images of PLC panel (temperature digits and machine parameters)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00108",
+  "title": "edge computing based on federated learning for machine monitoring",
+  "file": "S00108 - edge computing based on federated learning for machine monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. System Design for Edge Computing in IoT",
+    "results: 4. Experimental Results",
+    "conclusion: 5. Conclusions and Future Work"
+  ],
+  "chars_sent": 30834,
+  "truncated": false,
+  "input_tokens": 11261,
+  "output_tokens": 397,
+  "usage": {
+    "input_tokens": 11261,
+    "output_tokens": 397,
+    "estimated_cost_usd": 0.026492,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The system was deployed in a real plastic injection factory. Machine condition monitoring and abnormal event detection run on an edge node (Terasic DE2-115 with camera) using TensorFlow Lite, with federated learning at the fog and cloud layers. Maintenance focus is somewhat borderline because the work is machine status monitoring and abnormal-event detection from PLC panel images, but it does address fault/abnormal event detection and adjustment suggestions.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Terasic DE2-115 board with Pcam 5C camera\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"plastic injection machines (PLC control panel screens)\",\"sensors\":\"Pcam 5C camera (1080p, 30 fps)\",\"signals\":\"images of PLC panel (temperature digits and machine parameters)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

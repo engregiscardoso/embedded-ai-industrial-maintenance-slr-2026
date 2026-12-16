@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "Abstract presents a VAE-transformer model for predictive diagnostics and self-healing of EV chargers via OCPP, but validation uses OMNeT++ simulations calibrated with real reliability data rather than real equipment data. No mention of embedded/edge inference on constrained hardware. C1-C3 are MET but C5 violation requires exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "EV chargers",
+  "sensors": "NR",
+  "signals": "OCPP messages, charger telemetry, grid context",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-11-26T16:28:39-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1261,
+  "output_tokens": 225,
+  "article_id": "253",
+  "doi": "10.1109/ICSFT66733.2026.11507035",
+  "title": "generative ai-enabled ocpp intelligence: a predictive framework for autonomous ev charger diagnostics and self-healing networks",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5 (NOT_MET)\",\n  \"justification\": \"Abstract presents a VAE-transformer model for predictive diagnostics and self-healing of EV chargers via OCPP, but validation uses OMNeT++ simulations calibrated with real reliability data rather than real equipment data. No mention of embedded/edge inference on constrained hardware. C1-C3 are MET but C5 violation requires exclusion.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"EV chargers\",\n  \"sensors\": \"NR\",\n  \"signals\": \"OCPP messages, charger telemetry, grid context\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

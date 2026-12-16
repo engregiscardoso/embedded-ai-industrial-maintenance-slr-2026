@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A lightweight SP-WDCNN CNN is trained on CWRU bearing vibration data (a real public bench dataset) for fault diagnosis. It is deployed and verified on an STM32H743 Cortex-M7 MCU via X-CUBE-AI, with measured inference time, MACC, Flash and RAM. The MCU verification is described as 'simulation verification', but it includes target verification on the MCU.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H743 (ARM Cortex-M7, 400 MHz, X-CUBE-AI)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing (SKF6205 deep groove ball bearing, CWRU test rig motor)",
+  "sensors": "NR (CWRU accelerometer data, 12 kHz sampling)",
+  "signals": "vibration (raw time-domain, 2048-point samples, 20 dB noise added to test set)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01002",
+  "title": "embedded bearing fault diagnosis based on sp-wdcnn",
+  "file": "S01002 - embedded bearing fault diagnosis based on sp-wdcnn.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. EXPERIMENTAL RESULTS",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 24388,
+  "truncated": false,
+  "input_tokens": 9601,
+  "output_tokens": 427,
+  "usage": {
+    "input_tokens": 9601,
+    "output_tokens": 427,
+    "estimated_cost_usd": 0.023472,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A lightweight SP-WDCNN CNN is trained on CWRU bearing vibration data (a real public bench dataset) for fault diagnosis. It is deployed and verified on an STM32H743 Cortex-M7 MCU via X-CUBE-AI, with measured inference time, MACC, Flash and RAM. The MCU verification is described as 'simulation verification', but it includes target verification on the MCU.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H743 (ARM Cortex-M7, 400 MHz, X-CUBE-AI)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing (SKF6205 deep groove ball bearing, CWRU test rig motor)\",\"sensors\":\"NR (CWRU accelerometer data, 12 kHz sampling)\",\"signals\":\"vibration (raw time-domain, 2048-point samples, 20 dB noise added to test set)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

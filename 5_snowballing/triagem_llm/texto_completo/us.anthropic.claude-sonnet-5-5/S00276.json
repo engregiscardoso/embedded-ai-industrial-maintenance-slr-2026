@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The FL training and inference were run as a simulation on a laptop (Intel i7, Flower virtual clients). No model was deployed on embedded or constrained hardware, and the authors list implementing constrained devices and TinyML as future work. The LoRaWAN prototypes only acquired data, so C4 is not met even though C1, C2, C3 and C5 are satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (simulation on an Intel i7-1165G7 laptop; IIoT LoRaWAN prototypes used only for data acquisition)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Construction machinery: Manitou multifunction, Atlas Copco Roc D7 drill, Terex J-1175 jaw crusher, Doosan DL200 wheel loader",
+  "sensors": "CAN/J1939 engine data, accelerometer and GPS in the IIoT prototype (models not given)",
+  "signals": "Battery voltage, RPM, fuel consumption, engine water/oil temperature, oil pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:46-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00276",
+  "title": "federated learning framework for lorawan-enabled iiot communication: a case study",
+  "file": "S00276 - federated learning framework for lorawan-enabled iiot communication a case study.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. DATA COLLECTION AND PREPROCESSING",
+    "method: VI. FEDERATED LEARNING FOR ANOMALY DETECTION",
+    "results: V. CENTRALIZED ANOMALY DETECTION MODELS IMPLEMENTATION AND ANALYSIS",
+    "results: VII. EXPERIMENT DETAILS AND EVALUATION RESULTS",
+    "conclusion: VIII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 53546,
+  "truncated": false,
+  "input_tokens": 19258,
+  "output_tokens": 459,
+  "usage": {
+    "input_tokens": 19258,
+    "output_tokens": 459,
+    "estimated_cost_usd": 0.043106,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The FL training and inference were run as a simulation on a laptop (Intel i7, Flower virtual clients). No model was deployed on embedded or constrained hardware, and the authors list implementing constrained devices and TinyML as future work. The LoRaWAN prototypes only acquired data, so C4 is not met even though C1, C2, C3 and C5 are satisfied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (simulation on an Intel i7-1165G7 laptop; IIoT LoRaWAN prototypes used only for data acquisition)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Construction machinery: Manitou multifunction, Atlas Copco Roc D7 drill, Terex J-1175 jaw crusher, Doosan DL200 wheel loader\",\"sensors\":\"CAN/J1939 engine data, accelerometer and GPS in the IIoT prototype (models not given)\",\"signals\":\"Battery voltage, RPM, fuel consumption, engine water/oil temperature, oil pressure\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

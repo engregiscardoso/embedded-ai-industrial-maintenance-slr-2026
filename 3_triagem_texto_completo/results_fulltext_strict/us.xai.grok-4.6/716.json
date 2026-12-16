@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Arduino Uno is used only for vibration DAQ and Excel logging via PLX-DAQ; all feature extraction, LASSO selection and ML regression (CatBoost, LightGBM, etc.) occur offline after data transfer. Embedding the trained model on the microcontroller is stated solely as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Arduino Uno Rev 3 (DAQ only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "end-mill cutter (profile milling on VMC)",
+  "sensors": "MPU6050 3-axis accelerometer",
+  "signals": "vibration (Ax, Ay, Az)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:16:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "716",
+  "title": "prediction of remaining useful life of milling tool using a low-cost data acquisition system",
+  "file": "prediction of remaining useful life of milling tool using a low-cost data acquisition system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Materials and methods",
+    "results: 3. Results and discussion",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 79290,
+  "truncated": false,
+  "input_tokens": 19144,
+  "output_tokens": 2484,
+  "usage": {
+    "input_tokens": 19144,
+    "output_tokens": 2484,
+    "estimated_cost_usd": 0.058511,
+    "latency_s": 28.1
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"Arduino Uno is used only for vibration DAQ and Excel logging via PLX-DAQ; all feature extraction, LASSO selection and ML regression (CatBoost, LightGBM, etc.) occur offline after data transfer. Embedding the trained model on the microcontroller is stated solely as future work.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Arduino Uno Rev 3 (DAQ only)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"end-mill cutter (profile milling on VMC)\",\n  \"sensors\": \"MPU6050 3-axis accelerometer\",\n  \"signals\": \"vibration (Ax, Ay, Az)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

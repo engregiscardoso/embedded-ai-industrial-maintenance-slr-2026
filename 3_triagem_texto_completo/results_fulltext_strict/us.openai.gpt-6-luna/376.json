@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR), C6 (NR)",
+  "justification": "The study evaluates an implemented YOLO-based model for detecting wind-turbine blade damage using an image dataset, making industrial maintenance-related fault detection central to the work. It reports a high-performance GPU experimental setup, while edge deployment is described as future work; no actual embedded or edge inference is reported, so C4 is NR. Peer review is not explicitly stated in the provided text, so C6 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "No embedded hardware reported; experiments used an NVIDIA GeForce RTX 4070 Ti Super GPU",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Wind turbine blades",
+  "sensors": "Aerial camera; camera model not reported",
+  "signals": "Aerial images of blade surface damage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:46:38-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "376",
+  "title": "yolo-wtb: improved yolov12n model for detecting small damage of wind turbine blades from aerial imagery",
+  "file": "YOLO-WTB_Improved_YOLOv12n_Model_for_Detecting_Small_Damage_of_Wind_Turbine_Blades_From_Aerial_Imagery.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: IV. CONCLUSION",
+    "results: III. DATA AND EXPERIMENTAL RESULTS",
+    "conclusion: FUTURE WORK"
+  ],
+  "chars_sent": 40339,
+  "truncated": false,
+  "input_tokens": 9457,
+  "output_tokens": 1615,
+  "usage": {
+    "input_tokens": 9457,
+    "output_tokens": 1615,
+    "estimated_cost_usd": 0.001753,
+    "latency_s": 13.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR), C6 (NR)\",\"justification\":\"The study evaluates an implemented YOLO-based model for detecting wind-turbine blade damage using an image dataset, making industrial maintenance-related fault detection central to the work. It reports a high-performance GPU experimental setup, while edge deployment is described as future work; no actual embedded or edge inference is reported, so C4 is NR. Peer review is not explicitly stated in the provided text, so C6 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"No embedded hardware reported; experiments used an NVIDIA GeForce RTX 4070 Ti Super GPU\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Wind turbine blades\",\"sensors\":\"Aerial camera; camera model not reported\",\"signals\":\"Aerial images of blade surface damage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

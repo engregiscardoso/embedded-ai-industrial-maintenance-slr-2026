@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper proposes SDMC-Net, a lightweight CNN for fault diagnosis of gearboxes and bearings (XJTU gearbox, PU bearing datasets, real test benches). The trained model was converted to ONNX and run for inference on a Jetson Nano edge device. Diagnosis is the central focus, and the data are real.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "planetary gearbox (XJTU) and rolling bearings (PU 6203)",
+  "sensors": "PCB352C04 accelerometers (XJTU); piezoelectric accelerometer (PU)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00948",
+  "title": "sdmc-net: a lightweight and deployable fault diagnosis network using self-distillation and multiscale-depth convolution",
+  "file": "S00948 - sdmc-net a lightweight and deployable fault diagnosis network using self-distillation and multiscale-depth convolution.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. FAULT DIAGNOSIS STEPS FOR THE PROPOSED NETWORK",
+    "results: V. EXPERIMENTAL VALIDATION",
+    "conclusion: VI. DISCUSSION AND CONCLUSION"
+  ],
+  "chars_sent": 30713,
+  "truncated": false,
+  "input_tokens": 11982,
+  "output_tokens": 357,
+  "usage": {
+    "input_tokens": 11982,
+    "output_tokens": 357,
+    "estimated_cost_usd": 0.027534,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper proposes SDMC-Net, a lightweight CNN for fault diagnosis of gearboxes and bearings (XJTU gearbox, PU bearing datasets, real test benches). The trained model was converted to ONNX and run for inference on a Jetson Nano edge device. Diagnosis is the central focus, and the data are real.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Nano\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"planetary gearbox (XJTU) and rolling bearings (PU 6203)\",\"sensors\":\"PCB352C04 accelerometers (XJTU); piezoelectric accelerometer (PU)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

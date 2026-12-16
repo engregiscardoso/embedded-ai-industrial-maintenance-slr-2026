@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "ML (supervised learning / KNN-style limits, Python scripts GenerateLimits.py and ai_code.py, Node-RED) is trained and executed on a laptop/desktop hosting the dashboards; the wireless Intelligent Edge Sensor Node and industrial gateway perform only sensing and data acquisition.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "desktop computer, table heater/fan, server",
+  "sensors": "split-core clamp-on 50A current sensors, internal temperature sensor, battery voltage sensor",
+  "signals": "current, temperature, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:42:07-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "2001",
+  "title": "Energy Management and Anomaly Detection in Condition Monitoring for Industrial Internet of Things Using Machine Learning",
+  "file": "energy management and anomaly detection in condition monitoring for industrial internet of things using machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DATA ACQUISITION SYSTEM ARCHITECTURE",
+    "results: III. SENSOR DATA ANALYSIS IN REAL TIME USING MACHINE LEARNING",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 20892,
+  "truncated": false,
+  "input_tokens": 5229,
+  "output_tokens": 3589,
+  "usage": {
+    "input_tokens": 5229,
+    "output_tokens": 3589,
+    "estimated_cost_usd": 0.035191,
+    "latency_s": 26.2
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"ML (supervised learning / KNN-style limits, Python scripts GenerateLimits.py and ai_code.py, Node-RED) is trained and executed on a laptop/desktop hosting the dashboards; the wireless Intelligent Edge Sensor Node and industrial gateway perform only sensing and data acquisition.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"desktop computer, table heater/fan, server\",\n  \"sensors\": \"split-core clamp-on 50A current sensors, internal temperature sensor, battery voltage sensor\",\n  \"signals\": \"current, temperature, voltage\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

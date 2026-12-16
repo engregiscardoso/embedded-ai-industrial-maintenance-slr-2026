@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial context (SECOM semiconductor data) and centers on predictive maintenance with ML (chronicle mining, K-means) and ontology reasoning. It never mentions embedded, edge or on-device inference, and the only related remark is future work on decentralized deployment. SECOM is a real public dataset. C4 is NR, which alone would not exclude, but the study does not appear to meet the review's embedded/edge AI focus, so I exclude it on that basis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "semiconductor manufacturing process (SECOM)",
+  "sensors": "NR",
+  "signals": "process/sensor numerical attributes (590 features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1028",
+  "title": "hybrid data-driven and knowledge-based predictive maintenance framework in the context of industry 4.0",
+  "file": "hybrid data-driven and knowledge-based predictive maintenance framework in the context of industry 40.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 HPMS Framework",
+    "results: 4 Implementation & Experimental Results",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 37693,
+  "truncated": false,
+  "input_tokens": 14968,
+  "output_tokens": 354,
+  "usage": {
+    "input_tokens": 14968,
+    "output_tokens": 354,
+    "estimated_cost_usd": 0.033476,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial context (SECOM semiconductor data) and centers on predictive maintenance with ML (chronicle mining, K-means) and ontology reasoning. It never mentions embedded, edge or on-device inference, and the only related remark is future work on decentralized deployment. SECOM is a real public dataset. C4 is NR, which alone would not exclude, but the study does not appear to meet the review's embedded/edge AI focus, so I exclude it on that basis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"semiconductor manufacturing process (SECOM)\",\"sensors\":\"NR\",\"signals\":\"process/sensor numerical attributes (590 features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

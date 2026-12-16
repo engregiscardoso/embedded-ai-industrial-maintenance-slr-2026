@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2 (NR)",
+  "justification": "The study is an industrial chemical-process safety monitoring system that uses ML (linear regression, multiple regression, kNN), but its focus is hazard prediction (gas leaks, temperature variations) rather than equipment maintenance, diagnosis or health monitoring. The abstract does not state that inference runs on embedded or edge hardware, only IoT connections. The core C2 criterion is not clearly shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "chemical process, gas burner",
+  "sensors": "gas and temperature sensors (models NR)",
+  "signals": "gas concentration, temperature",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T15:12:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1762,
+  "output_tokens": 331,
+  "article_id": "674",
+  "doi": "10.1109/ECCE64574.2025.11013163",
+  "title": "predictive maintenance in chemical industries using machine learning: a novel approach",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2 (NR)\",\"justification\":\"The study is an industrial chemical-process safety monitoring system that uses ML (linear regression, multiple regression, kNN), but its focus is hazard prediction (gas leaks, temperature variations) rather than equipment maintenance, diagnosis or health monitoring. The abstract does not state that inference runs on embedded or edge hardware, only IoT connections. The core C2 criterion is not clearly shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"chemical process, gas burner\",\"sensors\":\"gas and temperature sensors (models NR)\",\"signals\":\"gas concentration, temperature\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "RUL prediction for condition-based maintenance, framed for industrial IoT, uses trained deep models (TTSNet teacher, compressed student) deployed and profiled on an ESP32-S3 microcontroller with TFLite Micro. Data are real: the C-MAPSS FD001 benchmark, a public dataset, plus a small plant-extraction dataset. The industrial context rests on a turbofan benchmark and is somewhat weak, but it is acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 DevKitC (240 MHz, 512 KB SRAM, 8 MB PSRAM, 16 MB flash), TFLite Micro",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Turbofan engines (C-MAPSS FD001); plant-extraction monitoring system",
+  "sensors": "NR (14 of 21 C-MAPSS sensor channels used; plant dataset has 7 sensors)",
+  "signals": "Multivariate sensor time series (C-MAPSS operational/sensor channels)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01162",
+  "title": "knowledge distillation and quantization-aware compression for remaining useful life prediction on resource-constrained iot devices",
+  "file": "S01162 - knowledge distillation and quantization-aware compression for remaining useful life prediction on resource-constrained iot devices.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: I. Hardware Deployment Pipeline",
+    "results: III. RESULTS",
+    "results: IV. DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 31552,
+  "truncated": false,
+  "input_tokens": 13831,
+  "output_tokens": 471,
+  "usage": {
+    "input_tokens": 13831,
+    "output_tokens": 471,
+    "estimated_cost_usd": 0.032372,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"RUL prediction for condition-based maintenance, framed for industrial IoT, uses trained deep models (TTSNet teacher, compressed student) deployed and profiled on an ESP32-S3 microcontroller with TFLite Micro. Data are real: the C-MAPSS FD001 benchmark, a public dataset, plus a small plant-extraction dataset. The industrial context rests on a turbofan benchmark and is somewhat weak, but it is acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 DevKitC (240 MHz, 512 KB SRAM, 8 MB PSRAM, 16 MB flash), TFLite Micro\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Turbofan engines (C-MAPSS FD001); plant-extraction monitoring system\",\"sensors\":\"NR (14 of 21 C-MAPSS sensor channels used; plant dataset has 7 sensors)\",\"signals\":\"Multivariate sensor time series (C-MAPSS operational/sensor channels)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

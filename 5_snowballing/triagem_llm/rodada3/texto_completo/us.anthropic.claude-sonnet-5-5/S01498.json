@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial VSI/induction-motor fault diagnosis with ML/ANN on experimental current data, but all models were run and timed on a laptop CPU (Intel i5, Python). No embedded or edge deployment is described, and the future work points to cloud and IoT integration plus hardware-in-the-loop tests. Inference on a general-purpose workstation does not meet the embedded/edge requirement.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (Intel Core i5-10210U laptop CPU, 16 GB RAM, used for evaluation)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Three-phase voltage source inverter (IGBT switches) driving an induction motor",
+  "sensors": "Tektronix TBS 1064 digital storage oscilloscope capturing current signals",
+  "signals": "three-phase current waveforms (DWT features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01498",
+  "title": "optimized fault diagnosis in three-phase voltage source inverters using artificial neural network and machine learning techniques",
+  "file": "S01498 - optimized fault diagnosis in three-phase voltage source inverters using artificial neural network and machine learning techniques.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: Introduction",
+    "method: Materials And Methods",
+    "results: Results",
+    "results: Discussion",
+    "conclusion: Conclusions"
+  ],
+  "chars_sent": 46841,
+  "truncated": false,
+  "input_tokens": 17179,
+  "output_tokens": 403,
+  "usage": {
+    "input_tokens": 17179,
+    "output_tokens": 403,
+    "estimated_cost_usd": 0.038388,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial VSI/induction-motor fault diagnosis with ML/ANN on experimental current data, but all models were run and timed on a laptop CPU (Intel i5, Python). No embedded or edge deployment is described, and the future work points to cloud and IoT integration plus hardware-in-the-loop tests. Inference on a general-purpose workstation does not meet the embedded/edge requirement.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (Intel Core i5-10210U laptop CPU, 16 GB RAM, used for evaluation)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Three-phase voltage source inverter (IGBT switches) driving an induction motor\",\"sensors\":\"Tektronix TBS 1064 digital storage oscilloscope capturing current signals\",\"signals\":\"three-phase current waveforms (DWT features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

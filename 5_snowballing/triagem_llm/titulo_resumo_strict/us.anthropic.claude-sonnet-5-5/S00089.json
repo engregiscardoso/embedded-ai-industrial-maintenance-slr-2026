@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The framework targets equipment health monitoring and diagnostics in a smart factory, with a real industrial case study (syngas compressor) and ML-based analytics. However, it is built on a data lake, cloud computing and Apache Spark big data processing, so inference is cloud/server-based rather than on embedded or edge hardware. This is a proven C4 non-compliance, not just missing information.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "four-stage syngas compressor",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:09:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2043,
+  "output_tokens": 304,
+  "article_id": "S00089",
+  "doi": "10.1109/jiot.2021.3096637",
+  "title": "An Integrated Framework for Health State Monitoring in a Smart Factory Employing IoT and Big Data Techniques",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The framework targets equipment health monitoring and diagnostics in a smart factory, with a real industrial case study (syngas compressor) and ML-based analytics. However, it is built on a data lake, cloud computing and Apache Spark big data processing, so inference is cloud/server-based rather than on embedded or edge hardware. This is a proven C4 non-compliance, not just missing information.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"four-stage syngas compressor\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

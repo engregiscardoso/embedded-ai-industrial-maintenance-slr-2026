@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C2",
+  "justification": "The SNN reservoir was only simulated on a GPU with BindsNet, and deployment on neuromorphic or edge hardware (Intel Lava, Loihi) is left as future work, so inference on embedded hardware is not shown (C4 NOT_MET). Maintenance is only a motivation: the UCR datasets (Ford engine noise, Wafer, Earthquakes) are generic time series classification and there is no real fault-detection or equipment-health evaluation (C2 weak).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "Not a specific machine; UCR datasets (Ford engine noise, Wafer process control, Earthquakes)",
+  "sensors": "NR",
+  "signals": "vibration/noise univariate time series",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1928",
+  "title": "Efficient Time Series Classification using Spiking Reservoir",
+  "file": "efficient time series classification using spiking reservoir.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. NETWORK ARCHITECTURE",
+    "results: IV. EXPERIMENTAL VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 28378,
+  "truncated": false,
+  "input_tokens": 12096,
+  "output_tokens": 383,
+  "usage": {
+    "input_tokens": 12096,
+    "output_tokens": 383,
+    "estimated_cost_usd": 0.028022,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C2\",\"justification\":\"The SNN reservoir was only simulated on a GPU with BindsNet, and deployment on neuromorphic or edge hardware (Intel Lava, Loihi) is left as future work, so inference on embedded hardware is not shown (C4 NOT_MET). Maintenance is only a motivation: the UCR datasets (Ford engine noise, Wafer, Earthquakes) are generic time series classification and there is no real fault-detection or equipment-health evaluation (C2 weak).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Not a specific machine; UCR datasets (Ford engine noise, Wafer process control, Earthquakes)\",\"sensors\":\"NR\",\"signals\":\"vibration/noise univariate time series\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

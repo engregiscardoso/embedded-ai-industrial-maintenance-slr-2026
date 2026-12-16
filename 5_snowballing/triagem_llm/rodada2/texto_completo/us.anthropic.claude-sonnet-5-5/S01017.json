@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper implements a CNN-LSTM-attention model for fault warning and diagnosis of industrial electrical equipment. Inference runs on an NVIDIA Jetson Xavier NX edge node with TensorRT and FP16 quantization, at 50-70 ms latency. It uses a monitoring dataset from real equipment (a substation device), with vibration, thermal images and electrical parameters.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial electrical equipment (substation device)",
+  "sensors": "vibration accelerometer (10 kHz), infrared thermal imager (640x480), electrical parameter smart monitoring module",
+  "signals": "vibration, temperature field images, electrical parameters (voltage/current)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:51:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01017",
+  "title": "application of machine algorithm in electrical equipment fault warning and diagnosis",
+  "file": "S01017 - application of machine algorithm in electrical equipment fault warning and diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. DESIGN AND IMPLEMENTATION OF FAULT DIAGNOSIS SYSTEM ARCHITECTURE",
+    "method: IV. IMPLEMENTATION DETAILS",
+    "method: VI. DISCUSS",
+    "results: V. EXPERIMENTAL SETUP AND RESULTS",
+    "conclusion: VII. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 28375,
+  "truncated": false,
+  "input_tokens": 10949,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 10949,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.025808,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper implements a CNN-LSTM-attention model for fault warning and diagnosis of industrial electrical equipment. Inference runs on an NVIDIA Jetson Xavier NX edge node with TensorRT and FP16 quantization, at 50-70 ms latency. It uses a monitoring dataset from real equipment (a substation device), with vibration, thermal images and electrical parameters.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial electrical equipment (substation device)\",\"sensors\":\"vibration accelerometer (10 kHz), infrared thermal imager (640x480), electrical parameter smart monitoring module\",\"signals\":\"vibration, temperature field images, electrical parameters (voltage/current)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

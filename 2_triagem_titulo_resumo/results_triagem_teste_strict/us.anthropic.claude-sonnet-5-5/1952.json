@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper proposes a predictive maintenance framework for injection molding that uses both cloud and edge computing, with a case study on cooling system monitoring. It predicts mold temperature with a 3.29% average error, so ML is implemented and applied to an industrial process. Edge inference is not explicit (training is in the cloud), so C4 is NR, which does not exclude the paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "injection molding machine cooling system (mold temperature)",
+  "sensors": "NR (mold temperature sensor and other process data sensors)",
+  "signals": "process data, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:45:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1981,
+  "output_tokens": 327,
+  "article_id": "1952",
+  "doi": "10.1016/j.jmapro.2022.06.013",
+  "title": "A data-driven predictive maintenance framework for injection molding process",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The paper proposes a predictive maintenance framework for injection molding that uses both cloud and edge computing, with a case study on cooling system monitoring. It predicts mold temperature with a 3.29% average error, so ML is implemented and applied to an industrial process. Edge inference is not explicit (training is in the cloud), so C4 is NR, which does not exclude the paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"injection molding machine cooling system (mold temperature)\",\"sensors\":\"NR (mold temperature sensor and other process data sensors)\",\"signals\":\"process data, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

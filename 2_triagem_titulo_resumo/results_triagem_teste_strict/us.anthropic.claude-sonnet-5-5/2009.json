@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The ECU only acquires vehicle data (OBD-II/J1939), and the MLP-ANN runs in the cloud AI engine, so the edge part is data acquisition only. The context is also a bus fleet (transport) rather than clearly industrial machinery, and the MLP-ANN was tested on a literature dataset.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Custom smart ECU (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "bus fleet vehicles (engine)",
+  "sensors": "NR (OBD-II / SAE J1939 vehicle data)",
+  "signals": "vehicle CAN/OBD data, driver behavior and engine stress",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:48:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1899,
+  "output_tokens": 341,
+  "article_id": "2009",
+  "doi": "10.3390/iot1020012",
+  "title": "Predictive Maintenance of Bus Fleet by Intelligent Smart Electronic Board Implementing Artificial Intelligence",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The ECU only acquires vehicle data (OBD-II/J1939), and the MLP-ANN runs in the cloud AI engine, so the edge part is data acquisition only. The context is also a bus fleet (transport) rather than clearly industrial machinery, and the MLP-ANN was tested on a literature dataset.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Custom smart ECU (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bus fleet vehicles (engine)\",\"sensors\":\"NR (OBD-II / SAE J1939 vehicle data)\",\"signals\":\"vehicle CAN/OBD data, driver behavior and engine stress\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

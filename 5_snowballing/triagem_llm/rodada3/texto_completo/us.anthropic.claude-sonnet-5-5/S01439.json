@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a deep learning bearing fault diagnosis framework (ENC-LFST) tested on CWRU, MFS-MG and DDS test-bench data, so C1, C2, C3 and C5 are met. The text never mentions edge, embedded or on-device inference, and the models were trained and compared only on a workstation-style setup. With no embedded or edge deployment, the review's core C4 requirement is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (CWRU SKF6205, MFS-MG ER-12, DDS NJ202ECP)",
+  "sensors": "accelerometers (models not given)",
+  "signals": "vibration (with added Gaussian white/pink noise)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01439",
+  "title": "intelligent framework for bearing fault diagnosis in high-noise environments: a location-focused soft threshold denoising approach",
+  "file": "S01439 - intelligent framework for bearing fault diagnosis in high-noise environments a location-focused soft threshold denoising approach.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: V. EXPERIMENTAL CONFIRMATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 33502,
+  "truncated": false,
+  "input_tokens": 13749,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 13749,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.031178,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a deep learning bearing fault diagnosis framework (ENC-LFST) tested on CWRU, MFS-MG and DDS test-bench data, so C1, C2, C3 and C5 are met. The text never mentions edge, embedded or on-device inference, and the models were trained and compared only on a workstation-style setup. With no embedded or edge deployment, the review's core C4 requirement is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (CWRU SKF6205, MFS-MG ER-12, DDS NJ202ECP)\",\"sensors\":\"accelerometers (models not given)\",\"signals\":\"vibration (with added Gaussian white/pink noise)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

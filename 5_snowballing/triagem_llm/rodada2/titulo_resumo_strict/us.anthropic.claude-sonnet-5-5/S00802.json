@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The article presents a smart sensor that uses an FFNN to classify induction motor faults from stray-flux and current signals, which is condition monitoring in industrial applications. Online analysis runs on a single processing unit (the smart sensor), which suggests on-device inference, and experiments are reported. Edge hardware is not specified, but nothing is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (single-unit smart sensor)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor",
+  "sensors": "stray-flux sensors (axial and radial), current sensors",
+  "signals": "stray flux, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:24:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1806,
+  "output_tokens": 322,
+  "article_id": "S00802",
+  "doi": "10.1109/mias.2021.3114647",
+  "title": "Smart Sensor for Fault Detection in Induction Motors Based on the Combined Analysis of Stray-Flux and Current Signals: A Flexible, Robust Approach",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The article presents a smart sensor that uses an FFNN to classify induction motor faults from stray-flux and current signals, which is condition monitoring in industrial applications. Online analysis runs on a single processing unit (the smart sensor), which suggests on-device inference, and experiments are reported. Edge hardware is not specified, but nothing is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (single-unit smart sensor)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor\",\"sensors\":\"stray-flux sensors (axial and radial), current sensors\",\"signals\":\"stray flux, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

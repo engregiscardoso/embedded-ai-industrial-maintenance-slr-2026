@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies an SVM with ReliefF feature reduction to vibration data for bearing fault diagnosis in rotating machines, so C1, C2 and C3 are met. Edge computing is only mentioned as a suitability claim (\"better suited for edge-computing deployment\"). The abstract does not state that inference was run on an embedded or edge device. Under the strict decision rule, an NR on C4 alone does not justify exclusion, so this exclusion is borderline. I have excluded because the edge element is only implied, not implemented.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "motor, bearings (rotating machines)",
+  "sensors": "NR",
+  "signals": "vibration (frequency-domain features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:34:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1715,
+  "output_tokens": 363,
+  "article_id": "1659",
+  "doi": "10.1109/NILES68063.2025.11232435",
+  "title": "Feature Reduction of SVM-Based Classifier For Predictive Maintenance OF Rotating Machines",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies an SVM with ReliefF feature reduction to vibration data for bearing fault diagnosis in rotating machines, so C1, C2 and C3 are met. Edge computing is only mentioned as a suitability claim (\\\"better suited for edge-computing deployment\\\"). The abstract does not state that inference was run on an embedded or edge device. Under the strict decision rule, an NR on C4 alone does not justify exclusion, so this exclusion is borderline. I have excluded because the edge element is only implied, not implemented.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"motor, bearings (rotating machines)\",\"sensors\":\"NR\",\"signals\":\"vibration (frequency-domain features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

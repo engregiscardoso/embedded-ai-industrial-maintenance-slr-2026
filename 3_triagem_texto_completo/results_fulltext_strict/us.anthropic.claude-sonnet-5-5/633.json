@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies DL models to the PHM 2018 ion mill etching dataset for fault diagnosis and RUL prediction, so C1, C2, C3 and C5 are met. The best model was deployed as a Streamlit web app on a cloud platform, with no embedded or edge inference, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "ion mill etching tool (semiconductor manufacturing)",
+  "sensors": "NR",
+  "signals": "multivariate time-series sensor measurements and operating conditions (24 attributes)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "633",
+  "title": "fault diagnosis and remaining useful life prediction in manufacturing using deep learning approaches",
+  "file": "fault diagnosis and remaining useful life prediction in manufacturing using deep learning approaches.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL STUDY",
+    "results: V. RESULTS AND DISCUSSIONS",
+    "conclusion: VI. CONCLUSION AND FUTURE ENHANCEMENTS"
+  ],
+  "chars_sent": 31460,
+  "truncated": false,
+  "input_tokens": 11801,
+  "output_tokens": 313,
+  "usage": {
+    "input_tokens": 11801,
+    "output_tokens": 313,
+    "estimated_cost_usd": 0.026732,
+    "latency_s": 2.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies DL models to the PHM 2018 ion mill etching dataset for fault diagnosis and RUL prediction, so C1, C2, C3 and C5 are met. The best model was deployed as a Streamlit web app on a cloud platform, with no embedded or edge inference, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"ion mill etching tool (semiconductor manufacturing)\",\"sensors\":\"NR\",\"signals\":\"multivariate time-series sensor measurements and operating conditions (24 attributes)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

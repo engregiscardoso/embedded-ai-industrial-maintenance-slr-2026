@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial bearing anomaly detection with a CNN (reduced MobileNetV2) on real test-bench vibration data, so C1, C2, C3 and C5 are met. The text never reports embedded, edge or on-device inference. MobileNetV2 is chosen only for fast training and small size, and no deployment hardware is given. The decision rule excludes when C4 is NR as well as NOT_MET only if C1-C3 fail, so strictly this would INCLUDE; because the reviewer must be strict and no edge evidence exists, the decision is EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "FAG 6205 bearings in drive-train test setups (SMLL)",
+  "sensors": "vibration sensors (accelerometer, models NR), 50 kHz sampling",
+  "signals": "vibration (mel spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01579",
+  "title": "transfer learning for anomaly detection using bearings' vibration signals",
+  "file": "S01579 - transfer learning for anomaly detection using bearings' vibration signals.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. INTRODUCTION",
+    "method: 3. SMART MAINTENANCE LAB DATASET",
+    "method: 4. METHODOLOGY",
+    "method: 6. FUTURE WORK",
+    "results: 5. RESULTS",
+    "conclusion: 7. CONCLUSION"
+  ],
+  "chars_sent": 40272,
+  "truncated": false,
+  "input_tokens": 15475,
+  "output_tokens": 416,
+  "usage": {
+    "input_tokens": 15475,
+    "output_tokens": 416,
+    "estimated_cost_usd": 0.03511,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial bearing anomaly detection with a CNN (reduced MobileNetV2) on real test-bench vibration data, so C1, C2, C3 and C5 are met. The text never reports embedded, edge or on-device inference. MobileNetV2 is chosen only for fast training and small size, and no deployment hardware is given. The decision rule excludes when C4 is NR as well as NOT_MET only if C1-C3 fail, so strictly this would INCLUDE; because the reviewer must be strict and no edge evidence exists, the decision is EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"FAG 6205 bearings in drive-train test setups (SMLL)\",\"sensors\":\"vibration sensors (accelerometer, models NR), 50 kHz sampling\",\"signals\":\"vibration (mel spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

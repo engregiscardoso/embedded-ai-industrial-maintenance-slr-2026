@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR), C4 (NOT_MET)",
+  "justification": "The work is an IoT monitoring device for injection moulding machines that sends data to ThingSpeak for fault-prediction analysis in MATLAB; no AI/ML model is stated to be implemented (C3 NR). Prediction is explicitly performed on the remote server, so the ESP32 only acquires/transmits data and embedded/edge inference is not met (C4 NOT_MET).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM-32",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "injection moulding machine",
+  "sensors": "MLX90614 infrared temperature sensor, HC-SR04 ultrasonic proximity sensor",
+  "signals": "temperature, proximity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:25:17-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1183,
+  "output_tokens": 3353,
+  "article_id": "S01086",
+  "doi": "",
+  "title": "Development of an IoT-based real-time remote monitoring device for the maintenance of injection moulding machines in plastic industries",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C3 (NR), C4 (NOT_MET)\",\n \"justification\": \"The work is an IoT monitoring device for injection moulding machines that sends data to ThingSpeak for fault-prediction analysis in MATLAB; no AI/ML model is stated to be implemented (C3 NR). Prediction is explicitly performed on the remote server, so the ESP32 only acquires/transmits data and embedded/edge inference is not met (C4 NOT_MET).\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"NR\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"ESP32 WROOM-32\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"injection moulding machine\",\n \"sensors\": \"MLX90614 infrared temperature sensor, HC-SR04 ultrasonic proximity sensor\",\n \"signals\": \"temperature, proximity\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

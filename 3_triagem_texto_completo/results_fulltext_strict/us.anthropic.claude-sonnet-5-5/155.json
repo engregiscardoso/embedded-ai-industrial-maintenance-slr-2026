@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study classifies wear debris in lubricating oil from real industrial equipment samples, captured on a test bench, for mechanical fault diagnosis and predictive maintenance. A lightweight CNN was trained and deployed on an RK3588 edge chip, reaching 153.64 FPS. Maintenance is the application focus, though it is evaluated only through debris classification and not through any maintenance decision. Real data were used, and CycleGAN-generated images only augmented the minority classes.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "RK3588 chip platform",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Lubricating oil wear debris from mechanical equipment (over 30 oil samples), imaged by an OWDVS (online wear debris visual sensor)",
+  "sensors": "OWDVS optical imaging sensor (syringe pump feeds oil to the detection chamber)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "155",
+  "title": "lms-convnet: a cyclegan-augmented lightweight recognition model for wear debris",
+  "file": "LMS-ConvNet_A_CycleGAN-Augmented_Lightweight_Recognition_Model_for_Wear_Debris.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. METHODOLOGY",
+    "results: IV. EXPERIMENTS AND RESULT ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 26543,
+  "truncated": false,
+  "input_tokens": 11083,
+  "output_tokens": 419,
+  "usage": {
+    "input_tokens": 11083,
+    "output_tokens": 419,
+    "estimated_cost_usd": 0.026356,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study classifies wear debris in lubricating oil from real industrial equipment samples, captured on a test bench, for mechanical fault diagnosis and predictive maintenance. A lightweight CNN was trained and deployed on an RK3588 edge chip, reaching 153.64 FPS. Maintenance is the application focus, though it is evaluated only through debris classification and not through any maintenance decision. Real data were used, and CycleGAN-generated images only augmented the minority classes.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"RK3588 chip platform\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Lubricating oil wear debris from mechanical equipment (over 30 oil samples), imaged by an OWDVS (online wear debris visual sensor)\",\"sensors\":\"OWDVS optical imaging sensor (syringe pump feeds oil to the detection chamber)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The study is about predictive maintenance of industrial pumps, uses RF/XGBoost/KNN ensembles, and deploys on Jetson Nano and ESP32. However, it is evaluated only on a synthetic multimodal dataset built to emulate a pump, so C5 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Jetson Nano and ESP32",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "centrifugal pump (Crompton Greaves CG-IPM-15, three-phase)",
+  "sensors": "26 sensing channels (multimodal, emulated; models not given)",
+  "signals": "vibration, hydraulic and electrical signals (synthetic)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:49:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2213,
+  "output_tokens": 344,
+  "article_id": "111",
+  "doi": "10.1109/ACCESS.2026.3660287",
+  "title": "predictive maintenance of industrial pumps in manufacturing systems using hybrid wiener–hammerstein ensemble model",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C5\",\"justification\":\"The study is about predictive maintenance of industrial pumps, uses RF/XGBoost/KNN ensembles, and deploys on Jetson Nano and ESP32. However, it is evaluated only on a synthetic multimodal dataset built to emulate a pump, so C5 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Jetson Nano and ESP32\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"centrifugal pump (Crompton Greaves CG-IPM-15, three-phase)\",\"sensors\":\"26 sensing channels (multimodal, emulated; models not given)\",\"signals\":\"vibration, hydraulic and electrical signals (synthetic)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

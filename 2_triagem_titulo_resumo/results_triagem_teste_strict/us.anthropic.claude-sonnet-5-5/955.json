@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is an industrial IoT system that uses random forest regression for electrical fault detection and predictive maintenance. However, sensor data are sent to an analytical server where the model runs, so inference is server-side and not on edge or embedded hardware, which makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial machinery (electrical systems)",
+  "sensors": "voltage, current, temperature, vibration sensors (models NR)",
+  "signals": "voltage, current, temperature, vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:23:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1875,
+  "output_tokens": 301,
+  "article_id": "955",
+  "doi": "10.1109/ICoICI62503.2024.10696655",
+  "title": "real-time monitoring of electrical faults in industrial machinery using iot and random forest regression",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is an industrial IoT system that uses random forest regression for electrical fault detection and predictive maintenance. However, sensor data are sent to an analytical server where the model runs, so inference is server-side and not on edge or embedded hardware, which makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial machinery (electrical systems)\",\"sensors\":\"voltage, current, temperature, vibration sensors (models NR)\",\"signals\":\"voltage, current, temperature, vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

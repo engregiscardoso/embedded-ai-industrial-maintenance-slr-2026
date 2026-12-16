@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies unsupervised anomaly detection (iForest, LSTM-AE, OC-SVM) to hydraulic turbine data for predictive maintenance, so C1-C3 are met. The abstract does not report any embedded or edge deployment, only low computational cost and suitability for real-time surveillance, so C4 is NR. Under the decision rule NR in C4 does not trigger exclusion, but the edge/embedded focus of the review is not evidenced, and I am being strict.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "hydraulic turbine units",
+  "sensors": "NR",
+  "signals": "univariate time series (operational data)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:22:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1931,
+  "output_tokens": 343,
+  "article_id": "S00381",
+  "doi": "10.1016/j.egyr.2025.11.079",
+  "title": "A multi-model predictive framework for unsupervised anomaly detection in univariate time series data from hydraulic turbine units",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies unsupervised anomaly detection (iForest, LSTM-AE, OC-SVM) to hydraulic turbine data for predictive maintenance, so C1-C3 are met. The abstract does not report any embedded or edge deployment, only low computational cost and suitability for real-time surveillance, so C4 is NR. Under the decision rule NR in C4 does not trigger exclusion, but the edge/embedded focus of the review is not evidenced, and I am being strict.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"hydraulic turbine units\",\"sensors\":\"NR\",\"signals\":\"univariate time series (operational data)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

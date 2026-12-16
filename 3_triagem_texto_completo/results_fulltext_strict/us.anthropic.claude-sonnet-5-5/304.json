@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets predictive maintenance and fault detection in smart manufacturing IIoT, and implements ML models (Transformer, HDC, VIB-GAN, federated learning). Edge deployment is indicated by HDC on Raspberry Pi/Jetson Nano and the edge resource tables. The data origin is not stated, so C5 is NR, and NR in C5 is not an exclusion reason.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi and Jetson Nano (mentioned for HDC)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Rotating industrial machinery (bearings, gears, motors, rotors, shafts)",
+  "sensors": "Accelerometers, gyroscopes, temperature probes, acoustic sensors (models not given)",
+  "signals": "Vibration, acoustic, temperature, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "304",
+  "title": "edge intelligence enabled predictive maintenance framework for smart manufacturing iot environments",
+  "file": "Edge_Intelligence_Enabled_Predictive_Maintenance_Framework_for_Smart_Manufacturing_IoT_Environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: III. SYSTEM MODEL AND METHODOLOGY",
+    "results: IV. EXPERIMENTAL VALIDATION AND DISCUSSION",
+    "conclusion: V. CONCLUSION AND FUTURE SCOPE"
+  ],
+  "chars_sent": 29357,
+  "truncated": false,
+  "input_tokens": 12277,
+  "output_tokens": 401,
+  "usage": {
+    "input_tokens": 12277,
+    "output_tokens": 401,
+    "estimated_cost_usd": 0.028564,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets predictive maintenance and fault detection in smart manufacturing IIoT, and implements ML models (Transformer, HDC, VIB-GAN, federated learning). Edge deployment is indicated by HDC on Raspberry Pi/Jetson Nano and the edge resource tables. The data origin is not stated, so C5 is NR, and NR in C5 is not an exclusion reason.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi and Jetson Nano (mentioned for HDC)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Rotating industrial machinery (bearings, gears, motors, rotors, shafts)\",\"sensors\":\"Accelerometers, gyroscopes, temperature probes, acoustic sensors (models not given)\",\"signals\":\"Vibration, acoustic, temperature, voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

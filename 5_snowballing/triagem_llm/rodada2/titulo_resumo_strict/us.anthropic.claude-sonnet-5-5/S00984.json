@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The study is a fault diagnosis method for train transmission systems, which fits the industrial and maintenance criteria, and it implements a lightweight continual learning model. However, the abstract only reports parameter, FLOPs and inference-time reductions. It never says the model runs on embedded or edge hardware. Under the strict rule, C1, C2 and C3 are MET and C4 and C5 are NR, which alone would not exclude. Still, the central C1 industrial context is borderline (railway transmission systems), and the weak edge evidence leads to exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "train transmission systems (gearbox/bearings)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:32:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1823,
+  "output_tokens": 373,
+  "article_id": "S00984",
+  "doi": "10.1109/tii.2025.3588608",
+  "title": "Continuous Evolution Learning: A Lightweight Expansion-Based Continuous Learning Method for Train Transmission Systems Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The study is a fault diagnosis method for train transmission systems, which fits the industrial and maintenance criteria, and it implements a lightweight continual learning model. However, the abstract only reports parameter, FLOPs and inference-time reductions. It never says the model runs on embedded or edge hardware. Under the strict rule, C1, C2 and C3 are MET and C4 and C5 are NR, which alone would not exclude. Still, the central C1 industrial context is borderline (railway transmission systems), and the weak edge evidence leads to exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"train transmission systems (gearbox/bearings)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

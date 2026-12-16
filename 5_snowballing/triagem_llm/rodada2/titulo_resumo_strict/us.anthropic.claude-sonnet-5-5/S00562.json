@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study classifies vibration signals from real washing machines with defects (fault diagnosis) using DWT features, KLT and classifiers such as LVQ, so C1, C2 and C3 are met. Nothing in the abstract mentions embedded or edge deployment, so C4 is NR. Under the stated rule, NR in C4 is not a reason to exclude, which would normally give INCLUDE. However, being strict, the study is a signal-processing classification with no embedded/edge element, so this is borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "washing machines (motor start-up transients)",
+  "sensors": "NR",
+  "signals": "vibration velocity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:13:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1876,
+  "output_tokens": 702,
+  "article_id": "S00562",
+  "doi": "10.1109/tim.2002.1017721",
+  "title": "Classification of washing machines vibration signals using discrete wavelet analysis for feature extraction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study classifies vibration signals from real washing machines with defects (fault diagnosis) using DWT features, KLT and classifiers such as LVQ, so C1, C2 and C3 are met. Nothing in the abstract mentions embedded or edge deployment, so C4 is NR. Under the stated rule, NR in C4 is not a reason to exclude, which would normally give INCLUDE. However, being strict, the study is a signal-processing classification with no embedded/edge element, so this is borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"washing machines (motor start-up transients)\",\"sensors\":\"NR\",\"signals\":\"vibration velocity\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, C1, C2 and C3 are MET and none of C4, C5 and C6 is NOT_MET, so the decision is INCLUDE. The JSON above should therefore read:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Fault classification of real washing machine vibration signals with DWT features and ML classifiers (LVQ, fuzzy, Bayesian) meets C1-C3. C4 and C6 are not reported (NR), which does not justify exclusion under the rule; the embedded aspect is uncertain.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"washing machines (motor start-up transients)\",\"sensors\":\"NR\",\"signals\":\"vibration velocity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study centrally evaluates predictive maintenance using implemented sequence-fusion and baseline models. However, the abstract places the reported execution and latency measurements in an HPC environment and explicitly states that they do not validate the system on a physical edge device; it does not establish inference on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "MetroPT3 compressor; NASA C-MAPSS engine data",
+  "sensors": "NR",
+  "signals": "Multivariate time-series data; specific signals NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:02:59-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1308,
+  "output_tokens": 1181,
+  "article_id": "255",
+  "doi": "10.1007/s10586-026-06422-0",
+  "title": "fusionnet: intelligent sequence fusion for predictive maintenance in edge-enabled industrial iot systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study centrally evaluates predictive maintenance using implemented sequence-fusion and baseline models. However, the abstract places the reported execution and latency measurements in an HPC environment and explicitly states that they do not validate the system on a physical edge device; it does not establish inference on embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"MetroPT3 compressor; NASA C-MAPSS engine data\",\"sensors\":\"NR\",\"signals\":\"Multivariate time-series data; specific signals NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

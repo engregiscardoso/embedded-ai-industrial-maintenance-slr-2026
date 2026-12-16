@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper presents an edge/cloud digital twin for anomaly detection on a LiBr absorption chiller. GBDT regression models are trained in the cloud and executed on a Raspberry Pi 3B+ at the edge. Validation used real equipment data from a manufacturer, including a real leakage event detected about a day before the operator found it. Maintenance strategy is issued manually, so the maintenance type is predictive.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 Model B+",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "LiBr absorption chiller",
+  "sensors": "Controller-sourced sensors for 15 parameters (temperatures, pressures, density, valve aperture); no models given",
+  "signals": "temperature, pressure, density, valve aperture (process parameters)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:20:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00081",
+  "title": "digital twin-driven online anomaly detection for an automation system based on edge intelligence",
+  "file": "S00081 - digital twin-driven online anomaly detection for an automation system based on edge intelligence.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Digital Twin-driven anomaly detection",
+    "method: 4. Case study",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 37585,
+  "truncated": false,
+  "input_tokens": 14077,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 14077,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.032084,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper presents an edge/cloud digital twin for anomaly detection on a LiBr absorption chiller. GBDT regression models are trained in the cloud and executed on a Raspberry Pi 3B+ at the edge. Validation used real equipment data from a manufacturer, including a real leakage event detected about a day before the operator found it. Maintenance strategy is issued manually, so the maintenance type is predictive.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 Model B+\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"LiBr absorption chiller\",\"sensors\":\"Controller-sourced sensors for 15 parameters (temperatures, pressures, density, valve aperture); no models given\",\"signals\":\"temperature, pressure, density, valve aperture (process parameters)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

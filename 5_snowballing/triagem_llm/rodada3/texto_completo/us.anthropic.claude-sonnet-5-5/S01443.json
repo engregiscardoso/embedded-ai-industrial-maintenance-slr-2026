@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "FIRNet is a deep learning fault diagnosis model for gears and bearings, validated on a real gearbox testbed and public datasets (SEU, MFPT). A pruned model was deployed on an STM32F429 microcontroller for online diagnosis, which satisfies the edge inference criterion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F429 microcontroller with AD7606 ADC (edge intelligent diagnosis system)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox (two-stage gear testbed), bearings, gears (SEU, MFPT datasets)",
+  "sensors": "unidirectional accelerometer (model NR); AD7606 ADC for acquisition",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:33:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01443",
+  "title": "signal processing collaborated with deep learning: an interpretable firnet for industrial intelligent diagnosis",
+  "file": "S01443 - signal processing collaborated with deep learning an interpretable firnet for industrial intelligent diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Signal processing collaborated with deep learning",
+    "method: 5. Interpretable advantage elaboration",
+    "results: 4. Performance verification",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 69745,
+  "truncated": false,
+  "input_tokens": 27539,
+  "output_tokens": 369,
+  "usage": {
+    "input_tokens": 27539,
+    "output_tokens": 369,
+    "estimated_cost_usd": 0.058768,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"FIRNet is a deep learning fault diagnosis model for gears and bearings, validated on a real gearbox testbed and public datasets (SEU, MFPT). A pruned model was deployed on an STM32F429 microcontroller for online diagnosis, which satisfies the edge inference criterion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F429 microcontroller with AD7606 ADC (edge intelligent diagnosis system)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (two-stage gear testbed), bearings, gears (SEU, MFPT datasets)\",\"sensors\":\"unidirectional accelerometer (model NR); AD7606 ADC for acquisition\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

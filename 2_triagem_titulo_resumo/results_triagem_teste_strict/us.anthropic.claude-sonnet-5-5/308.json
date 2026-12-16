@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study sits in smart manufacturing and implements an RF+LSTM model within an edge computing architecture. It is evaluated on the AI4I 2020 predictive maintenance dataset, so maintenance (failure prediction) is the application, although the framing is process optimization. The edge deployment is stated only at the architecture level, with no hardware given. The dataset is synthetic but intended to mimic real industrial data, and C5 is not clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR (generic manufacturing machines, AI4I 2020 dataset)",
+  "sensors": "NR",
+  "signals": "multivariable sensor data (process parameters such as temperature, rotational speed, torque, tool wear)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:57:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1767,
+  "output_tokens": 371,
+  "article_id": "308",
+  "doi": "10.1109/QPAIN69676.2026.11546552",
+  "title": "edge analytics for real-time process optimization in smart manufacturing: a hybrid machine learning approach",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study sits in smart manufacturing and implements an RF+LSTM model within an edge computing architecture. It is evaluated on the AI4I 2020 predictive maintenance dataset, so maintenance (failure prediction) is the application, although the framing is process optimization. The edge deployment is stated only at the architecture level, with no hardware given. The dataset is synthetic but intended to mimic real industrial data, and C5 is not clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR (generic manufacturing machines, AI4I 2020 dataset)\",\"sensors\":\"NR\",\"signals\":\"multivariable sensor data (process parameters such as temperature, rotational speed, torque, tool wear)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

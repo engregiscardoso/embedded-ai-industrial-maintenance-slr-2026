@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study applies implemented federated continual learning to bearing fault diagnosis for industrial predictive maintenance and evaluates it using the real public CWRU bearing dataset. It states that clients initialize edge local models and train them locally, with global aggregation on a cloud server; the text identifies the work as a journal article and gives its acceptance date.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge clients; specific hardware not reported",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "Rolling bearings of rotating equipment",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:29:59-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1622",
+  "title": "FCLA-DT: Federated Continual Learning with Authentication for Distributed Digital Twin-based Industrial IoT",
+  "file": "fcla-dt federated continual learning with authentication for distributed digital twin-based industrial iot.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM MODEL",
+    "method: IV. PROPOSED SCHEME",
+    "results: VI. PERFORMANCE ANALYSIS"
+  ],
+  "chars_sent": 41730,
+  "truncated": false,
+  "input_tokens": 11068,
+  "output_tokens": 598,
+  "usage": {
+    "input_tokens": 11068,
+    "output_tokens": 598,
+    "estimated_cost_usd": 0.001406,
+    "latency_s": 5.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study applies implemented federated continual learning to bearing fault diagnosis for industrial predictive maintenance and evaluates it using the real public CWRU bearing dataset. It states that clients initialize edge local models and train them locally, with global aggregation on a cloud server; the text identifies the work as a journal article and gives its acceptance date.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge clients; specific hardware not reported\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Rolling bearings of rotating equipment\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

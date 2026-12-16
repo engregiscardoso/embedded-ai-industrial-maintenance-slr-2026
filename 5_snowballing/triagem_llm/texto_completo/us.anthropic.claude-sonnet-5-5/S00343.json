@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about GAN-based synthetic data generation for PdM of a device under test in gamma radiation. All training and evaluation ran on a workstation (Core i9, RTX 4070). Edge or microcontroller deployment is only mentioned as a possible benefit of the lightweight GAN-2, with no implementation, so inference is not shown running on constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "FPGA-based device under test (DUT) under gamma radiation",
+  "sensors": "NR",
+  "signals": "voltage (Vaux, Vddr3, Vcore, Vtt, Vcco), FPGA and PMIC temperature, radiation rate",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00343",
+  "title": "evaluating lightweight gan- and adapted ctgan-based data synthesis for predictive maintenance in high-radiation environments",
+  "file": "S00343 - evaluating lightweight gan- and adapted ctgan-based data synthesis for predictive maintenance in high-radiation environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 18551,
+  "truncated": false,
+  "input_tokens": 8597,
+  "output_tokens": 354,
+  "usage": {
+    "input_tokens": 8597,
+    "output_tokens": 354,
+    "estimated_cost_usd": 0.020734,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about GAN-based synthetic data generation for PdM of a device under test in gamma radiation. All training and evaluation ran on a workstation (Core i9, RTX 4070). Edge or microcontroller deployment is only mentioned as a possible benefit of the lightweight GAN-2, with no implementation, so inference is not shown running on constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"FPGA-based device under test (DUT) under gamma radiation\",\"sensors\":\"NR\",\"signals\":\"voltage (Vaux, Vddr3, Vcore, Vtt, Vcco), FPGA and PMIC temperature, radiation rate\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

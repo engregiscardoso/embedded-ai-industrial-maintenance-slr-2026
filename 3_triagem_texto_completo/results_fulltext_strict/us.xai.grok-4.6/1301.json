@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "Validation is performed exclusively on the modified IEEE 30-bus test system with a simulated transient fault; the text contains no real industrial, bench or public measured data. C1–C4 and C6 are satisfied by the IIoT/smart-grid fault-prediction setting, implemented SNN/ANN models and explicit edge-computing statements.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "distribution grid / transformer / IEEE 30-bus network",
+  "sensors": "smart meters",
+  "signals": "voltage, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:33:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1301",
+  "title": "a hybrid cyber physical digital twin approach for smart grid fault prediction",
+  "file": "a hybrid cyber physical digital twin approach for smart grid fault prediction.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: III. CASE STUDY AND DISCUSSION",
+    "conclusion: IV. CONCLUSIONS AND FUTURE WORK"
+  ],
+  "chars_sent": 20457,
+  "truncated": false,
+  "input_tokens": 4817,
+  "output_tokens": 2534,
+  "usage": {
+    "input_tokens": 4817,
+    "output_tokens": 2534,
+    "estimated_cost_usd": 0.027322,
+    "latency_s": 21.5
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"Validation is performed exclusively on the modified IEEE 30-bus test system with a simulated transient fault; the text contains no real industrial, bench or public measured data. C1–C4 and C6 are satisfied by the IIoT/smart-grid fault-prediction setting, implemented SNN/ANN models and explicit edge-computing statements.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"distribution grid / transformer / IEEE 30-bus network\",\n  \"sensors\": \"smart meters\",\n  \"signals\": \"voltage, current\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

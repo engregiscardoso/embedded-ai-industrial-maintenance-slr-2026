@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study addresses gearbox degradation and RUL estimation, implements Random Forest models, and reports local inference on an ESP32 microcontroller. It validates the approach using a physical laboratory run-to-failure test rig; the abstract does not explicitly establish peer-review status or publication type.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller; MPU6050 sensor",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox",
+  "sensors": "MPU6050; sensor model for rotational speed NR",
+  "signals": "vibration magnitude, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T17:09:19-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1248,
+  "output_tokens": 480,
+  "article_id": "1513",
+  "doi": "10.1007/s10751-026-02747-9",
+  "title": "Vibration and time based feature engineering for comprehensive gear health",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study addresses gearbox degradation and RUL estimation, implements Random Forest models, and reports local inference on an ESP32 microcontroller. It validates the approach using a physical laboratory run-to-failure test rig; the abstract does not explicitly establish peer-review status or publication type.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller; MPU6050 sensor\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"MPU6050; sensor model for rotational speed NR\",\"signals\":\"vibration magnitude, rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The system monitors a real SGZ-800/1050 mining scraper conveyor for fault diagnosis and early warning. It uses an attention-based fusion deep model, with a pruned and quantized lightweight model running on an intrinsically safe edge gateway and heavier models in the cloud. Validation used real data from two months of monitoring and a 30-day field test, although some fault scenarios were simulated or injected.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Intrinsically safe edge computing gateway (model not specified)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Mining scraper conveyor (SGZ-800/1050): sprocket bearings, reducer, motor, chain",
+  "sensors": "IEPE vibration accelerometer, PT100 temperature sensor, current transformer, intrinsically safe HD camera",
+  "signals": "vibration, temperature, three-phase current, video",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1401",
+  "title": "Development of Intelligent Monitoring Algorithm and Safety Operation Management System for Mining Scraper Conveyors Integrating Multi-Source Sensor Data",
+  "file": "development of intelligent monitoring algorithm and safety operation management system for mining scraper conveyors inte.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V.CONCLUSION"
+  ],
+  "chars_sent": 27586,
+  "truncated": false,
+  "input_tokens": 10491,
+  "output_tokens": 416,
+  "usage": {
+    "input_tokens": 10491,
+    "output_tokens": 416,
+    "estimated_cost_usd": 0.025142,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The system monitors a real SGZ-800/1050 mining scraper conveyor for fault diagnosis and early warning. It uses an attention-based fusion deep model, with a pruned and quantized lightweight model running on an intrinsically safe edge gateway and heavier models in the cloud. Validation used real data from two months of monitoring and a 30-day field test, although some fault scenarios were simulated or injected.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Intrinsically safe edge computing gateway (model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Mining scraper conveyor (SGZ-800/1050): sprocket bearings, reducer, motor, chain\",\"sensors\":\"IEPE vibration accelerometer, PT100 temperature sensor, current transformer, intrinsically safe HD camera\",\"signals\":\"vibration, temperature, three-phase current, video\",\"maintenance_type\":\"BOTH\"}"
+}

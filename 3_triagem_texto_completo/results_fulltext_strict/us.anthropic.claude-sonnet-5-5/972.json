@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "An ESP32 microcontroller with a MEMS accelerometer runs feature extraction and a TensorFlow Lite NN on-device to diagnose induction motor faults (5 conditions). It was tested on a SpectraQuest Machinery Fault Simulator, a physical bench, with real vibration data; the model is trained in the cloud and inference runs on the device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 WROOM 32E microcontroller (dual-core, 520 KB RAM) with MEMS accelerometer, 500 mAh battery",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor on SpectraQuest Machinery Fault Simulator (normal, phase loss, bowed rotor, faulted bearing, unbalanced rotor)",
+  "sensors": "MEMS accelerometer (horizontal and vertical, up to 20 kHz); commercial vibration sensors for comparison",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:49:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "972",
+  "title": "a deployable edge computing solution for machine condition monitoring",
+  "file": "A_Deployable_Edge_Computing_Solution_for_Machine_Condition_Monitoring.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. SYSTEM DEVELOPMENT",
+    "results: III. EXPERIMENTAL EVALUATION",
+    "results: IV. RESULTS AND DISCUSSIONS"
+  ],
+  "chars_sent": 27835,
+  "truncated": false,
+  "input_tokens": 10686,
+  "output_tokens": 438,
+  "usage": {
+    "input_tokens": 10686,
+    "output_tokens": 438,
+    "estimated_cost_usd": 0.025752,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"An ESP32 microcontroller with a MEMS accelerometer runs feature extraction and a TensorFlow Lite NN on-device to diagnose induction motor faults (5 conditions). It was tested on a SpectraQuest Machinery Fault Simulator, a physical bench, with real vibration data; the model is trained in the cloud and inference runs on the device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 WROOM 32E microcontroller (dual-core, 520 KB RAM) with MEMS accelerometer, 500 mAh battery\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor on SpectraQuest Machinery Fault Simulator (normal, phase loss, bowed rotor, faulted bearing, unbalanced rotor)\",\"sensors\":\"MEMS accelerometer (horizontal and vertical, up to 20 kHz); commercial vibration sensors for comparison\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

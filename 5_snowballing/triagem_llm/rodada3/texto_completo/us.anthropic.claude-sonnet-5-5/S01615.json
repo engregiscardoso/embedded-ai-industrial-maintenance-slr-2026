@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper proposes a CNN with self-knowledge distillation for bearing fault diagnosis, validated on the CWRU and MFPT public datasets. It mentions suitability for 'resource-limited environments' and reports parameter count and training time, but it does not deploy or run inference on any embedded or edge device. Lightweight variants for resource-constrained settings are left as future work. Because no embedded or edge deployment is shown, the study does not satisfy the review's embedded/edge AI scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU and MFPT datasets)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:38:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01615",
+  "title": "a multi-scale convolutional neural network with self-knowledge distillation for bearing fault diagnosis",
+  "file": "S01615 - a multi-scale convolutional neural network with self-knowledge distillation for bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Method",
+    "results: 4. Results and Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 35032,
+  "truncated": false,
+  "input_tokens": 15336,
+  "output_tokens": 348,
+  "usage": {
+    "input_tokens": 15336,
+    "output_tokens": 348,
+    "estimated_cost_usd": 0.034152,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper proposes a CNN with self-knowledge distillation for bearing fault diagnosis, validated on the CWRU and MFPT public datasets. It mentions suitability for 'resource-limited environments' and reports parameter count and training time, but it does not deploy or run inference on any embedded or edge device. Lightweight variants for resource-constrained settings are left as future work. Because no embedded or edge deployment is shown, the study does not satisfy the review's embedded/edge AI scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU and MFPT datasets)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

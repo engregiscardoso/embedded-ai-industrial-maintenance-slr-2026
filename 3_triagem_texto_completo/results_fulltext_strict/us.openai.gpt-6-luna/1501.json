@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR) does not trigger exclusion",
+  "justification": "The study implements Transformer-based anomaly detection and an LLM-based maintenance recommendation system for industrial sheet-metal equipment, with evaluated results. It reports local-GPU operation and deployment of Llama-3.2 through the Hugging Face platform/API, but does not explicitly establish inference on embedded or edge hardware or that inference runs only on a cloud/server; therefore C4 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real industrial + real public",
+  "monitored_equipment": "Punch press and A1 press brake machine",
+  "sensors": "IoT sensors; models not reported",
+  "signals": "Temperature, pressure, vibration frequency, humidity, and machine location",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:27:27-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1501",
+  "title": "Cache-augmented multimodal generative AI for energy-aware predictive maintenance: improving equipment efficiency and reducing carbon intensity",
+  "file": "cache-augmented multimodal generative ai for energy-aware predictive maintenance improving equipment efficiency and redu.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Results and discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 66698,
+  "truncated": false,
+  "input_tokens": 14096,
+  "output_tokens": 1014,
+  "usage": {
+    "input_tokens": 14096,
+    "output_tokens": 1014,
+    "estimated_cost_usd": 0.001917,
+    "latency_s": 9.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR) does not trigger exclusion\",\"justification\":\"The study implements Transformer-based anomaly detection and an LLM-based maintenance recommendation system for industrial sheet-metal equipment, with evaluated results. It reports local-GPU operation and deployment of Llama-3.2 through the Hugging Face platform/API, but does not explicitly establish inference on embedded or edge hardware or that inference runs only on a cloud/server; therefore C4 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"real industrial + real public\",\"monitored_equipment\":\"Punch press and A1 press brake machine\",\"sensors\":\"IoT sensors; models not reported\",\"signals\":\"Temperature, pressure, vibration frequency, humidity, and machine location\",\"maintenance_type\":\"BOTH\"}"
+}

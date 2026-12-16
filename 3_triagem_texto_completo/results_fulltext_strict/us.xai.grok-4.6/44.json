@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements TinyFL/TTFL autoencoder models for on-device anomaly detection (fault detection enabling predictive maintenance) on ESP32-S3 nodes using real CAN/J1939 and analog data collected from construction machinery (Manitou, Terex crusher, Doosan loader) in an IIoT setting. All core and supporting criteria are explicitly satisfied by the provided text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Manitou multifunction vehicle, Terex J-1175 jaw crusher, Doosan DL200 wheel loader",
+  "sensors": "CAN bus (J1939), analog/digital inputs",
+  "signals": "engine speed (RPM), oil pressure, battery voltage, engine temperature, fuel consumption, engine load, exhaust gas temperature/pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:52-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "44",
+  "title": "a framework for tiny federated learning in resource-constrained iiot environments: a case study",
+  "file": "a framework for tiny federated learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED TINYFL FRAMEWORK",
+    "method: V. WEEKLY MODEL UPDATE STRATEGY FOR TINYFL",
+    "results: IV. EXPERIMENTAL SETUP AND EVALUATION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 54187,
+  "truncated": false,
+  "input_tokens": 11769,
+  "output_tokens": 2188,
+  "usage": {
+    "input_tokens": 11769,
+    "output_tokens": 2188,
+    "estimated_cost_usd": 0.040333,
+    "latency_s": 21.8
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements TinyFL/TTFL autoencoder models for on-device anomaly detection (fault detection enabling predictive maintenance) on ESP32-S3 nodes using real CAN/J1939 and analog data collected from construction machinery (Manitou, Terex crusher, Doosan loader) in an IIoT setting. All core and supporting criteria are explicitly satisfied by the provided text.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"ESP32-S3\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"device\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"Manitou multifunction vehicle, Terex J-1175 jaw crusher, Doosan DL200 wheel loader\",\n  \"sensors\": \"CAN bus (J1939), analog/digital inputs\",\n  \"signals\": \"engine speed (RPM), oil pressure, battery voltage, engine temperature, fuel consumption, engine load, exhaust gas temperature/pressure\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

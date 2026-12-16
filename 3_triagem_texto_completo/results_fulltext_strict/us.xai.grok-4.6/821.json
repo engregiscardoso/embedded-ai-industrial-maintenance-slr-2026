@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C6",
+  "justification": "The Random Forest model is developed, trained and evaluated offline in Google Colab on historical data; the PLC performs only basic thresholding/alarms while data are sent via MQTT to InfluxDB (cloud) for storage and analysis, so AI inference does not run on embedded/edge hardware. The full text after the English abstract is in Spanish, violating the English-language requirement.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NOT_MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial silos (polypropylene resin) and level sensors",
+  "sensors": "Siemens SITRANS LR560 radar (proposed), BinMaster plumb-bob (historical data)",
+  "signals": "resin level / silo capacity percentage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:30:58-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "821",
+  "title": "intelligent optimization of resin level in industrial silos using radar sensors and random forest algorithms, [optimización inteligente del nivel de resina en silos industriales mediante sensores de radar y algoritmos random forest]",
+  "file": "intelligent optimization of resin level in industrial silos using radar sensors and random forest algorithms optimizacio.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCCION",
+    "method: II. METODOLOGIA",
+    "method: 1. Alcance del modelo predictivo",
+    "method: IV. DISCUSIONES Y CONCLUSIONES",
+    "results: III. RESULTADOS"
+  ],
+  "chars_sent": 29952,
+  "truncated": false,
+  "input_tokens": 7622,
+  "output_tokens": 5464,
+  "usage": {
+    "input_tokens": 7622,
+    "output_tokens": 5464,
+    "estimated_cost_usd": 0.052831,
+    "latency_s": 45.1
+  },
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C4,C6\",\n \"justification\": \"The Random Forest model is developed, trained and evaluated offline in Google Colab on historical data; the PLC performs only basic thresholding/alarms while data are sent via MQTT to InfluxDB (cloud) for storage and analysis, so AI inference does not run on embedded/edge hardware. The full text after the English abstract is in Spanish, violating the English-language requirement.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NOT_MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"industrial silos (polypropylene resin) and level sensors\",\n \"sensors\": \"Siemens SITRANS LR560 radar (proposed), BinMaster plumb-bob (historical data)\",\n \"signals\": \"resin level / silo capacity percentage\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

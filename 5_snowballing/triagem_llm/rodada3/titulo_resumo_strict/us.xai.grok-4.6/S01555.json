@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets fault diagnosis of rotating industrial machinery (gears and bearings) using a modified MobileNet that is actually trained and evaluated. Lightweight redesign and parameter/runtime reductions are explicitly motivated by deployment on embedded node systems, with no indication that inference is cloud-only or that data are purely synthetic.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "gears and bearings (rotating machinery)",
+  "sensors": "NR",
+  "signals": "1D signals (wavelet energy)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T17:06:41-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1213,
+  "output_tokens": 2096,
+  "article_id": "S01555",
+  "doi": "10.3390/s22124427",
+  "title": "An Improved MobileNet Network with Wavelet Energy and Global Average Pooling for Rotating Machinery Fault Diagnosis",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper targets fault diagnosis of rotating industrial machinery (gears and bearings) using a modified MobileNet that is actually trained and evaluated. Lightweight redesign and parameter/runtime reductions are explicitly motivated by deployment on embedded node systems, with no indication that inference is cloud-only or that data are purely synthetic.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"gears and bearings (rotating machinery)\",\n  \"sensors\": \"NR\",\n  \"signals\": \"1D signals (wavelet energy)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

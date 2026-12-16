@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1 (NR)",
+  "justification": "The study detects machine anomalous sounds with a deep neural network trained through an AutoML service and tested on the DCASE 2020 Task 2 dataset. It states no industrial setting or maintenance application, and it never mentions edge, embedded or on-device inference. The abstract frames the work as general sound anomaly detection across security, environmental and health fields, so C1 is not shown. C2 is only partly shown through 'machine diagnosis' in the title.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "NR (DCASE 2020 Task2 machine sounds)",
+  "sensors": "NR",
+  "signals": "acoustic",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:13:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1730,
+  "output_tokens": 348,
+  "article_id": "S01446",
+  "doi": "10.1109/jac-ecc61002.2023.10479614",
+  "title": "Machine Diagnosis by Anomalous Sound Detection Using AI Techniques",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1 (NR)\",\"justification\":\"The study detects machine anomalous sounds with a deep neural network trained through an AutoML service and tested on the DCASE 2020 Task 2 dataset. It states no industrial setting or maintenance application, and it never mentions edge, embedded or on-device inference. The abstract frames the work as general sound anomaly detection across security, environmental and health fields, so C1 is not shown. C2 is only partly shown through 'machine diagnosis' in the title.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR (DCASE 2020 Task2 machine sounds)\",\"sensors\":\"NR\",\"signals\":\"acoustic\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

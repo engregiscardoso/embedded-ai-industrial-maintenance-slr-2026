@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial milling-cutter RUL prediction (C1, C2) using a multiscale convolutional attention network (C3), validated on run-to-failure experimental data (C5). The abstract mentions only 'real time' and 'online' prediction and engineering practicability. It never states edge, embedded, or on-device deployment, so C4 is NR. Under the stated rule NR in C4 is not an exclusion reason, so by the rule this should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "milling cutter (machine tool)",
+  "sensors": "multisensor monitoring (models NR)",
+  "signals": "multisource sensor data (types NR)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:09:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1900,
+  "output_tokens": 668,
+  "article_id": "S01352",
+  "doi": "10.1109/tii.2021.3118994",
+  "title": "Online Remaining Useful Life Prediction of Milling Cutters Based on Multisource Data and Feature Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial milling-cutter RUL prediction (C1, C2) using a multiscale convolutional attention network (C3), validated on run-to-failure experimental data (C5). The abstract mentions only 'real time' and 'online' prediction and engineering practicability. It never states edge, embedded, or on-device deployment, so C4 is NR. Under the stated rule NR in C4 is not an exclusion reason, so by the rule this should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"milling cutter (machine tool)\",\"sensors\":\"multisensor monitoring (models NR)\",\"signals\":\"multisource sensor data (types NR)\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: my JSON decision field conflicts with the rule. The final answer should be:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Milling cutter RUL prediction is an industrial maintenance prognosis task using a multiscale convolutional attention network and validated on run-to-failure experimental data. Edge/embedded deployment is not stated (C4 NR), but NR in C4 does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"milling cutter (machine tool)\",\"sensors\":\"multisensor monitoring (models NR)\",\"signals\":\"multisource sensor data (types NR)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

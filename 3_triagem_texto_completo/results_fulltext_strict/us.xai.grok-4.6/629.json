@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper centers on an implemented RL+LSTM+RF predictive-maintenance system for factory motors/conveyors/pumps, deployed on Azure IoT Edge and Raspberry Pi nodes in a manufacturing plant and validated on 12 months of real motor data plus a live case study. All six criteria are therefore satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Azure IoT Edge (8 vCPUs, 32 GB RAM), Raspberry Pi 4 clusters",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "motors, conveyors, pumps",
+  "sensors": "accelerometers, thermocouples, vibration sensors",
+  "signals": "vibration, temperature, pressure",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:02:18-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "629",
+  "title": "adaptive data processing framework for enhanced predictive maintenance in industrial iot ecosystems",
+  "file": "adaptive data processing framework for enhanced predictive maintenance in industrial iot ecosystems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED ARCHITECTURE",
+    "results: IV. IMPLEMENTATION AND RESULTS",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19557,
+  "truncated": false,
+  "input_tokens": 5038,
+  "output_tokens": 3163,
+  "usage": {
+    "input_tokens": 5038,
+    "output_tokens": 3163,
+    "estimated_cost_usd": 0.031959,
+    "latency_s": 23.5
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper centers on an implemented RL+LSTM+RF predictive-maintenance system for factory motors/conveyors/pumps, deployed on Azure IoT Edge and Raspberry Pi nodes in a manufacturing plant and validated on 12 months of real motor data plus a live case study. All six criteria are therefore satisfied.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Azure IoT Edge (8 vCPUs, 32 GB RAM), Raspberry Pi 4 clusters\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"motors, conveyors, pumps\",\n \"sensors\": \"accelerometers, thermocouples, vibration sensors\",\n \"signals\": \"vibration, temperature, pressure\",\n \"maintenance_type\": \"BOTH\"}"
+}

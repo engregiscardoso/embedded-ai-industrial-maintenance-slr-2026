@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study meets C1-C3: it covers predictive maintenance of an industrial reflow oven, using an SVM on acoustic data and an LSTM on log data. The Raspberry Pi units only record audio. Processing, outlier detection and model training and inference run on a factory PC (MATLAB) and a remote server, so inference is not on an embedded or edge device. The edge part is data acquisition only, which is the explicit NOT_MET case for C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi with SPH0645LM4H microphone (acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "reflow oven blower fans",
+  "sensors": "SPH0645LM4H MEMS microphones on Raspberry Pi; built-in oven temperature and power sensors",
+  "signals": "acoustic (dB amplitude), temperature, output power, event logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "2037",
+  "title": "Data analytics towards predictive maintenance for industrial ovens: A case study based on data analysis of various sensors data",
+  "file": "data analytics towards predictive maintenance for industrial ovens a case study based on data analysis of various sensor.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "results: 3 Acoustic Data Analysis Techniques",
+    "results: 4 Existing Oven Sensor and Log Data Analysis Techniques",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 23998,
+  "truncated": false,
+  "input_tokens": 9222,
+  "output_tokens": 408,
+  "usage": {
+    "input_tokens": 9222,
+    "output_tokens": 408,
+    "estimated_cost_usd": 0.022524,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study meets C1-C3: it covers predictive maintenance of an industrial reflow oven, using an SVM on acoustic data and an LSTM on log data. The Raspberry Pi units only record audio. Processing, outlier detection and model training and inference run on a factory PC (MATLAB) and a remote server, so inference is not on an embedded or edge device. The edge part is data acquisition only, which is the explicit NOT_MET case for C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi with SPH0645LM4H microphone (acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"reflow oven blower fans\",\"sensors\":\"SPH0645LM4H MEMS microphones on Raspberry Pi; built-in oven temperature and power sensors\",\"signals\":\"acoustic (dB amplitude), temperature, output power, event logs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

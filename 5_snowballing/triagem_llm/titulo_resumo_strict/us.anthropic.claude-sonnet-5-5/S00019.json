@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study concerns tool wear prediction in milling (industrial, PHM) using parallel random forests, but training and inference run on a scalable cloud computing system with MapReduce. No edge or embedded deployment is described, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "milling machine cutting tool (tool wear)",
+  "sensors": "NR",
+  "signals": "condition monitoring data from milling experiments",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:06:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1960,
+  "output_tokens": 276,
+  "article_id": "S00019",
+  "doi": "10.1115/1.4038002",
+  "title": "Cloud-Based Parallel Machine Learning for Tool Wear Prediction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study concerns tool wear prediction in milling (industrial, PHM) using parallel random forests, but training and inference run on a scalable cloud computing system with MapReduce. No edge or embedded deployment is described, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"milling machine cutting tool (tool wear)\",\"sensors\":\"NR\",\"signals\":\"condition monitoring data from milling experiments\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

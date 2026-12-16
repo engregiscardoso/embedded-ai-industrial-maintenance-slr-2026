@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4, C5",
+  "justification": "The paper proposes an edge AI + digital twin predictive maintenance framework, but the edge nodes only perform preprocessing, feature extraction and basic anomaly detection. The classification model is trained and evaluated offline on a generic fleet-device dataset, with no actual embedded deployment. The text also states that making the model lightweight and edge-deployable is future work, and the error analysis discusses traffic-sign classification, which is inconsistent with the rest of the paper. This indicates that C4 is not met, and the data origin is unclear.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "fleet of IoT devices (unspecified)",
+  "sensors": "NR",
+  "signals": "daily sensor readings (temperature, voltage, vibration mentioned generically)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:38:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "288",
+  "title": "elevating iot-driven manufacturing with edge computing redefining network architectures and empowering ai-driven predictive maintenance with digital twin technology",
+  "file": "Elevating_IoT-Driven_Manufacturing_with_Edge_Computing_Redefining_Network_Architectures_and_Empowering_AI-Driven_Predictive_Maintenance_with_Digital_Twin_Technology.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. RESEARCH METHODOLOGY",
+    "results: IV. RESULT AND ANALYSIS",
+    "results: V. ERROR ANALYSIS AND LIMITATIONS",
+    "conclusion: VI. CONCLUSION AND DISCUSSION"
+  ],
+  "chars_sent": 21008,
+  "truncated": false,
+  "input_tokens": 7830,
+  "output_tokens": 383,
+  "usage": {
+    "input_tokens": 7830,
+    "output_tokens": 383,
+    "estimated_cost_usd": 0.01949,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4, C5\",\"justification\":\"The paper proposes an edge AI + digital twin predictive maintenance framework, but the edge nodes only perform preprocessing, feature extraction and basic anomaly detection. The classification model is trained and evaluated offline on a generic fleet-device dataset, with no actual embedded deployment. The text also states that making the model lightweight and edge-deployable is future work, and the error analysis discusses traffic-sign classification, which is inconsistent with the rest of the paper. This indicates that C4 is not met, and the data origin is unclear.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"fleet of IoT devices (unspecified)\",\"sensors\":\"NR\",\"signals\":\"daily sensor readings (temperature, voltage, vibration mentioned generically)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

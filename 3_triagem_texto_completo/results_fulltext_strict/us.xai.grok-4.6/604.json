@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a hierarchical TinyML/DL PdM system (LSTM-FCN variants) for condition monitoring and anomaly detection on real mining forklift vibration data, with on-device inference on ESP32 and gateway inference on Raspberry Pi 4 in addition to cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-WROOM-32, Raspberry Pi 4 Model B",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "forklift (Toyota 8FG45N)",
+  "sensors": "BMI270 IMU (3-axis accelerometer + 3-axis gyroscope)",
+  "signals": "vibration (acceleration, angular velocity)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:56:32-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "604",
+  "title": "enhancing predictive maintenance in mining mobile machinery through a hierarchical inference network",
+  "file": "Enhancing_Predictive_Maintenance_in_Mining_Mobile_Machinery_Through_a_Hierarchical_Inference_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. ESN-PDM FRAMEWORK OVERVIEW",
+    "results: V. INDUSTRIAL APPLICATIONS AND COST ANALYSIS",
+    "results: VI. EXPERIMENTAL EVALUATION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 69317,
+  "truncated": false,
+  "input_tokens": 14959,
+  "output_tokens": 2062,
+  "usage": {
+    "input_tokens": 14959,
+    "output_tokens": 2062,
+    "estimated_cost_usd": 0.046519,
+    "latency_s": 13.9
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements a hierarchical TinyML/DL PdM system (LSTM-FCN variants) for condition monitoring and anomaly detection on real mining forklift vibration data, with on-device inference on ESP32 and gateway inference on Raspberry Pi 4 in addition to cloud.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"ESP32-WROOM-32, Raspberry Pi 4 Model B\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"forklift (Toyota 8FG45N)\",\n  \"sensors\": \"BMI270 IMU (3-axis accelerometer + 3-axis gyroscope)\",\n  \"signals\": \"vibration (acceleration, angular velocity)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

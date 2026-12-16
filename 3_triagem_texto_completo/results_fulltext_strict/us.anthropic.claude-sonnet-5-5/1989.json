@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper addresses condition monitoring and predictive maintenance in a smart manufacturing line, and tool wear estimation uses an LSTM. The LSTM is trained in the cloud and then deployed to the fog layer for local inference. The data are a lab production line plus the public NASA milling dataset (real). Peer-reviewed in IEEE IoT Journal. The edge/fog hardware is not specified, and the fog-layer inference is only moderately evidenced.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC machine tools (milling cutter tool wear), ball screw, robot reducer",
+  "sensors": "current sensors (NASA milling dataset also has vibration and acoustic emission); sensor models NR",
+  "signals": "spindle current, vibration, acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1989",
+  "title": "Cloud-Manufacturing-Based Condition Monitoring Platform With 5G and Standard Information Model",
+  "file": "cloud-manufacturing-based condition monitoring platform with 5g and standard information model.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED CLOUD ARCHITECTURE",
+    "method: III. PROPOSED CMFG-BASED CM SYSTEM",
+    "method: IV. APPLICATION OF THE PLATFORM",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 35850,
+  "truncated": false,
+  "input_tokens": 12920,
+  "output_tokens": 394,
+  "usage": {
+    "input_tokens": 12920,
+    "output_tokens": 394,
+    "estimated_cost_usd": 0.02978,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper addresses condition monitoring and predictive maintenance in a smart manufacturing line, and tool wear estimation uses an LSTM. The LSTM is trained in the cloud and then deployed to the fog layer for local inference. The data are a lab production line plus the public NASA milling dataset (real). Peer-reviewed in IEEE IoT Journal. The edge/fog hardware is not specified, and the fog-layer inference is only moderately evidenced.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC machine tools (milling cutter tool wear), ball screw, robot reducer\",\"sensors\":\"current sensors (NASA milling dataset also has vibration and acoustic emission); sensor models NR\",\"signals\":\"spindle current, vibration, acoustic emission\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

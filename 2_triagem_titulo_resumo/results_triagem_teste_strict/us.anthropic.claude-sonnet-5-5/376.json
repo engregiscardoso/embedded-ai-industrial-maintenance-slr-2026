@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements an improved YOLOv12n model for wind turbine blade damage detection, which is industrial (C1), maintenance-focused (C2) and uses deep learning (C3). However, the abstract only mentions 'real-time processing capability' and does not state any edge or embedded deployment. It also does not describe the data, so C5 is NR. Because C4 is only NR, this is not the decisive reason on its own; the weak maintenance focus (detection model on aerial images, with little evidence of equipment health monitoring) makes C2 borderline, so I judge it strictly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "wind turbine blades",
+  "sensors": "NR (aerial/UAV camera)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:55:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1948,
+  "output_tokens": 370,
+  "article_id": "376",
+  "doi": "10.1109/ACCESS.2025.3589225",
+  "title": "yolo-wtb: improved yolov12n model for detecting small damage of wind turbine blades from aerial imagery",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements an improved YOLOv12n model for wind turbine blade damage detection, which is industrial (C1), maintenance-focused (C2) and uses deep learning (C3). However, the abstract only mentions 'real-time processing capability' and does not state any edge or embedded deployment. It also does not describe the data, so C5 is NR. Because C4 is only NR, this is not the decisive reason on its own; the weak maintenance focus (detection model on aerial images, with little evidence of equipment health monitoring) makes C2 borderline, so I judge it strictly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"wind turbine blades\",\"sensors\":\"NR (aerial/UAV camera)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

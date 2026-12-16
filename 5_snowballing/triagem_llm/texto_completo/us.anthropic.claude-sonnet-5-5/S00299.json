@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper diagnoses bearing faults in industrial rotating machinery within a predictive maintenance framing. A neural network is implemented on a PYNQ Z2 FPGA, where EPE feature extraction runs on the PS and the ANN on the PL. Validation used CWRU and Paderborn public datasets plus a lab bearing test rig. The venue appears to be an IEEE conference, but peer-review status is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "PYNQ Z2 FPGA board (PS + PL) with ADcmXL3021 vibration sensor",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings in rotating machinery (motor drivetrain test rig, CWRU, Paderborn)",
+  "sensors": "ADcmXL3021 three-axis vibration sensor",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:25:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00299",
+  "title": "nn-based bearing fault diagnosis using exponential power entropy and a decision threshold",
+  "file": "S00299 - nn-based bearing fault diagnosis using exponential power entropy and a decision threshold.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATED WORKS",
+    "results: IV. EXPERIMENT RESULTS",
+    "conclusion: V. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 25465,
+  "truncated": false,
+  "input_tokens": 10142,
+  "output_tokens": 401,
+  "usage": {
+    "input_tokens": 10142,
+    "output_tokens": 401,
+    "estimated_cost_usd": 0.024294,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper diagnoses bearing faults in industrial rotating machinery within a predictive maintenance framing. A neural network is implemented on a PYNQ Z2 FPGA, where EPE feature extraction runs on the PS and the ANN on the PL. Validation used CWRU and Paderborn public datasets plus a lab bearing test rig. The venue appears to be an IEEE conference, but peer-review status is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"PYNQ Z2 FPGA board (PS + PL) with ADcmXL3021 vibration sensor\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings in rotating machinery (motor drivetrain test rig, CWRU, Paderborn)\",\"sensors\":\"ADcmXL3021 three-axis vibration sensor\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

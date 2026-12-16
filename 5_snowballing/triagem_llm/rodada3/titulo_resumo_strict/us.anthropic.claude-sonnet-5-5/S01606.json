@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is about gearbox fault diagnosis using a partial domain adaptation ML method, so C1, C2 and C3 are met, and experiments use two gearbox databases (real data likely). However, the abstract does not mention embedded or edge deployment, and the strict reading is that nothing shows inference on constrained hardware. Under the stated rule NR on C4 alone would not exclude, but the abstract gives no edge evidence at all, so this is a borderline case.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "gearbox",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:20:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2051,
+  "output_tokens": 639,
+  "article_id": "S01606",
+  "doi": "10.1109/jsen.2024.3461810",
+  "title": "Manifold Embedded Ensemble Partial Domain Adaptation: A Novel Partial-Set Transfer Mechanism for Gearboxes Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is about gearbox fault diagnosis using a partial domain adaptation ML method, so C1, C2 and C3 are met, and experiments use two gearbox databases (real data likely). However, the abstract does not mention embedded or edge deployment, and the strict reading is that nothing shows inference on constrained hardware. Under the stated rule NR on C4 alone would not exclude, but the abstract gives no edge evidence at all, so this is a borderline case.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}\n\nCorrection: applying the decision rule exactly, C1, C2 and C3 are MET and none of C4, C5, C6 is NOT_MET, so the result should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Gearbox fault diagnosis with an implemented partial domain adaptation ML approach, tested on two gearbox databases across 19 transfer tasks. C4, C5 and C6 are not reported, but NR does not exclude under the decision rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"gearbox\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

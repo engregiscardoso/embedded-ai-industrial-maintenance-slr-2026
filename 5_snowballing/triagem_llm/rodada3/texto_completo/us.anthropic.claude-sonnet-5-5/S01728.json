@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper covers tool wear monitoring on a CNC machining center and applies a Transformer-based meta-learning model, so C1, C2 and C3 are met. The text never mentions embedded, edge or on-device inference, or any resource-constrained hardware. 'Real-time' and 'online' are claimed, but no deployment is described. Under the decision rule, the missing evidence for the edge/embedded focus of the review means it is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC milling machine indexable inserts (tool wear)",
+  "sensors": "spindle vibration (tri-axial), spindle current (U-phase), cutting force, acoustic emission; models NR",
+  "signals": "vibration, current, cutting force, acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:59-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01728",
+  "title": "dfs-tspml: distribution feature screening and three-stage physical information meta-learning for multi-condition tool wear monitoring",
+  "file": "S01728 - dfs-tspml distribution feature screening and three-stage physical information meta-learning for multi-condition tool wear monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: 17: end while",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 49468,
+  "truncated": false,
+  "input_tokens": 21483,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 21483,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.046746,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper covers tool wear monitoring on a CNC machining center and applies a Transformer-based meta-learning model, so C1, C2 and C3 are met. The text never mentions embedded, edge or on-device inference, or any resource-constrained hardware. 'Real-time' and 'online' are claimed, but no deployment is described. Under the decision rule, the missing evidence for the edge/embedded focus of the review means it is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC milling machine indexable inserts (tool wear)\",\"sensors\":\"spindle vibration (tri-axial), spindle current (U-phase), cutting force, acoustic emission; models NR\",\"signals\":\"vibration, current, cutting force, acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

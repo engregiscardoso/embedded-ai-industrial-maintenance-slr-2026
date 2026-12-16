@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4,C5,C6 (NR)",
+  "justification": "The study addresses IGBT switch aging diagnosis for condition-based inverter maintenance and implements and evaluates a multi-task CNN. The abstract states that the model fits within an embedded controller’s memory but explicitly says this is a footprint comparison, not a demonstrated implementation; deployment, data origin, and publication details are not reported, so C4, C5, and C6 are NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (embedded inverter controller is referenced for footprint comparison only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "IGBT switches in an inverter",
+  "sensors": "NR",
+  "signals": "CWT-based RGB scalograms of three symmetrical-component deviation signals",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T20:15:43-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1259,
+  "output_tokens": 711,
+  "article_id": "S01186",
+  "doi": "10.3390/electronics15184298",
+  "title": "Lightweight Multi-Task CNN for Simultaneous IGBT Switch Aging Diagnosis Using CWT-Based RGB Images",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4,C5,C6 (NR)\",\"justification\":\"The study addresses IGBT switch aging diagnosis for condition-based inverter maintenance and implements and evaluates a multi-task CNN. The abstract states that the model fits within an embedded controller’s memory but explicitly says this is a footprint comparison, not a demonstrated implementation; deployment, data origin, and publication details are not reported, so C4, C5, and C6 are NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (embedded inverter controller is referenced for footprint comparison only)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"IGBT switches in an inverter\",\"sensors\":\"NR\",\"signals\":\"CWT-based RGB scalograms of three symmetrical-component deviation signals\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

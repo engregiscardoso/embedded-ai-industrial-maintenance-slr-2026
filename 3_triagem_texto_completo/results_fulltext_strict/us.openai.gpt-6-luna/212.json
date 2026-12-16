@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4,C6 are NR and do not trigger exclusion",
+  "justification": "The study evaluates AI-driven predictive maintenance for an operational multi-story automated parking garage using real-world equipment data and reports diagnostic results. The text does not specify where AI inference runs or explicitly establish peer review, so C4 and C6 are NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Automated multi-story parking garage equipment, including motors and the traversing mechanism",
+  "sensors": "Industrial sensors; models NR",
+  "signals": "Motor current, voltage, vibration frequencies, bearing temperature, and PLC status",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:07-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "212",
+  "title": "integrated digital twin and predictive maintenance for intelligent automated parking",
+  "file": "integrated digital twin and predictive maintenance for intelligent automated parking.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. OVERALL SYSTEM ARCHITECTURE",
+    "method: III. KEY TECHNICAL METHODOLOGIES",
+    "results: IV. SYSTEM FUNCTIONAL ANALYSIS",
+    "results: V. EXPERIMENTAL RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 14321,
+  "truncated": false,
+  "input_tokens": 3771,
+  "output_tokens": 753,
+  "usage": {
+    "input_tokens": 3771,
+    "output_tokens": 753,
+    "estimated_cost_usd": 0.000754,
+    "latency_s": 6.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4,C6 are NR and do not trigger exclusion\",\"justification\":\"The study evaluates AI-driven predictive maintenance for an operational multi-story automated parking garage using real-world equipment data and reports diagnostic results. The text does not specify where AI inference runs or explicitly establish peer review, so C4 and C6 are NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Automated multi-story parking garage equipment, including motors and the traversing mechanism\",\"sensors\":\"Industrial sensors; models NR\",\"signals\":\"Motor current, voltage, vibration frequencies, bearing temperature, and PLC status\",\"maintenance_type\":\"BOTH\"}"
+}

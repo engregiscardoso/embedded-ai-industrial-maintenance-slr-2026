@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study concerns industrial fault diagnosis with a CNN-LSTM model, and the data are real (CWRU, NASA, PHM and industrial data from production lines). However, inference ran on a server with two RTX 3090 GPUs using TensorRT. No edge, embedded or resource-constrained deployment is described, so the edge-inference criterion is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "bearings, gears, rotors, lubrication on 12 production lines",
+  "sensors": "NR (147 sensor features)",
+  "signals": "multi-sensor industrial data sampled at 10 Hz, including vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:40:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "418",
+  "title": "data analysis algorithm design and implementation based on deep learning",
+  "file": "data analysis algorithm design and implementation based on deep learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 Deep Learning Data Preprocessing Methods 2.1 Data Cleaning and Transformation",
+    "results: Data Analysis Algorithm Design and Implementation Based on Deep Learning",
+    "results: 3 Deep Learning Data Analysis Algorithm Design",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 24449,
+  "truncated": false,
+  "input_tokens": 10335,
+  "output_tokens": 341,
+  "usage": {
+    "input_tokens": 10335,
+    "output_tokens": 341,
+    "estimated_cost_usd": 0.02408,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study concerns industrial fault diagnosis with a CNN-LSTM model, and the data are real (CWRU, NASA, PHM and industrial data from production lines). However, inference ran on a server with two RTX 3090 GPUs using TensorRT. No edge, embedded or resource-constrained deployment is described, so the edge-inference criterion is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"bearings, gears, rotors, lubrication on 12 production lines\",\"sensors\":\"NR (147 sensor features)\",\"signals\":\"multi-sensor industrial data sampled at 10 Hz, including vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

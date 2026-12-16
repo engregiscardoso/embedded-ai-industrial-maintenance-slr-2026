@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "An MLP classifies inter-turn short-circuit faults in an induction motor from phase current measured on a physical lab test bench. The trained network runs on a Spartan 3A FPGA as a standalone, in situ, real-time system. Fault detection supports early maintenance, and the paper is a peer-reviewed journal article (Processes 2025).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Spartan 3A FPGA board (VHDL implementation) with LCD display",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "1 hp three-phase squirrel-cage induction motor (Siemens) with stator winding inter-turn short circuits",
+  "sensors": "SCT013 non-invasive current sensor; rpm meter",
+  "signals": "motor phase current (10 kHz sampling), time-domain half-cycle descriptors",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:39:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01645",
+  "title": "detection of short-circuit faults in induction motor winding turns using a neural network and its implementation in fpga",
+  "file": "S01645 - detection of short-circuit faults in induction motor winding turns using a neural network and its implementation in fpga.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: ~~3.6. FPGA Implementation Results~~",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 57380,
+  "truncated": false,
+  "input_tokens": 21052,
+  "output_tokens": 401,
+  "usage": {
+    "input_tokens": 21052,
+    "output_tokens": 401,
+    "estimated_cost_usd": 0.046114,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"An MLP classifies inter-turn short-circuit faults in an induction motor from phase current measured on a physical lab test bench. The trained network runs on a Spartan 3A FPGA as a standalone, in situ, real-time system. Fault detection supports early maintenance, and the paper is a peer-reviewed journal article (Processes 2025).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Spartan 3A FPGA board (VHDL implementation) with LCD display\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1 hp three-phase squirrel-cage induction motor (Siemens) with stator winding inter-turn short circuits\",\"sensors\":\"SCT013 non-invasive current sensor; rpm meter\",\"signals\":\"motor phase current (10 kHz sampling), time-domain half-cycle descriptors\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

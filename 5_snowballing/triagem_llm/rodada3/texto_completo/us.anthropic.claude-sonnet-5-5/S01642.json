@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper diagnoses partial-discharge defects in high-voltage cables (industrial power equipment) with a pruned lightweight CNN. It reports deployment on a Raspberry Pi 4B and an STM32F469 microcontroller, so inference runs on edge hardware. Defect specimens were measured with a TMR current sensor, which indicates real bench data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4B and STM32F469 (via STM32CubeMX/STM32Cube.AI)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "high-voltage cables (insulation defects, partial discharge)",
+  "sensors": "TMR (tunnel magnetoresistance) precision current sensor",
+  "signals": "partial discharge pulse current (PRPD)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:38:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01642",
+  "title": "novel multi-scale lightweight network cable defect diagnosis based on adaptive pruning",
+  "file": "S01642 - novel multi-scale lightweight network cable defect diagnosis based on adaptive pruning.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "results: III. EXPERIMENTAL ANALYSIS",
+    "results: analysis",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 23812,
+  "truncated": false,
+  "input_tokens": 9529,
+  "output_tokens": 380,
+  "usage": {
+    "input_tokens": 9529,
+    "output_tokens": 380,
+    "estimated_cost_usd": 0.022858,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper diagnoses partial-discharge defects in high-voltage cables (industrial power equipment) with a pruned lightweight CNN. It reports deployment on a Raspberry Pi 4B and an STM32F469 microcontroller, so inference runs on edge hardware. Defect specimens were measured with a TMR current sensor, which indicates real bench data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4B and STM32F469 (via STM32CubeMX/STM32Cube.AI)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"high-voltage cables (insulation defects, partial discharge)\",\"sensors\":\"TMR (tunnel magnetoresistance) precision current sensor\",\"signals\":\"partial discharge pulse current (PRPD)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

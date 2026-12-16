@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Two industrial case studies (kitchen hood motor, solar-powered water purification pump) use autoencoder/NN and LOF novelty detection for fault detection and predictive maintenance. Inference and training run on an IIoT gateway (SECO C23, Cortex A9), with CPU and memory load reported. Data come from real physical setups with injected or occluded anomalies, and the paper is a peer-reviewed MECO 2019 conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "SECO C23 IoT gateway with NXP Cortex A9 CPU",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "kitchen hood electric motor (air filter occlusion); water purification pump of a solar power unit",
+  "sensors": "piezoelectric microphone; accelerometer plus other sensors (9-dimensional reading including water flow)",
+  "signals": "vibration/acoustic, accelerometer, water flow",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:48-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1332",
+  "title": "machine learning at the edge: a few applicative cases of novelty detection on iiot gateways",
+  "file": "Machine_Learning_at_the_Edge_a_few_applicative_cases_of_Novelty_Detection_on_IIoT_gateways (1).pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. CONDITION MONITORING AND FAULT DETECTION IN IOT SYSTEMS",
+    "method: III. CASE STUDIES",
+    "results: Results",
+    "results: Results",
+    "conclusion: CONCLUSIONS"
+  ],
+  "chars_sent": 19338,
+  "truncated": false,
+  "input_tokens": 7432,
+  "output_tokens": 422,
+  "usage": {
+    "input_tokens": 7432,
+    "output_tokens": 422,
+    "estimated_cost_usd": 0.019084,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Two industrial case studies (kitchen hood motor, solar-powered water purification pump) use autoencoder/NN and LOF novelty detection for fault detection and predictive maintenance. Inference and training run on an IIoT gateway (SECO C23, Cortex A9), with CPU and memory load reported. Data come from real physical setups with injected or occluded anomalies, and the paper is a peer-reviewed MECO 2019 conference paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"SECO C23 IoT gateway with NXP Cortex A9 CPU\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"kitchen hood electric motor (air filter occlusion); water purification pump of a solar power unit\",\"sensors\":\"piezoelectric microphone; accelerometer plus other sensors (9-dimensional reading including water flow)\",\"signals\":\"vibration/acoustic, accelerometer, water flow\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

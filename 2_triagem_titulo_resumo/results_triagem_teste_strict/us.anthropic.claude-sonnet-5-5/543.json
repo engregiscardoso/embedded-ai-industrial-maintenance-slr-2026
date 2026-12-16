@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The framework deploys an ML fault-classification model on ESP32 microcontrollers (88.9% accuracy, 1 ms, 1.4 kB RAM) for machine-level fault detection, with AR-guided maintenance on a DC motor testbed with vibration sensing. It covers the industrial maintenance context, implemented ML and embedded inference. The data come from a physical testbed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "5V DC motor testbed",
+  "sensors": "vibration sensor (model NR)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:06:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1890,
+  "output_tokens": 324,
+  "article_id": "543",
+  "doi": "10.1109/SIELMEN67352.2025.11260857",
+  "title": "a proof-of-concept framework for maintenance 4.0: from data collection to augmented reality-guided operations",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The framework deploys an ML fault-classification model on ESP32 microcontrollers (88.9% accuracy, 1 ms, 1.4 kB RAM) for machine-level fault detection, with AR-guided maintenance on a DC motor testbed with vibration sensing. It covers the industrial maintenance context, implemented ML and embedded inference. The data come from a physical testbed.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"5V DC motor testbed\",\"sensors\":\"vibration sensor (model NR)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

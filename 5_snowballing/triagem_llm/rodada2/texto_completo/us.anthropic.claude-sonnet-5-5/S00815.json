@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper uses a VAE for unsupervised anomaly/fault detection on a 200W servo-motor drive experimental testbed (industrial robot/manufacturing context). The model is deployed and verified in real time on a TMS320F28379S DSP, and the data come from a physical bench. Publication details are not stated beyond an IEEE 2022 copyright footer, so C6 is not confirmed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "TI TMS320F28379S DSP",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric drive (200W SMPMSM servo motor with IGBT inverter)",
+  "sensors": "phase current sensors (models not given); voltages estimated from the drive model",
+  "signals": "d/q-axis current errors and voltage errors in the synchronous reference frame, sampled 6 times per electrical cycle",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:46:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00815",
+  "title": "unsupervised anomaly detection for electric drives based on variational auto-encoder",
+  "file": "S00815 - unsupervised anomaly detection for electric drives based on variational auto-encoder.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DESIGN OF ANOMALY DETECTION MODEL",
+    "method: III. DATA ACQUISITION AND SELECTION",
+    "results: IV. STATISTICAL RESULTS",
+    "results: V. EXPERIMENTAL RESULTS",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19498,
+  "truncated": false,
+  "input_tokens": 8756,
+  "output_tokens": 399,
+  "usage": {
+    "input_tokens": 8756,
+    "output_tokens": 399,
+    "estimated_cost_usd": 0.021502,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper uses a VAE for unsupervised anomaly/fault detection on a 200W servo-motor drive experimental testbed (industrial robot/manufacturing context). The model is deployed and verified in real time on a TMS320F28379S DSP, and the data come from a physical bench. Publication details are not stated beyond an IEEE 2022 copyright footer, so C6 is not confirmed.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"TI TMS320F28379S DSP\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric drive (200W SMPMSM servo motor with IGBT inverter)\",\"sensors\":\"phase current sensors (models not given); voltages estimated from the drive model\",\"signals\":\"d/q-axis current errors and voltage errors in the synchronous reference frame, sampled 6 times per electrical cycle\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

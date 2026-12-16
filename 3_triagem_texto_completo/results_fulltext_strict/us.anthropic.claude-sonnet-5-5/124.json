@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET), C5 (NR)",
+  "justification": "The paper implements a GNN and DQN for maintenance scheduling in smart manufacturing, so C1-C3 are met. However, inference was run with optimized GPU execution on a workstation, and deployment on edge devices (TPUs, FPGAs) is listed only as future work, so no edge or embedded inference is shown. The dataset appears tabular, with 1,500 machines, and its real or synthetic origin is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "electrical equipment manufacturing machines (generic machine nodes)",
+  "sensors": "temperature, vibration, pressure, acoustic (models NR)",
+  "signals": "temperature, vibration velocity, pressure, acoustic emission, downtime cost, technician availability",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:48:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "124",
+  "title": "physics-informed graph digital twin with reinforcement learning and sensor data fusion for predictive maintenance optimization in smart manufacturing",
+  "file": "Physics-Informed_Graph_Digital_Twin_with_Reinforcement_Learning_and_Sensor_Data_Fusion_for_Predictive_Maintenance_Optimization_in_Smart_Manufacturing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: K. Discussion",
+    "conclusion: IV. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 24286,
+  "truncated": false,
+  "input_tokens": 10877,
+  "output_tokens": 389,
+  "usage": {
+    "input_tokens": 10877,
+    "output_tokens": 389,
+    "estimated_cost_usd": 0.025644,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET), C5 (NR)\",\"justification\":\"The paper implements a GNN and DQN for maintenance scheduling in smart manufacturing, so C1-C3 are met. However, inference was run with optimized GPU execution on a workstation, and deployment on edge devices (TPUs, FPGAs) is listed only as future work, so no edge or embedded inference is shown. The dataset appears tabular, with 1,500 machines, and its real or synthetic origin is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"electrical equipment manufacturing machines (generic machine nodes)\",\"sensors\":\"temperature, vibration, pressure, acoustic (models NR)\",\"signals\":\"temperature, vibration velocity, pressure, acoustic emission, downtime cost, technician availability\",\"maintenance_type\":\"BOTH\"}"
+}

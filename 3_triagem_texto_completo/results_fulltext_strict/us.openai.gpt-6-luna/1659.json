@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4,C6 NR",
+  "justification": "The study uses an implemented SVM to diagnose faults in physical lab-scale water pumps for predictive maintenance, meeting C1–C3. It describes the model as suitable for edge deployment but does not report on-device inference; peer review is also not explicitly stated, so C4 and C6 are NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Water pumps and motors; bearing faults, misalignment, and unbalance",
+  "sensors": "Accelerometers",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:30:51-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1659",
+  "title": "Feature Reduction of SVM-Based Classifier For Predictive Maintenance OF Rotating Machines",
+  "file": "feature reduction of svm-based classifier for predictive maintenance of rotating machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: VI. ACKNOWLEGEMENT",
+    "results: IV. RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 15800,
+  "truncated": false,
+  "input_tokens": 4246,
+  "output_tokens": 645,
+  "usage": {
+    "input_tokens": 4246,
+    "output_tokens": 645,
+    "estimated_cost_usd": 0.000747,
+    "latency_s": 5.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4,C6 NR\",\"justification\":\"The study uses an implemented SVM to diagnose faults in physical lab-scale water pumps for predictive maintenance, meeting C1–C3. It describes the model as suitable for edge deployment but does not report on-device inference; peer review is also not explicitly stated, so C4 and C6 are NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Water pumps and motors; bearing faults, misalignment, and unbalance\",\"sensors\":\"Accelerometers\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

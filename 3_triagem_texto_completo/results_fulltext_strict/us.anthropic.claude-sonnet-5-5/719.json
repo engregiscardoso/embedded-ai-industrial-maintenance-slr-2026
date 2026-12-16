@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study applies a Perceiver IO model to real railway switch vibration data for anomaly detection and condition monitoring, in support of predictive maintenance. The design deploys the encoder and anomaly detector on an embedded sensor node. The model has been trained and evaluated but not yet run on an embedded target; that test is stated as future work. Under the lenient C4 rule (edge/embedded design indicated), this does not exclude it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (planned: Arduino Nano 33 BLE Sense Rev2 with nRF52840; not yet tested)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "railway switches and crossing systems",
+  "sensors": "accelerometers (planned ADXL355)",
+  "signals": "vibration (STFT time-frequency representation)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:45:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "719",
+  "title": "perceiver io model for efficient vibration signal compression and anomaly detection",
+  "file": "Perceiver_IO_Model_for_Efficient_Vibration_Signal_Compression_and_Anomaly_Detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 50110,
+  "truncated": false,
+  "input_tokens": 17899,
+  "output_tokens": 387,
+  "usage": {
+    "input_tokens": 17899,
+    "output_tokens": 387,
+    "estimated_cost_usd": 0.039668,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study applies a Perceiver IO model to real railway switch vibration data for anomaly detection and condition monitoring, in support of predictive maintenance. The design deploys the encoder and anomaly detector on an embedded sensor node. The model has been trained and evaluated but not yet run on an embedded target; that test is stated as future work. Under the lenient C4 rule (edge/embedded design indicated), this does not exclude it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (planned: Arduino Nano 33 BLE Sense Rev2 with nRF52840; not yet tested)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"railway switches and crossing systems\",\"sensors\":\"accelerometers (planned ADXL355)\",\"signals\":\"vibration (STFT time-frequency representation)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

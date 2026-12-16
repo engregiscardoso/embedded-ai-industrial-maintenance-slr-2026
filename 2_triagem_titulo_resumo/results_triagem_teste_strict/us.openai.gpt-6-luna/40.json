@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 are MET; C4,C5,C6 are NR",
+  "justification": "The title and abstract place the system in industrial maintenance and describe machine-health monitoring and automated fault prediction using machine-learning models. The ESP32 is identified as the sensor-interface device, but the inference location, validation data origin, and peer-reviewed publication status are not explicitly reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller (sensor interface; inference use not specified)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial machines (specific equipment not identified)",
+  "sensors": "DS18B20, ADXL345, ACS712; RFID authentication",
+  "signals": "Temperature, vibration, current, RFID data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:46:53-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1134,
+  "output_tokens": 868,
+  "article_id": "40",
+  "doi": "10.1109/ICEARS67481.2026.11416535",
+  "title": "smart industrial preventive maintenance & asset tracking system",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 are MET; C4,C5,C6 are NR\",\"justification\":\"The title and abstract place the system in industrial maintenance and describe machine-health monitoring and automated fault prediction using machine-learning models. The ESP32 is identified as the sensor-interface device, but the inference location, validation data origin, and peer-reviewed publication status are not explicitly reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller (sensor interface; inference use not specified)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial machines (specific equipment not identified)\",\"sensors\":\"DS18B20, ADXL345, ACS712; RFID authentication\",\"signals\":\"Temperature, vibration, current, RFID data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

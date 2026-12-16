@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The study detects chili flowers in greenhouses for robotic pollination and yield estimation, which is agriculture and not industrial maintenance. It has no fault detection, diagnosis, prognosis or equipment health monitoring. It does run YOLO on a Jetson AGX Orin, but that does not offset the missing industrial and maintenance focus.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson AGX Orin",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR (chili flowers in greenhouse, not equipment)",
+  "sensors": "NR (camera implied)",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2105,
+  "output_tokens": 330,
+  "article_id": "S01763",
+  "doi": "10.3389/fpls.2026.1879612",
+  "title": "GCP-YOLO: high-precision detection of tiny chili flowers in complex greenhouse scenes",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The study detects chili flowers in greenhouses for robotic pollination and yield estimation, which is agriculture and not industrial maintenance. It has no fault detection, diagnosis, prognosis or equipment health monitoring. It does run YOLO on a Jetson AGX Orin, but that does not offset the missing industrial and maintenance focus.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson AGX Orin\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR (chili flowers in greenhouse, not equipment)\",\"sensors\":\"NR (camera implied)\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

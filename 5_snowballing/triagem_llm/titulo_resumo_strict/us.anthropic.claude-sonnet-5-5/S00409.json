@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper addresses condition monitoring and predictive maintenance of complex industrial machinery. It uses a hybrid edge-central AI framework in which feature extraction runs on a wireless accelerometer node and the trainable layers run centrally. Edge execution is shown through measured computation time and power on the sensor node. The abstract does not state whether the data are real, and it does not clearly show the ML models were trained and evaluated on machine data, so C3 is borderline.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Custom wireless 1 kS/s accelerometer sensor node",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "NR",
+  "monitored_equipment": "complex machinery (unspecified)",
+  "sensors": "wireless accelerometer, 1 kS/s (custom-developed)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:23:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1917,
+  "output_tokens": 373,
+  "article_id": "S00409",
+  "doi": "10.7546/engsci.lxiii.26.01.04",
+  "title": "Towards Condition Monitoring in Complex Machinery with Wireless Accelerometers: A Hybrid Edge-Central AI Approach",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper addresses condition monitoring and predictive maintenance of complex industrial machinery. It uses a hybrid edge-central AI framework in which feature extraction runs on a wireless accelerometer node and the trainable layers run centrally. Edge execution is shown through measured computation time and power on the sensor node. The abstract does not state whether the data are real, and it does not clearly show the ML models were trained and evaluated on machine data, so C3 is borderline.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Custom wireless 1 kS/s accelerometer sensor node\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"NR\",\"monitored_equipment\":\"complex machinery (unspecified)\",\"sensors\":\"wireless accelerometer, 1 kS/s (custom-developed)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

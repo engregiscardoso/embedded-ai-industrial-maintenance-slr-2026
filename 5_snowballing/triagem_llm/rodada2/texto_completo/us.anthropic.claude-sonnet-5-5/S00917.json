@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper implements a ResNet-50 and transformer model for bearing fault detection on CWRU and MFPT data. Inference was run offline on a workstation, with no embedded or edge deployment. Edge/IIoT suitability is only claimed in the conclusion, and the model has about 233M parameters. The authors also say real-time integration is still needed, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings (test rigs: CWRU, MFPT)",
+  "sensors": "NR",
+  "signals": "vibration (converted to spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:48:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00917",
+  "title": "an interpretable hybrid framework combining convolution latent vectors with transformer based attention mechanism for rolling element fault detection and classification",
+  "file": "S00917 - an interpretable hybrid framework combining convolution latent vectors with transformer based attention mechanism for rolling element fault detection .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed framework",
+    "method: V = [ GAP ( F 1) ,GAP ( F 2) ,...,GAP ( FC )] (3)",
+    "method: V = [ CT ; V ]",
+    "results: 4. Experiments and results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 50518,
+  "truncated": false,
+  "input_tokens": 21123,
+  "output_tokens": 322,
+  "usage": {
+    "input_tokens": 21123,
+    "output_tokens": 322,
+    "estimated_cost_usd": 0.045466,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper implements a ResNet-50 and transformer model for bearing fault detection on CWRU and MFPT data. Inference was run offline on a workstation, with no embedded or edge deployment. Edge/IIoT suitability is only claimed in the conclusion, and the model has about 233M parameters. The authors also say real-time integration is still needed, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings (test rigs: CWRU, MFPT)\",\"sensors\":\"NR\",\"signals\":\"vibration (converted to spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

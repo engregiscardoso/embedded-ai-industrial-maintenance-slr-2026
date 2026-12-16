@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract describes a machine anomaly detection autoencoder for predictive maintenance, validated on fault classification and run-to-failure datasets. It gives no indication of edge or embedded deployment; 'processed in real time' alone does not show that inference runs on constrained hardware. The industrial context (C1) is only implied by 'machine' and is not explicit. Because the abstract does not show the review's embedded/edge focus, the paper is excluded under a strict reading.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "NR (machines, likely bearings)",
+  "sensors": "NR",
+  "signals": "NR (vibration signals likely)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1788,
+  "output_tokens": 340,
+  "article_id": "S01517",
+  "doi": "10.1109/tii.2020.2976752",
+  "title": "Fault-Attention Generative Probabilistic Adversarial Autoencoder for Machine Anomaly Detection",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract describes a machine anomaly detection autoencoder for predictive maintenance, validated on fault classification and run-to-failure datasets. It gives no indication of edge or embedded deployment; 'processed in real time' alone does not show that inference runs on constrained hardware. The industrial context (C1) is only implied by 'machine' and is not explicit. Because the abstract does not show the review's embedded/edge focus, the paper is excluded under a strict reading.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"NR (machines, likely bearings)\",\"sensors\":\"NR\",\"signals\":\"NR (vibration signals likely)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

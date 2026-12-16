@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper deploys a quantized Res-CNN-LSTM on an ESP32-S3 MCU (TFLite Micro) for bearing fault classification. Inference takes about 45 ms at 17.7 mJ, with 88.28% accuracy on a real vibration test bench dataset plus the public SEU dataset. It is a peer-reviewed journal paper (Sci China Tech Sci, 2025) with maintenance-focused fault diagnosis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3 (relay/inference); ESP8684 sensor module with ADXL345",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bearings (vibration test bench; SEU gearbox/bearing dataset for pretraining)",
+  "sensors": "ADXL345 3-axis accelerometer (low-power self-developed module on ESP8684)",
+  "signals": "vibration (acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00259",
+  "title": "an edge-deployable tinyml approach enhanced by transfer learning for efficient bearing fault diagnosis",
+  "file": "S00259 - an edge-deployable tinyml approach enhanced by transfer learning for efficient bearing fault diagnosis.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 2 System design",
+    "results: 3 Experiment results",
+    "conclusion: 4 Conclusion and future scope"
+  ],
+  "chars_sent": 49094,
+  "truncated": false,
+  "input_tokens": 18254,
+  "output_tokens": 426,
+  "usage": {
+    "input_tokens": 18254,
+    "output_tokens": 426,
+    "estimated_cost_usd": 0.040768,
+    "latency_s": 3.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper deploys a quantized Res-CNN-LSTM on an ESP32-S3 MCU (TFLite Micro) for bearing fault classification. Inference takes about 45 ms at 17.7 mJ, with 88.28% accuracy on a real vibration test bench dataset plus the public SEU dataset. It is a peer-reviewed journal paper (Sci China Tech Sci, 2025) with maintenance-focused fault diagnosis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3 (relay/inference); ESP8684 sensor module with ADXL345\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"bearings (vibration test bench; SEU gearbox/bearing dataset for pretraining)\",\"sensors\":\"ADXL345 3-axis accelerometer (low-power self-developed module on ESP8684)\",\"signals\":\"vibration (acceleration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

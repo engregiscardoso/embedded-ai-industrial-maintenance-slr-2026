@@ -1,0 +1,12 @@
+# Versions used in the review runs (November 2026). Python 3.10 or newer.
+anthropic[bedrock]==2.14.0   # Claude via Amazon Bedrock
+openai[bedrock]==3.59.0      # GPT and Grok via Amazon Bedrock
+boto3==1.44.12               # Bedrock access; also used directly by triagem_llm.py --list-bedrock
+pandas==3.1.1
+openpyxl==3.1.5
+pymupdf==2.2                 # used directly by triagem_texto_completo.py (PDF title matching)
+pymupdf4llm==2.2             # PDF-to-text extraction (default extractor, the one used in the review)
+mlflow==3.18.0               # optional: only for --mlflow
+
+# Not used in the review. Install only to try the alternative extractor (--extractor docling):
+# docling

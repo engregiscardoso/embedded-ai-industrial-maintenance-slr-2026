@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C2, C5",
+  "justification": "The study is in an industrial textile context and uses YOLOv8n and IoT-XGBoost for predictive maintenance, but maintenance is only one part of a broader Lean-TPM framework. The abstract does not state where inference runs, and the maintenance outcomes (MTBF, downtime) are projected through simulation rather than validated on real equipment data. The decision to exclude rests on the weak maintenance focus and the simulated validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "sewing machines (textile)",
+  "sensors": "NR",
+  "signals": "images, IoT data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:28:09-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1998,
+  "output_tokens": 332,
+  "article_id": "S00529",
+  "doi": "10.3390/info17111158",
+  "title": "An Integrated Lean–TPM 4.0 Framework with YOLOv8n and IoT–XGBoost for Operational Efficiency in a Textile Microenterprise",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C2, C5\",\"justification\":\"The study is in an industrial textile context and uses YOLOv8n and IoT-XGBoost for predictive maintenance, but maintenance is only one part of a broader Lean-TPM framework. The abstract does not state where inference runs, and the maintenance outcomes (MTBF, downtime) are projected through simulation rather than validated on real equipment data. The decision to exclude rests on the weak maintenance focus and the simulated validation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"sewing machines (textile)\",\"sensors\":\"NR\",\"signals\":\"images, IoT data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

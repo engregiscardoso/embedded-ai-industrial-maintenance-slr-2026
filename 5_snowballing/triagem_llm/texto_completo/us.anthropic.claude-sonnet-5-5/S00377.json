@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper diagnoses faults in high-speed train bogie bearings with a knowledge-distilled domain-adaptation CNN, using real vibration data from physical test benches (BJTU-RAO and a full-scale HST rig). The lightweight student model (28.5 kB) is deployed for edge inference with ONNX Runtime and tested on an edge-side laptop with a GTX 1650 that approximates onboard devices. This is not a true embedded device, but it is an edge-approximating platform, so C4 is accepted as MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Laptop with Intel Core i5-10750H and NVIDIA GTX 1650 4GB, used as a proxy for onboard ARM+FPGA/GPU edge devices (ONNX Runtime)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "High-speed train bogie axle box bearings (scaled bogie test bench BJTU-RAO and full-scale HST rolling test rig)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:26:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00377",
+  "title": "selective knowledge distillation-based domain adaptation framework towards edge computing fault diagnosis for high-speed train bogie",
+  "file": "S00377 - selective knowledge distillation-based domain adaptation framework towards edge computing fault diagnosis for high-speed train bogie.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "method: 3. Experimental case study",
+    "results: 4. Discussion on practical edge deployment in high-speed trains",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 41823,
+  "truncated": false,
+  "input_tokens": 17486,
+  "output_tokens": 464,
+  "usage": {
+    "input_tokens": 17486,
+    "output_tokens": 464,
+    "estimated_cost_usd": 0.039612,
+    "latency_s": 3.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The paper diagnoses faults in high-speed train bogie bearings with a knowledge-distilled domain-adaptation CNN, using real vibration data from physical test benches (BJTU-RAO and a full-scale HST rig). The lightweight student model (28.5 kB) is deployed for edge inference with ONNX Runtime and tested on an edge-side laptop with a GTX 1650 that approximates onboard devices. This is not a true embedded device, but it is an edge-approximating platform, so C4 is accepted as MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Laptop with Intel Core i5-10750H and NVIDIA GTX 1650 4GB, used as a proxy for onboard ARM+FPGA/GPU edge devices (ONNX Runtime)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"High-speed train bogie axle box bearings (scaled bogie test bench BJTU-RAO and full-scale HST rolling test rig)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

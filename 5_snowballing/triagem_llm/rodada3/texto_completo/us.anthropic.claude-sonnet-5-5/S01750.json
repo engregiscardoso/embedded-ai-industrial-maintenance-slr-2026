@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The model is a lightweight bearing fault diagnosis network (0.16M parameters) validated on real public bench datasets (CWRU, HIT, PU). However, inference was only measured on x86 desktop/laptop CPUs (i9-9900K, i9-14900HX), and the authors state that benchmarking on real embedded platforms remains future work. No edge or embedded deployment was actually done, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only x86 CPUs Intel i9-9900K and i9-14900HX used for latency; no embedded device)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (CWRU test rig, HIT aero-engine intershaft bearing testbed, Paderborn bearings)",
+  "sensors": "accelerometers (HIT: six acceleration sensors at 25 kHz; CWRU drive-end at 12 kHz; PU vibration at 64 kHz)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01750",
+  "title": "lmqbdanet: a lightweight rolling bearing fault diagnosis model with multiscale quadratic and broadcast denoising attention",
+  "file": "S01750 - lmqbdanet a lightweight rolling bearing fault diagnosis model with multiscale quadratic and broadcast denoising attention.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: III. EXPERIMENTS",
+    "conclusion: IV. CONCLUSION AND DISCUSSION"
+  ],
+  "chars_sent": 56862,
+  "truncated": false,
+  "input_tokens": 24051,
+  "output_tokens": 438,
+  "usage": {
+    "input_tokens": 24051,
+    "output_tokens": 438,
+    "estimated_cost_usd": 0.052482,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The model is a lightweight bearing fault diagnosis network (0.16M parameters) validated on real public bench datasets (CWRU, HIT, PU). However, inference was only measured on x86 desktop/laptop CPUs (i9-9900K, i9-14900HX), and the authors state that benchmarking on real embedded platforms remains future work. No edge or embedded deployment was actually done, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only x86 CPUs Intel i9-9900K and i9-14900HX used for latency; no embedded device)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (CWRU test rig, HIT aero-engine intershaft bearing testbed, Paderborn bearings)\",\"sensors\":\"accelerometers (HIT: six acceleration sensors at 25 kHz; CWRU drive-end at 12 kHz; PU vibration at 64 kHz)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

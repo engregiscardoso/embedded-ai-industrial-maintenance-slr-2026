@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies RF, SVC and LSTM to real temperature and humidity data from 32 industrial motors for anomaly and fault diagnosis. This meets C1, C2, C3 and C5. The abstract does not mention edge, embedded or on-device inference, so C4 is NR. NR in C4 is not a reason to exclude on its own, but the decision rule is read as INCLUDE only when C1-C3 are MET and C4-C6 are not NOT_MET. This is borderline, and the missing edge evidence tips it to exclusion under strict review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "three-phase asynchronous motors",
+  "sensors": "temperature and humidity sensors",
+  "signals": "temperature, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:19:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1910,
+  "output_tokens": 375,
+  "article_id": "S00310",
+  "doi": "10.1145/3653081.3653152",
+  "title": "Research on Sensor Interference Recognition of Three-Phase Asynchronous Motor Based on Deep Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies RF, SVC and LSTM to real temperature and humidity data from 32 industrial motors for anomaly and fault diagnosis. This meets C1, C2, C3 and C5. The abstract does not mention edge, embedded or on-device inference, so C4 is NR. NR in C4 is not a reason to exclude on its own, but the decision rule is read as INCLUDE only when C1-C3 are MET and C4-C6 are not NOT_MET. This is borderline, and the missing edge evidence tips it to exclusion under strict review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"three-phase asynchronous motors\",\"sensors\":\"temperature and humidity sensors\",\"signals\":\"temperature, humidity\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

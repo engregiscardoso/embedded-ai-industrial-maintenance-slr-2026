@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study diagnoses single and combined faults (broken rotor bars, bearing defects, unbalance) on an induction motor test bench. A feed-forward ANN using Katz fractal dimension features runs inside a Spartan-3E FPGA for online real-time inference. Data come from real experimental trials. Peer-reviewed journal publication (Journal of Vibration and Control, 2016).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Spartan 3E XC3S1600E FPGA (48 MHz) with custom FD and NN processors",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase 1-hp induction motor (WEG), with broken rotor bar, outer-race bearing defect and unbalance faults",
+  "sensors": "LIS3L02AS4 MEMS triaxial accelerometer; ADS7841 12-bit ADC",
+  "signals": "3-axis startup transient vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T19:01:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01542",
+  "title": "fractal dimension-based approach for detection of multiple combined faults on induction motors",
+  "file": "S01542 - fractal dimension-based approach for detection of multiple combined faults on induction motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Fractal dimension-neural networkbased methodology",
+    "results: 4. Experimentation and results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 27756,
+  "truncated": false,
+  "input_tokens": 11398,
+  "output_tokens": 421,
+  "usage": {
+    "input_tokens": 11398,
+    "output_tokens": 421,
+    "estimated_cost_usd": 0.027006,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study diagnoses single and combined faults (broken rotor bars, bearing defects, unbalance) on an induction motor test bench. A feed-forward ANN using Katz fractal dimension features runs inside a Spartan-3E FPGA for online real-time inference. Data come from real experimental trials. Peer-reviewed journal publication (Journal of Vibration and Control, 2016).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Spartan 3E XC3S1600E FPGA (48 MHz) with custom FD and NN processors\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase 1-hp induction motor (WEG), with broken rotor bar, outer-race bearing defect and unbalance faults\",\"sensors\":\"LIS3L02AS4 MEMS triaxial accelerometer; ADS7841 12-bit ADC\",\"signals\":\"3-axis startup transient vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

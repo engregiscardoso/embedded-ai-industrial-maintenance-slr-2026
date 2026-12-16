@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements an LSTM autoencoder with federated learning for condition monitoring and anomaly/fault detection on rotating industrial machines (IIoT), with local training and inference on edge nodes (including Raspberry Pi 4B testbed) using two real vibration datasets (NASA IMS public bearings and industry-partner rotating machines).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4B",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public | real industrial",
+  "monitored_equipment": "bearings, rotating machines (pumps)",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:19:40-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1216",
+  "title": "federated learning for autoencoder-based condition monitoring in the industrial internet of things",
+  "file": "Federated_Learning_for_Autoencoder-based_Condition_Monitoring_in_the_Industrial_Internet_of_Things.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. CONTRIBUTION",
+    "results: IV. EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 36775,
+  "truncated": false,
+  "input_tokens": 8469,
+  "output_tokens": 2333,
+  "usage": {
+    "input_tokens": 8469,
+    "output_tokens": 2333,
+    "estimated_cost_usd": 0.03403,
+    "latency_s": 15.2
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements an LSTM autoencoder with federated learning for condition monitoring and anomaly/fault detection on rotating industrial machines (IIoT), with local training and inference on edge nodes (including Raspberry Pi 4B testbed) using two real vibration datasets (NASA IMS public bearings and industry-partner rotating machines).\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Raspberry Pi 4B\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real public | real industrial\",\n \"monitored_equipment\": \"bearings, rotating machines (pumps)\",\n \"sensors\": \"accelerometer\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

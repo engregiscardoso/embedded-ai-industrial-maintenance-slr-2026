@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial transformer bolt loosening diagnosis with a real test rig and a real implemented ML model (DS-AFNet), so C1, C2, C3 and C5 are met. However, inference was only measured on a standard CPU (0.6 ms), and the conclusion lists edge-platform deployment as future work, so no embedded or edge inference was actually implemented. The edge claims rest only on parameter count.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (standard CPU only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "10 kVA oil-immersed transformer fastening bolts",
+  "sensors": "Phantom VEO high-speed camera (2000 fps) with Nikon lens",
+  "signals": "images/video converted to sub-pixel vibration displacement signals",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01753",
+  "title": "fault diagnosis of transformer fastening bolts via vmd-enhanced physics-informed features and a dual-stream attention fusion network",
+  "file": "S01753 - fault diagnosis of transformer fastening bolts via vmd-enhanced physics-informed features and a dual-stream attention fusion network.pdf",
+  "sections_status": "partial_no_method",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 23226,
+  "truncated": false,
+  "input_tokens": 10806,
+  "output_tokens": 384,
+  "usage": {
+    "input_tokens": 10806,
+    "output_tokens": 384,
+    "estimated_cost_usd": 0.025452,
+    "latency_s": 4.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial transformer bolt loosening diagnosis with a real test rig and a real implemented ML model (DS-AFNet), so C1, C2, C3 and C5 are met. However, inference was only measured on a standard CPU (0.6 ms), and the conclusion lists edge-platform deployment as future work, so no embedded or edge inference was actually implemented. The edge claims rest only on parameter count.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (standard CPU only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"10 kVA oil-immersed transformer fastening bolts\",\"sensors\":\"Phantom VEO high-speed camera (2000 fps) with Nikon lens\",\"signals\":\"images/video converted to sub-pixel vibration displacement signals\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

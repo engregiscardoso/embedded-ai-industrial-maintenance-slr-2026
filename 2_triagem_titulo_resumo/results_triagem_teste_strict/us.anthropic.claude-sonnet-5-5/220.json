@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The ESP32-based MILOC framework does machine health monitoring and predictive maintenance for industry 4.0 using vibration and current sensing with FFT. It runs TinyML inference on the device (94.5% accuracy, 48 ms). The abstract does not state the data origin, but it does not say the data were simulated, so C5 is NR and not a reason to exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (generic industrial machines)",
+  "sensors": "vibration sensor, current sensor",
+  "signals": "vibration, current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:54:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1813,
+  "output_tokens": 320,
+  "article_id": "220",
+  "doi": "10.1007/978-3-032-23945-7_6",
+  "title": "industry 4.0 oriented machine health monitoring using plc logic simulation",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The ESP32-based MILOC framework does machine health monitoring and predictive maintenance for industry 4.0 using vibration and current sensing with FFT. It runs TinyML inference on the device (94.5% accuracy, 48 ms). The abstract does not state the data origin, but it does not say the data were simulated, so C5 is NR and not a reason to exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (generic industrial machines)\",\"sensors\":\"vibration sensor, current sensor\",\"signals\":\"vibration, current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

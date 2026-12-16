@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study applies a hybrid DNN+SVM to fault classification of industrial air compressor components (exhaust valve, bearings, water pump, radiator) for predictive maintenance. Training and inference were run on a Raspberry Pi 4 and a Jetson Nano, with latency and energy reported. The data come from a real public compressor dataset (Kaggle), and the paper is a peer-reviewed Sensors article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B, NVIDIA Jetson Nano (also NVIDIA T4 GPU for comparison)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "single-stage water-cooled two-piston air compressor (exhaust valve, bearings, water pump, radiator)",
+  "sensors": "accelerometers (head and ground, x/y/z), noise sensor, motor power/torque/RPM, pressure, flow, temperature sensors (models NR)",
+  "signals": "vibration, acoustic noise, power, torque, RPM, pressure, air and water flow, temperature (tabular, 1000 observations)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:44:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00730",
+  "title": "an explainable deep learning-based predictive maintenance solution for air compressor condition monitoring",
+  "file": "S00730 - an explainable deep learning-based predictive maintenance solution for air compressor condition monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "results: 3. Results and Discussions",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 96783,
+  "truncated": false,
+  "input_tokens": 37800,
+  "output_tokens": 482,
+  "usage": {
+    "input_tokens": 37800,
+    "output_tokens": 482,
+    "estimated_cost_usd": 0.08042,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study applies a hybrid DNN+SVM to fault classification of industrial air compressor components (exhaust valve, bearings, water pump, radiator) for predictive maintenance. Training and inference were run on a Raspberry Pi 4 and a Jetson Nano, with latency and energy reported. The data come from a real public compressor dataset (Kaggle), and the paper is a peer-reviewed Sensors article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B, NVIDIA Jetson Nano (also NVIDIA T4 GPU for comparison)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"single-stage water-cooled two-piston air compressor (exhaust valve, bearings, water pump, radiator)\",\"sensors\":\"accelerometers (head and ground, x/y/z), noise sensor, motor power/torque/RPM, pressure, flow, temperature sensors (models NR)\",\"signals\":\"vibration, acoustic noise, power, torque, RPM, pressure, air and water flow, temperature (tabular, 1000 observations)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

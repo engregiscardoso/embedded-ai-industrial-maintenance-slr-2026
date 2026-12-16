@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study motivates edge deployment, but all models were trained and tested on a laptop with an RTX 3070 GPU. No inference ran on an embedded or edge device. The best model (pre-trained ViT, 85.8M parameters) is itself described as unsuitable for constrained edge devices. Edge deployment is left as future work, so C4 is NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (a Raspberry Pi is only mentioned as a target; experiments ran on a laptop with a Ryzen 9 CPU and RTX 3070 GPU)",
+  "inference_location": "workstation (laptop GPU); not edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "train bogie axle components (bolts)",
+  "sensors": "12 MP iPhone camera, used to simulate a Raspberry Pi camera",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1023",
+  "title": "boltvision: a comparative analysis of cnn, cct, and vit in achieving high accuracy for missing bolt classification in train components",
+  "file": "boltvision a comparative analysis of cnn cct and vit in achieving high accuracy for missing bolt classification in train.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Experiment Result",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 67146,
+  "truncated": false,
+  "input_tokens": 23544,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 23544,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.050988,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study motivates edge deployment, but all models were trained and tested on a laptop with an RTX 3070 GPU. No inference ran on an embedded or edge device. The best model (pre-trained ViT, 85.8M parameters) is itself described as unsuitable for constrained edge devices. Edge deployment is left as future work, so C4 is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (a Raspberry Pi is only mentioned as a target; experiments ran on a laptop with a Ryzen 9 CPU and RTX 3070 GPU)\",\"inference_location\":\"workstation (laptop GPU); not edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"train bogie axle components (bolts)\",\"sensors\":\"12 MP iPhone camera, used to simulate a Raspberry Pi camera\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

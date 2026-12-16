@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The embedded system is described as performing vehicle data acquisition, while the deep-learning analysis is subsequent, so embedded or edge inference is not demonstrated. The predictive models are evaluated on generated synthetic data from an engine simulation, not real equipment data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Embedded OBD2 data-acquisition system; hardware unspecified",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "Automotive compression-ignition engine",
+  "sensors": "NR",
+  "signals": "Vehicle data, exhaust backpressure, engine state, power loss",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:59:33-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1121,
+  "output_tokens": 791,
+  "article_id": "906",
+  "doi": "10.3390/vehicles7040134",
+  "title": "using deep learning for predictive maintenance: a study on exhaust backpressure and power loss",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The embedded system is described as performing vehicle data acquisition, while the deep-learning analysis is subsequent, so embedded or edge inference is not demonstrated. The predictive models are evaluated on generated synthetic data from an engine simulation, not real equipment data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Embedded OBD2 data-acquisition system; hardware unspecified\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"Automotive compression-ignition engine\",\"sensors\":\"NR\",\"signals\":\"Vehicle data, exhaust backpressure, engine state, power loss\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

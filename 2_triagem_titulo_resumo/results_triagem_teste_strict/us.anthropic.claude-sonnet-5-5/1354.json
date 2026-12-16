@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study applies LightGBM and XGBoost to predict failures and RUL on Scania truck data, so C1-C3 are met. The abstract says nothing about embedded or edge inference; it mentions only 'deployment-like validation'. Under the strict rule used here, I treat the missing edge element as not met for this review's core focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Scania heavy-duty truck components",
+  "sensors": "NR",
+  "signals": "telematics operational data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:21:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2014,
+  "output_tokens": 286,
+  "article_id": "1354",
+  "doi": "10.1145/3748522.3779805",
+  "title": "Anticipating Mechanical Failures: Predictive Models for Scania Truck Components",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study applies LightGBM and XGBoost to predict failures and RUL on Scania truck data, so C1-C3 are met. The abstract says nothing about embedded or edge inference; it mentions only 'deployment-like validation'. Under the strict rule used here, I treat the missing edge element as not met for this review's core focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Scania heavy-duty truck components\",\"sensors\":\"NR\",\"signals\":\"telematics operational data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

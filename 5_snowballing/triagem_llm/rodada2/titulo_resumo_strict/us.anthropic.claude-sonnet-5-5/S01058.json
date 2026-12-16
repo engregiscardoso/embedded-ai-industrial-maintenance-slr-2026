@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets motor and rotating machinery fault diagnosis. It uses a decision-tree-inspired classifier whose filter cutoff parameters are tuned by an optimization algorithm, implemented as a pure analog circuit that processes accelerometer signals on the hardware itself. This counts as on-device, resource-constrained inference. The abstract does not state the data source in detail, but experiments are mentioned.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Analog filter decision tree circuit",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "motor / rotating machinery",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:35:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1805,
+  "output_tokens": 326,
+  "article_id": "S01058",
+  "doi": "10.1109/icsmd67131.2025.11365325",
+  "title": "Machine Learning-Inspired Analog Circuit Architecture for Motor Signal Feature Extraction and Fault Diagnosis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets motor and rotating machinery fault diagnosis. It uses a decision-tree-inspired classifier whose filter cutoff parameters are tuned by an optimization algorithm, implemented as a pure analog circuit that processes accelerometer signals on the hardware itself. This counts as on-device, resource-constrained inference. The abstract does not state the data source in detail, but experiments are mentioned.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Analog filter decision tree circuit\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"motor / rotating machinery\",\"sensors\":\"accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

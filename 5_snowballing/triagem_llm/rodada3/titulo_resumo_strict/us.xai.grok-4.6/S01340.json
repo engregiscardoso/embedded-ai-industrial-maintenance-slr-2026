@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2, C3",
+  "justification": "The work implements an MQTT IIoT network and factory HMI plus image-based gesture control of a machine tool; maintenance (PdM, diagnosis, prognosis, fault or health monitoring) is never stated as a goal or evaluated. AI/ML models are not explicitly used—only unspecified “image technology” for gestures.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi / edge computing module",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "three-axis machine tool",
+  "sensors": "camera (implied)",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-11T15:40:51-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1255,
+  "output_tokens": 1799,
+  "article_id": "S01340",
+  "doi": "10.1177/09544054211014488",
+  "title": "Implementation of MQTT protocol based network architecture for smart factory",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C2, C3\",\n  \"justification\": \"The work implements an MQTT IIoT network and factory HMI plus image-based gesture control of a machine tool; maintenance (PdM, diagnosis, prognosis, fault or health monitoring) is never stated as a goal or evaluated. AI/ML models are not explicitly used—only unspecified “image technology” for gestures.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"NOT_MET\", \"C3\": \"NR\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Raspberry Pi / edge computing module\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"three-axis machine tool\",\n  \"sensors\": \"camera (implied)\",\n  \"signals\": \"images\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

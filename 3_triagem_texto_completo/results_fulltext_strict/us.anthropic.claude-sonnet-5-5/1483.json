@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "RUL prediction for CNC spindles in a real factory (14 months, 12 machines) using a cross-modal attention CNN-LSTM, pruned to 0.9 MB and deployed on a Jetson Xavier NX edge gateway with 0.12 s inference latency. Validation used real field data. Predictive maintenance is the central focus.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX edge gateway",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine spindles (bearings)",
+  "sensors": "accelerometers (3 channels), temperature (4 channels), current (3 channels), process parameters (speed, load, feed), O&M text logs; sensor models NR",
+  "signals": "vibration, temperature, current, speed/load, text maintenance logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1483",
+  "title": "Multimodal Data-Driven Machine Learning for High-End Equipment Remaining-Useful-Life Prediction: An Industrial Engineering Practice",
+  "file": "multimodal data-driven machine learning for high-end equipment remaining-useful-life prediction an industrial engineerin.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. EXPERIMENT",
+    "method: I. Economic Impact (factory audit)",
+    "results: IV. DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 16395,
+  "truncated": false,
+  "input_tokens": 7821,
+  "output_tokens": 388,
+  "usage": {
+    "input_tokens": 7821,
+    "output_tokens": 388,
+    "estimated_cost_usd": 0.019522,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"RUL prediction for CNC spindles in a real factory (14 months, 12 machines) using a cross-modal attention CNN-LSTM, pruned to 0.9 MB and deployed on a Jetson Xavier NX edge gateway with 0.12 s inference latency. Validation used real field data. Predictive maintenance is the central focus.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX edge gateway\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine spindles (bearings)\",\"sensors\":\"accelerometers (3 channels), temperature (4 channels), current (3 channels), process parameters (speed, load, feed), O&M text logs; sensor models NR\",\"signals\":\"vibration, temperature, current, speed/load, text maintenance logs\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The pipeline is deployed on Jetson Nano, Raspberry Pi 4 and Cortex-M devices for IIoT anomaly detection and predictive maintenance, and is validated on real industrial telemetry. Maintenance is stated as an application but is not the sole focus, though anomaly detection for monitoring is evaluated, so C2 is accepted. C6 is not stated explicitly, but the paper appears to be an IEEE publication (2026).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Nano, Raspberry Pi 4, ARM Cortex-M microcontrollers",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "NR",
+  "sensors": "NR (multi-sensor)",
+  "signals": "industrial telemetry",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:51:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1844,
+  "output_tokens": 374,
+  "article_id": "157",
+  "doi": "10.1109/ICIEAM69213.2026.11549898",
+  "title": "lightweight edge-ai inference pipeline for multi-sensor industrial monitoring: architecture and empirical validation",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The pipeline is deployed on Jetson Nano, Raspberry Pi 4 and Cortex-M devices for IIoT anomaly detection and predictive maintenance, and is validated on real industrial telemetry. Maintenance is stated as an application but is not the sole focus, though anomaly detection for monitoring is evaluated, so C2 is accepted. C6 is not stated explicitly, but the paper appears to be an IEEE publication (2026).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Nano, Raspberry Pi 4, ARM Cortex-M microcontrollers\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR (multi-sensor)\",\"signals\":\"industrial telemetry\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

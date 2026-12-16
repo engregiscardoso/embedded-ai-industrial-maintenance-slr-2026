@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements and evaluates calibrated ML models (logistic, TCN, GRU, Transformer) for early forecasting of process defects (nozzle clog, filament slip, under-extrusion) on physical FDM printers, with inference latency reported on Raspberry Pi 5, Jetson Orin NX and STM32H7. This is manufacturing equipment health monitoring with real bench data and local/edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 5, NVIDIA Jetson Orin NX, STM32H743ZI",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "FDM/FFF 3D printer (Prusa MK3S+, Creality Ender 3 S1 Pro)",
+  "sensors": "load cell, feed-rate proxy, humidity sensor, thermocouple, camera (YOLOv8)",
+  "signals": "force, feed rate, humidity, temperature, video/images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:22:10-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "361",
+  "title": "calibrated multi-sensor models for early defect forecasting in extrusion 3d printing",
+  "file": "calibrated multi-sensor models for early defect forecasting in extrusion 3d printing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: V. FEATURE ENGINEERING",
+    "results: VII. TRAINING PROTOCOL AND LEAKAGE-SAFE EVALUATION",
+    "conclusion: XI. CONCLUSION"
+  ],
+  "chars_sent": 21781,
+  "truncated": false,
+  "input_tokens": 7361,
+  "output_tokens": 2862,
+  "usage": {
+    "input_tokens": 7361,
+    "output_tokens": 2862,
+    "estimated_cost_usd": 0.035083,
+    "latency_s": 22.7
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The paper implements and evaluates calibrated ML models (logistic, TCN, GRU, Transformer) for early forecasting of process defects (nozzle clog, filament slip, under-extrusion) on physical FDM printers, with inference latency reported on Raspberry Pi 5, Jetson Orin NX and STM32H7. This is manufacturing equipment health monitoring with real bench data and local/edge inference.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"Raspberry Pi 5, NVIDIA Jetson Orin NX, STM32H743ZI\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"FDM/FFF 3D printer (Prusa MK3S+, Creality Ender 3 S1 Pro)\",\n \"sensors\": \"load cell, feed-rate proxy, humidity sensor, thermocouple, camera (YOLOv8)\",\n \"signals\": \"force, feed rate, humidity, temperature, video/images\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

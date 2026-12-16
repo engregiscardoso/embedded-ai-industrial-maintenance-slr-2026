@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The Arduino Uno and ESP32 boards only acquire data and relay it over TCP. The online LSTM and the k-NN classifier run on a desktop/local server in Python. The authors list edge computing as future work, so inference is not on embedded or edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno and ESP32-WROOM-32D (data acquisition and relay only)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "NEMA 17 stepper motor of a conveyor belt prototype",
+  "sensors": "ADXL345 accelerometer, MLX90614 IR temperature sensor, ACS712 current sensor, KY-038 sound sensor",
+  "signals": "vibration, temperature, current/power, noise",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "464",
+  "title": "a hybrid online learning based predictive maintenance system for industry 4.0",
+  "file": "a hybrid online learning based predictive maintenance system for industry 4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Theoretical framework for fault detection",
+    "method: 4 Methodology",
+    "results: 5 Results and analysis",
+    "conclusion: 6 Conclusion and future works"
+  ],
+  "chars_sent": 71040,
+  "truncated": false,
+  "input_tokens": 25976,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 25976,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.055592,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The Arduino Uno and ESP32 boards only acquire data and relay it over TCP. The online LSTM and the k-NN classifier run on a desktop/local server in Python. The authors list edge computing as future work, so inference is not on embedded or edge hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno and ESP32-WROOM-32D (data acquisition and relay only)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"NEMA 17 stepper motor of a conveyor belt prototype\",\"sensors\":\"ADXL345 accelerometer, MLX90614 IR temperature sensor, ACS712 current sensor, KY-038 sound sensor\",\"signals\":\"vibration, temperature, current/power, noise\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

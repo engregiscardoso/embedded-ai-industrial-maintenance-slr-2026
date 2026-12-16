@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The work covers wind turbine acoustic monitoring for predictive maintenance and fine-tunes a wav2vec DL model with federated learning on edge devices (a single board computer at each turbine). The architecture runs anomaly detection and classification at the edge. Validation uses a public real-world acoustic dataset (WEA-Acceptance). The labels are operational states, not faults, and the POC simplified the architecture, so the fit is partial.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Single Board Computer (unspecified model) with microphone and USB audio interface; OASEES edge framework",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "wind turbine (blades)",
+  "sensors": "microphone with USB audio interface",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "646",
+  "title": "federated learning at the edge for wind turbine predictive maintenance",
+  "file": "Federated_Learning_at_the_Edge_for_Wind_Turbine_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. EXPERIMENTAL PROCEDURE",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 30079,
+  "truncated": false,
+  "input_tokens": 11055,
+  "output_tokens": 364,
+  "usage": {
+    "input_tokens": 11055,
+    "output_tokens": 364,
+    "estimated_cost_usd": 0.02575,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The work covers wind turbine acoustic monitoring for predictive maintenance and fine-tunes a wav2vec DL model with federated learning on edge devices (a single board computer at each turbine). The architecture runs anomaly detection and classification at the edge. Validation uses a public real-world acoustic dataset (WEA-Acceptance). The labels are operational states, not faults, and the POC simplified the architecture, so the fit is partial.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Single Board Computer (unspecified model) with microphone and USB audio interface; OASEES edge framework\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real public\",\"monitored_equipment\":\"wind turbine (blades)\",\"sensors\":\"microphone with USB audio interface\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

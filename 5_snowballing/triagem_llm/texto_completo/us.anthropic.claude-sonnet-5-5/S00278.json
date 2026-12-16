@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The paper describes a deployment strategy aimed at edge devices (industrial gateways or embedded controllers), but the conclusion lists real-time edge deployment as future work. The SVM was evaluated offline on a public dataset, so there is no evidence that inference ran on embedded or edge hardware. The edge claim is only a design intention, which makes C4 NOT_MET. The dataset is also probably synthetic, which makes C5 uncertain.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "industrial induction motor",
+  "sensors": "accelerometer, current transformer (CT), thermistor; the dataset also includes voltage",
+  "signals": "vibration, stator current, temperature, voltage",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00278",
+  "title": "machine learning based efficient framework for industrial motor condition monitoring",
+  "file": "S00278 - Machine Learning Based Efficient Framework for Industrial Motor Condition Monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: INTRODUCTION",
+    "method: Machine Learning Based Efficient Framework for Industrial Motor Condition Monitoring",
+    "method: PROPOSED SYSTEM",
+    "results: RESULTS AND DISCUSSIONS",
+    "conclusion: CONCLUSION"
+  ],
+  "chars_sent": 26352,
+  "truncated": false,
+  "input_tokens": 10090,
+  "output_tokens": 359,
+  "usage": {
+    "input_tokens": 10090,
+    "output_tokens": 359,
+    "estimated_cost_usd": 0.02377,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The paper describes a deployment strategy aimed at edge devices (industrial gateways or embedded controllers), but the conclusion lists real-time edge deployment as future work. The SVM was evaluated offline on a public dataset, so there is no evidence that inference ran on embedded or edge hardware. The edge claim is only a design intention, which makes C4 NOT_MET. The dataset is also probably synthetic, which makes C5 uncertain.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"industrial induction motor\",\"sensors\":\"accelerometer, current transformer (CT), thermistor; the dataset also includes voltage\",\"signals\":\"vibration, stator current, temperature, voltage\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

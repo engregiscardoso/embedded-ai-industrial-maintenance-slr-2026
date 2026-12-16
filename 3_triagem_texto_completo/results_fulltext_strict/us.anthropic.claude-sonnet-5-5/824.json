@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study implements EDet-RAN for image-based defect detection in industrial automation, framed as predictive maintenance. It was only run in Python on a workstation and compared with baselines. Edge/gateway deployment is mentioned only as a hypothetical 'real-world application' and was never implemented or evaluated, so C4 is not met. The datasets (Dataset-1, 2, 3) are not described, and the work is closer to visual defect inspection than to equipment health monitoring.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "NR (industrial automation, image-based defect inspection)",
+  "sensors": "IoT-enabled cameras",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "824",
+  "title": "intelligent iot-driven predictive maintenance in industrial automation using efficientdet with residual attention network",
+  "file": "intelligent iot-driven predictive maintenance in industrial automation using efficientdet with residual attention networ.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: V. HYBRID DEEP LEARNING MODEL FOR DEFECT DETECTION AND ANOMALY CLASSIFICATION IN IOT",
+    "results: VI. RESULTS AND DISCUSSION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 26755,
+  "truncated": false,
+  "input_tokens": 11063,
+  "output_tokens": 355,
+  "usage": {
+    "input_tokens": 11063,
+    "output_tokens": 355,
+    "estimated_cost_usd": 0.025676,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study implements EDet-RAN for image-based defect detection in industrial automation, framed as predictive maintenance. It was only run in Python on a workstation and compared with baselines. Edge/gateway deployment is mentioned only as a hypothetical 'real-world application' and was never implemented or evaluated, so C4 is not met. The datasets (Dataset-1, 2, 3) are not described, and the work is closer to visual defect inspection than to equipment health monitoring.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR (industrial automation, image-based defect inspection)\",\"sensors\":\"IoT-enabled cameras\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

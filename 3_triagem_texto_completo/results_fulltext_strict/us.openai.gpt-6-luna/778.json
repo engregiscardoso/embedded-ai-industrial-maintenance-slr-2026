@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study implements an LSTM model for remaining-useful-life prediction on the NASA turbofan degradation dataset, supporting industrial predictive maintenance. However, the deployment description places model inference and decision-making in the cloud and describes edge devices only for preprocessing and feature extraction.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engine",
+  "sensors": "Multivariate sensor readings; specific sensors and models NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:01:33-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "778",
+  "title": "multivariate time series prediction of engineering systems based on long short-term memory networks",
+  "file": "Multivariate_Time_Series_Prediction_of_Engineering_Systems_Based_on_Long_Short-Term_Memory_Networks.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "method: IV. ENGINEERING FRAMEWORK DEPLOYMENT",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 20368,
+  "truncated": false,
+  "input_tokens": 4701,
+  "output_tokens": 377,
+  "usage": {
+    "input_tokens": 4701,
+    "output_tokens": 377,
+    "estimated_cost_usd": 0.000659,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study implements an LSTM model for remaining-useful-life prediction on the NASA turbofan degradation dataset, supporting industrial predictive maintenance. However, the deployment description places model inference and decision-making in the cloud and describes edge devices only for preprocessing and feature extraction.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engine\",\"sensors\":\"Multivariate sensor readings; specific sensors and models NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

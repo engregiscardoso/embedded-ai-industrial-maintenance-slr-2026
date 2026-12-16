@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Maintenance 4.0 framework with an MLP fault classifier (normal vs rotor imbalance) deployed on an ESP32 for on-device inference (1 ms, 1.4 KB RAM). Data come from a physical DC motor testbed with an ADXL345 accelerometer. The industrial context is a small-scale experimental bench, which the criteria accept. Peer-review status is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "5V DC fan motor testbed (rotor imbalance)",
+  "sensors": "ADXL345 accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:42:26-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "543",
+  "title": "a proof-of-concept framework for maintenance 4.0: from data collection to augmented reality-guided operations",
+  "file": "A_Proof-of-Concept_Framework_for_Maintenance_4.0_From_Data_Collection_to_Augmented_Reality-Guided_Operations.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED FRAMEWORK",
+    "method: IV. CASE STUDY IMPLEMENTATION",
+    "method: V. CASE STUDY IMPLEMENTATION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 22782,
+  "truncated": false,
+  "input_tokens": 8383,
+  "output_tokens": 344,
+  "usage": {
+    "input_tokens": 8383,
+    "output_tokens": 344,
+    "estimated_cost_usd": 0.020206,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Maintenance 4.0 framework with an MLP fault classifier (normal vs rotor imbalance) deployed on an ESP32 for on-device inference (1 ms, 1.4 KB RAM). Data come from a physical DC motor testbed with an ADXL345 accelerometer. The industrial context is a small-scale experimental bench, which the criteria accept. Peer-review status is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"5V DC fan motor testbed (rotor imbalance)\",\"sensors\":\"ADXL345 accelerometer\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

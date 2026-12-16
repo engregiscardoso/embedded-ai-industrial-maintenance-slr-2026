@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses open-circuit faults in EV inverters with a compact MLP that runs fully on a TI F28379D MCU in 0.52 ms. It is validated on measured load currents. Fault diagnosis is the central focus and the AI is actually implemented on embedded hardware. The industrial context is power-electronics and EV equipment, which is borderline but acceptable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "TI F28379D MCU",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "EV inverter power switches (three-phase inverter, resistive and RL load)",
+  "sensors": "phase current measurement (model NR)",
+  "signals": "phase currents (α–β current-vector trajectory, angular sector-energy)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:27:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1959,
+  "output_tokens": 357,
+  "article_id": "S01770",
+  "doi": "10.3390/wevj17070357",
+  "title": "Real-Time On-MCU Open-Circuit Fault Diagnosis of Electric-Vehicle Inverters Using a Lightweight Angular Sector-Energy Network",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses open-circuit faults in EV inverters with a compact MLP that runs fully on a TI F28379D MCU in 0.52 ms. It is validated on measured load currents. Fault diagnosis is the central focus and the AI is actually implemented on embedded hardware. The industrial context is power-electronics and EV equipment, which is borderline but acceptable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"TI F28379D MCU\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"EV inverter power switches (three-phase inverter, resistive and RL load)\",\"sensors\":\"phase current measurement (model NR)\",\"signals\":\"phase currents (α–β current-vector trajectory, angular sector-energy)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

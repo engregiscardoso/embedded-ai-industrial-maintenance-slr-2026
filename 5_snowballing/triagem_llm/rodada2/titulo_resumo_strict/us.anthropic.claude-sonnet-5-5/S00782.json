@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper implements an edge-based analytics application on Siemens SINUMERIK Edge that captures high-frequency data from a machine tool to recognize anomalies and predict faults, which covers industrial context, maintenance (anomaly detection/prediction), and edge deployment. The abstract does not name the AI/ML model explicitly, but 'analytics application for prediction' and anomaly recognition imply ML. Data comes from a real machine tool in a learning factory.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Siemens SINUMERIK Edge",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "machine tool (CNC)",
+  "sensors": "NR",
+  "signals": "high-frequency machine data (single-digit ms sampling)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:23:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1664,
+  "output_tokens": 360,
+  "article_id": "S00782",
+  "doi": "10.1016/j.promfg.2020.04.028",
+  "title": "Analysis of High Frequency Data of a Machine Tool via Edge Computing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper implements an edge-based analytics application on Siemens SINUMERIK Edge that captures high-frequency data from a machine tool to recognize anomalies and predict faults, which covers industrial context, maintenance (anomaly detection/prediction), and edge deployment. The abstract does not name the AI/ML model explicitly, but 'analytics application for prediction' and anomaly recognition imply ML. Data comes from a real machine tool in a learning factory.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Siemens SINUMERIK Edge\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"machine tool (CNC)\",\"sensors\":\"NR\",\"signals\":\"high-frequency machine data (single-digit ms sampling)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

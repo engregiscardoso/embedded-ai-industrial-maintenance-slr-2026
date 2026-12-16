@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The anomaly detection (OCSVM) is requested as a service and the result is received \"from the cloud\" via the CHARIOT Cloud API. Inference therefore runs in the cloud, not on an embedded or edge device. The edge devices (Raspberry Pi, ROS drivers) only handle data acquisition and device control.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "servo motor driving a conveyor belt (small-scale smart factory testbed)",
+  "sensors": "current sensors, load sensors, servo motor readings, IR sensor, color sensor",
+  "signals": "speed, power, torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:24:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00268",
+  "title": "integrating predictive maintenance in adaptive process scheduling for a safe and efficient industrial process",
+  "file": "S00268 - integrating predictive maintenance in adaptive process scheduling for a safe and efficient industrial process.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology and Overall Framework",
+    "results: 4. Experiments and Evaluation",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 66929,
+  "truncated": false,
+  "input_tokens": 23518,
+  "output_tokens": 332,
+  "usage": {
+    "input_tokens": 23518,
+    "output_tokens": 332,
+    "estimated_cost_usd": 0.050356,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The anomaly detection (OCSVM) is requested as a service and the result is received \\\"from the cloud\\\" via the CHARIOT Cloud API. Inference therefore runs in the cloud, not on an embedded or edge device. The edge devices (Raspberry Pi, ROS drivers) only handle data acquisition and device control.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"servo motor driving a conveyor belt (small-scale smart factory testbed)\",\"sensors\":\"current sensors, load sensors, servo motor readings, IR sensor, color sensor\",\"signals\":\"speed, power, torque\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper addresses wear state recognition of an axial piston pump, with predictive maintenance as the stated motivation. A knowledge-distilled student CNN with 3912 parameters is deployed on an STM32H743 MCU and tested online on a real test pump (83.06% accuracy, 5.2 ms preprocessing and inference). Data come from real pump experiments with worn slipper-piston components, with noise added to the test set; the paper is a peer-reviewed journal article (Chinese Journal of Aeronautics, 2025).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32H743 MCU edge computing node",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "axial piston pump (slipper-piston friction pairs)",
+  "sensors": "4 eddy current displacement sensors; 10 kHz sampling, 16-bit ADC",
+  "signals": "vibration displacement of cylinder block (4 channels, 2048 points each)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01682",
+  "title": "sample-level direct collaborative knowledge distillation for noise-robust and lightweight online wear state recognition of axial piston pump",
+  "file": "S01682 - sample-level direct collaborative knowledge distillation for noise-robust and lightweight online wear state recognition of axial piston pump.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "results: 3. Experiments and results",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 72967,
+  "truncated": false,
+  "input_tokens": 32501,
+  "output_tokens": 434,
+  "usage": {
+    "input_tokens": 32501,
+    "output_tokens": 434,
+    "estimated_cost_usd": 0.069342,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper addresses wear state recognition of an axial piston pump, with predictive maintenance as the stated motivation. A knowledge-distilled student CNN with 3912 parameters is deployed on an STM32H743 MCU and tested online on a real test pump (83.06% accuracy, 5.2 ms preprocessing and inference). Data come from real pump experiments with worn slipper-piston components, with noise added to the test set; the paper is a peer-reviewed journal article (Chinese Journal of Aeronautics, 2025).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32H743 MCU edge computing node\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"axial piston pump (slipper-piston friction pairs)\",\"sensors\":\"4 eddy current displacement sensors; 10 kHz sampling, 16-bit ADC\",\"signals\":\"vibration displacement of cylinder block (4 channels, 2048 points each)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

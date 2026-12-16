@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper diagnoses IGBT and current sensor faults in a railway traction inverter drive (industrial context, fault diagnosis) using FFT, ReliefF and an RVFL network. The algorithm runs online on a Raspberry Pi 3 in a hardware-in-the-loop platform, with diagnosis within 22 ms. Data are a mix of simulation and HIL data, with the model validated against real CRH3 train data, so C5 is not clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 (with Opal-RT OP4510 HIL simulator)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "three-phase PWM inverter (IGBTs) and current sensors in induction motor traction drive (CRH3)",
+  "sensors": "three-phase current sensors (also dc-link voltage and speed sensors in extension)",
+  "signals": "three-phase currents (FFT spectrum features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:29:05-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01306",
+  "title": "an online data-driven method for simultaneous diagnosis of igbt and current sensor fault of three-phase pwm inverter in induction motor drives",
+  "file": "S01306 - an online data-driven method for simultaneous diagnosis of igbt and current sensor fault of three-phase pwm inverter in induction motor drives.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DESCRIPTION AND FAULT LABELING",
+    "method: III. PROPOSED METHOD",
+    "method: IV. SIMULATION AND EXPERIMENTAL VALIDATIONS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 58599,
+  "truncated": false,
+  "input_tokens": 23485,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 23485,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.05127,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper diagnoses IGBT and current sensor faults in a railway traction inverter drive (industrial context, fault diagnosis) using FFT, ReliefF and an RVFL network. The algorithm runs online on a Raspberry Pi 3 in a hardware-in-the-loop platform, with diagnosis within 22 ms. Data are a mix of simulation and HIL data, with the model validated against real CRH3 train data, so C5 is not clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 (with Opal-RT OP4510 HIL simulator)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"three-phase PWM inverter (IGBTs) and current sensors in induction motor traction drive (CRH3)\",\"sensors\":\"three-phase current sensors (also dc-link voltage and speed sensors in extension)\",\"signals\":\"three-phase currents (FFT spectrum features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

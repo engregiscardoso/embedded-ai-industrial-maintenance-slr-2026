@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study monitors tool wear on milling inserts in a real edge profile milling machine, using LBP texture descriptors with an SVM classifier. The camera is handled by a Raspberry Pi, and the authors state the method can be implemented on this single-board computer, so C4 is met in a weak sense. Real images were collected from the machine. The Raspberry Pi inference is stated but not demonstrated with on-device benchmarks.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi single-board computer with Genie M1280 monochrome camera and LED bar lights",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "cutting inserts of an edge profile milling head",
+  "sensors": "Genie M1280 monochrome camera (2592x1944) with AZURE-2514MM lens, LED bar lights BDBL-R(IR)82/16H",
+  "signals": "images (cutting edge texture)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:28:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01270",
+  "title": "tool wear monitoring using an online, automatic and low cost system based on local texture",
+  "file": "S01270 - tool wear monitoring using an online, automatic and low cost system based on local texture.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Materials and methods",
+    "results: 4. Experiments and results",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 37088,
+  "truncated": false,
+  "input_tokens": 14896,
+  "output_tokens": 417,
+  "usage": {
+    "input_tokens": 14896,
+    "output_tokens": 417,
+    "estimated_cost_usd": 0.033962,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study monitors tool wear on milling inserts in a real edge profile milling machine, using LBP texture descriptors with an SVM classifier. The camera is handled by a Raspberry Pi, and the authors state the method can be implemented on this single-board computer, so C4 is met in a weak sense. Real images were collected from the machine. The Raspberry Pi inference is stated but not demonstrated with on-device benchmarks.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi single-board computer with Genie M1280 monochrome camera and LED bar lights\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"cutting inserts of an edge profile milling head\",\"sensors\":\"Genie M1280 monochrome camera (2592x1944) with AZURE-2514MM lens, LED bar lights BDBL-R(IR)82/16H\",\"signals\":\"images (cutting edge texture)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

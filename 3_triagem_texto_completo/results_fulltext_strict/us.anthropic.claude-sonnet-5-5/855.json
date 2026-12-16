@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The framework targets bearing-fault detection and RUL estimation on induction-motor drives. The INT8 model runs on-device on a Jetson Orin Nano at 2.4 ms latency and 1.18 W. Validation uses real data from laboratory rigs instrumented with accelerometer, current and temperature sensors over a 12,000 h pilot, while synthetic digital-twin data is used only for pretraining and replay.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson Orin Nano (4 GB); STM32H7 acquisition board",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "7.5 kW induction motor drives (bearing faults)",
+  "sensors": "six-axis MEMS accelerometer (±16 g, 10 kHz), Rogowski-coil current probe, fibre-optic Pt100 temperature sensors",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "855",
+  "title": "investigation of the capabilities of artificial intelligence in predictive maintenance of technical equipment",
+  "file": "Investigation_of_the_Capabilities_of_Artificial_Intelligence_in_Predictive_Maintenance_of_Technical_Equipment.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. PROPOSED FRAMEWORK INTEGRATED DESCRIPTION",
+    "method: V. EXPERIMENTAL SETUP",
+    "results: VI. RESULTS & EVALUATION",
+    "results: VII. DISCUSSION",
+    "conclusion: VIII.CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 19319,
+  "truncated": false,
+  "input_tokens": 8426,
+  "output_tokens": 424,
+  "usage": {
+    "input_tokens": 8426,
+    "output_tokens": 424,
+    "estimated_cost_usd": 0.021092,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The framework targets bearing-fault detection and RUL estimation on induction-motor drives. The INT8 model runs on-device on a Jetson Orin Nano at 2.4 ms latency and 1.18 W. Validation uses real data from laboratory rigs instrumented with accelerometer, current and temperature sensors over a 12,000 h pilot, while synthetic digital-twin data is used only for pretraining and replay.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NVIDIA Jetson Orin Nano (4 GB); STM32H7 acquisition board\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"7.5 kW induction motor drives (bearing faults)\",\"sensors\":\"six-axis MEMS accelerometer (±16 g, 10 kHz), Rogowski-coil current probe, fibre-optic Pt100 temperature sensors\",\"signals\":\"vibration, current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

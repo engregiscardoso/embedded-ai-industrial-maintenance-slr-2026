@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "Maintenance, industrial context and ANN implementation are met, but the methodology states that sensor data is sent to a centralized cloud computer where the ANN determines health state. Only data acquisition is local, so inference is in the cloud. The abstract's mention of an 'edge developed' algorithm is contradicted by the described architecture.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NI 9234 module with cDAQ-9178 chassis (data acquisition only)",
+  "inference_location": "cloud",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "small-scale wind turbine drivetrain test rig (bearings, shafts)",
+  "sensors": "two single-axis accelerometers, one tri-axial accelerometer, microphone, temperature sensor, light sensor (rotational speed); NI 9234",
+  "signals": "vibration, acoustic, temperature, rotational speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:54:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1298",
+  "title": "an ai driven real-time 3-d representation of an off-shore wt for fault diagnosis and monitoring",
+  "file": "an ai driven real-time 3-d representation of an off-shore wt for fault diagnosis and monitoring.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. METHODOLOGY",
+    "results: 3. RESULTS",
+    "conclusion: 4. CONCLUSION"
+  ],
+  "chars_sent": 15522,
+  "truncated": false,
+  "input_tokens": 6452,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 6452,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.016814,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"Maintenance, industrial context and ANN implementation are met, but the methodology states that sensor data is sent to a centralized cloud computer where the ANN determines health state. Only data acquisition is local, so inference is in the cloud. The abstract's mention of an 'edge developed' algorithm is contradicted by the described architecture.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NI 9234 module with cDAQ-9178 chassis (data acquisition only)\",\"inference_location\":\"cloud\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"small-scale wind turbine drivetrain test rig (bearings, shafts)\",\"sensors\":\"two single-axis accelerometers, one tri-axial accelerometer, microphone, temperature sensor, light sensor (rotational speed); NI 9234\",\"signals\":\"vibration, acoustic, temperature, rotational speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

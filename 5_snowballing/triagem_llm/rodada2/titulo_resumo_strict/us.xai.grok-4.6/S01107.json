@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The work targets outdoor telecommunication field/network cabinets, not industry, manufacturing, IIoT or industrial machines/equipment (C1). The Raspberry Pi Zero 2 W only acquires DHT22 data and sends it to a centralized FastAPI database; Isolation Forest, Autoencoder and LSTM are applied there, so inference is not on-device/edge (C4).",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi Zero 2 W",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "real field (telecom cabinet)",
+  "monitored_equipment": "telecommunication field/network cabinets",
+  "sensors": "DHT22",
+  "signals": "temperature, humidity",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T22:33:31-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1180,
+  "output_tokens": 2848,
+  "article_id": "S01107",
+  "doi": "10.1109/access.2026.3690378",
+  "title": "A Predictive Maintenance System for Field Cabinets Using Artificial Intelligence",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C1,C4\",\n \"justification\": \"The work targets outdoor telecommunication field/network cabinets, not industry, manufacturing, IIoT or industrial machines/equipment (C1). The Raspberry Pi Zero 2 W only acquires DHT22 data and sends it to a centralized FastAPI database; Isolation Forest, Autoencoder and LSTM are applied there, so inference is not on-device/edge (C4).\",\n \"criteria_status\": {\"C1\": \"NOT_MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"Raspberry Pi Zero 2 W\",\n \"inference_location\": \"cloud\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real field (telecom cabinet)\",\n \"monitored_equipment\": \"telecommunication field/network cabinets\",\n \"sensors\": \"DHT22\",\n \"signals\": \"temperature, humidity\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

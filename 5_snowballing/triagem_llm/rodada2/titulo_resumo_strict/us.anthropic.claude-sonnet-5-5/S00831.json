@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Tool condition monitoring on a CNC lathe is an industrial maintenance/diagnosis application. A logistic regression model classifies tool wear, with an Arduino Uno Wi-Fi acting as an edge node and a BeagleBone Black as the ML node. Validation uses real experimental data from the lathe, and no criterion is clearly violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Uno Wi-Fi (edge sensing node); BeagleBone Black (ML node)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC lathe cutting tool (tool wear)",
+  "sensors": "low-cost non-invasive plug-and-play sensors (models NR)",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:25:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2012,
+  "output_tokens": 358,
+  "article_id": "S00831",
+  "doi": "10.3390/pr11030668",
+  "title": "A Tool Condition Monitoring System Based on Low-Cost Sensors and an IoT Platform for Rapid Deployment",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Tool condition monitoring on a CNC lathe is an industrial maintenance/diagnosis application. A logistic regression model classifies tool wear, with an Arduino Uno Wi-Fi acting as an edge node and a BeagleBone Black as the ML node. Validation uses real experimental data from the lathe, and no criterion is clearly violated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Uno Wi-Fi (edge sensing node); BeagleBone Black (ML node)\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC lathe cutting tool (tool wear)\",\"sensors\":\"low-cost non-invasive plug-and-play sensors (models NR)\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

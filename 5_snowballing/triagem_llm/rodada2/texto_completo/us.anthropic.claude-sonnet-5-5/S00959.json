@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study detects bearing faults in PMSMs, which are industrial motors, using ML models (LightGBM, XGBoost, CatBoost, RF, MLP) trained on real Paderborn test-bench data. The LightGBM model was deployed and timed on a Raspberry Pi 3 (about 23 ms inference), so inference is on edge hardware. The fog and cloud layers are only conceptual, but the edge layer is implemented and evaluated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 Model B (also tested on Arduino Mega, where the model did not fit)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "PMSM bearings (inner race and outer race faults), Paderborn University test bench",
+  "sensors": "motor phase current sensor (single phase used); the dataset also contains vibration, which this work does not use",
+  "signals": "motor stator current (64 kHz), processed with FFT and Hilbert envelope analysis",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00959",
+  "title": "streamlined bearing fault detection using artificial intelligence in permanent magnet synchronous motors",
+  "file": "S00959 - streamlined bearing fault detection using artificial intelligence in permanent magnet synchronous motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Review of Fault Detection Techniques for IMs and PMSMs",
+    "method: 3. Proposed EdgeFogCloud Architecture",
+    "results: 4. Test Case and Performance Analysis",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 74882,
+  "truncated": false,
+  "input_tokens": 26762,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 26762,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.057954,
+    "latency_s": 4.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study detects bearing faults in PMSMs, which are industrial motors, using ML models (LightGBM, XGBoost, CatBoost, RF, MLP) trained on real Paderborn test-bench data. The LightGBM model was deployed and timed on a Raspberry Pi 3 (about 23 ms inference), so inference is on edge hardware. The fog and cloud layers are only conceptual, but the edge layer is implemented and evaluated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 3 Model B (also tested on Arduino Mega, where the model did not fit)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"PMSM bearings (inner race and outer race faults), Paderborn University test bench\",\"sensors\":\"motor phase current sensor (single phase used); the dataset also contains vibration, which this work does not use\",\"signals\":\"motor stator current (64 kHz), processed with FFT and Hilbert envelope analysis\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

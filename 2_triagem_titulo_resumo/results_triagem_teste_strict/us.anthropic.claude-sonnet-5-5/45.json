@@ -1,0 +1,30 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (oil and gas, 3W dataset), and it implements a cost-sensitive XGBoost classifier for fault and event detection with risk-based maintenance. However, nothing in the abstract indicates edge or embedded deployment. The criteria say that NR on C4 alone does not force exclusion, but the framing is IT/OT convergence and a digital twin, and no constrained hardware is mentioned. I judge C4 as not met in practice, so I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "oil and gas wells and subsea production systems (3W dataset events: severe slugging, DHSV closure, hydrate formation)",
+  "sensors": "NR",
+  "signals": "process variables (pressure, temperature) from the 3W dataset",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:26:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "45",
+  "doi": "10.1007/978-3-032-31319-5_5",
+  "title": "a financial-risk aware machine learning framework for industrial convergence"
+}

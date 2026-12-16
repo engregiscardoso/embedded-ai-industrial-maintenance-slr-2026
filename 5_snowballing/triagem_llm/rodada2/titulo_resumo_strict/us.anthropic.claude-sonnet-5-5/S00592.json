@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial setting (CNC milling), focuses on tool wear prediction (predictive maintenance), and implements a CNN on real run-to-failure data. However, the abstract only mentions real-time applications in passing and never indicates embedded, edge or on-device inference. Because C4 is NR rather than NOT_MET, the decision rule would allow inclusion, so the exclusion is a strict judgement that the edge element is not evident.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "CNC milling machine tool (three-flute ball nose tungsten carbide cutter)",
+  "sensors": "NR (multisensory)",
+  "signals": "multisensory raw signals (not specified)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:14:40-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1849,
+  "output_tokens": 358,
+  "article_id": "S00592",
+  "doi": "10.1109/access.2019.2958330",
+  "title": "Tool Wear Predicting Based on Multisensory Raw Signals Fusion by Reshaped Time Series Convolutional Neural Network in Manufacturing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial setting (CNC milling), focuses on tool wear prediction (predictive maintenance), and implements a CNN on real run-to-failure data. However, the abstract only mentions real-time applications in passing and never indicates embedded, edge or on-device inference. Because C4 is NR rather than NOT_MET, the decision rule would allow inclusion, so the exclusion is a strict judgement that the edge element is not evident.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"CNC milling machine tool (three-flute ball nose tungsten carbide cutter)\",\"sensors\":\"NR (multisensory)\",\"signals\":\"multisensory raw signals (not specified)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

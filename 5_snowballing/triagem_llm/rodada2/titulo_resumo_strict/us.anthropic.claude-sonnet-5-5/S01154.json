@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The study applies Random Forest to current signals from CNC machines for predictive maintenance in a manufacturing setting, so C1-C3 are met. The abstract does not state where inference runs (a Laravel web-based early warning system is mentioned), so C4 is NR, which does not justify exclusion. Data come from real machine current sensors.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC machine",
+  "sensors": "DC Signal Isolator 50 Ampere (current sensor)",
+  "signals": "electric current (rolling mean and rolling standard deviation features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2029,
+  "output_tokens": 320,
+  "article_id": "S01154",
+  "doi": "10.36040/jati.v10i4.18779",
+  "title": "ANALISIS PREDICTIVE MAINTENANCE MESIN PRODUKSI DI ATMI IGI CENTER MENGGUNAKAN METODE RANDOM FOREST",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study applies Random Forest to current signals from CNC machines for predictive maintenance in a manufacturing setting, so C1-C3 are met. The abstract does not state where inference runs (a Laravel web-based early warning system is mentioned), so C4 is NR, which does not justify exclusion. Data come from real machine current sensors.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC machine\",\"sensors\":\"DC Signal Isolator 50 Ampere (current sensor)\",\"signals\":\"electric current (rolling mean and rolling standard deviation features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

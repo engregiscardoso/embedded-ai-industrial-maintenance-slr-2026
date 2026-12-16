@@ -1,0 +1,30 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Tool wear prediction in precision manufacturing using a multi-branch attention CNN, evaluated on a public machining dataset (force/torque). Post-training quantisation targets deployment on edge devices. The abstract does not say whether inference was run on edge hardware, but it indicates edge-oriented deployment, which is sufficient for C4 under the criteria.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "machining tool (cutting tool wear)",
+  "sensors": "force and torque sensors (models NR)",
+  "signals": "force, torque (time-domain, frequency-domain, DWT features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:25:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "11",
+  "doi": "10.1016/j.measen.2026.102013",
+  "title": "tool wear prediction using multi-domain features and quantised attention embedded cnn"
+}

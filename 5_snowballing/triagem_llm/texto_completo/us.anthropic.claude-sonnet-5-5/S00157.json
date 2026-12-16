@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A CNN trained with decoupled knowledge distillation is deployed on a Kintex-7 FPGA to diagnose bearing faults. It is validated on real vibration data (CWRU, Paderborn, and an in-house HIT test rig) and in an online test with an accelerometer on the rig. Inference runs on the FPGA, so the industrial, maintenance/diagnosis, AI and edge criteria are all met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ALINX 7325B board with Xilinx Kintex-7 XC7K325T FPGA (Verilog implementation, 16-bit fixed-point)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (motor bearing test rigs; HC7003 angular contact ball bearings; CWRU and Paderborn datasets)",
+  "sensors": "accelerometer with signal conditioner and NI USB-6002 / AD converter",
+  "signals": "vibration (FFT of 12 kHz segments)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:22:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00157",
+  "title": "bearingpga-net: a lightweight and deployable bearing fault diagnosis network via decoupled knowledge distillation and fpga acceleration",
+  "file": "S00157 - bearingpga-net a lightweight and deployable bearing fault diagnosis network via decoupled knowledge distillation and fpga acceleration.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHOD",
+    "conclusion: V. DISCUSSION AND CONCLUSION"
+  ],
+  "chars_sent": 49533,
+  "truncated": false,
+  "input_tokens": 20754,
+  "output_tokens": 447,
+  "usage": {
+    "input_tokens": 20754,
+    "output_tokens": 447,
+    "estimated_cost_usd": 0.045978,
+    "latency_s": 4.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A CNN trained with decoupled knowledge distillation is deployed on a Kintex-7 FPGA to diagnose bearing faults. It is validated on real vibration data (CWRU, Paderborn, and an in-house HIT test rig) and in an online test with an accelerometer on the rig. Inference runs on the FPGA, so the industrial, maintenance/diagnosis, AI and edge criteria are all met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ALINX 7325B board with Xilinx Kintex-7 XC7K325T FPGA (Verilog implementation, 16-bit fixed-point)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (motor bearing test rigs; HC7003 angular contact ball bearings; CWRU and Paderborn datasets)\",\"sensors\":\"accelerometer with signal conditioner and NI USB-6002 / AD converter\",\"signals\":\"vibration (FFT of 12 kHz segments)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

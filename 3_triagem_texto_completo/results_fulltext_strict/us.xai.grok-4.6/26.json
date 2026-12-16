@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work is set in precision manufacturing/machining of biomedical tools and implements TEA-Net plus classical ML/DL baselines for tool-wear state classification (diagnosis/health monitoring) on experimentally worn physical SS316L and ZrO2 cutters. Edge/embedded execution is mentioned only as future suitability; all reported training and inference occurred on a standard PC.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "bone milling tools (SS316L, ZrO2)",
+  "sensors": "compound microscope, thermal/IR imaging",
+  "signals": "optical images, thermal heatmaps",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:00-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "26",
+  "title": "tea-net: a multimodal deep learning framework for tool wear classification in biomedical machining",
+  "file": "tea-net a multimodal deep learning framework for tool wear classification in biomedical machining.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Material and methods",
+    "method: 5. Patents",
+    "results: 3. Results and discussion",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 70762,
+  "truncated": false,
+  "input_tokens": 17365,
+  "output_tokens": 4293,
+  "usage": {
+    "input_tokens": 17365,
+    "output_tokens": 4293,
+    "estimated_cost_usd": 0.066537,
+    "latency_s": 43.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The work is set in precision manufacturing/machining of biomedical tools and implements TEA-Net plus classical ML/DL baselines for tool-wear state classification (diagnosis/health monitoring) on experimentally worn physical SS316L and ZrO2 cutters. Edge/embedded execution is mentioned only as future suitability; all reported training and inference occurred on a standard PC.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"bone milling tools (SS316L, ZrO2)\",\n \"sensors\": \"compound microscope, thermal/IR imaging\",\n \"signals\": \"optical images, thermal heatmaps\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

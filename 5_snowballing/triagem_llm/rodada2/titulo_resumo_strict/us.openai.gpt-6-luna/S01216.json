@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study applies a Random Forest classifier to diagnose faults in a physical induction motor and deploys it on a Raspberry Pi 4 edge platform. Its experimental motor dataset provides real bench validation; publication type, language, and date are not reported in the title or abstract.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Three-phase AC induction motor (Crompton Greaves 3HP)",
+  "sensors": "SCT013-030 current sensor; ADXL335 triaxial vibration sensor; DS18B20 temperature sensor; ZMPT101B voltage sensor",
+  "signals": "Stator current, vibration, motor outer-body temperature, supply voltage",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T20:18:26-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "input_tokens": 1190,
+  "output_tokens": 625,
+  "article_id": "S01216",
+  "doi": "10.62441/actainnovations.vi.2619",
+  "title": "REAL-TIME FAULT CLASSIFICATION OF THREE-PHASE INDUCTION MOTOR USING MULTI-SENSOR MONITORING AND MACHINE LEARNING",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5; C6 (NR)\",\n  \"justification\": \"The study applies a Random Forest classifier to diagnose faults in a physical induction motor and deploys it on a Raspberry Pi 4 edge platform. Its experimental motor dataset provides real bench validation; publication type, language, and date are not reported in the title or abstract.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi 4\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"Three-phase AC induction motor (Crompton Greaves 3HP)\",\n  \"sensors\": \"SCT013-030 current sensor; ADXL335 triaxial vibration sensor; DS18B20 temperature sensor; ZMPT101B voltage sensor\",\n  \"signals\": \"Stator current, vibration, motor outer-body temperature, supply voltage\",\n  \"maintenance_type\": \"NOT IDENTIFIED\"\n}"
+}

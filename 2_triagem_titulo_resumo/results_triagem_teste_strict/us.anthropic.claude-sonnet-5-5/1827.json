@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The study is about predictive maintenance of marine propulsion systems and uses a deep learning model on IoT sensor-fused data, so C1, C2 and C3 are met. However, the abstract never states that inference runs on edge or embedded hardware, and it mentions only 'case studies and simulations' without confirming real data. Under the stated rule, NR on C4 and C5 does not by itself exclude, but no embedded or edge deployment is evident. Strictly, this is a borderline case, and I lean to INCLUDE only if edge is shown; here it is not shown.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "marine propulsion system",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:40:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1825,
+  "output_tokens": 364,
+  "article_id": "1827",
+  "doi": "10.1109/DICCT61038.2024.10533037",
+  "title": "Marine Propulsion Health Monitoring: Integrating Neural Networks and IoT Sensor Fusion in Predictive Maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The study is about predictive maintenance of marine propulsion systems and uses a deep learning model on IoT sensor-fused data, so C1, C2 and C3 are met. However, the abstract never states that inference runs on edge or embedded hardware, and it mentions only 'case studies and simulations' without confirming real data. Under the stated rule, NR on C4 and C5 does not by itself exclude, but no embedded or edge deployment is evident. Strictly, this is a borderline case, and I lean to INCLUDE only if edge is shown; here it is not shown.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"marine propulsion system\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

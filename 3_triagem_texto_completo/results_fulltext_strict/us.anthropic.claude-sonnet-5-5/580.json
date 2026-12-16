@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study forecasts bearing temperature on real hydroelectric turbine guide bearings for predictive maintenance, using implemented deep learning models (GAF-CNN, temporal branch, WTS-GAN). The model is compressed (distillation, TensorRT FP16) for edge deployment, but no edge-hardware inference results are reported; only complexity estimates are given, so C4 is met only weakly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (generic industrial edge device with TensorRT; no specific device tested)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "hydroelectric turbine guide bearings (bearing pads)",
+  "sensors": "RTD temperature sensors (8 per bearing) at the babbitt-metal interface",
+  "signals": "temperature (10 Hz), converted to GAF images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "580",
+  "title": "enhancing bearing temperature prediction via time-series-to-image encoding: a multiscale gramian angular field framework with adaptive denoising",
+  "file": "Enhancing_Bearing_Temperature_Prediction_via_Time-Series-to-Image_Encoding_A_Multiscale_Gramian_Angular_Field_Framework_With_Adaptive_Denoising.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. EXPERIMENTAL RESULTS",
+    "results: I. COMPARATIVE PERFORMANCE",
+    "conclusion: IV. DISCUSSION AND CONCLUSION"
+  ],
+  "chars_sent": 58037,
+  "truncated": false,
+  "input_tokens": 22525,
+  "output_tokens": 390,
+  "usage": {
+    "input_tokens": 22525,
+    "output_tokens": 390,
+    "estimated_cost_usd": 0.04895,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study forecasts bearing temperature on real hydroelectric turbine guide bearings for predictive maintenance, using implemented deep learning models (GAF-CNN, temporal branch, WTS-GAN). The model is compressed (distillation, TensorRT FP16) for edge deployment, but no edge-hardware inference results are reported; only complexity estimates are given, so C4 is met only weakly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (generic industrial edge device with TensorRT; no specific device tested)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"hydroelectric turbine guide bearings (bearing pads)\",\"sensors\":\"RTD temperature sensors (8 per bearing) at the babbitt-metal interface\",\"signals\":\"temperature (10 Hz), converted to GAF images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

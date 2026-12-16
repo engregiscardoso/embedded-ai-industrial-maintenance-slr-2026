@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is industrial (wire saw machine in semiconductor manufacturing) and implements RF and LSTM for fault detection and predictive maintenance using real sensor data. However, the sensor data goes through a PLC to a back-end server database, and FDC prediction runs on the back end, with a Keras/Python workflow. No edge or embedded inference is reported, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wire saw (wafer cutting) machine",
+  "sensors": "20 sensors (bearing temperature, slurry temperature, slurry density and flow, wire speed, wire tension, clamping pressure, chilled water valve position); models not given",
+  "signals": "temperature, pressure, flow, density, speed, tension (process parameters)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:29-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1318",
+  "title": "apply machine learning to improve fault detection and classification in cyber physical system",
+  "file": "apply machine learning to improve fault detection and classification in cyber physical system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: Introduction",
+    "method: 2. Method",
+    "method: 3. Case study",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 19363,
+  "truncated": false,
+  "input_tokens": 7693,
+  "output_tokens": 393,
+  "usage": {
+    "input_tokens": 7693,
+    "output_tokens": 393,
+    "estimated_cost_usd": 0.019316,
+    "latency_s": 4.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is industrial (wire saw machine in semiconductor manufacturing) and implements RF and LSTM for fault detection and predictive maintenance using real sensor data. However, the sensor data goes through a PLC to a back-end server database, and FDC prediction runs on the back end, with a Keras/Python workflow. No edge or embedded inference is reported, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"wire saw (wafer cutting) machine\",\"sensors\":\"20 sensors (bearing temperature, slurry temperature, slurry density and flow, wire speed, wire tension, clamping pressure, chilled water valve position); models not given\",\"signals\":\"temperature, pressure, flow, density, speed, tension (process parameters)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

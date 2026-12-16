@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial test bench with predictive maintenance, fault diagnosis, and an implemented ANN trained on real bench data (C1, C2, C3 and C5 met). However, the text never states that inference runs on an embedded or edge device. It only says the model 'can then be implemented on an electronic board', and data goes to a 'processing unit', so edge deployment is not evidenced. C4 is therefore NR, and the rule excludes a paper whose core edge-AI aspect is not visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machine test bench (2.2 kW motor, bearing, coupling, gear, pump), unbalance faults",
+  "sensors": "accelerometers, temperature sensors, acquisition card (models NR)",
+  "signals": "vibration (v_RMS, a_RMS, a_Peak, crest/peak-to-peak), temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:02:14-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1937",
+  "title": "Real Time Assessment of Novel Predictive Maintenance System Based on Artificial Intelligence for Rotating Machines",
+  "file": "real time assessment of novel predictive maintenance system based on artificial intelligence for rotating machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. PROPOSED METHODOLOGY",
+    "method: 3. CASE STUDY",
+    "results: 4. RESULTS AND DISCUSSION",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 22490,
+  "truncated": false,
+  "input_tokens": 9126,
+  "output_tokens": 423,
+  "usage": {
+    "input_tokens": 9126,
+    "output_tokens": 423,
+    "estimated_cost_usd": 0.022482,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial test bench with predictive maintenance, fault diagnosis, and an implemented ANN trained on real bench data (C1, C2, C3 and C5 met). However, the text never states that inference runs on an embedded or edge device. It only says the model 'can then be implemented on an electronic board', and data goes to a 'processing unit', so edge deployment is not evidenced. C4 is therefore NR, and the rule excludes a paper whose core edge-AI aspect is not visible.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating machine test bench (2.2 kW motor, bearing, coupling, gear, pump), unbalance faults\",\"sensors\":\"accelerometers, temperature sensors, acquisition card (models NR)\",\"signals\":\"vibration (v_RMS, a_RMS, a_Peak, crest/peak-to-peak), temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

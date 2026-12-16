@@ -1,0 +1,50 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2, C5",
+  "justification": "The paper presents an ANN on an ATmega32U4 inside an energy-harvesting current sensor, which is embedded and in an industrial context. However, maintenance is only the motivation: the work evaluates energy harvesting and ANN training/classification of simple ADC-value classes, with no fault detection, diagnosis or health monitoring evaluated. The text also does not show validation on real machine data; the training examples are simple ADC values.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ATmega32U4 microcontroller with BLE chip, powered by magnetic energy harvesting",
+  "inference_location": "device",
+  "training_location": "device",
+  "data_origin": "NR",
+  "monitored_equipment": "generic machinery (machine operating states via supply current)",
+  "sensors": "current sensor (ADC), temperature",
+  "signals": "supply current",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1335",
+  "title": "smart self-sufficient wireless current sensor",
+  "file": "Smart_Self-Sufficient_Wireless_Current_Sensor.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SIGNAL PROCESSING",
+    "conclusion: CONCLUSION"
+  ],
+  "chars_sent": 22905,
+  "truncated": false,
+  "input_tokens": 9427,
+  "output_tokens": 368,
+  "usage": {
+    "input_tokens": 9427,
+    "output_tokens": 368,
+    "estimated_cost_usd": 0.022534,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2, C5\",\"justification\":\"The paper presents an ANN on an ATmega32U4 inside an energy-harvesting current sensor, which is embedded and in an industrial context. However, maintenance is only the motivation: the work evaluates energy harvesting and ANN training/classification of simple ADC-value classes, with no fault detection, diagnosis or health monitoring evaluated. The text also does not show validation on real machine data; the training examples are simple ADC values.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"ATmega32U4 microcontroller with BLE chip, powered by magnetic energy harvesting\",\"inference_location\":\"device\",\"training_location\":\"device\",\"data_origin\":\"NR\",\"monitored_equipment\":\"generic machinery (machine operating states via supply current)\",\"sensors\":\"current sensor (ADC), temperature\",\"signals\":\"supply current\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

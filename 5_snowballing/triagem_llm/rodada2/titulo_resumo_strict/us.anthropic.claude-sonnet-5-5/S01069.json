@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The system detects DC arc flashes in a simulated train catenary using Random Forest on a microcontroller with current and voltage sensors. This is fault detection, but it is not clearly maintenance of industrial equipment. The setting is a simulated catenary and the application is arc monitoring and safety, so the industrial and maintenance focus (C1, C2) is weak. Under strict review, C2 is not clearly met.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Microcontroller with PZEM-017 sensors (model not specified)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Electric train catenary system (simulated)",
+  "sensors": "PZEM-017 current/voltage sensor",
+  "signals": "DC voltage and current (mean and standard deviation features)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:35:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1899,
+  "output_tokens": 361,
+  "article_id": "S01069",
+  "doi": "10.1109/iciss66954.2025.11389698",
+  "title": "A Random Forest Approach for Monitoring and Detecting Dc Arc Flashes in a Simulated Electric Train Catenary System",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The system detects DC arc flashes in a simulated train catenary using Random Forest on a microcontroller with current and voltage sensors. This is fault detection, but it is not clearly maintenance of industrial equipment. The setting is a simulated catenary and the application is arc monitoring and safety, so the industrial and maintenance focus (C1, C2) is weak. Under strict review, C2 is not clearly met.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Microcontroller with PZEM-017 sensors (model not specified)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Electric train catenary system (simulated)\",\"sensors\":\"PZEM-017 current/voltage sensor\",\"signals\":\"DC voltage and current (mean and standard deviation features)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

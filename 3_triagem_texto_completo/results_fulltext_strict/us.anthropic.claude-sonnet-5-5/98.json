@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study diagnoses gear faults on a helicopter/aero-engine gearbox test bench from vibration data, using a MobileNetV3-Small 2D-CNN. The model is deployed on ARM Cortex-A72 edge nodes with 15 ms inference time and 11 MB memory. Validation uses real bench data, though the faults are pre-installed and the edge latency is partly platform-simulated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Huawei Cloud IoT Edge node with quad-core ARM Cortex-A72 1.5 GHz, 8 GB RAM, no GPU",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "aero-engine/helicopter planetary gearbox (gears, six gear fault modes)",
+  "sensors": "five accelerometers and a tachometer (NI data acquisition); models not given",
+  "signals": "vibration (STFT time-frequency spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:36:30-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "98",
+  "title": "real-time aero-engine fault diagnosis using 5g edge computing and deep learning",
+  "file": "real-time aero-engine fault diagnosis using 5g edge computi.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 2. Edge computing and its applications in fault diagnosis",
+    "method: 3. Two-dimensional convolutional neural network ( 2D-CNN ) for fault diagnosis",
+    "method: 4. Fault diagnosis model based on edge computing and deep learning",
+    "results: 5. Experiment setup and evaluation",
+    "results: 6. Discussion",
+    "conclusion: 7. Conclusion"
+  ],
+  "chars_sent": 80949,
+  "truncated": false,
+  "input_tokens": 28795,
+  "output_tokens": 421,
+  "usage": {
+    "input_tokens": 28795,
+    "output_tokens": 421,
+    "estimated_cost_usd": 0.0618,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study diagnoses gear faults on a helicopter/aero-engine gearbox test bench from vibration data, using a MobileNetV3-Small 2D-CNN. The model is deployed on ARM Cortex-A72 edge nodes with 15 ms inference time and 11 MB memory. Validation uses real bench data, though the faults are pre-installed and the edge latency is partly platform-simulated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Huawei Cloud IoT Edge node with quad-core ARM Cortex-A72 1.5 GHz, 8 GB RAM, no GPU\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"aero-engine/helicopter planetary gearbox (gears, six gear fault modes)\",\"sensors\":\"five accelerometers and a tachometer (NI data acquisition); models not given\",\"signals\":\"vibration (STFT time-frequency spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

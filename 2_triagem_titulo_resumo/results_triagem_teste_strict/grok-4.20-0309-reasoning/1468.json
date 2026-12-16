@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "Abstract describes TinyML-based predictive maintenance for rotating machinery on a physical single-machine testbed using real vibration data from a static-unbalance protocol. Multiple AI models (autoencoder on Cortex-M4F, NDP120 classifier, lightweight CNN) are implemented, benchmarked for anomaly detection/fault recall (F1=0.98), and run local inference on embedded sensor nodes with reported latency and memory footprint. Edge inference, real-bench validation and predictive maintenance focus are all explicitly addressed.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Cortex-M4F, Syntiant NDP120, embedded gateway",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machinery",
+  "sensors": "vibration, acoustic, thermographic",
+  "signals": "vibration, acoustic, thermographic images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T22:01:07-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1465,
+  "output_tokens": 277,
+  "article_id": "1468",
+  "doi": "10.3390/s26144536",
+  "title": "A Multimodal TinyML-Based Predictive Maintenance Architecture for Industrial IoT in the 6G Era",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"Abstract describes TinyML-based predictive maintenance for rotating machinery on a physical single-machine testbed using real vibration data from a static-unbalance protocol. Multiple AI models (autoencoder on Cortex-M4F, NDP120 classifier, lightweight CNN) are implemented, benchmarked for anomaly detection/fault recall (F1=0.98), and run local inference on embedded sensor nodes with reported latency and memory footprint. Edge inference, real-bench validation and predictive maintenance focus are all explicitly addressed.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Cortex-M4F, Syntiant NDP120, embedded gateway\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"rotating machinery\",\n  \"sensors\": \"vibration, acoustic, thermographic\",\n  \"signals\": \"vibration, acoustic, thermographic images\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

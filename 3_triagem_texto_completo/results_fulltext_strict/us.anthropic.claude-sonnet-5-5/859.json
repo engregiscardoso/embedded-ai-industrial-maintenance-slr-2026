@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Induction motor experimental bench with real vibration data (bearing and belt faults) is classified by a DNN for condition-based predictive maintenance. The model is deployed with TFLite/EON on an ESP32 microcontroller, with on-device metrics reported (9 ms inference, KB-scale RAM and flash).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 microcontroller (TensorFlow Lite/LiteRT and Edge Impulse EON compiler)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "induction motor experimental machine (bearings, belt)",
+  "sensors": "industrial vibration sensor (X, Y, Z axes; displacement and velocity), model not given",
+  "signals": "vibration (displacement and velocity, FFT spectral features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:55-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "859",
+  "title": "low sampling rate of vibration analysis approach for induction motor condition-based predictive maintenance",
+  "file": "Low_Sampling_Rate_of_Vibration_Analysis_Approach_for_Induction_Motor_Condition-Based_Predictive_Maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. SYSTEM DESIGN AND IMPLEMENTATION",
+    "results: KeywordsPredictive Maintenance, Signal Processing, Vibration Analysis, TinyML, Edge AI",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 19948,
+  "truncated": false,
+  "input_tokens": 8077,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 8077,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.019934,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Induction motor experimental bench with real vibration data (bearing and belt faults) is classified by a DNN for condition-based predictive maintenance. The model is deployed with TFLite/EON on an ESP32 microcontroller, with on-device metrics reported (9 ms inference, KB-scale RAM and flash).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32 microcontroller (TensorFlow Lite/LiteRT and Edge Impulse EON compiler)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"induction motor experimental machine (bearings, belt)\",\"sensors\":\"industrial vibration sensor (X, Y, Z axes; displacement and velocity), model not given\",\"signals\":\"vibration (displacement and velocity, FFT spectral features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

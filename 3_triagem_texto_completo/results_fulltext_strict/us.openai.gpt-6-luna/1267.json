@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates an implemented LSTM-based predictive-maintenance model for a production machine using real industrial data, forecasting component health to inform replacement. It describes the solution as on-edge, and identifies the publication as a peer-reviewed 2021 CIRP conference paper.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Production machine; specific machine and component identifiers are anonymized",
+  "sensors": "19 existing machine sensors; types and models NR",
+  "signals": "19 machine signals and a component-health-state sensor signal; signal types NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:19:01-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1267",
+  "title": "machine learning use case in manufacturing - an evaluation of the model's reliability from an it security perspective",
+  "file": "machine learning use case in manufacturing - an evaluation of the models reliability from an it security perspective.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Predictive Maintenance Use Case",
+    "results: 4. Experiments and Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Summary and Conclusions"
+  ],
+  "chars_sent": 17704,
+  "truncated": false,
+  "input_tokens": 4366,
+  "output_tokens": 460,
+  "usage": {
+    "input_tokens": 4366,
+    "output_tokens": 460,
+    "estimated_cost_usd": 0.000667,
+    "latency_s": 4.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates an implemented LSTM-based predictive-maintenance model for a production machine using real industrial data, forecasting component health to inform replacement. It describes the solution as on-edge, and identifies the publication as a peer-reviewed 2021 CIRP conference paper.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Production machine; specific machine and component identifiers are anonymized\",\"sensors\":\"19 existing machine sensors; types and models NR\",\"signals\":\"19 machine signals and a component-health-state sensor signal; signal types NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

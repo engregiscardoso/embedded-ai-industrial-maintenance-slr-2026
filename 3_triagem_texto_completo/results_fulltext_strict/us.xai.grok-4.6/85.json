@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The paper implements a cloud-edge industrial O&M prototype that trains and evaluates LLM-TS, ST-GAN, and distilled models for fault diagnosis, anomaly detection, and temperature prediction on real public industrial datasets (ETDataset transformers, MyGridGB motors). Hybrid inference is explicitly assigned to lightweight edge models, so C1-C5 are met and C6 is only unspecified.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "transformer, motor",
+  "sensors": "temperature, IoT/multi-sensor streams",
+  "signals": "temperature time-series, images, text",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:44:25-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "85",
+  "title": "research on key technologies and systems for industrial multimodal large models based on temporal enhancement",
+  "file": "research on key technologies and systems for industrial multimodal large models based on temporal enhancement.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 31481,
+  "truncated": false,
+  "input_tokens": 6957,
+  "output_tokens": 3348,
+  "usage": {
+    "input_tokens": 6957,
+    "output_tokens": 3348,
+    "estimated_cost_usd": 0.037402,
+    "latency_s": 24.6
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5\",\n \"justification\": \"The paper implements a cloud-edge industrial O&M prototype that trains and evaluates LLM-TS, ST-GAN, and distilled models for fault diagnosis, anomaly detection, and temperature prediction on real public industrial datasets (ETDataset transformers, MyGridGB motors). Hybrid inference is explicitly assigned to lightweight edge models, so C1-C5 are met and C6 is only unspecified.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"cloud\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"transformer, motor\",\n \"sensors\": \"temperature, IoT/multi-sensor streams\",\n \"signals\": \"temperature time-series, images, text\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

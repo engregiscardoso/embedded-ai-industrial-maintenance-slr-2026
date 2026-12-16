@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial predictive maintenance fault detection work with a CapsNet-LSTM model, which is actually implemented and validated on a Kaggle dataset. Embedded or edge inference is not stated, and real-time deployment is only mentioned as potential future work. Because the abstract does not mark C4 as NOT_MET, the lack of edge evidence alone would not exclude it. However, the Kaggle Manufacturing Production dataset is not clearly real data, so the evidence on real-data validation is weak. Under strict review, there is no edge component, so it is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:54:22-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1753,
+  "output_tokens": 357,
+  "article_id": "1413",
+  "doi": "10.1109/IC3ET64989.2026.11467374",
+  "title": "Temporal Capsule Learning with LSTM for Fault Detection in Industry 4.0 Predictive Maintenance",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial predictive maintenance fault detection work with a CapsNet-LSTM model, which is actually implemented and validated on a Kaggle dataset. Embedded or edge inference is not stated, and real-time deployment is only mentioned as potential future work. Because the abstract does not mark C4 as NOT_MET, the lack of edge evidence alone would not exclude it. However, the Kaggle Manufacturing Production dataset is not clearly real data, so the evidence on real-data validation is weak. Under strict review, there is no edge component, so it is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

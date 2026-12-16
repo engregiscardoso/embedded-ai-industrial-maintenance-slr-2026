@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The SE-ResCNN model diagnoses PMSM stator winding faults (ISF, HRC, OC) and is deployed on an RK3588 edge device for online inference. It was validated on a 2.2 kW PMSM experimental platform with real current measurements, in addition to simulation data. Publication is in IEEE TIM (2026).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "RK3588 SoC edge device",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "2.2 kW PMSM drive (stator winding)",
+  "sensors": "CPL8100A current clamp",
+  "signals": "three-phase stator current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01711",
+  "title": "real-time diagnosis of stator winding faults in pmsm based on residual cnn with channel attention mechanism",
+  "file": "S01711 - real-time diagnosis of stator winding faults in pmsm based on residual cnn with channel attention mechanism.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. STATOR WINDING FAULTS IN PMSM",
+    "method: III. PROPOSED FDI METHOD",
+    "method: V. EXPERIMENTAL VERIFICATION",
+    "results: IV. PERFORMANCE EVALUATION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 45881,
+  "truncated": false,
+  "input_tokens": 17934,
+  "output_tokens": 326,
+  "usage": {
+    "input_tokens": 17934,
+    "output_tokens": 326,
+    "estimated_cost_usd": 0.039128,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The SE-ResCNN model diagnoses PMSM stator winding faults (ISF, HRC, OC) and is deployed on an RK3588 edge device for online inference. It was validated on a 2.2 kW PMSM experimental platform with real current measurements, in addition to simulation data. Publication is in IEEE TIM (2026).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"RK3588 SoC edge device\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"2.2 kW PMSM drive (stator winding)\",\"sensors\":\"CPL8100A current clamp\",\"signals\":\"three-phase stator current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

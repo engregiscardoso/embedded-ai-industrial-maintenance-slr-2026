@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements MSCA-ResNet for rolling bearing fault diagnosis on the Paderborn and CWRU datasets, so C1, C2, C3 and C5 are met. The abstract only mentions a small model (240.9 K parameters, 0.965 MB). It never states deployment or inference on embedded or edge hardware, so C4 is not shown. Under the rule, NR in C4 is not a reason to exclude, but this is a borderline case, and a strict reading finds no evidence of embedded inference. Because the abstract does not show any edge/embedded implementation, I am excluding it.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:42:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2091,
+  "output_tokens": 369,
+  "article_id": "S01215",
+  "doi": "10.1088/2631-8695/aeb653",
+  "title": "A lightweight multi-scale channel-attention residual network for rolling bearing fault diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements MSCA-ResNet for rolling bearing fault diagnosis on the Paderborn and CWRU datasets, so C1, C2, C3 and C5 are met. The abstract only mentions a small model (240.9 K parameters, 0.965 MB). It never states deployment or inference on embedded or edge hardware, so C4 is not shown. Under the rule, NR in C4 is not a reason to exclude, but this is a borderline case, and a strict reading finds no evidence of embedded inference. Because the abstract does not show any edge/embedded implementation, I am excluding it.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

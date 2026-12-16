@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets predictive fault analytics for rotating machinery in manufacturing, using a TCN plus quantized gradient boosting model. It is evaluated on edge hardware (ARM Cortex-A72, 4GB RAM) with a dataset of 420 industrial sensor streams collected over six months. The results section contains inconsistent MARL scheduling content, but the core criteria are met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ARM Cortex-A72, 4GB RAM edge device",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "rotating machinery (CNC spindle bearings and robotic motors given as examples)",
+  "sensors": "vibration, acoustic, thermal, pressure and electrical sensors (models NR)",
+  "signals": "vibration, acoustic, temperature, pressure, electrical current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:39:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "289",
+  "title": "edge–iot fabric for zero-downtime predictive fault analytics in sustainable and resilient manufacturing systems",
+  "file": "EdgeIoT_Fabric_for_Zero-Downtime_Predictive_Fault_Analytics_in_Sustainable_and_Resilient_Manufacturing_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHODOLOGY",
+    "results: IV. EVALUATION METHODOLOGY",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 21124,
+  "truncated": false,
+  "input_tokens": 8984,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 8984,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.021878,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets predictive fault analytics for rotating machinery in manufacturing, using a TCN plus quantized gradient boosting model. It is evaluated on edge hardware (ARM Cortex-A72, 4GB RAM) with a dataset of 420 industrial sensor streams collected over six months. The results section contains inconsistent MARL scheduling content, but the core criteria are met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ARM Cortex-A72, 4GB RAM edge device\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"rotating machinery (CNC spindle bearings and robotic motors given as examples)\",\"sensors\":\"vibration, acoustic, thermal, pressure and electrical sensors (models NR)\",\"signals\":\"vibration, acoustic, temperature, pressure, electrical current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

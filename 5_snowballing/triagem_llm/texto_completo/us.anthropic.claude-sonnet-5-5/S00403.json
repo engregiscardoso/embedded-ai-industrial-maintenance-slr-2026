@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2",
+  "justification": "The paper detects anomalies in platform operation and maintenance data (IIoT/IT-level data streams) using an LSTM-autoencoder on a Raspberry Pi 4B. It does not monitor the health, faults or maintenance of specific industrial machines, so maintenance of industrial equipment is not the central focus. The experiments use a simulated 8-node environment with OPC UA data, and the origin of the data is unclear.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4B (Cortex-A72, 4GB RAM; constrained to RAM ≤512MB)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "simulated",
+  "monitored_equipment": "NR (generic platform operation and maintenance data from industrial edge nodes)",
+  "sensors": "NR",
+  "signals": "OPC UA industrial control/operation and maintenance data",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00403",
+  "title": "intelligent detection methods for platform operation and maintenance data systems based on edge computing",
+  "file": "S00403 - intelligent detection methods for platform operation and maintenance data systems based on edge computing.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODS",
+    "results: IV. RESULTS AND DISCUSSION",
+    "results: (2) Evaluation indicators",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 19108,
+  "truncated": false,
+  "input_tokens": 7897,
+  "output_tokens": 391,
+  "usage": {
+    "input_tokens": 7897,
+    "output_tokens": 391,
+    "estimated_cost_usd": 0.019704,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2\",\"justification\":\"The paper detects anomalies in platform operation and maintenance data (IIoT/IT-level data streams) using an LSTM-autoencoder on a Raspberry Pi 4B. It does not monitor the health, faults or maintenance of specific industrial machines, so maintenance of industrial equipment is not the central focus. The experiments use a simulated 8-node environment with OPC UA data, and the origin of the data is unclear.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4B (Cortex-A72, 4GB RAM; constrained to RAM ≤512MB)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"NR (generic platform operation and maintenance data from industrial edge nodes)\",\"sensors\":\"NR\",\"signals\":\"OPC UA industrial control/operation and maintenance data\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

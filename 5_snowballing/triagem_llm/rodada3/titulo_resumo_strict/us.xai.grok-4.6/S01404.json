@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements a MobileNet classifier for bearing fault diagnosis using vibration data from a physical test bench and explicitly targets deployment on an embedded microcontroller for IoT/edge smart sensors. C1–C3 are therefore met; C4 is indicated by the embedded/edge design goal, C5 by accelerometer measurements on a bench, and C6 is not contradicted.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "embedded microcontroller (unspecified)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "roller bearings",
+  "sensors": "accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T16:04:33-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1086,
+  "output_tokens": 1709,
+  "article_id": "S01404",
+  "doi": "10.1109/i2mtc53148.2023.10176049",
+  "title": "A MobileNet Neural Network Model for Fault Diagnosis in Roller Bearings",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements a MobileNet classifier for bearing fault diagnosis using vibration data from a physical test bench and explicitly targets deployment on an embedded microcontroller for IoT/edge smart sensors. C1–C3 are therefore met; C4 is indicated by the embedded/edge design goal, C5 by accelerometer measurements on a bench, and C6 is not contradicted.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"embedded microcontroller (unspecified)\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"roller bearings\",\n  \"sensors\": \"accelerometers\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

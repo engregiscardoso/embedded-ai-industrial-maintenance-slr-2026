@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study addresses predictive maintenance of a robotic manipulator on an industrial test-bed (belt tensioning and backlash). A TensorFlow neural network classifier was trained in the cloud and pushed to an edge gateway for near-real-time inference, with about 90% accuracy. The edge hardware is not specified, but the text states deployment on an edge gateway, which meets C4.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Edge gateway (model not specified)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "COMAU robot manipulator motor and belt (RobotBox test-bed)",
+  "sensors": "Robot controller data (axis position, motor current)",
+  "signals": "Axis position and motor current, with 12 statistical features (max, min, mean, RMS, etc.)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "2030",
+  "title": "A fog computing approach for predictive maintenance",
+  "file": "a fog computing approach for predictive maintenance.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Approach",
+    "method: 4 Use Case",
+    "conclusion: 5 Conclusions"
+  ],
+  "chars_sent": 12191,
+  "truncated": false,
+  "input_tokens": 5118,
+  "output_tokens": 377,
+  "usage": {
+    "input_tokens": 5118,
+    "output_tokens": 377,
+    "estimated_cost_usd": 0.014006,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study addresses predictive maintenance of a robotic manipulator on an industrial test-bed (belt tensioning and backlash). A TensorFlow neural network classifier was trained in the cloud and pushed to an edge gateway for near-real-time inference, with about 90% accuracy. The edge hardware is not specified, but the text states deployment on an edge gateway, which meets C4.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Edge gateway (model not specified)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"COMAU robot manipulator motor and belt (RobotBox test-bed)\",\"sensors\":\"Robot controller data (axis position, motor current)\",\"signals\":\"Axis position and motor current, with 12 statistical features (max, min, mean, RMS, etc.)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

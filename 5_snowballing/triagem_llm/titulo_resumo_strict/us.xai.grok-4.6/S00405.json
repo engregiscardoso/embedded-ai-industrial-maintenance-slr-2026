@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The work addresses predictive maintenance of medical devices (ventilators, MRI, infusion pumps) in smart hospitals, which is a healthcare rather than industrial/manufacturing/IIoT setting, violating C1. Inference and model launching are described as cloud-enabled with no indication of on-device or edge execution, violating C4.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "ventilators, MRI machines, infusion pumps",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T15:12:34-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1116,
+  "output_tokens": 2133,
+  "article_id": "S00405",
+  "doi": "10.1109/iconstem65670.2025.11374783",
+  "title": "Deep Learning-Driven Predictive Maintenance Framework for Smart Hospital Operations",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1,C4\",\n  \"justification\": \"The work addresses predictive maintenance of medical devices (ventilators, MRI, infusion pumps) in smart hospitals, which is a healthcare rather than industrial/manufacturing/IIoT setting, violating C1. Inference and model launching are described as cloud-enabled with no indication of on-device or edge execution, violating C4.\",\n  \"criteria_status\": {\"C1\": \"NOT_MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"ventilators, MRI machines, infusion pumps\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

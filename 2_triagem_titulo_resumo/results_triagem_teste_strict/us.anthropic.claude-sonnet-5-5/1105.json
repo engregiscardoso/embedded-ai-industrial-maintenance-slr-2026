@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study addresses predictive maintenance in an industrial (Industry 4.0) setting and builds a logistic regression model, so C1-C3 are met. However, fog computing is only used for GA-based task scheduling, which is simulated in FogWorkflowSim. The abstract does not show the ML model running on embedded or edge hardware. Real-data validation is mentioned only vaguely ('real-time data sets'). C4 and C5 are therefore NR. The decision is borderline, and INCLUDE is defensible because fog computing is in the title and NR does not exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "manufacturing equipment (generic)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:00:54-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1960,
+  "output_tokens": 364,
+  "article_id": "1105",
+  "doi": "10.1109/JIOT.2021.3050441",
+  "title": "iot and fog-computing-based predictive maintenance model for effective asset management in industry 4.0 using machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study addresses predictive maintenance in an industrial (Industry 4.0) setting and builds a logistic regression model, so C1-C3 are met. However, fog computing is only used for GA-based task scheduling, which is simulated in FogWorkflowSim. The abstract does not show the ML model running on embedded or edge hardware. Real-data validation is mentioned only vaguely ('real-time data sets'). C4 and C5 are therefore NR. The decision is borderline, and INCLUDE is defensible because fog computing is in the title and NR does not exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"manufacturing equipment (generic)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

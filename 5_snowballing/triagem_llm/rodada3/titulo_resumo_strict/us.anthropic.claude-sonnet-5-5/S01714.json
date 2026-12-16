@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Power transformer fault diagnosis in substations (industrial/power grid asset) uses a lightweight ViT with knowledge distillation deployed on edge devices for real-time inference (23.4 ms). Evaluated on a 3-year, 58-TB industry dataset, which indicates real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (edge devices at substation)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "power transformer",
+  "sensors": "vibration, acoustic emission, dissolved gas analysis (DGA), partial discharge sensors",
+  "signals": "vibration, acoustic emission, DGA gas concentrations, partial discharge (converted to time-frequency representation)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:25:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1909,
+  "output_tokens": 348,
+  "article_id": "S01714",
+  "doi": "10.1109/icarce67182.2025.11361710",
+  "title": "Design of Transformer Fault Diagnosis Model Based on Multimodal Sensor Fusion and Edge Computing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Power transformer fault diagnosis in substations (industrial/power grid asset) uses a lightweight ViT with knowledge distillation deployed on edge devices for real-time inference (23.4 ms). Evaluated on a 3-year, 58-TB industry dataset, which indicates real data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (edge devices at substation)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"power transformer\",\"sensors\":\"vibration, acoustic emission, dissolved gas analysis (DGA), partial discharge sensors\",\"signals\":\"vibration, acoustic emission, DGA gas concentrations, partial discharge (converted to time-frequency representation)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

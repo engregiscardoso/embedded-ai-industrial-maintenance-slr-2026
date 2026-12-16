@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study is industrial predictive maintenance with ML models implemented (C1-C3 met). However, it ran only on a standard computer, not on any edge or embedded device, and the authors state this limitation explicitly. The AI4I 2020 dataset is synthetic and the degradations were generated artificially, so there is no real-data validation.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (standard desktop computer only)",
+  "inference_location": "workstation/desktop (not edge)",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "generic industrial machine (AI4I 2020 synthetic dataset)",
+  "sensors": "NR (air temperature, process temperature, rotational speed, torque and tool wear as dataset variables)",
+  "signals": "temperature, rotational speed, torque, tool wear (tabular)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:28:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00486",
+  "title": "a reliability-aware edge ai application for industrial machine failure prediction under degraded sensor inputs",
+  "file": "S00486 - A Reliability-Aware Edge AI Application for Industrial Machine Failure Prediction Under Degraded Sensor Inputs.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Materials and Methods",
+    "results: 3. Results",
+    "results: 4. Discussion",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 40724,
+  "truncated": false,
+  "input_tokens": 14427,
+  "output_tokens": 376,
+  "usage": {
+    "input_tokens": 14427,
+    "output_tokens": 376,
+    "estimated_cost_usd": 0.032614,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study is industrial predictive maintenance with ML models implemented (C1-C3 met). However, it ran only on a standard computer, not on any edge or embedded device, and the authors state this limitation explicitly. The AI4I 2020 dataset is synthetic and the degradations were generated artificially, so there is no real-data validation.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (standard desktop computer only)\",\"inference_location\":\"workstation/desktop (not edge)\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"generic industrial machine (AI4I 2020 synthetic dataset)\",\"sensors\":\"NR (air temperature, process temperature, rotational speed, torque and tool wear as dataset variables)\",\"signals\":\"temperature, rotational speed, torque, tool wear (tabular)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study is an industrial fault-diagnosis work with ML implemented on real rotor-testbed and CWRU data, so C1, C2, C3 and C5 are met. However, all experiments, including the inference latency of 0.015 ms, were run on a GPU workstation (RTX 4090). Edge deployment is only claimed as motivation (\"satisfies the stringent hardware constraints of edge deployment\"), and no embedded or edge device was used or tested. Inference therefore runs on a workstation, not on constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only a workstation with a Threadripper PRO 5955WX CPU and an RTX 4090 GPU)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotor testbed (bearing set, axial rubbing, misalignment, imbalance) and CWRU bearings",
+  "sensors": "accelerometer (model not given)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01188",
+  "title": "domain-adapted llm knowledge distillation for machinery fault diagnosis under sparse labeling condition",
+  "file": "S01188 - domain-adapted llm knowledge distillation for machinery fault diagnosis under sparse labeling condition.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENT AND RESULT ANALYSIS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 59283,
+  "truncated": false,
+  "input_tokens": 23251,
+  "output_tokens": 434,
+  "usage": {
+    "input_tokens": 23251,
+    "output_tokens": 434,
+    "estimated_cost_usd": 0.050842,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study is an industrial fault-diagnosis work with ML implemented on real rotor-testbed and CWRU data, so C1, C2, C3 and C5 are met. However, all experiments, including the inference latency of 0.015 ms, were run on a GPU workstation (RTX 4090). Edge deployment is only claimed as motivation (\\\"satisfies the stringent hardware constraints of edge deployment\\\"), and no embedded or edge device was used or tested. Inference therefore runs on a workstation, not on constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only a workstation with a Threadripper PRO 5955WX CPU and an RTX 4090 GPU)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotor testbed (bearing set, axial rubbing, misalignment, imbalance) and CWRU bearings\",\"sensors\":\"accelerometer (model not given)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

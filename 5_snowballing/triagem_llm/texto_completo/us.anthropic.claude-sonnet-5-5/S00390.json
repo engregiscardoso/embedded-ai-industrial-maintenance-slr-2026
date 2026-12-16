@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "A 1D-CNN quantized to int8 runs on an ESP32-S3 microcontroller via TFLite Micro. It performs MCSA-based fault detection (VFD disturbances) on a real induction motor in a controlled lab experiment. Inference is 100% on-device (43 ms, 38 KB RAM). The industrial context is a physical test bench, and validation is limited to controlled conditions.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-S3-WROOM-1 microcontroller (TensorFlow Lite for Microcontrollers, FreeRTOS)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor driven by VFD",
+  "sensors": "SCT-013-000 non-invasive current transformer (100A:50mA), LM358 buffer, ESP32-S3 12-bit ADC",
+  "signals": "motor current (MCSA), RMS in overlapping windows",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00390",
+  "title": "diagnóstico predictivo de motores eléctricos basado en tinyml y análisis de firma de corriente",
+  "file": "S00390 - Diagnóstico predictivo de motores eléctricos basado en TinyML y análisis de firma de corriente.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduccion",
+    "method: 2. Estado del arte",
+    "method: 3. Materiales y metodos",
+    "method: 5. Conclusiones",
+    "results: 4. Resultados"
+  ],
+  "chars_sent": 30950,
+  "truncated": false,
+  "input_tokens": 14267,
+  "output_tokens": 428,
+  "usage": {
+    "input_tokens": 14267,
+    "output_tokens": 428,
+    "estimated_cost_usd": 0.032814,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"A 1D-CNN quantized to int8 runs on an ESP32-S3 microcontroller via TFLite Micro. It performs MCSA-based fault detection (VFD disturbances) on a real induction motor in a controlled lab experiment. Inference is 100% on-device (43 ms, 38 KB RAM). The industrial context is a physical test bench, and validation is limited to controlled conditions.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-S3-WROOM-1 microcontroller (TensorFlow Lite for Microcontrollers, FreeRTOS)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor driven by VFD\",\"sensors\":\"SCT-013-000 non-invasive current transformer (100A:50mA), LM358 buffer, ESP32-S3 12-bit ADC\",\"signals\":\"motor current (MCSA), RMS in overlapping windows\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

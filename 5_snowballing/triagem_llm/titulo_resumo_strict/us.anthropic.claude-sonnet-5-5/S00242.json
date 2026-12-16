@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study implements a lightweight CNN for bearing fault diagnosis (C1-C3 met) and validates it on the real Paderborn University bearing dataset. However, it reports only FLOPs and parameter counts and never states deployment or inference on embedded or edge hardware. The decision rule makes C4 NR not a reason to exclude, but C1 is not clearly shown: industrial context is only implied by bearing diagnosis, and the abstract has no explicit industrial application. Under the strict reading, C1 is NR, so the paper is excluded.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T12:16:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1899,
+  "output_tokens": 353,
+  "article_id": "S00242",
+  "doi": "10.3390/electronics14142774",
+  "title": "A Lightweight Multi-Angle Feature Fusion CNN for Bearing Fault Diagnosis",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study implements a lightweight CNN for bearing fault diagnosis (C1-C3 met) and validates it on the real Paderborn University bearing dataset. However, it reports only FLOPs and parameter counts and never states deployment or inference on embedded or edge hardware. The decision rule makes C4 NR not a reason to exclude, but C1 is not clearly shown: industrial context is only implied by bearing diagnosis, and the abstract has no explicit industrial application. Under the strict reading, C1 is NR, so the paper is excluded.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

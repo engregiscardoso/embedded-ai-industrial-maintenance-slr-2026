@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) and C5 (NR); decisive: no embedded/edge evidence",
+  "justification": "The study compares deep learning models (MLP, BiLSTM, CNN_LSTM, CNN) for gear fault classification from vibration data, which satisfies the industrial, maintenance and AI criteria. The abstract mentions only 'computational efficiency' and 'real-time' potential, with no edge or embedded deployment or inference on constrained hardware. Data origin is not stated. Because C4 shows no explicit evidence, it is NR, which alone would not exclude. Still, the abstract describes deployment only as a future potential, so the edge component of the review is not demonstrated. Under a strict reading, this is borderline, and I lean towards exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "gear",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:23:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1999,
+  "output_tokens": 407,
+  "article_id": "S01667",
+  "doi": "10.1109/icphm65385.2025.11062050",
+  "title": "A Comprehensive Approach to Gear Fault Classification Leveraging Vibration Data and Neural Networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) and C5 (NR); decisive: no embedded/edge evidence\",\"justification\":\"The study compares deep learning models (MLP, BiLSTM, CNN_LSTM, CNN) for gear fault classification from vibration data, which satisfies the industrial, maintenance and AI criteria. The abstract mentions only 'computational efficiency' and 'real-time' potential, with no edge or embedded deployment or inference on constrained hardware. Data origin is not stated. Because C4 shows no explicit evidence, it is NR, which alone would not exclude. Still, the abstract describes deployment only as a future potential, so the edge component of the review is not demonstrated. Under a strict reading, this is borderline, and I lean towards exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"gear\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

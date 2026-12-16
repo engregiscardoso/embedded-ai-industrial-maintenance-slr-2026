@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The system is validated on 36 machines in a tobacco factory. It uses an LSTM to predict the health index and a RAG/LLaMA-7B engine to generate repair plans, which covers predictive and prescriptive maintenance. Edge-cloud cooperative inference and model distillation are mentioned, which suggests local inference, though the hardware is not given.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "vertical cigarette sorting cabinets (tobacco factory machines)",
+  "sensors": "vibration, thermal imaging, acoustic emission sensors",
+  "signals": "vibration, thermal images, acoustic emission",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-11-26T16:32:50-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1964,
+  "output_tokens": 339,
+  "article_id": "1623",
+  "doi": "10.1109/ICSECE65727.2025.11256982",
+  "title": "Research on Intelligent Maintenance System for Vertical Cigarette Sorting Cabinets Based on Large Language Models",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The system is validated on 36 machines in a tobacco factory. It uses an LSTM to predict the health index and a RAG/LLaMA-7B engine to generate repair plans, which covers predictive and prescriptive maintenance. Edge-cloud cooperative inference and model distillation are mentioned, which suggests local inference, though the hardware is not given.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"vertical cigarette sorting cabinets (tobacco factory machines)\",\"sensors\":\"vibration, thermal imaging, acoustic emission sensors\",\"signals\":\"vibration, thermal images, acoustic emission\",\"maintenance_type\":\"BOTH\"}"
+}

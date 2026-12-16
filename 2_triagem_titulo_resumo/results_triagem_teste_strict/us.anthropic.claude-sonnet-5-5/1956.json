@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper applies MCSA with FFT and an SVM classifier for fault detection (broken rotor bars, eccentricity) in electrical machines, implemented on an Arduino edge platform. It was tested on a real lathe in a laboratory, so C1-C5 are met. C6 is not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino platform",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Electrical machine (induction motor) of a lathe; broken rotor bars and eccentricity faults",
+  "sensors": "NR (current sensing for MCSA)",
+  "signals": "motor current (MCSA, FFT spectrum)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:46:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1687,
+  "output_tokens": 331,
+  "article_id": "1956",
+  "doi": "10.1109/ICPS51978.2022.9816921",
+  "title": "Predictive Maintenance in Electrical Machines: An Edge Computing Approach",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper applies MCSA with FFT and an SVM classifier for fault detection (broken rotor bars, eccentricity) in electrical machines, implemented on an Arduino edge platform. It was tested on a real lathe in a laboratory, so C1-C5 are met. C6 is not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino platform\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Electrical machine (induction motor) of a lathe; broken rotor bars and eccentricity faults\",\"sensors\":\"NR (current sensing for MCSA)\",\"signals\":\"motor current (MCSA, FFT spectrum)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

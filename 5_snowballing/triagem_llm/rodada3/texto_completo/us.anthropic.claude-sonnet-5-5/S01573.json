@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper addresses industrial fault diagnosis with an implemented BLS-based ML model (C1, C2 and C3 are met), validated on the public XJTU-SY bearing data and a simulated electrical drive. However, it never mentions edge, embedded or on-device deployment. It only claims low computational complexity and 'real-time' operation, so C4 is not reported. Under the rule that C4 NR alone does not exclude, the exclusion is a strict judgment because the embedded/edge focus of the review is absent.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings (XJTU-SY) and asynchronous motor electrical drive (simulated)",
+  "sensors": "NR",
+  "signals": "vibration; stator voltage and current (simulated)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:37:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01573",
+  "title": "a real-time adaptive fault diagnosis scheme for dynamic systems with performance degradation",
+  "file": "S01573 - a real-time adaptive fault diagnosis scheme for dynamic systems with performance degradation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PRELIMINARIES",
+    "method: IV. EXPERIMENT STUDY",
+    "conclusion: V. CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 48847,
+  "truncated": false,
+  "input_tokens": 22564,
+  "output_tokens": 382,
+  "usage": {
+    "input_tokens": 22564,
+    "output_tokens": 382,
+    "estimated_cost_usd": 0.048948,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper addresses industrial fault diagnosis with an implemented BLS-based ML model (C1, C2 and C3 are met), validated on the public XJTU-SY bearing data and a simulated electrical drive. However, it never mentions edge, embedded or on-device deployment. It only claims low computational complexity and 'real-time' operation, so C4 is not reported. Under the rule that C4 NR alone does not exclude, the exclusion is a strict judgment because the embedded/edge focus of the review is absent.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings (XJTU-SY) and asynchronous motor electrical drive (simulated)\",\"sensors\":\"NR\",\"signals\":\"vibration; stator voltage and current (simulated)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

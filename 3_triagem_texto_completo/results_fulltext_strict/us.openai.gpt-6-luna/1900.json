@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5; C6 (NR)",
+  "justification": "The study applies an implemented LSTM predictive-maintenance model to the Jaibot construction robot and reports model evaluation for drill-bit abnormalities. It describes Raspberry Pi edge computing with local processing and reports physical obstacle-detection tests; peer-review status is not explicitly stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Hilti Jaibot construction drilling robot; drill-bit abnormalities",
+  "sensors": "Vibration sensors (models NR); ultrasonic sensor; camera",
+  "signals": "Vibration; ultrasonic distance; video; time-based X, Y, and Z variables",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:47:10-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1900",
+  "title": "Enhancement of Jaibot: Developing Safety and Monitoring Features for Jaibot Using IoT Technologies",
+  "file": "enhancement of jaibot developing safety and monitoring features for jaibot using iot technologies.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Research Problem",
+    "method: 4. Methodology",
+    "results: 5. Testing and Evaluation",
+    "conclusion: 6. Conclusion and Future Works"
+  ],
+  "chars_sent": 22297,
+  "truncated": false,
+  "input_tokens": 6875,
+  "output_tokens": 1722,
+  "usage": {
+    "input_tokens": 6875,
+    "output_tokens": 1722,
+    "estimated_cost_usd": 0.001548,
+    "latency_s": 14.6
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5; C6 (NR)\",\"justification\":\"The study applies an implemented LSTM predictive-maintenance model to the Jaibot construction robot and reports model evaluation for drill-bit abnormalities. It describes Raspberry Pi edge computing with local processing and reports physical obstacle-detection tests; peer-review status is not explicitly stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Hilti Jaibot construction drilling robot; drill-bit abnormalities\",\"sensors\":\"Vibration sensors (models NR); ultrasonic sensor; camera\",\"signals\":\"Vibration; ultrasonic distance; video; time-based X, Y, and Z variables\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

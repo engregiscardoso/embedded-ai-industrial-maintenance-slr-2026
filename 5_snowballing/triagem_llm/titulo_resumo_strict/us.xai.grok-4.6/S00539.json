@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study implements a hybrid 1D-CNN–LightGBM classifier for broken-rotor-bar diagnosis on induction motors using the public EESC/USP WEG W22 vibration dataset, which is industrial condition-based/predictive maintenance with real data. Real-time inference timing, int8 quantization, and explicit suitability for edge deployment in Industry 4.0 are reported, so C4 is indicated even without a named MCU/edge board.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "commodity hardware (not specified)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "induction motor (WEG W22)",
+  "sensors": "vibration sensors (4 positions)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T16:03:37-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1491,
+  "output_tokens": 2851,
+  "article_id": "S00539",
+  "doi": "10.1016/j.sciaf.2026.e03760",
+  "title": "A hybrid CNN–LightGBM framework for broken rotor bar diagnosis in induction motors: Leakage-free evaluation, real-time performance, and cross-load generalization limits",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4\",\n \"justification\": \"The study implements a hybrid 1D-CNN–LightGBM classifier for broken-rotor-bar diagnosis on induction motors using the public EESC/USP WEG W22 vibration dataset, which is industrial condition-based/predictive maintenance with real data. Real-time inference timing, int8 quantization, and explicit suitability for edge deployment in Industry 4.0 are reported, so C4 is indicated even without a named MCU/edge board.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"commodity hardware (not specified)\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real public\",\n \"monitored_equipment\": \"induction motor (WEG W22)\",\n \"sensors\": \"vibration sensors (4 positions)\",\n \"signals\": \"vibration\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

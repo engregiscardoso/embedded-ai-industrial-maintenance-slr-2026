@@ -1,0 +1,50 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Gearbox fault diagnosis (condition monitoring) with a lightweight re-parameterized CNN. It is trained on a workstation (cloud role) and inference runs on a Jetson Xavier NX edge device. It is validated on real experimental gearbox test benches (DDS and RMFS), with Gaussian noise added to the real signals.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX (Carmel ARM CPU, Volta GPU, 8 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox (parallel and planetary gearboxes; gear faults)",
+  "sensors": "acceleration sensors (x, y, z directions); models NR",
+  "signals": "vibration (acceleration), converted to MFCC feature matrices",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:21:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00147",
+  "title": "a structurally re-parameterized convolution neural network-based method for gearbox fault diagnosis in edge computing scenarios",
+  "file": "S00147 - a structurally re-parameterized convolution neural network-based method for gearbox fault diagnosis in edge computing scenarios.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: 1. Introduction",
+    "method: 3. Proposed method",
+    "method: 4. Case studies",
+    "conclusion: 5. Conclusion"
+  ],
+  "chars_sent": 47535,
+  "truncated": false,
+  "input_tokens": 18137,
+  "output_tokens": 389,
+  "usage": {
+    "input_tokens": 18137,
+    "output_tokens": 389,
+    "estimated_cost_usd": 0.040164,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Gearbox fault diagnosis (condition monitoring) with a lightweight re-parameterized CNN. It is trained on a workstation (cloud role) and inference runs on a Jetson Xavier NX edge device. It is validated on real experimental gearbox test benches (DDS and RMFS), with Gaussian noise added to the real signals.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX (Carmel ARM CPU, Volta GPU, 8 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (parallel and planetary gearboxes; gear faults)\",\"sensors\":\"acceleration sensors (x, y, z directions); models NR\",\"signals\":\"vibration (acceleration), converted to MFCC feature matrices\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

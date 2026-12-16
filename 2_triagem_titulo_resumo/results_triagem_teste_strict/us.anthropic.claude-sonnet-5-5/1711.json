@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Federated learning with a DNN is applied to predictive maintenance of AC motors in an IIoT setting. Raspberry Pi clients with temperature, vibration and current sensors train local models, and only weights are exchanged via MQTT with a cloud server. Local, on-device training and inference on the Raspberry Pi is implied, but the abstract does not state where inference runs. Real sensor data from motors appear to be used.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC motors",
+  "sensors": "temperature, vibration, current sensors (models not given), via I2C",
+  "signals": "vibration, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:36:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1889,
+  "output_tokens": 343,
+  "article_id": "1711",
+  "doi": "10.18280/jesa.580604",
+  "title": "A Centralized Federated Learning Algorithm Based Multi Classification Predictive Maintenance in Industrial Internet of Things System",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Federated learning with a DNN is applied to predictive maintenance of AC motors in an IIoT setting. Raspberry Pi clients with temperature, vibration and current sensors train local models, and only weights are exchanged via MQTT with a cloud server. Local, on-device training and inference on the Raspberry Pi is implied, but the abstract does not state where inference runs. Real sensor data from motors appear to be used.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi\",\"inference_location\":\"edge\",\"training_location\":\"edge\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"AC motors\",\"sensors\":\"temperature, vibration, current sensors (models not given), via I2C\",\"signals\":\"vibration, current, temperature\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

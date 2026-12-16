@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements GMM (an ML density/clustering model) plus Mahalanobis distance on real acoustic data from 160 electromechanical machines in 20 manufacturing SMEs for fault-signature estimation and predictive health monitoring. Processing/analysis runs on a local Raspberry Pi 3 (resource-constrained edge computer) after ESP32 acquisition; no cloud-only inference is described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 3 (analysis); ESP32 WROOM 32E + INMP441 (acquisition)",
+  "inference_location": "edge",
+  "training_location": "edge",
+  "data_origin": "real industrial",
+  "monitored_equipment": "electromechanical rotating machines (4-16 hp)",
+  "sensors": "INMP 441 MEMS microphone, ES8388 audio codec",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:22:05-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1807",
+  "title": "GMM Based Fault Signature Estimation of Electromechanical Machines for Small and Medium-Sized Enterprises in IoT Environment",
+  "file": "gmm based fault signature estimation of electromechanical machines for small and medium-sized enterprises in iot environ.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 2. PROPOSED SYSTEM FOR FAULT DEPENDENT SIGNATURE ESTIMATION",
+    "method: 3. METHODOLOGY",
+    "results: 4. RESULTS",
+    "conclusion: 5. DISCUSSION AND CONCLUSION"
+  ],
+  "chars_sent": 38508,
+  "truncated": false,
+  "input_tokens": 10218,
+  "output_tokens": 2985,
+  "usage": {
+    "input_tokens": 10218,
+    "output_tokens": 2985,
+    "estimated_cost_usd": 0.042181,
+    "latency_s": 19.5
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements GMM (an ML density/clustering model) plus Mahalanobis distance on real acoustic data from 160 electromechanical machines in 20 manufacturing SMEs for fault-signature estimation and predictive health monitoring. Processing/analysis runs on a local Raspberry Pi 3 (resource-constrained edge computer) after ESP32 acquisition; no cloud-only inference is described.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"Raspberry Pi 3 (analysis); ESP32 WROOM 32E + INMP441 (acquisition)\",\n \"inference_location\": \"edge\",\n \"training_location\": \"edge\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"electromechanical rotating machines (4-16 hp)\",\n \"sensors\": \"INMP 441 MEMS microphone, ES8388 audio codec\",\n \"signals\": \"acoustic\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

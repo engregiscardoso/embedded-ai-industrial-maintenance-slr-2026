@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper centers on predictive maintenance (fault/fail-soon prediction) for industrial processes and aerospace turbofan engines using implemented XGBoost and Random Forest models, evaluated on the AI4I 2020 and C-MAPSS benchmarks. Edge/on-device inference and adaptation are explicitly indicated (including ONNX deployment and latency measurements), with no criterion marked NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial process equipment, turbofan engines",
+  "sensors": "temperature, speed, torque (AI4I); 21 sensor channels (C-MAPSS)",
+  "signals": "temperature, speed, torque, process variables, multi-sensor channels",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:38:53-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "881",
+  "title": "lightweight edge-oriented predictive maintenance with xgboost and random forest across industrial and aerospace systems",
+  "file": "Lightweight_Edge-Oriented_Predictive_Maintenance_with_XGBoost_and_Random_Forest_Across_Industrial_and_Aerospace_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTS AND RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 13938,
+  "truncated": false,
+  "input_tokens": 4240,
+  "output_tokens": 4864,
+  "usage": {
+    "input_tokens": 4240,
+    "output_tokens": 4864,
+    "estimated_cost_usd": 0.04143,
+    "latency_s": 40.4
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The paper centers on predictive maintenance (fault/fail-soon prediction) for industrial processes and aerospace turbofan engines using implemented XGBoost and Random Forest models, evaluated on the AI4I 2020 and C-MAPSS benchmarks. Edge/on-device inference and adaptation are explicitly indicated (including ONNX deployment and latency measurements), with no criterion marked NOT_MET.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"NR\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"NR\",\n \"monitored_equipment\": \"industrial process equipment, turbofan engines\",\n \"sensors\": \"temperature, speed, torque (AI4I); 21 sensor channels (C-MAPSS)\",\n \"signals\": \"temperature, speed, torque, process variables, multi-sensor channels\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

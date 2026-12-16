@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Industrial robotic arms in a manufacturing scenario are monitored for anomalies (collisions, joint velocity deviations) with 1D-CNN and LSTM models running on-device on a Nicla Sense ME. A 26-hour dataset was collected from a real robotic arm. Anomaly detection counts as fault detection and health monitoring, so the maintenance criterion is met, though it is not framed explicitly as maintenance.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Arduino Nicla Sense ME (ultra-low-power device)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "industrial robotic arm",
+  "sensors": "IMU (externally mounted, Nicla Sense ME), quaternion data",
+  "signals": "IMU/quaternion motion data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:22:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2030,
+  "output_tokens": 373,
+  "article_id": "S00757",
+  "doi": "10.1109/jiot.2025.3569780",
+  "title": "Real-Time Anomaly Detection for Industrial Robotic Arms Using Edge Computing",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Industrial robotic arms in a manufacturing scenario are monitored for anomalies (collisions, joint velocity deviations) with 1D-CNN and LSTM models running on-device on a Nicla Sense ME. A 26-hour dataset was collected from a real robotic arm. Anomaly detection counts as fault detection and health monitoring, so the maintenance criterion is met, though it is not framed explicitly as maintenance.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Arduino Nicla Sense ME (ultra-low-power device)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"industrial robotic arm\",\"sensors\":\"IMU (externally mounted, Nicla Sense ME), quaternion data\",\"signals\":\"IMU/quaternion motion data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR) is not decisive; C3 and C5 are met, but no edge/embedded evidence. Decision rests on whether all core criteria are met: they are, so check again.",
+  "justification": "The abstract shows an industrial context (gearbox, rotating machinery), fault diagnosis as the focus, and implemented ML (DBFFN+ResNet) validated on experimental gearbox tests. Embedded/edge inference is not mentioned, so C4 is NR, which is not a reason to exclude. Under the decision rule, C1-C3 are MET and none of C4-C6 is NOT_MET, so the correct outcome is INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "gearbox (bearing and gear compound faults), rotating machinery shafts",
+  "sensors": "spider-web topology triboelectric vibration sensor (SWT-TVS)",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:16:07-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1998,
+  "output_tokens": 751,
+  "article_id": "S01508",
+  "doi": "10.1002/adfm.202523655",
+  "title": "Bioinspired‐Algorithmic Synergistic Sensing System toward Broadband Vibration Perception and Compound Fault Diagnosis for Rotating Machinery",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR) is not decisive; C3 and C5 are met, but no edge/embedded evidence. Decision rests on whether all core criteria are met: they are, so check again.\",\"justification\":\"The abstract shows an industrial context (gearbox, rotating machinery), fault diagnosis as the focus, and implemented ML (DBFFN+ResNet) validated on experimental gearbox tests. Embedded/edge inference is not mentioned, so C4 is NR, which is not a reason to exclude. Under the decision rule, C1-C3 are MET and none of C4-C6 is NOT_MET, so the correct outcome is INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (bearing and gear compound faults), rotating machinery shafts\",\"sensors\":\"spider-web topology triboelectric vibration sensor (SWT-TVS)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule strictly, the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Rotating machinery and gearbox compound fault diagnosis is the central focus, with ML (DBFFN+ResNet) implemented and tested on experimental gearbox data. Edge/embedded inference is not stated (C4 NR), which does not warrant exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"gearbox (bearing and gear compound faults), rotating shaft\",\"sensors\":\"spider-web topology triboelectric vibration sensor (SWT-TVS)\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

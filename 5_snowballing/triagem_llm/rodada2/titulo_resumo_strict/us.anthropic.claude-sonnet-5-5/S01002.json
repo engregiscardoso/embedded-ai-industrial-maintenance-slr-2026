@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A lightweight CNN (SP-WDCNN) for bearing fault diagnosis in industrial production is deployed and evaluated on an ARM Cortex-M7 processor, with 99% accuracy on 9 fault types. The abstract does not name the dataset, and it says the industrial environment is simulated (likely noise added to real vibration signals), so C5 is NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ARM Cortex-M7 core processor",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "vibration (raw time-domain)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:33:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1885,
+  "output_tokens": 324,
+  "article_id": "S01002",
+  "doi": "10.1109/m2vip67511.2025.11165674",
+  "title": "Embedded Bearing Fault Diagnosis Based on SP-WDCNN",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A lightweight CNN (SP-WDCNN) for bearing fault diagnosis in industrial production is deployed and evaluated on an ARM Cortex-M7 processor, with 99% accuracy on 9 fault types. The abstract does not name the dataset, and it says the industrial environment is simulated (likely noise added to real vibration signals), so C5 is NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"ARM Cortex-M7 core processor\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"bearing\",\"sensors\":\"NR\",\"signals\":\"vibration (raw time-domain)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

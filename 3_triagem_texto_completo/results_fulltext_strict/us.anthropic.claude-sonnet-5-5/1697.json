@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial and maintenance-focused and implements ML/CNN on real images from an experimental bench (C1, C2, C3, C5 met). However, the algorithms run in Python on a computer. The Arduino only supplies power and the camera software runs on that computer, so inference is not on embedded or edge hardware. This is a clear NOT_MET for C4 rather than a missing report.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "spur gear (intermediate gear in the electric starting system of a 150-cc combustion engine)",
+  "sensors": "endoscopic cameras (two)",
+  "signals": "images",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:59:23-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1697",
+  "title": "Predictive maintenance management of gear systems in the era of computer vision",
+  "file": "predictive maintenance management of gear systems in the era of computer vision.pdf",
+  "sections_status": "partial_no_intro",
+  "sections_used": [
+    "method: Abstract",
+    "method: 3. Materials and methods",
+    "results: 4. Results",
+    "results: 5. Discussion",
+    "conclusion: 6. Conclusion"
+  ],
+  "chars_sent": 41665,
+  "truncated": false,
+  "input_tokens": 15778,
+  "output_tokens": 332,
+  "usage": {
+    "input_tokens": 15778,
+    "output_tokens": 332,
+    "estimated_cost_usd": 0.034876,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial and maintenance-focused and implements ML/CNN on real images from an experimental bench (C1, C2, C3, C5 met). However, the algorithms run in Python on a computer. The Arduino only supplies power and the camera software runs on that computer, so inference is not on embedded or edge hardware. This is a clear NOT_MET for C4 rather than a missing report.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"spur gear (intermediate gear in the electric starting system of a 150-cc combustion engine)\",\"sensors\":\"endoscopic cameras (two)\",\"signals\":\"images\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

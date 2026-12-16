@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (simulated data)",
+  "justification": "The study is a predictive maintenance framework in an IIoT context that implements ML classifiers (DT, SVM, LR) with ACO feature selection, so C1-C3 are met. It does not mention edge or embedded deployment, so C4 is NR. The AI4I 2020 dataset is a synthetic dataset, which makes real-data validation (C5) doubtful. The abstract does not state this, so C5 is treated as NR. Because edge inference is absent and the work is not embedded AI, it falls outside the review's scope.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR (generic IIoT machine/tool)",
+  "sensors": "NR",
+  "signals": "temperature, rotational speed, torque, tool wear",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:38:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1955,
+  "output_tokens": 378,
+  "article_id": "1754",
+  "doi": "10.1109/ICIIP68302.2025.11346225",
+  "title": "An Enhanced Ant Colony Optimization Approach for Multi-Classifier Predictive Maintenance in Industrial IoT Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (simulated data)\",\"justification\":\"The study is a predictive maintenance framework in an IIoT context that implements ML classifiers (DT, SVM, LR) with ACO feature selection, so C1-C3 are met. It does not mention edge or embedded deployment, so C4 is NR. The AI4I 2020 dataset is a synthetic dataset, which makes real-data validation (C5) doubtful. The abstract does not state this, so C5 is treated as NR. Because edge inference is absent and the work is not embedded AI, it falls outside the review's scope.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR (generic IIoT machine/tool)\",\"sensors\":\"NR\",\"signals\":\"temperature, rotational speed, torque, tool wear\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

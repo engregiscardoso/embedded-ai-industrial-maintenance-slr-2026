@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work targets industrial mechanical fault diagnosis, classifying four slewing bearing states with FFT features and a CNN (95.5% accuracy). The memristor is framed as device-level edge-intelligent sensing, but it is unclear whether the CNN runs on the device. C4 and C5 are not explicit, so they are NR rather than NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Flexible Ag/SnNb2O6/ITO capacitive memristor (device-level sensing)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "slewing bearing",
+  "sensors": "Flexible capacitive memristor as frequency-sensitive sensing element",
+  "signals": "vibration (frequency-domain, FFT features)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:28:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1925,
+  "output_tokens": 359,
+  "article_id": "S01785",
+  "doi": "10.1021/acs.jpclett.6c02489",
+  "title": "Flexible Capacitive Memristor with Intrinsic Frequency-Domain Perception for Intelligent Mechanical Fault Diagnosis",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The work targets industrial mechanical fault diagnosis, classifying four slewing bearing states with FFT features and a CNN (95.5% accuracy). The memristor is framed as device-level edge-intelligent sensing, but it is unclear whether the CNN runs on the device. C4 and C5 are not explicit, so they are NR rather than NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"Flexible Ag/SnNb2O6/ITO capacitive memristor (device-level sensing)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"slewing bearing\",\"sensors\":\"Flexible capacitive memristor as frequency-sensitive sensing element\",\"signals\":\"vibration (frequency-domain, FFT features)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

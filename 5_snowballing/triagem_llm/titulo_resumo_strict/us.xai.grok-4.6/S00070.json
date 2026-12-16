@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work is set in an IIoT/manufacturing condition-monitoring context on a physical motor-bearing test bench, with predictive maintenance and bearing-fault classification as the core goal, and it actually trains and evaluates SVM, LDA, RF, DT and kNN on the collected data. Where the models are executed is not stated, so C4 is NR rather than violated; data come from a real experimental setup.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "6203 bearing on universal motor shaft",
+  "sensors": "NR (sound-level, current, rotational-speed and temperature sensors implied; vibration mentioned as common method)",
+  "signals": "vibration, sound, current, rotational speed, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T13:06:45-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1418,
+  "output_tokens": 3821,
+  "article_id": "S00070",
+  "doi": "10.1016/j.cie.2020.106948",
+  "title": "The experimental application of popular machine learning algorithms on predictive maintenance and the design of IIoT based condition monitoring system",
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3\",\n \"justification\": \"The work is set in an IIoT/manufacturing condition-monitoring context on a physical motor-bearing test bench, with predictive maintenance and bearing-fault classification as the core goal, and it actually trains and evaluates SVM, LDA, RF, DT and kNN on the collected data. Where the models are executed is not stated, so C4 is NR rather than violated; data come from a real experimental setup.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"NR\",\n \"training_location\": \"NR\",\n \"data_origin\": \"real bench\",\n \"monitored_equipment\": \"6203 bearing on universal motor shaft\",\n \"sensors\": \"NR (sound-level, current, rotational-speed and temperature sensors implied; vibration mentioned as common method)\",\n \"signals\": \"vibration, sound, current, rotational speed, temperature\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

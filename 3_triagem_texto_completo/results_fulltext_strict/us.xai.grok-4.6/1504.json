@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets IIoT vibration-based fault classification and diagnosis as the core of predictive maintenance for industrial rotating machinery, and it actually implements and evaluates multiple traditional ML classifiers (LR, SVM, k-NN, DT, RF, XGBoost) on two real public bench datasets. Edge suitability is only argued from measured millisecond CPU times on a workstation; no on-device or constrained-hardware inference is reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "motor, bearing",
+  "sensors": "accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:57:28-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1504",
+  "title": "Adaptive Segmentation of IIoT Time Series Data via Change Point Detection for Machinery Fault Classification",
+  "file": "adaptive segmentation of iiot time series data via change point detection for machinery fault classification.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "method: IV. NUMERICAL EXPERIMENTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 39112,
+  "truncated": false,
+  "input_tokens": 8700,
+  "output_tokens": 5235,
+  "usage": {
+    "input_tokens": 8700,
+    "output_tokens": 5235,
+    "estimated_cost_usd": 0.053691,
+    "latency_s": 39.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper targets IIoT vibration-based fault classification and diagnosis as the core of predictive maintenance for industrial rotating machinery, and it actually implements and evaluates multiple traditional ML classifiers (LR, SVM, k-NN, DT, RF, XGBoost) on two real public bench datasets. Edge suitability is only argued from measured millisecond CPU times on a workstation; no on-device or constrained-hardware inference is reported.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"motor, bearing\",\n  \"sensors\": \"accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

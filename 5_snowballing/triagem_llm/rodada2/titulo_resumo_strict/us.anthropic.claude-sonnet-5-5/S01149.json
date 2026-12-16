@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper targets equipment health prediction (RUL/prognosis) on industrial edge devices and implements a graph knowledge distillation model (GraphSAGE student). It measures inference on a Raspberry Pi 4B, and validates on the NASA C-MAPSS and IEEE PHM 2012 bearing datasets, which are real public data (C-MAPSS is simulated but widely used, and PHM 2012 is real bench data).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4B",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (C-MAPSS), bearings (PHM 2012)",
+  "sensors": "NR",
+  "signals": "multichannel sensor signals, bearing vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:16-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2007,
+  "output_tokens": 362,
+  "article_id": "S01149",
+  "doi": "10.1007/s44196-026-01498-3",
+  "title": "A Lightweight Graph Knowledge Distillation Framework for Real-Time Equipment Health Prediction on Edge Devices",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper targets equipment health prediction (RUL/prognosis) on industrial edge devices and implements a graph knowledge distillation model (GraphSAGE student). It measures inference on a Raspberry Pi 4B, and validates on the NASA C-MAPSS and IEEE PHM 2012 bearing datasets, which are real public data (C-MAPSS is simulated but widely used, and PHM 2012 is real bench data).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4B\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (C-MAPSS), bearings (PHM 2012)\",\"sensors\":\"NR\",\"signals\":\"multichannel sensor signals, bearing vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

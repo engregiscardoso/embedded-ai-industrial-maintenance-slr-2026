@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3 MET; C4,C6 NR",
+  "justification": "The study evaluates an implemented spiking-neural-network classifier on vibration time-series datasets described as relevant to predictive maintenance, including engine-disorder and wafer-process data. Experiments use a GPU-based simulator; edge execution and real hardware implementation are described as goals or future work, so actual embedded inference is not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Automotive engines; silicon wafer processing equipment",
+  "sensors": "NR",
+  "signals": "Vibration; engine noise; inline process measurements",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:48:08-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1928",
+  "title": "Efficient Time Series Classification using Spiking Reservoir",
+  "file": "efficient time series classification using spiking reservoir.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. NETWORK ARCHITECTURE",
+    "results: IV. EXPERIMENTAL VALIDATION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 28378,
+  "truncated": false,
+  "input_tokens": 7846,
+  "output_tokens": 1649,
+  "usage": {
+    "input_tokens": 7846,
+    "output_tokens": 1649,
+    "estimated_cost_usd": 0.001609,
+    "latency_s": 13.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3 MET; C4,C6 NR\",\"justification\":\"The study evaluates an implemented spiking-neural-network classifier on vibration time-series datasets described as relevant to predictive maintenance, including engine-disorder and wafer-process data. Experiments use a GPU-based simulator; edge execution and real hardware implementation are described as goals or future work, so actual embedded inference is not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Automotive engines; silicon wafer processing equipment\",\"sensors\":\"NR\",\"signals\":\"Vibration; engine noise; inline process measurements\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements a dual-channel DL framework (MobileNetV3 CNN, dilated causal convolutions, gated attention, WTS-GAN) for bearing temperature forecasting as the core of predictive maintenance and fault anticipation on industrial rotating machinery. Validation uses field-collected RTD data from operational hydroelectric turbine guide bearings, and the text explicitly describes edge/embedded deployment via knowledge distillation, TensorRT/FP16 and hardware-aware acceleration.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "guide bearings (hydroelectric turbines)",
+  "sensors": "RTDs (N=8, babbitt-metal interface)",
+  "signals": "temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:51:41-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "580",
+  "title": "enhancing bearing temperature prediction via time-series-to-image encoding: a multiscale gramian angular field framework with adaptive denoising",
+  "file": "Enhancing_Bearing_Temperature_Prediction_via_Time-Series-to-Image_Encoding_A_Multiscale_Gramian_Angular_Field_Framework_With_Adaptive_Denoising.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. EXPERIMENTAL RESULTS",
+    "results: I. COMPARATIVE PERFORMANCE",
+    "conclusion: IV. DISCUSSION AND CONCLUSION"
+  ],
+  "chars_sent": 58037,
+  "truncated": false,
+  "input_tokens": 12833,
+  "output_tokens": 2220,
+  "usage": {
+    "input_tokens": 12833,
+    "output_tokens": 2220,
+    "estimated_cost_usd": 0.042885,
+    "latency_s": 19.5
+  },
+  "raw_response": "{\"decision\": \"INCLUDE\",\n \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n \"justification\": \"The paper implements a dual-channel DL framework (MobileNetV3 CNN, dilated causal convolutions, gated attention, WTS-GAN) for bearing temperature forecasting as the core of predictive maintenance and fault anticipation on industrial rotating machinery. Validation uses field-collected RTD data from operational hydroelectric turbine guide bearings, and the text explicitly describes edge/embedded deployment via knowledge distillation, TensorRT/FP16 and hardware-aware acceleration.\",\n \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n \"embedded_hardware\": \"NR\",\n \"inference_location\": \"edge\",\n \"training_location\": \"workstation\",\n \"data_origin\": \"real industrial\",\n \"monitored_equipment\": \"guide bearings (hydroelectric turbines)\",\n \"sensors\": \"RTDs (N=8, babbitt-metal interface)\",\n \"signals\": \"temperature\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

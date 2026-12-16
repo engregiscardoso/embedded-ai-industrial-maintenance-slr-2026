@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is in an industrial PET recycling setting and centers on predictive maintenance with ML and IoT, and it reports a 12% OEE improvement. However, the abstract does not say where the ML inference runs (embedded, edge or cloud). This would normally be NR for C4 and not grounds for exclusion. The abstract also does not describe the ML models or how they were implemented, so C3 is not clearly shown and is NR. Under the rule, NR on C3 means EXCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "PET flake production line (blades, electrical supply)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:22:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1966,
+  "output_tokens": 341,
+  "article_id": "1380",
+  "doi": "10.1007/978-3-032-11791-5_39",
+  "title": "Increasing OEE in PET Flake Production: Novel Approach Using Poka Yoke and Industry 4.0",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is in an industrial PET recycling setting and centers on predictive maintenance with ML and IoT, and it reports a 12% OEE improvement. However, the abstract does not say where the ML inference runs (embedded, edge or cloud). This would normally be NR for C4 and not grounds for exclusion. The abstract also does not describe the ML models or how they were implemented, so C3 is not clearly shown and is NR. Under the rule, NR on C3 means EXCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"PET flake production line (blades, electrical supply)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

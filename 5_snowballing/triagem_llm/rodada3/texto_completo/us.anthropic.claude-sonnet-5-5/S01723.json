@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study monitors focusing nozzle wear on a real abrasive waterjet machine from IEPE accelerometer vibration data, using SVM, LR and k-NN classifiers. The selected SVM runs on a Raspberry Pi 4B edge device with 473.5 ms on-device latency, and the data are real experimental bench data. It is a peer-reviewed journal paper (Int J Adv Manuf Technol, 2026).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (8 GB) with MCC 172 DAQ HAT",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Abrasive waterjet machine focusing nozzle (OMAX 2626)",
+  "sensors": "Kistler 8702B IEPE accelerometer (MCC 172 DAQ, 50 kHz)",
+  "signals": "vibration (22 time and frequency domain features reduced to 7 PCA components)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:40:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01723",
+  "title": "edge computing based condition monitoring of abrasive waterjet focusing nozzle wear using machine learning",
+  "file": "S01723 - edge computing based condition monitoring of abrasive waterjet focusing nozzle wear using machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "method: 5 Practical implications",
+    "results: 4 Results and discussion",
+    "conclusion: 6 Conclusions"
+  ],
+  "chars_sent": 48527,
+  "truncated": false,
+  "input_tokens": 19495,
+  "output_tokens": 437,
+  "usage": {
+    "input_tokens": 19495,
+    "output_tokens": 437,
+    "estimated_cost_usd": 0.04336,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study monitors focusing nozzle wear on a real abrasive waterjet machine from IEPE accelerometer vibration data, using SVM, LR and k-NN classifiers. The selected SVM runs on a Raspberry Pi 4B edge device with 473.5 ms on-device latency, and the data are real experimental bench data. It is a peer-reviewed journal paper (Int J Adv Manuf Technol, 2026).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (8 GB) with MCC 172 DAQ HAT\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Abrasive waterjet machine focusing nozzle (OMAX 2626)\",\"sensors\":\"Kistler 8702B IEPE accelerometer (MCC 172 DAQ, 50 kHz)\",\"signals\":\"vibration (22 time and frequency domain features reduced to 7 PCA components)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

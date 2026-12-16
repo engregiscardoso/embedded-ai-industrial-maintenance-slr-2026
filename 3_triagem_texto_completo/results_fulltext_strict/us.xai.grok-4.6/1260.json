@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The work implements LSTM-based RUL prediction for industrial wind-turbine predictive maintenance on real operational SCADA data, satisfying C1–C3 and C5. However, Raspberry Pi nodes are used solely for data acquisition and local MIMOSA storage; analysis occurs on a separate analyse node with results sent to cloud visualisation, so the AI model does not run on embedded/edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi (DAQ only)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "wind turbine (gearbox, generator, pitch/blades, bearings)",
+  "sensors": "SCADA (temperatures, speeds, torque, tower acceleration, proximity, wind); Raspberry Pi vibration accelerometer (architecture only)",
+  "signals": "temperature, rotational speed, torque, acceleration, wind speed, blade angle, power",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:24:35-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1260",
+  "title": "an arrowhead and mimosa based iot framework with an industrial predictive maintenance application",
+  "file": "an arrowhead and mimosa based iot framework with an industrial predictive maintenance application.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. IOT FRAMEWORK AND DATA MODELS",
+    "method: III. A USE CASE ILLUSTRATIVE OF THE ARROWHEAD AND",
+    "conclusion: IV. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 19448,
+  "truncated": false,
+  "input_tokens": 4808,
+  "output_tokens": 3443,
+  "usage": {
+    "input_tokens": 4808,
+    "output_tokens": 3443,
+    "estimated_cost_usd": 0.033301,
+    "latency_s": 21.6
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The work implements LSTM-based RUL prediction for industrial wind-turbine predictive maintenance on real operational SCADA data, satisfying C1–C3 and C5. However, Raspberry Pi nodes are used solely for data acquisition and local MIMOSA storage; analysis occurs on a separate analyse node with results sent to cloud visualisation, so the AI model does not run on embedded/edge hardware.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NOT_MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"Raspberry Pi (DAQ only)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"wind turbine (gearbox, generator, pitch/blades, bearings)\",\n  \"sensors\": \"SCADA (temperatures, speeds, torque, tower acceleration, proximity, wind); Raspberry Pi vibration accelerometer (architecture only)\",\n  \"signals\": \"temperature, rotational speed, torque, acceleration, wind speed, blade angle, power\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

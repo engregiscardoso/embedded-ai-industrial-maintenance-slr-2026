@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "A 2D-CNN diagnoses open-circuit switch faults in a 3L-ANPC inverter driving a PMSM, and it is deployed on a Jetson Xavier NX with TensorRT optimization for online inference. It is validated experimentally on a physical test bench, and the work is framed as PHM. The dataset combines simulation and experiments, but the online tests use real hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NVIDIA Jetson Xavier NX (TensorRT-optimized); MicroLabBox handles control",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "3L-ANPC inverter power switches in a PMSM drive",
+  "sensors": "NR",
+  "signals": "three-phase currents and voltages (including the DC-bus capacitor voltage difference)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:44-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01524",
+  "title": "online open-circuit fault diagnosis for anpc inverters using edge-based lightweight two-dimensional cnn",
+  "file": "S01524 - online open-circuit fault diagnosis for anpc inverters using edge-based lightweight two-dimensional cnn.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED EDGE-BASED DIAGNOSIS METHOD",
+    "method: II. 3L-ANPC INVERTER AND FAULT LABEL DESIGN",
+    "results: IV. EXPERIMENT RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 25327,
+  "truncated": false,
+  "input_tokens": 11496,
+  "output_tokens": 381,
+  "usage": {
+    "input_tokens": 11496,
+    "output_tokens": 381,
+    "estimated_cost_usd": 0.026802,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"A 2D-CNN diagnoses open-circuit switch faults in a 3L-ANPC inverter driving a PMSM, and it is deployed on a Jetson Xavier NX with TensorRT optimization for online inference. It is validated experimentally on a physical test bench, and the work is framed as PHM. The dataset combines simulation and experiments, but the online tests use real hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NVIDIA Jetson Xavier NX (TensorRT-optimized); MicroLabBox handles control\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"3L-ANPC inverter power switches in a PMSM drive\",\"sensors\":\"NR\",\"signals\":\"three-phase currents and voltages (including the DC-bus capacitor voltage difference)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

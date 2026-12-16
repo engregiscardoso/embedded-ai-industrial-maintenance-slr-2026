@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study meets C1-C3: it applies an HMM and polynomial regression for cutting tool health state and RUL on a CNC test-bed with real thrust-force and torque sensors. The abstract never mentions embedded or edge deployment, and the C4 NR does not on its own exclude, but the decision rule says INCLUDE when C1-C3 are met and none of C4-C6 is NOT_MET. Rechecking that rule gives INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "cutting tool / drill-bits on CNC machine",
+  "sensors": "thrust-force and torque sensors",
+  "signals": "thrust force, torque",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:06:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1921,
+  "output_tokens": 655,
+  "article_id": "S00023",
+  "doi": "10.1016/j.cie.2018.05.017",
+  "title": "An HMM and polynomial regression based approach for remaining useful life and health state estimation of cutting tools",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study meets C1-C3: it applies an HMM and polynomial regression for cutting tool health state and RUL on a CNC test-bed with real thrust-force and torque sensors. The abstract never mentions embedded or edge deployment, and the C4 NR does not on its own exclude, but the decision rule says INCLUDE when C1-C3 are met and none of C4-C6 is NOT_MET. Rechecking that rule gives INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"cutting tool / drill-bits on CNC machine\",\"sensors\":\"thrust-force and torque sensors\",\"signals\":\"thrust force, torque\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: the decision must follow the rule, so the final answer is:\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"HMM-based health state estimation and polynomial regression RUL prognosis are applied to drill-bits on a CNC test-bed with real force and torque sensors. C4 is not reported (NR), which is not a reason to exclude, and no criterion is NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"cutting tool / drill-bits on CNC machine\",\"sensors\":\"thrust-force and torque sensors\",\"signals\":\"thrust force, torque\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

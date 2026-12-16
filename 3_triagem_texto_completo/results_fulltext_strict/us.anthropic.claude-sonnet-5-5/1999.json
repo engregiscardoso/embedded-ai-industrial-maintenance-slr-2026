@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The CNN and GRU RUL models were run in Python on a GPU using the C-MAPSS dataset. The text never mentions edge, embedded or on-device inference, so C4 is not met. The work is centred on the effect of FDIA on RUL prediction, not on an embedded deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engine (C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate sensor data (21 sensors, 3 operating settings)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:03:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1999",
+  "title": "Remaining useful life (RUL) prediction for FDIA on IoT sensor data using CNN and GRU",
+  "file": "remaining useful life rul prediction for fdia on iot sensor data using cnn and gru.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. RELATED WORK",
+    "results: III. EXPRIMENT & RESULTS",
+    "conclusion: CONCLUSION",
+    "related work kept (methods probably inside it)"
+  ],
+  "chars_sent": 18667,
+  "truncated": false,
+  "input_tokens": 7894,
+  "output_tokens": 297,
+  "usage": {
+    "input_tokens": 7894,
+    "output_tokens": 297,
+    "estimated_cost_usd": 0.018758,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The CNN and GRU RUL models were run in Python on a GPU using the C-MAPSS dataset. The text never mentions edge, embedded or on-device inference, so C4 is not met. The work is centred on the effect of FDIA on RUL prediction, not on an embedded deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engine (C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor data (21 sensors, 3 operating settings)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

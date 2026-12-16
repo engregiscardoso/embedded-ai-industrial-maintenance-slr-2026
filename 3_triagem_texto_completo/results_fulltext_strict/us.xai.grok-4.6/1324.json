@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5",
+  "justification": "The proposed POMDP-PF framework is evaluated exclusively through simulations of an emulated machine whose observations are sampled from a GMM; although the Microsoft telemetry dataset is used to fit the offline model and GMM, no performance results are reported on real equipment traces or industrial data streams.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NVIDIA Jetson TX2; embedded PC (Intel i7-6700 + NVIDIA GTX 1060)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "industrial machine",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:38:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1324",
+  "title": "predictive maintenance using gpu-accelerated partially observable markov decision process",
+  "file": "predictive maintenance using gpu-accelerated partially observable markov decision process.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. SYSTEM IMPLEMENTATION",
+    "method: V. SIMULATION SETUP",
+    "results: VI. SIMULATION RESULTS"
+  ],
+  "chars_sent": 16591,
+  "truncated": false,
+  "input_tokens": 4478,
+  "output_tokens": 5160,
+  "usage": {
+    "input_tokens": 4478,
+    "output_tokens": 5160,
+    "estimated_cost_usd": 0.043908,
+    "latency_s": 38.3
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5\",\n  \"justification\": \"The proposed POMDP-PF framework is evaluated exclusively through simulations of an emulated machine whose observations are sampled from a GMM; although the Microsoft telemetry dataset is used to fit the offline model and GMM, no performance results are reported on real equipment traces or industrial data streams.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NVIDIA Jetson TX2; embedded PC (Intel i7-6700 + NVIDIA GTX 1060)\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"industrial machine\",\n  \"sensors\": \"NR\",\n  \"signals\": \"NR\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

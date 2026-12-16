@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements TinyML anomaly detection and state classification on temperature data collected from a physical AC motor test bench, with the trained model deployed for on-device inference on a microcontroller as the core of a predictive-maintenance system. All six inclusion criteria are explicitly satisfied by the provided text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Raspberry Pi Pico",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "AC motor",
+  "sensors": "K-Type thermocouple, MAX31855 breakout board",
+  "signals": "temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:04:02-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1125",
+  "title": "anomaly detection in the temperature of an ac motor using embedded machine learning",
+  "file": "ANOMALY-DETECTION-IN-THE-TEMPERATURE-OF-AN-AC-MOTOR-USING-EMBEDDED-MACHINE-LEARNING_2023_Penerbit-UTM-Press.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1.0 INTRODUCTION",
+    "method: 2.0 METHODOLOGY",
+    "results: 3.0 RESULTS AND DISCUSSION",
+    "conclusion: 4.0 CONCLUSION"
+  ],
+  "chars_sent": 18228,
+  "truncated": false,
+  "input_tokens": 4668,
+  "output_tokens": 1861,
+  "usage": {
+    "input_tokens": 4668,
+    "output_tokens": 1861,
+    "estimated_cost_usd": 0.022552,
+    "latency_s": 11.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper implements TinyML anomaly detection and state classification on temperature data collected from a physical AC motor test bench, with the trained model deployed for on-device inference on a microcontroller as the core of a predictive-maintenance system. All six inclusion criteria are explicitly satisfied by the provided text.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"Raspberry Pi Pico\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"AC motor\",\n  \"sensors\": \"K-Type thermocouple, MAX31855 breakout board\",\n  \"signals\": \"temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

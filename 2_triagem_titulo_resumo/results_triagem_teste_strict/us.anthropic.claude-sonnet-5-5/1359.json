@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper covers bearing fault detection and predictive maintenance on a physical test bench (a Dahlander motor in a train traction cooling system). It classifies faults with supervised learning and CNNs, and it reports a real-time implementation on embedded hardware (CompactRIO 9039 with an FPGA). Benchmarked experiments suggest real data, but the abstract does not state this explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NI CompactRIO 9039 controller (Xilinx Kintex-7 FPGA 7K325T)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings in a three-phase Dahlander motor (2.2/0.65 kW) driving train traction chain ventilation",
+  "sensors": "microphone array (ultrasonic AE); accelerometers and single ultrasonic microphones as baselines",
+  "signals": "acoustic emission / ultrasonic acoustic signals, time-frequency images (log-mel, spectral kurtosis)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T16:22:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2151,
+  "output_tokens": 448,
+  "article_id": "1359",
+  "doi": "10.1109/ISSATK69667.2026.11566780",
+  "title": "Microphone Array-Driven Acoustic Emission Analysis for Advanced Bearing Fault Detection",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper covers bearing fault detection and predictive maintenance on a physical test bench (a Dahlander motor in a train traction cooling system). It classifies faults with supervised learning and CNNs, and it reports a real-time implementation on embedded hardware (CompactRIO 9039 with an FPGA). Benchmarked experiments suggest real data, but the abstract does not state this explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NI CompactRIO 9039 controller (Xilinx Kintex-7 FPGA 7K325T)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings in a three-phase Dahlander motor (2.2/0.65 kW) driving train traction chain ventilation\",\"sensors\":\"microphone array (ultrasonic AE); accelerometers and single ultrasonic microphones as baselines\",\"signals\":\"acoustic emission / ultrasonic acoustic signals, time-frequency images (log-mel, spectral kurtosis)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

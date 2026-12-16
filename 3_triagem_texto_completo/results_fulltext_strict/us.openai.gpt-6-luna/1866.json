@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The study implements TEEMSC for bearing degradation diagnosis and predictive maintenance, evaluating it on real, publicly available PRONOSTIA and XJTU bearing datasets. The text identifies on-device learning and sensor-node/MCU deployment as the target, although it does not report an actual hardware deployment.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (MCU with 256 KB RAM is discussed as suitable, not reported as used)",
+  "inference_location": "edge",
+  "training_location": "device",
+  "data_origin": "real public",
+  "monitored_equipment": "Bearings",
+  "sensors": "NR",
+  "signals": "Vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:46:08-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1866",
+  "title": "TEEMSC-Trainable Energy Efficient Machine Diagnosis using Singular Values and Canonical Crosscorrelation",
+  "file": "teemsc-trainable energy efficient machine diagnosis using singular values and canonical crosscorrelation.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. Introduction",
+    "method: II. Dataset",
+    "method: III. Method",
+    "results: IV. Results and Discussion",
+    "conclusion: V. Conclusion and Future Work"
+  ],
+  "chars_sent": 25876,
+  "truncated": false,
+  "input_tokens": 7336,
+  "output_tokens": 1026,
+  "usage": {
+    "input_tokens": 7336,
+    "output_tokens": 1026,
+    "estimated_cost_usd": 0.001247,
+    "latency_s": 8.9
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The study implements TEEMSC for bearing degradation diagnosis and predictive maintenance, evaluating it on real, publicly available PRONOSTIA and XJTU bearing datasets. The text identifies on-device learning and sensor-node/MCU deployment as the target, although it does not report an actual hardware deployment.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (MCU with 256 KB RAM is discussed as suitable, not reported as used)\",\"inference_location\":\"edge\",\"training_location\":\"device\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Bearings\",\"sensors\":\"NR\",\"signals\":\"Vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

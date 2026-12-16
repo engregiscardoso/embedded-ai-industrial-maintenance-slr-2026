@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C5 (NR)",
+  "justification": "The abstract covers predictive maintenance in an industrial IoT context (C1 met, C2 met) and says ARIMA forecasting and ML classification are used (C3 met). It never mentions edge, embedded or on-device inference, and it does not say what data were used. Under the decision rule NR in C4/C5 alone would not exclude, but C3 is only weakly supported: it describes a proposed framework with no clear evidence of an implemented, evaluated model. Strictly, the AI implementation is not clearly demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:12:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1754,
+  "output_tokens": 347,
+  "article_id": "676",
+  "doi": "10.1109/RAEEUCCI63961.2025.11048216",
+  "title": "predictive maintenance for industrial iot using deep learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C5 (NR)\",\"justification\":\"The abstract covers predictive maintenance in an industrial IoT context (C1 met, C2 met) and says ARIMA forecasting and ML classification are used (C3 met). It never mentions edge, embedded or on-device inference, and it does not say what data were used. Under the decision rule NR in C4/C5 alone would not exclude, but C3 is only weakly supported: it describes a proposed framework with no clear evidence of an implemented, evaluated model. Strictly, the AI implementation is not clearly demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

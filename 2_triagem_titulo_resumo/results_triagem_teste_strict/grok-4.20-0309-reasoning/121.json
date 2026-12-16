@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "Title mentions plc-centric edge intelligence but abstract explicitly describes data collection via sensors, Siemens S7 PLC and edge devices at field level, with all ML models (random forest, decision trees, SVM, DNN with ReLU) running as cloud-based machine learning for pattern analysis, failure prediction and alerts. This indicates the edge/PLC component is limited to data acquisition and control while inference occurs in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Siemens S7 PLC, edge devices",
+  "inference_location": "cloud",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial motors",
+  "sensors": "vibration, temperature, current, RPM",
+  "signals": "vibration, temperature, current, RPM",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:25:14-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1277,
+  "output_tokens": 255,
+  "article_id": "121",
+  "doi": "10.1109/ICADCS70036.2026.11583610",
+  "title": "plc-centric edge intelligence approach for predicting industrial motor failures using signal analysis and machine learning",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4 (NOT_MET)\",\n  \"justification\": \"Title mentions plc-centric edge intelligence but abstract explicitly describes data collection via sensors, Siemens S7 PLC and edge devices at field level, with all ML models (random forest, decision trees, SVM, DNN with ReLU) running as cloud-based machine learning for pattern analysis, failure prediction and alerts. This indicates the edge/PLC component is limited to data acquisition and control while inference occurs in the cloud.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"NR\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"Siemens S7 PLC, edge devices\",\n  \"inference_location\": \"cloud\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"NR\",\n  \"monitored_equipment\": \"industrial motors\",\n  \"sensors\": \"vibration, temperature, current, RPM\",\n  \"signals\": \"vibration, temperature, current, RPM\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1",
+  "justification": "The paper diagnoses motor faults from vibration signals with a CBAM-Xception CNN, so C2 and C3 are met. The context is self-driving vehicle motors, and the abstract never states an industrial or manufacturing setting, so C1 is not clearly met. 'Lightweight' describes the network design, but no embedded or edge deployment is reported, so C4 is NR. Because C1 is not clearly met, the core of the review is not visible and the paper is excluded under the strict rule.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electric motor (self-driving vehicle)",
+  "sensors": "vibration sensors",
+  "signals": "vibration (Gram angular field images)",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:28:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1905,
+  "output_tokens": 362,
+  "article_id": "S00907",
+  "doi": "10.3390/e26090810",
+  "title": "Motor Fault Diagnosis Based on Convolutional Block Attention Module-Xception Lightweight Neural Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1\",\"justification\":\"The paper diagnoses motor faults from vibration signals with a CBAM-Xception CNN, so C2 and C3 are met. The context is self-driving vehicle motors, and the abstract never states an industrial or manufacturing setting, so C1 is not clearly met. 'Lightweight' describes the network design, but no embedded or edge deployment is reported, so C4 is NR. Because C1 is not clearly met, the core of the review is not visible and the paper is excluded under the strict rule.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electric motor (self-driving vehicle)\",\"sensors\":\"vibration sensors\",\"signals\":\"vibration (Gram angular field images)\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

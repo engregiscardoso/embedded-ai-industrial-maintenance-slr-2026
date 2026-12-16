@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The study targets stator inter-turn fault detection and severity assessment in induction motors. It uses a Transformer autoencoder and XGBoost, both implemented, and integrates them into an edge-based streaming architecture for real-time, low-latency operation. Experiments cover multiple low-load conditions, which suggests real motor data, though the abstract does not state this explicitly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "induction motor (stator winding inter-turn faults)",
+  "sensors": "NR (current-based monitoring)",
+  "signals": "stator current (instantaneous current energy)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:39:37-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2004,
+  "output_tokens": 327,
+  "article_id": "S01157",
+  "doi": "10.1109/access.2026.3721123",
+  "title": "A Real-Time Framework for Low-Load Fault Detection and Multi-Level Fault Severity Assessment Using an Energy-Modulated Transformer Autoencoder",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The study targets stator inter-turn fault detection and severity assessment in induction motors. It uses a Transformer autoencoder and XGBoost, both implemented, and integrates them into an edge-based streaming architecture for real-time, low-latency operation. Experiments cover multiple low-load conditions, which suggests real motor data, though the abstract does not state this explicitly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"induction motor (stator winding inter-turn faults)\",\"sensors\":\"NR (current-based monitoring)\",\"signals\":\"stator current (instantaneous current energy)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

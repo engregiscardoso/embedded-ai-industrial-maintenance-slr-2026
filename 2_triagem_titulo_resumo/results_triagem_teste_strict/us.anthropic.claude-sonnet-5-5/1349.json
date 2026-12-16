@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR), C1, C2, C3 met",
+  "justification": "The paper addresses industrial fault diagnosis using a federated GAN, tested on three real-world datasets. The abstract does not mention embedded, edge or on-device inference. Federated learning is distributed training and does not by itself show edge inference, so C4 is NR. Under the decision rule, C1, C2 and C3 are MET and no criterion is NOT_MET, which points to INCLUDE, but the lack of any edge/embedded evidence makes it a weak candidate. Being strict, I lean toward exclusion, although the rule technically allows inclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "NR",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-11-26T16:21:41-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1886,
+  "output_tokens": 365,
+  "article_id": "1349",
+  "doi": "10.1145/3807246.3807347",
+  "title": "Federated Generative AI for Privacy-Preserving Industrial Fault Diagnosis An Adaptive Heterogeneity-Aware Framework",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR), C1, C2, C3 met\",\"justification\":\"The paper addresses industrial fault diagnosis using a federated GAN, tested on three real-world datasets. The abstract does not mention embedded, edge or on-device inference. Federated learning is distributed training and does not by itself show edge inference, so C4 is NR. Under the decision rule, C1, C2 and C3 are MET and no criterion is NOT_MET, which points to INCLUDE, but the lack of any edge/embedded evidence makes it a weak candidate. Being strict, I lean toward exclusion, although the rule technically allows inclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"NR\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

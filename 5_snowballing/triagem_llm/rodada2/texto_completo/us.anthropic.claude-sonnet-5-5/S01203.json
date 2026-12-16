@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The paper is an industrial planetary gearbox fault diagnosis study using a GNN (PI-GAT) validated on two real test rigs, so C1, C2, C3 and C5 are met. However, it never mentions embedded, edge, on-device or constrained-hardware inference, and online diagnosis is only listed as future work. C4 is NR, and the review requires embedded/edge AI to be visible, so the article does not fit.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "planetary gearbox (sun gear, planet gear, planetary bearing faults)",
+  "sensors": "Brüel & Kjær 8344 accelerometer, NI9231 DAQ card",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01203",
+  "title": "pi-gat: planetary gearbox fault diagnosis method with physical-information-guided enhanced graph attention network",
+  "file": "S01203 - pi-gat planetary gearbox fault diagnosis method with physical-information-guided enhanced graph attention network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "method: IV. CASE STUDY",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 58077,
+  "truncated": false,
+  "input_tokens": 22585,
+  "output_tokens": 365,
+  "usage": {
+    "input_tokens": 22585,
+    "output_tokens": 365,
+    "estimated_cost_usd": 0.04882,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The paper is an industrial planetary gearbox fault diagnosis study using a GNN (PI-GAT) validated on two real test rigs, so C1, C2, C3 and C5 are met. However, it never mentions embedded, edge, on-device or constrained-hardware inference, and online diagnosis is only listed as future work. C4 is NR, and the review requires embedded/edge AI to be visible, so the article does not fit.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"planetary gearbox (sun gear, planet gear, planetary bearing faults)\",\"sensors\":\"Brüel & Kjær 8344 accelerometer, NI9231 DAQ card\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

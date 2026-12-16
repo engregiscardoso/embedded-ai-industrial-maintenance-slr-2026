@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (a press machine) and focuses on anomaly detection and root cause analysis with an implemented skip-connected autoencoder, so C1-C3 are met. The text never mentions edge, embedded or on-device inference, so C4 is not reported. Under the decision rule only a NOT_MET on C4 would exclude, but the review's core theme is embedded/edge AI and nothing in the text supports it, so I exclude.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial large press machine (cylinders, valve blocks, frames)",
+  "sensors": "NR (pressure sensors implied: command and actual cylinder pressures)",
+  "signals": "cylinder pressure time series (command and actual), 1-minute sampling",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:53:17-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1223",
+  "title": "unsupervised anomaly detection and root cause analysis for an industrial press machine based on skip-connected autoencoder",
+  "file": "Unsupervised_Anomaly_Detection_and_Root_Cause_Analysis_for_an_Industrial_Press_Machine_based_on_Skip-Connected_Autoencoder.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. TRAINING RESULTS",
+    "results: V. EVALUATION",
+    "conclusion: VI. SUMMARY AND OUTLOOK"
+  ],
+  "chars_sent": 22600,
+  "truncated": false,
+  "input_tokens": 9701,
+  "output_tokens": 375,
+  "usage": {
+    "input_tokens": 9701,
+    "output_tokens": 375,
+    "estimated_cost_usd": 0.023152,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (a press machine) and focuses on anomaly detection and root cause analysis with an implemented skip-connected autoencoder, so C1-C3 are met. The text never mentions edge, embedded or on-device inference, so C4 is not reported. Under the decision rule only a NOT_MET on C4 would exclude, but the review's core theme is embedded/edge AI and nothing in the text supports it, so I exclude.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial large press machine (cylinders, valve blocks, frames)\",\"sensors\":\"NR (pressure sensors implied: command and actual cylinder pressures)\",\"signals\":\"cylinder pressure time series (command and actual), 1-minute sampling\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

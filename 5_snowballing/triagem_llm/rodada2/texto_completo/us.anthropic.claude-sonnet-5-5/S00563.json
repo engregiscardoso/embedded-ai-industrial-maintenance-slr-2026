@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper presents an FPGA-based smart sensor (Spartan 3E) that runs FFT, RMS and an ANN online to detect single and combined faults (broken rotor bars, unbalance, misalignment) in VSD-fed induction motors. It was validated on a physical test bench with real current signals. Training used synthetic values generated around real measurements, but validation used real data.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Xilinx Spartan 3E XC3S1600E FPGA platform at 48 MHz",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "1-hp three-phase induction motors (WEG) fed by a VSD, with faults of broken rotor bar, unbalance and misalignment",
+  "sensors": "Hall-effect current sensor Tamura L08P050D15 (or current clamp); ADS8341 16-bit ADC",
+  "signals": "stator current (one phase), spectral FFT and RMS of fault bands",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:40:27-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00563",
+  "title": "smart sensor for online detection of multiple-combined faults in vsd-fed induction motors",
+  "file": "S00563 - smart sensor for online detection of multiple-combined faults in vsd-fed induction motors.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 3. Methodology",
+    "results: 4. Experiments and Results",
+    "conclusion: 5. Conclusions"
+  ],
+  "chars_sent": 25182,
+  "truncated": false,
+  "input_tokens": 9986,
+  "output_tokens": 429,
+  "usage": {
+    "input_tokens": 9986,
+    "output_tokens": 429,
+    "estimated_cost_usd": 0.024262,
+    "latency_s": 3.4
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper presents an FPGA-based smart sensor (Spartan 3E) that runs FFT, RMS and an ANN online to detect single and combined faults (broken rotor bars, unbalance, misalignment) in VSD-fed induction motors. It was validated on a physical test bench with real current signals. Training used synthetic values generated around real measurements, but validation used real data.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Xilinx Spartan 3E XC3S1600E FPGA platform at 48 MHz\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"1-hp three-phase induction motors (WEG) fed by a VSD, with faults of broken rotor bar, unbalance and misalignment\",\"sensors\":\"Hall-effect current sensor Tamura L08P050D15 (or current clamp); ADS8341 16-bit ADC\",\"signals\":\"stator current (one phase), spectral FFT and RMS of fault bands\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

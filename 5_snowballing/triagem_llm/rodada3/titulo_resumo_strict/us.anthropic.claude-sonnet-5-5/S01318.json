@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a deep learning model (RNN-WDCNN) to bearing fault diagnosis in industrial machinery using the CWRU benchmark dataset, so C1, C2, C3 and C5 are met. However, the abstract never states that inference runs on an embedded or edge device. It only mentions real-time data streams, so C4 is NR. Strictly, no edge deployment is evident, but NR in C4 is not an exclusion reason under the rule, so this should be INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling element bearings in electromechanical drive systems",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:07:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1885,
+  "output_tokens": 668,
+  "article_id": "S01318",
+  "doi": "10.3390/s20185112",
+  "title": "A Novel Deep Learning Model for the Detection and Identification of Rolling Element-Bearing Faults",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a deep learning model (RNN-WDCNN) to bearing fault diagnosis in industrial machinery using the CWRU benchmark dataset, so C1, C2, C3 and C5 are met. However, the abstract never states that inference runs on an embedded or edge device. It only mentions real-time data streams, so C4 is NR. Strictly, no edge deployment is evident, but NR in C4 is not an exclusion reason under the rule, so this should be INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings in electromechanical drive systems\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: under the decision rule (C1, C2, C3 MET and no criterion NOT_MET), the final decision is INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"Bearing fault detection and diagnosis on industrial machinery with a deep learning model (RNN-WDCNN) validated on the real CWRU benchmark data. Edge or embedded deployment is not stated (C4 NR), and NR in C4 does not exclude under the rule.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling element bearings in electromechanical drive systems\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

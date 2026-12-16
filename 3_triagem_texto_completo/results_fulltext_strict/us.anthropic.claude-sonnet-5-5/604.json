@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "The ESN-PdM framework runs an LSTM-FCN model for forklift condition monitoring in mining, with inference on an ESP32 (TFLM), a Raspberry Pi 4 gateway, or the cloud. It was trained on 25,000 labeled vibration sequences from a real Toyota forklift and evaluated for accuracy, latency and energy. C6 is not explicitly stated, but the paper appears to be an IEEE Access 2025 article.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32-WROOM-32 MCU sensor node with BMI270 IMU (TFLM); Raspberry Pi 4 Model B gateway",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "Toyota 8FG45N forklift (mining mobile machinery)",
+  "sensors": "Bosch BMI270 IMU (3-axis accelerometer + gyroscope); PCE-VDL 16I reference accelerometer",
+  "signals": "vibration (acceleration and angular velocity)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:43:31-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "604",
+  "title": "enhancing predictive maintenance in mining mobile machinery through a hierarchical inference network",
+  "file": "Enhancing_Predictive_Maintenance_in_Mining_Mobile_Machinery_Through_a_Hierarchical_Inference_Network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: IV. ESN-PDM FRAMEWORK OVERVIEW",
+    "results: V. INDUSTRIAL APPLICATIONS AND COST ANALYSIS",
+    "results: VI. EXPERIMENTAL EVALUATION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 69317,
+  "truncated": false,
+  "input_tokens": 25876,
+  "output_tokens": 458,
+  "usage": {
+    "input_tokens": 25876,
+    "output_tokens": 458,
+    "estimated_cost_usd": 0.056332,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"The ESN-PdM framework runs an LSTM-FCN model for forklift condition monitoring in mining, with inference on an ESP32 (TFLM), a Raspberry Pi 4 gateway, or the cloud. It was trained on 25,000 labeled vibration sequences from a real Toyota forklift and evaluated for accuracy, latency and energy. C6 is not explicitly stated, but the paper appears to be an IEEE Access 2025 article.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP32-WROOM-32 MCU sensor node with BMI270 IMU (TFLM); Raspberry Pi 4 Model B gateway\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"Toyota 8FG45N forklift (mining mobile machinery)\",\"sensors\":\"Bosch BMI270 IMU (3-axis accelerometer + gyroscope); PCE-VDL 16I reference accelerometer\",\"signals\":\"vibration (acceleration and angular velocity)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

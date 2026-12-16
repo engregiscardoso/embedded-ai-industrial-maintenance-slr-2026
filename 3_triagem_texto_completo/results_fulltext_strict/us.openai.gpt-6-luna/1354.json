@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3; C4 (NR)",
+  "justification": "The study evaluates implemented LightGBM and XGBoost models for imminent failure prediction and RUL estimation of a truck engine component, using real Scania truck data. The text does not report embedded or edge inference, but C4 is NR rather than NOT_MET and does not exclude the study under the stated rules.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "Scania truck engine component (Component X)",
+  "sensors": "NR",
+  "signals": "Anonymized operational sensor channels: eight cumulative counters and six histogram-style summaries",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:23:31-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1354",
+  "title": "Anticipating Mechanical Failures: Predictive Models for Scania Truck Components",
+  "file": "anticipating mechanical failures predictive models for scania truck components.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Methodology",
+    "results: 4 Experimental Results",
+    "conclusion: 5 Conclusion and Future Work"
+  ],
+  "chars_sent": 28620,
+  "truncated": false,
+  "input_tokens": 7233,
+  "output_tokens": 712,
+  "usage": {
+    "input_tokens": 7233,
+    "output_tokens": 712,
+    "estimated_cost_usd": 0.001079,
+    "latency_s": 6.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3; C4 (NR)\",\"justification\":\"The study evaluates implemented LightGBM and XGBoost models for imminent failure prediction and RUL estimation of a truck engine component, using real Scania truck data. The text does not report embedded or edge inference, but C4 is NR rather than NOT_MET and does not exclude the study under the stated rules.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Scania truck engine component (Component X)\",\"sensors\":\"NR\",\"signals\":\"Anonymized operational sensor channels: eight cumulative counters and six histogram-style summaries\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a lightweight CNN to real-time diagnosis of co-frequency vibration faults in rotating machinery (C1, C2, C3 met, with experimental validation). The abstract does not state that inference runs on embedded or edge hardware. 'Lightweight' and 'real-time' are not enough to confirm it, so C4 is NR. Under the rule, NR in C4 does not by itself exclude, but this is a borderline case. The abstract does mention 'requires more hardware conditions', which suggests a resource-limited motivation, though it does not confirm deployment. Strictly, C1-C3 are met and none of C4-C6 is NOT_MET, so the rule points to INCLUDE.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rotating machinery (rotor)",
+  "sensors": "NR",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:13:33-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1841,
+  "output_tokens": 721,
+  "article_id": "S01452",
+  "doi": "10.1186/s10033-024-01021-9",
+  "title": "Real-Time Intelligent Diagnosis of Co-frequency Vibration Faults in Rotating Machinery Based on Lightweight-Convolutional Neural Networks",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a lightweight CNN to real-time diagnosis of co-frequency vibration faults in rotating machinery (C1, C2, C3 met, with experimental validation). The abstract does not state that inference runs on embedded or edge hardware. 'Lightweight' and 'real-time' are not enough to confirm it, so C4 is NR. Under the rule, NR in C4 does not by itself exclude, but this is a borderline case. The abstract does mention 'requires more hardware conditions', which suggests a resource-limited motivation, though it does not confirm deployment. Strictly, C1-C3 are met and none of C4-C6 is NOT_MET, so the rule points to INCLUDE.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating machinery (rotor)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}\n\nCorrection: applying the decision rule as written, the output should be INCLUDE.\n\n{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3\",\"justification\":\"The study uses a lightweight CNN for real-time fault diagnosis of co-frequency vibration faults in rotating machinery, validated with experimental signals. C1, C2 and C3 are met. C4 (embedded/edge), C5 and C6 are not explicitly stated, and NR is not grounds for exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rotating machinery (rotor)\",\"sensors\":\"NR\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

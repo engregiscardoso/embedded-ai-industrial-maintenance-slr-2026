@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Vibration-based XGBoost and MLP models predict leakage and operating conditions of axial piston pumps (condition monitoring and predictive maintenance) using data from a physical test rig with artificially induced faults. The MLP was deployed and validated on an ESP32-S3 microcontroller (33.6 ms per sample, 997 kB flash). Feature extraction is not yet on the device, but model inference runs there.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32-S3 microcontroller (<10 €)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "axial piston pump (variable displacement)",
+  "sensors": "MMF KS903.10 triaxial piezoelectric accelerometer (16.4 kHz); VSE VS1 gear flow sensor (leakage reference); pressure and temperature sensors",
+  "signals": "vibration (acceleration), leakage flow, pressure, speed, stroke",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:41:47-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01754",
+  "title": "predicting leakage and operating conditions in axial piston pumps using vibration-based machine learning",
+  "file": "S01754 - predicting leakage and operating conditions in axial piston pumps using vibration-based machine learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. EXPERIMENTAL AND METHODICAL SET-UP",
+    "method: 4. PREDICTING PUMP LEAKAGE",
+    "conclusion: 5. SUMMARY AND OUTLOOK"
+  ],
+  "chars_sent": 30172,
+  "truncated": false,
+  "input_tokens": 11985,
+  "output_tokens": 425,
+  "usage": {
+    "input_tokens": 11985,
+    "output_tokens": 425,
+    "estimated_cost_usd": 0.02822,
+    "latency_s": 3.0
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Vibration-based XGBoost and MLP models predict leakage and operating conditions of axial piston pumps (condition monitoring and predictive maintenance) using data from a physical test rig with artificially induced faults. The MLP was deployed and validated on an ESP32-S3 microcontroller (33.6 ms per sample, 997 kB flash). Feature extraction is not yet on the device, but model inference runs there.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"ESP32-S3 microcontroller (<10 €)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"axial piston pump (variable displacement)\",\"sensors\":\"MMF KS903.10 triaxial piezoelectric accelerometer (16.4 kHz); VSE VS1 gear flow sensor (leakage reference); pressure and temperature sensors\",\"signals\":\"vibration (acceleration), leakage flow, pressure, speed, stroke\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

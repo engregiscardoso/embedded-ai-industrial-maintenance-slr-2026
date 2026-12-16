@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1",
+  "justification": "The study targets household blenders and consumer appliances, not industry, manufacturing, IIoT, or industrial machines/equipment. Overload detection on a domestic blender therefore fails the industrial-context requirement despite real TinyML deployment.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "ESP32 (MPU6050)",
+  "inference_location": "device",
+  "training_location": "cloud",
+  "data_origin": "real bench",
+  "monitored_equipment": "household blender (motor)",
+  "sensors": "MPU6050 accelerometer",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T16:05:53-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1217,
+  "output_tokens": 1581,
+  "article_id": "S00546",
+  "doi": "10.1109/icic71916.2026.11798763",
+  "title": "Cloud-to-Edge Constraint-Aware Feature Selection for TinyML-Based High-Viscosity Overload Detection in Household Blenders",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C1\",\n  \"justification\": \"The study targets household blenders and consumer appliances, not industry, manufacturing, IIoT, or industrial machines/equipment. Overload detection on a domestic blender therefore fails the industrial-context requirement despite real TinyML deployment.\",\n  \"criteria_status\": {\"C1\": \"NOT_MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"ESP32 (MPU6050)\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"cloud\",\n  \"data_origin\": \"real bench\",\n  \"monitored_equipment\": \"household blender (motor)\",\n  \"sensors\": \"MPU6050 accelerometer\",\n  \"signals\": \"vibration\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

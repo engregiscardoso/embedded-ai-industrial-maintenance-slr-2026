@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The results use a split dataset with scikit-learn \"simulations\" on a workstation, and the models reported (KNN, SVM, RF) are not shown to run on the MCU. The edge deployment is described only for a different scenario (SVM/RVM uploaded to an MCU) that has no results, and the conclusion lists edge AI as future work. The data origin is not clearly real, since the results are called simulation results.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NR",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP8266/ESP32 MCU (described for acquisition and preprocessing; no evidence the evaluated models run on it)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "AC induction motor",
+  "sensors": "vibration, current, temperature, gas sensors (models not given)",
+  "signals": "vibration, current, temperature, gas",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "714",
+  "title": "advanced condition monitoring and fault detection in ac motors using machine learning techniques",
+  "file": "Advanced_Condition_Monitoring_and_Fault_Detection_in_AC_Motors_using_Machine_Learning_Techniques.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 Monitoring System",
+    "method: 4 Methodology",
+    "results: 5 Results",
+    "conclusion: 6 Conclusion"
+  ],
+  "chars_sent": 17613,
+  "truncated": false,
+  "input_tokens": 7036,
+  "output_tokens": 377,
+  "usage": {
+    "input_tokens": 7036,
+    "output_tokens": 377,
+    "estimated_cost_usd": 0.017842,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The results use a split dataset with scikit-learn \\\"simulations\\\" on a workstation, and the models reported (KNN, SVM, RF) are not shown to run on the MCU. The edge deployment is described only for a different scenario (SVM/RVM uploaded to an MCU) that has no results, and the conclusion lists edge AI as future work. The data origin is not clearly real, since the results are called simulation results.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NR\",\"C6\":\"MET\"},\"embedded_hardware\":\"ESP8266/ESP32 MCU (described for acquisition and preprocessing; no evidence the evaluated models run on it)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"AC induction motor\",\"sensors\":\"vibration, current, temperature, gas sensors (models not given)\",\"signals\":\"vibration, current, temperature, gas\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

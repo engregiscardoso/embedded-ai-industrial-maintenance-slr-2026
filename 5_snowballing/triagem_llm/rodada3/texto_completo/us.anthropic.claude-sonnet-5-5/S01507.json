@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study compares SDP-CNN with time-frequency-CNN for bearing fault detection on the public CWRU and HUST datasets. All training and timing ran on a desktop PC (i9-13900, RTX 3060) in MATLAB. No embedded or edge deployment was done; real-time implementation is only listed as future work, so C4 is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "workstation (desktop PC); not edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "ball bearings (CWRU and HUST test rigs)",
+  "sensors": "accelerometers (PCB 325C33 for HUST)",
+  "signals": "vibration",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:35:19-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01507",
+  "title": "a comparative study between sdp-cnn and time–frequency-cnn based approaches for fault detection",
+  "file": "S01507 - a comparative study between sdp-cnn and time–frequency-cnn based approaches for fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EXPERIMENTAL DATASETS",
+    "results: III. RESULTS AND DISCUSSION",
+    "conclusion: IV. CONCLUSIONS"
+  ],
+  "chars_sent": 39258,
+  "truncated": false,
+  "input_tokens": 16631,
+  "output_tokens": 332,
+  "usage": {
+    "input_tokens": 16631,
+    "output_tokens": 332,
+    "estimated_cost_usd": 0.036582,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study compares SDP-CNN with time-frequency-CNN for bearing fault detection on the public CWRU and HUST datasets. All training and timing ran on a desktop PC (i9-13900, RTX 3060) in MATLAB. No embedded or edge deployment was done; real-time implementation is only listed as future work, so C4 is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"workstation (desktop PC); not edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"ball bearings (CWRU and HUST test rigs)\",\"sensors\":\"accelerometers (PCB 325C33 for HUST)\",\"signals\":\"vibration\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

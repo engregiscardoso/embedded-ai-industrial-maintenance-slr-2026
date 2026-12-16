@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper addresses bearing fault diagnosis on a physical test bench and on the public Paderborn dataset, using an S-transform with a distilled MobileNetV3 and domain adaptation. It describes a hardware platform with an ARM Cortex-M4 microcontroller that performs diagnosis inference, and reports compressed-model size and inference time. The microcontroller deployment is described only briefly and its on-device results are not clearly separated from the GPU experiments, but the text still indicates embedded inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ARM Cortex-M4 microcontroller (168 MHz, 1 MB Flash, 192 KB SRAM)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearings (6204 deep groove ball bearing on a test rig; Paderborn University bearing dataset)",
+  "sensors": "accelerometer mounted on bearing housing (model NR)",
+  "signals": "vibration (S-transform time-frequency images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:50:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00958",
+  "title": "a lightweight fault diagnosis with domain adaptation for defected bearings",
+  "file": "S00958 - a lightweight fault diagnosis with domain adaptation for defected bearings.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methodology",
+    "results: 3. Experimental Results",
+    "conclusion: 4. Conclusions"
+  ],
+  "chars_sent": 48223,
+  "truncated": false,
+  "input_tokens": 17717,
+  "output_tokens": 450,
+  "usage": {
+    "input_tokens": 17717,
+    "output_tokens": 450,
+    "estimated_cost_usd": 0.039934,
+    "latency_s": 4.3
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper addresses bearing fault diagnosis on a physical test bench and on the public Paderborn dataset, using an S-transform with a distilled MobileNetV3 and domain adaptation. It describes a hardware platform with an ARM Cortex-M4 microcontroller that performs diagnosis inference, and reports compressed-model size and inference time. The microcontroller deployment is described only briefly and its on-device results are not clearly separated from the GPU experiments, but the text still indicates embedded inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"ARM Cortex-M4 microcontroller (168 MHz, 1 MB Flash, 192 KB SRAM)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearings (6204 deep groove ball bearing on a test rig; Paderborn University bearing dataset)\",\"sensors\":\"accelerometer mounted on bearing housing (model NR)\",\"signals\":\"vibration (S-transform time-frequency images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

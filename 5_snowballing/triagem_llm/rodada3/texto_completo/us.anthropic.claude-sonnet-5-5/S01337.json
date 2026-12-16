@@ -1,0 +1,47 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper detects incipient inter-turn short-circuits in induction motors on a physical test bench, using DWT features and ML classifiers (SVM, KNN, OPF, MLP). Feature extraction and the SVM were implemented on an STM32F407 microcontroller, though the implementation details are outside the paper's scope. Validation used real bench data, and it is a peer-reviewed journal paper (Computers in Industry, 2021).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F407VGT6 microcontroller (168 MHz, 1 MB Flash, 192 kB RAM, FPU)",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase squirrel-cage induction motor (stator inter-turn short-circuit)",
+  "sensors": "100-turn search coil on the shaft measuring axial leakage flux; signal acquired with a Tektronix MSO4034B oscilloscope",
+  "signals": "voltage induced by axial leakage flux",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:30:06-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01337",
+  "title": "machine learning and multiresolution decomposition for embedded applications to detect short-circuit in induction motors",
+  "file": "S01337 - machine learning and multiresolution decomposition for embedded applications to detect short-circuit in induction motors.pdf",
+  "sections_status": "full_text",
+  "sections_used": [
+    "full_text"
+  ],
+  "chars_sent": 73579,
+  "truncated": false,
+  "input_tokens": 34604,
+  "output_tokens": 440,
+  "usage": {
+    "input_tokens": 34604,
+    "output_tokens": 440,
+    "estimated_cost_usd": 0.073608,
+    "latency_s": 3.5
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper detects incipient inter-turn short-circuits in induction motors on a physical test bench, using DWT features and ML classifiers (SVM, KNN, OPF, MLP). Feature extraction and the SVM were implemented on an STM32F407 microcontroller, though the implementation details are outside the paper's scope. Validation used real bench data, and it is a peer-reviewed journal paper (Computers in Industry, 2021).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F407VGT6 microcontroller (168 MHz, 1 MB Flash, 192 kB RAM, FPU)\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase squirrel-cage induction motor (stator inter-turn short-circuit)\",\"sensors\":\"100-turn search coil on the shaft measuring axial leakage flux; signal acquired with a Tektronix MSO4034B oscilloscope\",\"signals\":\"voltage induced by axial leakage flux\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

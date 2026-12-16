@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C2,C3 (NR)",
+  "justification": "Only a title was provided, with no abstract text. The title suggests an FPGA-based neural network for harmonic estimation in industrial power line monitoring, which implies industrial context and embedded hardware. Maintenance as the central focus (fault detection, diagnosis, or health monitoring) and actual AI implementation cannot be confirmed, because power quality monitoring is not necessarily maintenance. Under the strict rule, C2 and C3 NR leads to exclusion.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "NR",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial power line",
+  "sensors": "NR",
+  "signals": "voltage/current harmonics",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:12:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1452,
+  "output_tokens": 340,
+  "article_id": "S00555",
+  "doi": "10.1016/j.epsr.2013.01.011",
+  "title": "FPGA-based neural network harmonic estimation for continuous monitoring of the power line in industrial applications",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C2,C3 (NR)\",\"justification\":\"Only a title was provided, with no abstract text. The title suggests an FPGA-based neural network for harmonic estimation in industrial power line monitoring, which implies industrial context and embedded hardware. Maintenance as the central focus (fault detection, diagnosis, or health monitoring) and actual AI implementation cannot be confirmed, because power quality monitoring is not necessarily maintenance. Under the strict rule, C2 and C3 NR leads to exclusion.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"NR\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial power line\",\"sensors\":\"NR\",\"signals\":\"voltage/current harmonics\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

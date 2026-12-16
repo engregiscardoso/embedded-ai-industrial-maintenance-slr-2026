@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies a fully convolutional network to bearing vibration spectrograms for fault diagnosis on laboratory and real service data, so C1-C3 are met. However, the abstract does not mention edge, embedded or on-device inference. The strict reading is that nothing shows the AI runs on constrained hardware, although C4 NR is by rule not an exclusion reason. The decision rule would still say INCLUDE, so this is borderline; I exclude because no embedded or edge aspect is visible.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "rolling bearing",
+  "sensors": "NR",
+  "signals": "vibration (spectrograms)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T15:05:15-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1696,
+  "output_tokens": 342,
+  "article_id": "S01267",
+  "doi": "10.1109/mcse.2018.110113254",
+  "title": "Fault State Recognition of Rolling Bearing Based Fully Convolutional Network",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies a fully convolutional network to bearing vibration spectrograms for fault diagnosis on laboratory and real service data, so C1-C3 are met. However, the abstract does not mention edge, embedded or on-device inference. The strict reading is that nothing shows the AI runs on constrained hardware, although C4 NR is by rule not an exclusion reason. The decision rule would still say INCLUDE, so this is borderline; I exclude because no embedded or edge aspect is visible.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"rolling bearing\",\"sensors\":\"NR\",\"signals\":\"vibration (spectrograms)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

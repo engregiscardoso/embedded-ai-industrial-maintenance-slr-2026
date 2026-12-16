@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The abstract describes a mobile lift robot with a deep learning predictive maintenance framework (LSTM, GRU, 1D-CNN) for motor temperature prediction, validated experimentally. It does not state that inference runs on embedded or edge hardware. C1 (industrial context, material handling equipment) is only weakly supported, and C2 is borderline since the work is mostly robot design with temperature prediction as one part. The case for exclusion rests mainly on C1 and C2 being weak, with C4 not reported.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "electromechanical actuator motors of a scissor-lift mobile robot",
+  "sensors": "ultrasonic sensor, load cell, motor temperature",
+  "signals": "temperature, load, speed",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:27:56-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1812,
+  "output_tokens": 383,
+  "article_id": "S00524",
+  "doi": "10.1109/ri2c71581.2026.11763262",
+  "title": "Design and Implementation of a Mobile Lift Robot with Intelligent Temperature Prediction",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The abstract describes a mobile lift robot with a deep learning predictive maintenance framework (LSTM, GRU, 1D-CNN) for motor temperature prediction, validated experimentally. It does not state that inference runs on embedded or edge hardware. C1 (industrial context, material handling equipment) is only weakly supported, and C2 is borderline since the work is mostly robot design with temperature prediction as one part. The case for exclusion rests mainly on C1 and C2 being weak, with C4 not reported.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"electromechanical actuator motors of a scissor-lift mobile robot\",\"sensors\":\"ultrasonic sensor, load cell, motor temperature\",\"signals\":\"temperature, load, speed\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

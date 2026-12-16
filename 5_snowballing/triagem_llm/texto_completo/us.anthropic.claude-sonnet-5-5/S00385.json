@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Unsupervised anomaly detectors (LOF, OCSVM, IF) were run on a Raspberry Pi 4 using real sensor data from three-phase induction engines with induced faults (unbalanced load, bearing damage, stator short-circuit). The work targets fault detection for predictive maintenance and measures inference time and CPU/memory use on the edge device.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 4 Model B (BCM2711, 4 cores, 1.5 GHz, 4 GB RAM)",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction engines (motors) with induced faults",
+  "sensors": "temperature, accelerometer, gyroscope, microphone (models not given)",
+  "signals": "vibration, acoustic, temperature, gyroscope, processed with FFT/DWT/PCA",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:27:00-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00385",
+  "title": "evaluating machine learning algorithms for anomaly detection in industrial engines on edge devices",
+  "file": "S00385 - Evaluating Machine Learning Algorithms for Anomaly Detection in Industrial Engines on Edge Devices.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Experimental Methods",
+    "results: 3. Results",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 28120,
+  "truncated": false,
+  "input_tokens": 10942,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 10942,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.025954,
+    "latency_s": 2.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Unsupervised anomaly detectors (LOF, OCSVM, IF) were run on a Raspberry Pi 4 using real sensor data from three-phase induction engines with induced faults (unbalanced load, bearing damage, stator short-circuit). The work targets fault detection for predictive maintenance and measures inference time and CPU/memory use on the edge device.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"Raspberry Pi 4 Model B (BCM2711, 4 cores, 1.5 GHz, 4 GB RAM)\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction engines (motors) with induced faults\",\"sensors\":\"temperature, accelerometer, gyroscope, microphone (models not given)\",\"signals\":\"vibration, acoustic, temperature, gyroscope, processed with FFT/DWT/PCA\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

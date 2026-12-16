@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper implements an unsupervised data-driven PHM pipeline (RDE/AAD anomaly detection, ADP clustering for health-stage division, and SSM degradation modelling with RUL prediction) and evaluates it on real pressure signals collected from suction-cup components of an automatic machine in an industrial setting. Edge suitability is claimed due to low computational cost and online/streaming operation, but no actual constrained-hardware deployment is described.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "suction-cup rotating component of automatic machine",
+  "sensors": "pressure sensor",
+  "signals": "pressure",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T19:43:21-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "2011",
+  "title": "Unsupervised fault detection and prediction of remaining useful life for online prognostic health management of mechanical systems",
+  "file": "unsupervised fault detection and prediction of remaining useful life for online prognostic health management of mechanic.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methods",
+    "method: 3. The Proposed Methodology",
+    "results: 4. Results",
+    "conclusion: 5. Discussion and Conclusions"
+  ],
+  "chars_sent": 47224,
+  "truncated": false,
+  "input_tokens": 11293,
+  "output_tokens": 4346,
+  "usage": {
+    "input_tokens": 11293,
+    "output_tokens": 4346,
+    "estimated_cost_usd": 0.053528,
+    "latency_s": 43.6
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper implements an unsupervised data-driven PHM pipeline (RDE/AAD anomaly detection, ADP clustering for health-stage division, and SSM degradation modelling with RUL prediction) and evaluates it on real pressure signals collected from suction-cup components of an automatic machine in an industrial setting. Edge suitability is claimed due to low computational cost and online/streaming operation, but no actual constrained-hardware deployment is described.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"NR\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"suction-cup rotating component of automatic machine\",\n  \"sensors\": \"pressure sensor\",\n  \"signals\": \"pressure\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

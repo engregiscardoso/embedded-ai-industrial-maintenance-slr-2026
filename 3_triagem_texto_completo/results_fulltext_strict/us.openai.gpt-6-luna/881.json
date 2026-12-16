@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4 (MET); C5,C6 (NR)",
+  "justification": "The study evaluates implemented XGBoost and Random Forest models for predictive maintenance on industrial-process and turbofan-engine benchmark datasets. Inference is performed locally on a MacBook configured to emulate an edge device; the text does not explicitly establish the datasets’ real-versus-simulated origin or peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "MacBook (8-core CPU, 8 GB RAM), configured to emulate an edge device",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "Industrial processes; NASA C-MAPSS turbofan engines",
+  "sensors": "AI4I process variables include temperature, speed, and torque; C-MAPSS has 21 sensor channels; sensor models NR",
+  "signals": "Temperature, speed, torque, and 21 C-MAPSS sensor channels",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:05:40-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "881",
+  "title": "lightweight edge-oriented predictive maintenance with xgboost and random forest across industrial and aerospace systems",
+  "file": "Lightweight_Edge-Oriented_Predictive_Maintenance_with_XGBoost_and_Random_Forest_Across_Industrial_and_Aerospace_Systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTS AND RESULTS",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 13938,
+  "truncated": false,
+  "input_tokens": 4615,
+  "output_tokens": 754,
+  "usage": {
+    "input_tokens": 4615,
+    "output_tokens": 754,
+    "estimated_cost_usd": 0.000839,
+    "latency_s": 6.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4 (MET); C5,C6 (NR)\",\"justification\":\"The study evaluates implemented XGBoost and Random Forest models for predictive maintenance on industrial-process and turbofan-engine benchmark datasets. Inference is performed locally on a MacBook configured to emulate an edge device; the text does not explicitly establish the datasets’ real-versus-simulated origin or peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"MacBook (8-core CPU, 8 GB RAM), configured to emulate an edge device\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"Industrial processes; NASA C-MAPSS turbofan engines\",\"sensors\":\"AI4I process variables include temperature, speed, and torque; C-MAPSS has 21 sensor channels; sensor models NR\",\"signals\":\"Temperature, speed, torque, and 21 C-MAPSS sensor channels\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

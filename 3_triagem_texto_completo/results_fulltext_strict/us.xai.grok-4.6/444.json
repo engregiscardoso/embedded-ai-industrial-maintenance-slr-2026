@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The architecture explicitly routes ADXL345/ESP32 data via MQTT to a PC-hosted broker where a Python subscriber performs FFT feature extraction and Random Forest inference; the microcontroller performs only acquisition and transmission. Inference therefore does not run on embedded or resource-constrained edge hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "ESP32 (sensing/MQTT only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "DTY machine spindles",
+  "sensors": "ADXL345 accelerometer",
+  "signals": "vibration (triaxial acceleration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:33:59-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "444",
+  "title": "smart vibration sensing and predictive analytics for intelligent textile manufacturing: an iot-edge and machine learning method",
+  "file": "smart vibration sensing and predictive analytics for intelligent textile manufacturing an iot-edge and machine learning .pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Methods",
+    "results: 3. Results and Discussion",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 35835,
+  "truncated": false,
+  "input_tokens": 8354,
+  "output_tokens": 6028,
+  "usage": {
+    "input_tokens": 8354,
+    "output_tokens": 6028,
+    "estimated_cost_usd": 0.058164,
+    "latency_s": 47.7
+  },
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C4\",\n  \"justification\": \"The architecture explicitly routes ADXL345/ESP32 data via MQTT to a PC-hosted broker where a Python subscriber performs FFT feature extraction and Random Forest inference; the microcontroller performs only acquisition and transmission. Inference therefore does not run on embedded or resource-constrained edge hardware.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NOT_MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"ESP32 (sensing/MQTT only)\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"workstation\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"DTY machine spindles\",\n  \"sensors\": \"ADXL345 accelerometer\",\n  \"signals\": \"vibration (triaxial acceleration)\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

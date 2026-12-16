@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial and maintenance-focused (C1, C2 met). It implements ML models (GAN, LSTM, Prophet, Q-learning) on real public datasets (XJTU-SY, AI4I, C-MAPSS). The abstract mentions no edge, embedded, or on-device deployment. The digital twin and virtual command layer are simulated, so there is no evidence of resource-constrained inference. Under the strict reading, the embedded/edge component is absent, though C4 is only NR and the decision rule alone would not exclude it. Judged strictly for an Embedded/Edge AI review, it is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearings (XJTU-SY), turbofan engines (C-MAPSS), generic machines (AI4I)",
+  "sensors": "NR",
+  "signals": "vibration, multivariate sensor data",
+  "maintenance_type": "BOTH",
+  "prompt": "strict",
+  "date": "2026-11-26T15:00:21-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1977,
+  "output_tokens": 414,
+  "article_id": "379",
+  "doi": "10.1109/FMLDS67896.2025.00039",
+  "title": "unified predictive maintenance with generative anomaly injection, rl scheduling in data-driven digital twins",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial and maintenance-focused (C1, C2 met). It implements ML models (GAN, LSTM, Prophet, Q-learning) on real public datasets (XJTU-SY, AI4I, C-MAPSS). The abstract mentions no edge, embedded, or on-device deployment. The digital twin and virtual command layer are simulated, so there is no evidence of resource-constrained inference. Under the strict reading, the embedded/edge component is absent, though C4 is only NR and the decision rule alone would not exclude it. Judged strictly for an Embedded/Edge AI review, it is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"bearings (XJTU-SY), turbofan engines (C-MAPSS), generic machines (AI4I)\",\"sensors\":\"NR\",\"signals\":\"vibration, multivariate sensor data\",\"maintenance_type\":\"BOTH\"}"
+}

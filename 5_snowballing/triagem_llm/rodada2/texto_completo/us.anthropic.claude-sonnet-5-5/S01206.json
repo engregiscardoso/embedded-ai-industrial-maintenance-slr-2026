@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5",
+  "justification": "Real production data from a steel extrusion machine hydraulic valve are used with RNN/LSTM/GRU/TCN/MS-TCN for leakage detection and health monitoring. The algorithm is designed for edge-layer deployment, and FLOPs and inference latency are assessed against real-time constraints. Inference was only measured on a laptop CPU, not on an edge device, but C4 is accepted as the text indicates edge deployment. The text does not state the venue, so C6 is not reported.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (latency measured on Intel Core i5-1245U laptop CPU, 16 GB RAM, no GPU; edge deployment only claimed)",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "two-stage proportional hydraulic cartridge valve in a steel tube extrusion press",
+  "sensors": "NR (poppet position x(t) and control signals Vin, Vout)",
+  "signals": "valve control voltages and poppet position (time series)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:56:32-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01206",
+  "title": "recurrent and convolutional temporal neural networks for state detection of a hydraulic valve in the steel industry",
+  "file": "S01206 - recurrent and convolutional temporal neural networks for state detection of a hydraulic valve in the steel industry.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. MODELLING",
+    "method: IV. DATA PROCESSING AND FEATURE EXTRACTION",
+    "results: VI. DISCUSSION"
+  ],
+  "chars_sent": 32699,
+  "truncated": false,
+  "input_tokens": 13607,
+  "output_tokens": 449,
+  "usage": {
+    "input_tokens": 13607,
+    "output_tokens": 449,
+    "estimated_cost_usd": 0.031704,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5\",\"justification\":\"Real production data from a steel extrusion machine hydraulic valve are used with RNN/LSTM/GRU/TCN/MS-TCN for leakage detection and health monitoring. The algorithm is designed for edge-layer deployment, and FLOPs and inference latency are assessed against real-time constraints. Inference was only measured on a laptop CPU, not on an edge device, but C4 is accepted as the text indicates edge deployment. The text does not state the venue, so C6 is not reported.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (latency measured on Intel Core i5-1245U laptop CPU, 16 GB RAM, no GPU; edge deployment only claimed)\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"two-stage proportional hydraulic cartridge valve in a steel tube extrusion press\",\"sensors\":\"NR (poppet position x(t) and control signals Vin, Vout)\",\"signals\":\"valve control voltages and poppet position (time series)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

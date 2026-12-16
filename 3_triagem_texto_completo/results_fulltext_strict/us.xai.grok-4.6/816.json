@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper focuses on predictive maintenance of oil-and-gas industrial assets (MOL pump on a production platform) and reports training and evaluation of a GRU (plus LSTM/CNN baselines) on a three-month multivariate sensor dataset. Edge/cloud pipelines and edge computing are explicitly part of the described architecture, with no statement that inference occurs only in the cloud.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "MOL pump",
+  "sensors": "vibration (RMS), bearing temperature, motor current, discharge pressure, flow rate",
+  "signals": "vibration, temperature, current, pressure, flow",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T17:29:43-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "816",
+  "title": "maintenance 5.0: iot-enabled smart maintenance systems in oil & gas",
+  "file": "Maintenance_5.0_IoT-Enabled_Smart_Maintenance_Systems_in_Oil_amp_Gas.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 27703,
+  "truncated": false,
+  "input_tokens": 6713,
+  "output_tokens": 4270,
+  "usage": {
+    "input_tokens": 6713,
+    "output_tokens": 4270,
+    "estimated_cost_usd": 0.042951,
+    "latency_s": 37.2
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper focuses on predictive maintenance of oil-and-gas industrial assets (MOL pump on a production platform) and reports training and evaluation of a GRU (plus LSTM/CNN baselines) on a three-month multivariate sensor dataset. Edge/cloud pipelines and edge computing are explicitly part of the described architecture, with no statement that inference occurs only in the cloud.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"MET\",\n    \"C5\": \"MET\",\n    \"C6\": \"MET\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"MOL pump\",\n  \"sensors\": \"vibration (RMS), bearing temperature, motor current, discharge pressure, flow rate\",\n  \"signals\": \"vibration, temperature, current, pressure, flow\",\n  \"maintenance_type\": \"BOTH\"\n}"
+}

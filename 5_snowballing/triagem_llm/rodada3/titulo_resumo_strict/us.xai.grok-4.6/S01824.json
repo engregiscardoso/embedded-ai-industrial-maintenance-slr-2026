@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The paper targets lightweight bearing fault diagnosis for edge devices, implements XGBoost feature selection plus CNN-to-MLP knowledge distillation, and reports accuracy, size and latency on the real CWRU and SEU bearing datasets. C1–C3 are therefore visible in the abstract; C4 is indicated by the edge-device framing and deployment metrics, and C5–C6 are not violated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "bearing",
+  "sensors": "NR",
+  "signals": "raw waveform, time-domain, frequency-domain, wavelet-packet",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-11T19:23:44-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1191,
+  "output_tokens": 2267,
+  "article_id": "S01824",
+  "doi": "10.1109/iscme72045.2026.11782460",
+  "title": "Task-Adaptive Feature Selection and Knowledge Distillation for Lightweight Bearing Fault Diagnosis",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The paper targets lightweight bearing fault diagnosis for edge devices, implements XGBoost feature selection plus CNN-to-MLP knowledge distillation, and reports accuracy, size and latency on the real CWRU and SEU bearing datasets. C1–C3 are therefore visible in the abstract; C4 is indicated by the edge-device framing and deployment metrics, and C5–C6 are not violated.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"edge\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"bearing\",\n  \"sensors\": \"NR\",\n  \"signals\": \"raw waveform, time-domain, frequency-domain, wavelet-packet\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study clearly meets C1, C2 and C3: it uses decision trees and MLPs to diagnose stator short-circuits in induction motors, tested experimentally. The abstract does not say that inference runs on embedded or edge hardware. 'Online' tests are mentioned but not tied to constrained hardware. Under the decision rule NR in C4 is not an exclusion reason, so this is borderline, but the embedded/edge focus of the review is not evidenced and I am being strict.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "three-phase induction motor",
+  "sensors": "NR",
+  "signals": "stator current",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:13:52-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1644,
+  "output_tokens": 334,
+  "article_id": "S00574",
+  "doi": "10.1109/tie.2018.2840983",
+  "title": "Stator Short-Circuit Diagnosis in Induction Motors Using Mutual Information and Intelligent Systems",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study clearly meets C1, C2 and C3: it uses decision trees and MLPs to diagnose stator short-circuits in induction motors, tested experimentally. The abstract does not say that inference runs on embedded or edge hardware. 'Online' tests are mentioned but not tied to constrained hardware. Under the decision rule NR in C4 is not an exclusion reason, so this is borderline, but the embedded/edge focus of the review is not evidenced and I am being strict.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"three-phase induction motor\",\"sensors\":\"NR\",\"signals\":\"stator current\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

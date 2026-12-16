@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper evaluates a federated learning framework on an Industry 4.0 predictive-maintenance use case (RUL estimation of engines) that implements MLP/DNN models; the described architecture places local training and verification on on-premise edge devices and edge servers, and validation uses public benchmark data sets.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "edge",
+  "data_origin": "real public",
+  "monitored_equipment": "engine",
+  "sensors": "various sensors",
+  "signals": "time-series",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T18:09:16-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "article_id": "1165",
+  "title": "blockchain-based decentralized model aggregation for cross-silo federated learning in industry 4.0",
+  "file": "Blockchain-Based Decentralized Model Aggregation for Cross-Silo Federated Learning in Industry 4.0.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. FOUNDATIONS",
+    "method: IV. SYSTEM ARCHITECTURE",
+    "method: V. PROPOSED FRAMEWORK",
+    "results: VI. PERFORMANCE EVALUATION",
+    "conclusion: VII. CONCLUSION"
+  ],
+  "chars_sent": 56280,
+  "truncated": false,
+  "input_tokens": 13555,
+  "output_tokens": 5376,
+  "usage": {
+    "input_tokens": 13555,
+    "output_tokens": 5376,
+    "estimated_cost_usd": 0.065303,
+    "latency_s": 46.7
+  },
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3,C4,C5,C6\",\n  \"justification\": \"The paper evaluates a federated learning framework on an Industry 4.0 predictive-maintenance use case (RUL estimation of engines) that implements MLP/DNN models; the described architecture places local training and verification on on-premise edge devices and edge servers, and validation uses public benchmark data sets.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"MET\"},\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"edge\",\n  \"data_origin\": \"real public\",\n  \"monitored_equipment\": \"engine\",\n  \"sensors\": \"various sensors\",\n  \"signals\": \"time-series\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

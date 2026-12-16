@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is a gear fault diagnosis (maintenance) paper with implemented CNN models and data from a real experimental bench, so C1, C2, C3 and C5 are met. However, the model is only made lightweight (FLOPs and memory reduced) and its inference time is measured on a GeForce RTX 3070 GPU workstation. It is never deployed or run on an embedded or edge device, so deployment on constrained hardware is not demonstrated; embedded deployment is only motivation. C4 is therefore treated as not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (inference timing on RTX 3070 GPU only)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "parallel shaft gear transmission (pinion gear) on a manipulator rotation test platform",
+  "sensors": "four vibration sensors (models NR), 20 kHz sampling",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:43:20-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00670",
+  "title": "a lightweight gear fault diagnosis method based on attention mechanism and multilayer fusion network",
+  "file": "S00670 - a lightweight gear fault diagnosis method based on attention mechanism and multilayer fusion network.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PROPOSED METHOD",
+    "results: III. EXPERIMENTAL VALIDATION AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 37105,
+  "truncated": false,
+  "input_tokens": 14850,
+  "output_tokens": 407,
+  "usage": {
+    "input_tokens": 14850,
+    "output_tokens": 407,
+    "estimated_cost_usd": 0.03377,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is a gear fault diagnosis (maintenance) paper with implemented CNN models and data from a real experimental bench, so C1, C2, C3 and C5 are met. However, the model is only made lightweight (FLOPs and memory reduced) and its inference time is measured on a GeForce RTX 3070 GPU workstation. It is never deployed or run on an embedded or edge device, so deployment on constrained hardware is not demonstrated; embedded deployment is only motivation. C4 is therefore treated as not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (inference timing on RTX 3070 GPU only)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"parallel shaft gear transmission (pinion gear) on a manipulator rotation test platform\",\"sensors\":\"four vibration sensors (models NR), 20 kHz sampling\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

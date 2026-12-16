@@ -1,0 +1,53 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The paper implements an MFCC+CNN bearing fault diagnosis system on a Pynq-Z2 FPGA with an Intel NCS2 accelerator, so inference runs locally on edge hardware (<40 ms). It is validated on the real CWRU bench dataset and demonstrated in an IIoT application, and it was published in a peer-reviewed journal (Arab. J. Sci. Eng. 2024).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Pynq-Z2 (Zynq-7020 FPGA) with Intel NCS2 (Movidius Myriad X VPU); Nexys A7 sensor node",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling bearings in rotating machinery (CWRU test bench, SKF 6205)",
+  "sensors": "accelerometer (CWRU drive-end); nRF24L01+ wireless link in the IIoT test",
+  "signals": "vibration (converted to MFCC 2D images)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:42-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1819",
+  "title": "Design and Hardware Implementation of an Intelligent Industrial IoT Edge Device for Bearing Monitoring and Fault Diagnosis",
+  "file": "design and hardware implementation of an intelligent industrial iot edge device for bearing monitoring and fault diagnos.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 The MFCC for 2D Features Representation",
+    "method: 4 Modelling and Testing of the Proposed CNN",
+    "method: 5 Hardware Design and Implementation",
+    "results: 6 Experimental Test and Validation",
+    "conclusion: 7 Conclusion"
+  ],
+  "chars_sent": 43995,
+  "truncated": false,
+  "input_tokens": 16391,
+  "output_tokens": 446,
+  "usage": {
+    "input_tokens": 16391,
+    "output_tokens": 446,
+    "estimated_cost_usd": 0.037242,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The paper implements an MFCC+CNN bearing fault diagnosis system on a Pynq-Z2 FPGA with an Intel NCS2 accelerator, so inference runs locally on edge hardware (<40 ms). It is validated on the real CWRU bench dataset and demonstrated in an IIoT application, and it was published in a peer-reviewed journal (Arab. J. Sci. Eng. 2024).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Pynq-Z2 (Zynq-7020 FPGA) with Intel NCS2 (Movidius Myriad X VPU); Nexys A7 sensor node\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling bearings in rotating machinery (CWRU test bench, SKF 6205)\",\"sensors\":\"accelerometer (CWRU drive-end); nRF24L01+ wireless link in the IIoT test\",\"signals\":\"vibration (converted to MFCC 2D images)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

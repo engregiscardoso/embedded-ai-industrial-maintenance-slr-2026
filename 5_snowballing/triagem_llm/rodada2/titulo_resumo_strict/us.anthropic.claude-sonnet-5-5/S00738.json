@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study applies ML (Random Forest, SVR, Linear Regression) to vibration and electrical signals from induction motors for predictive maintenance in an industrial context. The abstract never mentions edge or embedded deployment; real-time monitoring is named only as future work. Under the decision rule, an NR on C4 alone is not grounds for exclusion, so the INCLUDE rule would apply. However, nothing in the abstract points to embedded inference, and I judged this too weak to include under strict review.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "three-phase induction motor",
+  "sensors": "NR",
+  "signals": "vibration, electrical",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:21:34-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1806,
+  "output_tokens": 341,
+  "article_id": "S00738",
+  "doi": "10.1109/icces67310.2025.11336269",
+  "title": "Predictive Maintenance of Induction Motors through Vibration Analysis using Machine Learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study applies ML (Random Forest, SVR, Linear Regression) to vibration and electrical signals from induction motors for predictive maintenance in an industrial context. The abstract never mentions edge or embedded deployment; real-time monitoring is named only as future work. Under the decision rule, an NR on C4 alone is not grounds for exclusion, so the INCLUDE rule would apply. However, nothing in the abstract points to embedded inference, and I judged this too weak to include under strict review.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"three-phase induction motor\",\"sensors\":\"NR\",\"signals\":\"vibration, electrical\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

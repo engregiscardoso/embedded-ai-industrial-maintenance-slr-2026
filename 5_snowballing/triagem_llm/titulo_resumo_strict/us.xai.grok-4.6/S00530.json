@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1",
+  "justification": "The application is predictive maintenance of university computer laboratory PCs (educational/IT assets), not industry, manufacturing, IIoT, or industrial machines/equipment. C2 and C3 are met (ensemble ML for health-risk classification with real-lab evaluation), and C4 is indicated via Raspberry Pi 5 edge computing.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Raspberry Pi 5",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "university computer laboratories",
+  "monitored_equipment": "university laboratory computers",
+  "sensors": "AC voltage, temperature, humidity, PM2.5; plus age, failure history, utilization and error logs",
+  "signals": "voltage, temperature, humidity, PM2.5, utilization, error logs",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T16:00:15-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1255,
+  "output_tokens": 2511,
+  "article_id": "S00530",
+  "doi": "10.1922/comdem.v4i1.19132",
+  "title": "An Explainable Ensemble Machine Learning Framework for Sustainable IoT-based Predictive Maintenance of University Computer Systems",
+  "raw_response": "{\"decision\": \"EXCLUDE\",\n \"criterion\": \"C1\",\n \"justification\": \"The application is predictive maintenance of university computer laboratory PCs (educational/IT assets), not industry, manufacturing, IIoT, or industrial machines/equipment. C2 and C3 are met (ensemble ML for health-risk classification with real-lab evaluation), and C4 is indicated via Raspberry Pi 5 edge computing.\",\n \"criteria_status\": {\"C1\": \"NOT_MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n \"embedded_hardware\": \"Raspberry Pi 5\",\n \"inference_location\": \"edge\",\n \"training_location\": \"NR\",\n \"data_origin\": \"university computer laboratories\",\n \"monitored_equipment\": \"university laboratory computers\",\n \"sensors\": \"AC voltage, temperature, humidity, PM2.5; plus age, failure history, utilization and error logs\",\n \"signals\": \"voltage, temperature, humidity, PM2.5, utilization, error logs\",\n \"maintenance_type\": \"PREDICTIVE\"}"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study mines association rules (Apriori in Python) on the C-MAPSS turbojet dataset to predict RUL, which meets C1-C3. The text does not report any embedded or edge deployment; the focus is on enhancing CMMS software. C4 is therefore not demonstrated, and the work is run on a workstation with a simulated dataset, so C5 is also questionable.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "turbojet engines (C-MAPSS FD001)",
+  "sensors": "21 simulated sensor channels (C-MAPSS)",
+  "signals": "multivariate sensor data (temperature, pressure, etc.) plus operational parameters",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:51:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1147",
+  "title": "improving existing cmms software packages using association rules",
+  "file": "improving existing cmms software packages using association rules.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. INTRODUCTION",
+    "method: 3. PRINCIPLES AND OBJECTIVES",
+    "results: 4. APPROACH DESCRIPTION AND EXPERIMENTAL RESULTS",
+    "conclusion: 5. CONCLUSIONS"
+  ],
+  "chars_sent": 28201,
+  "truncated": false,
+  "input_tokens": 12339,
+  "output_tokens": 355,
+  "usage": {
+    "input_tokens": 12339,
+    "output_tokens": 355,
+    "estimated_cost_usd": 0.028228,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study mines association rules (Apriori in Python) on the C-MAPSS turbojet dataset to predict RUL, which meets C1-C3. The text does not report any embedded or edge deployment; the focus is on enhancing CMMS software. C4 is therefore not demonstrated, and the work is run on a workstation with a simulated dataset, so C5 is also questionable.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"turbojet engines (C-MAPSS FD001)\",\"sensors\":\"21 simulated sensor channels (C-MAPSS)\",\"signals\":\"multivariate sensor data (temperature, pressure, etc.) plus operational parameters\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

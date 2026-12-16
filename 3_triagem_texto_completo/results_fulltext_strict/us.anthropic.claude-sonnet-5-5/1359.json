@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3 (NR), C4 (NR)",
+  "justification": "The abstract claims CNN classification and a real-time embedded implementation. The reported results are only frequency-domain analyses (spectra and envelope analysis) of outer race faults on a real test bench, with no trained ML/CNN model or edge inference shown. Edge-cloud deployment is listed as future work, so C3 is not demonstrated in the text.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NR",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR (CompactRIO 9039 used for data acquisition; no AI inference shown on it)",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "Dahlander induction motor bearings (cooling fan motor of a train traction chain)",
+  "sensors": "microphones (three, professional quality); mobile phone microphone for comparison; CompactRIO acquisition",
+  "signals": "acoustic (also vibration, current and power frequencies listed)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:56:18-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1359",
+  "title": "Microphone Array-Driven Acoustic Emission Analysis for Advanced Bearing Fault Detection",
+  "file": "microphone array-driven acoustic emission analysis for advanced bearing fault detection.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: II. RELIABLE DATA FOR BEARIG FAULT DETECTION",
+    "method: III. CHARACTERISTIC FREQUENCIES OF THE VIBRATION SIGNALS",
+    "results: Microphone Array-Driven Acoustic Emission Analysis for Advanced Bearing Fault Detection",
+    "results: V. INDICATOR EVALUATION METHODS FOR FAULT DETECTION IN FREQUENCY DOMAIN",
+    "conclusion: VI. CONCLUSION"
+  ],
+  "chars_sent": 19968,
+  "truncated": false,
+  "input_tokens": 9254,
+  "output_tokens": 396,
+  "usage": {
+    "input_tokens": 9254,
+    "output_tokens": 396,
+    "estimated_cost_usd": 0.022468,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3 (NR), C4 (NR)\",\"justification\":\"The abstract claims CNN classification and a real-time embedded implementation. The reported results are only frequency-domain analyses (spectra and envelope analysis) of outer race faults on a real test bench, with no trained ML/CNN model or edge inference shown. Edge-cloud deployment is listed as future work, so C3 is not demonstrated in the text.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NR\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR (CompactRIO 9039 used for data acquisition; no AI inference shown on it)\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Dahlander induction motor bearings (cooling fan motor of a train traction chain)\",\"sensors\":\"microphones (three, professional quality); mobile phone microphone for comparison; CompactRIO acquisition\",\"signals\":\"acoustic (also vibration, current and power frequencies listed)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

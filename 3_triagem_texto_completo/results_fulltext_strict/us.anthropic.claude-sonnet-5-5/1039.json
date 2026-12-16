@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is about predictive maintenance in shipping and uses real maritime datasets with FCNN/LSTM models in federated learning (C1, C2, C3 met). However, all FL training and inference were simulated on a single personal PC (Intel i7, TensorFlow Federated), with no embedded or edge hardware deployment. The 'edge' agents exist only as a conceptual FL participant abstraction. Inference on constrained hardware is therefore not shown, and the text indicates simulation only.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (simulations on a personal PC, Intel i7-11800H, 32 GB RAM)",
+  "inference_location": "workstation (simulated FL; edge only conceptual)",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "naval propulsion gas turbine, ship main engine, ship main engine propulsion power/fuel consumption",
+  "sensors": "NR",
+  "signals": "engine/gas turbine operational parameters (rpm, torque, pressures, temperatures), AIS and weather data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:50:28-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1039",
+  "title": "federated learning-aided prognostics in the shipping 4.0: principles, workflow, and use cases",
+  "file": "federated learning-aided prognostics in the shipping 40 principles workflow and use cases.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. PREDICTIVE MAINTENANCE IN SHIPPING 4.0",
+    "method: III. METHODOLOGY AND USE CASES",
+    "results: IV. RESULTS AND PERFORMANCE EVALUATION",
+    "conclusion: V. CONCLUSION AND FUTURE DIRECTIONS"
+  ],
+  "chars_sent": 71595,
+  "truncated": false,
+  "input_tokens": 26119,
+  "output_tokens": 443,
+  "usage": {
+    "input_tokens": 26119,
+    "output_tokens": 443,
+    "estimated_cost_usd": 0.056668,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is about predictive maintenance in shipping and uses real maritime datasets with FCNN/LSTM models in federated learning (C1, C2, C3 met). However, all FL training and inference were simulated on a single personal PC (Intel i7, TensorFlow Federated), with no embedded or edge hardware deployment. The 'edge' agents exist only as a conceptual FL participant abstraction. Inference on constrained hardware is therefore not shown, and the text indicates simulation only.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (simulations on a personal PC, Intel i7-11800H, 32 GB RAM)\",\"inference_location\":\"workstation (simulated FL; edge only conceptual)\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"naval propulsion gas turbine, ship main engine, ship main engine propulsion power/fuel consumption\",\"sensors\":\"NR\",\"signals\":\"engine/gas turbine operational parameters (rpm, torque, pressures, temperatures), AIS and weather data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "Bearing fault detection in PMSMs for industrial use, with ML models (XGBoost, LightGBM, CatBoost) trained and evaluated on the Paderborn bearing dataset of real data. An edge-fog-cloud architecture is proposed with an edge-based solution, and LightGBM is chosen as suited for edge computing. Actual on-device deployment is not explicit, so C4 is only weakly supported, but it is not NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "PMSM bearings (Paderborn University bearing dataset)",
+  "sensors": "motor current sensor",
+  "signals": "motor current (FFT, Hilbert envelope)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:31:13-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1922,
+  "output_tokens": 360,
+  "article_id": "S00959",
+  "doi": "10.3390/machines13050357",
+  "title": "Streamlined Bearing Fault Detection Using Artificial Intelligence in Permanent Magnet Synchronous Motors",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"Bearing fault detection in PMSMs for industrial use, with ML models (XGBoost, LightGBM, CatBoost) trained and evaluated on the Paderborn bearing dataset of real data. An edge-fog-cloud architecture is proposed with an edge-based solution, and LightGBM is chosen as suited for edge computing. Actual on-device deployment is not explicit, so C4 is only weakly supported, but it is not NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"PMSM bearings (Paderborn University bearing dataset)\",\"sensors\":\"motor current sensor\",\"signals\":\"motor current (FFT, Hilbert envelope)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

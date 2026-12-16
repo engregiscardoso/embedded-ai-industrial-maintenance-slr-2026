@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4,C5",
+  "justification": "The study addresses construction/civil infrastructure (a structural beam in a BIM-IoT setting), not an industrial machine or manufacturing context. ML models (RF, XGBoost) were trained and validated only on synthetic data from a physics model, and no embedded or edge inference is described; it runs in a Python workstation environment.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "simulated",
+  "monitored_equipment": "structural steel beam (construction asset)",
+  "sensors": "NR (humidity, temperature, load assumed from IoT sensors, not used)",
+  "signals": "humidity, temperature, load (synthetic)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:41:25-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "463",
+  "title": "a hybrid physical-machine learning framework for predictive inspection scheduling in integrated bim-iot environments",
+  "file": "a hybrid physical-machine learning framework for predictive inspection scheduling in integrated bim-iot environments.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Research Objectives",
+    "method: 4. Materials and methods",
+    "method: 5. Experiments Preparation",
+    "results: 6. Results and discussion",
+    "conclusion: 7. Conclusions"
+  ],
+  "chars_sent": 25094,
+  "truncated": false,
+  "input_tokens": 10536,
+  "output_tokens": 337,
+  "usage": {
+    "input_tokens": 10536,
+    "output_tokens": 337,
+    "estimated_cost_usd": 0.024442,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4,C5\",\"justification\":\"The study addresses construction/civil infrastructure (a structural beam in a BIM-IoT setting), not an industrial machine or manufacturing context. ML models (RF, XGBoost) were trained and validated only on synthetic data from a physics model, and no embedded or edge inference is described; it runs in a Python workstation environment.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"simulated\",\"monitored_equipment\":\"structural steel beam (construction asset)\",\"sensors\":\"NR (humidity, temperature, load assumed from IoT sensors, not used)\",\"signals\":\"humidity, temperature, load (synthetic)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

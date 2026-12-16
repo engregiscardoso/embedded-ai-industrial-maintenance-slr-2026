@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study addresses predictive maintenance in IIoT and uses LSTM and Transformer models on NASA C-MAPSS. The abstract never says inference runs on embedded or edge hardware. The focus is observability tooling (Grafana, Prometheus, mltrace) for ML pipelines, which points to server-side infrastructure. Under the strict reading, the edge deployment requirement is not shown, so C4 is not demonstrated and the paper is excluded.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "turbofan engines (NASA C-MAPSS)",
+  "sensors": "NR",
+  "signals": "multivariate sensor time series (C-MAPSS)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:06:02-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 2054,
+  "output_tokens": 347,
+  "article_id": "520",
+  "doi": "10.1142/S0218126625420022",
+  "title": "dynamic observability for automated ml pipelines in predictive maintenance for industrial iot",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study addresses predictive maintenance in IIoT and uses LSTM and Transformer models on NASA C-MAPSS. The abstract never says inference runs on embedded or edge hardware. The focus is observability tooling (Grafana, Prometheus, mltrace) for ML pipelines, which points to server-side infrastructure. Under the strict reading, the edge deployment requirement is not shown, so C4 is not demonstrated and the paper is excluded.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"turbofan engines (NASA C-MAPSS)\",\"sensors\":\"NR\",\"signals\":\"multivariate sensor time series (C-MAPSS)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

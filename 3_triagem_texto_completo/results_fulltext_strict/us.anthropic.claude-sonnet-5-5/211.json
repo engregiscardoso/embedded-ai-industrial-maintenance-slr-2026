@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C3,C4",
+  "justification": "This is a concept paper. The edge device (FPGA+NPU) and the multimodal model are proposed and discussed but not built or deployed. The only evaluation is the PD branch, tested on an open dataset (reported from [10]), with no demonstrated inference on embedded hardware. The AI is not shown to be implemented on an edge device, so the core of the review is not met.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "NOT_MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "Proposed SoC + FPGA + NPU (conceptual, not implemented)",
+  "inference_location": "edge",
+  "training_location": "cloud",
+  "data_origin": "real public",
+  "monitored_equipment": "Gas-insulated distribution switchgear (partial discharges) and power transmission line towers",
+  "sensors": "Piezoelectric acoustic transducer, HFCT/UHF/TEV sensors, dielectrometric electrode (no models given)",
+  "signals": "Acoustic emission/ultrasound, electromagnetic pulses (PRPD), dielectric parameters (εr, σ)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:37:51-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "211",
+  "title": "integrated intelligent monitoring of electric power facilities based on multimodal signals and edge ai",
+  "file": "Integrated_Intelligent_Monitoring_of_Electric_Power_Facilities_Based_on_Multimodal_Signals_and_Edge_AI.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: II. PHYSICAL AND INFORMATIONAL FOUNDATIONS OF ACOUSTIC-DIELECTROMETRIC MONITORING",
+    "method: III. OVERVIEW OF SOLUTIONS AND PROPOSED APPROACH POSITIONING",
+    "method: IV. INTELLIGENT DEVICE CONCEPT AND APPLICATION MODES",
+    "method: VI. MULTIMODAL MODEL AND QUALITY ASSESSMENT",
+    "method: VII. INTEGRATION INTO ENERGY GRID INFRASTRUCTURE"
+  ],
+  "chars_sent": 29105,
+  "truncated": false,
+  "input_tokens": 10791,
+  "output_tokens": 431,
+  "usage": {
+    "input_tokens": 10791,
+    "output_tokens": 431,
+    "estimated_cost_usd": 0.025892,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C3,C4\",\"justification\":\"This is a concept paper. The edge device (FPGA+NPU) and the multimodal model are proposed and discussed but not built or deployed. The only evaluation is the PD branch, tested on an open dataset (reported from [10]), with no demonstrated inference on embedded hardware. The AI is not shown to be implemented on an edge device, so the core of the review is not met.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"NOT_MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"Proposed SoC + FPGA + NPU (conceptual, not implemented)\",\"inference_location\":\"edge\",\"training_location\":\"cloud\",\"data_origin\":\"real public\",\"monitored_equipment\":\"Gas-insulated distribution switchgear (partial discharges) and power transmission line towers\",\"sensors\":\"Piezoelectric acoustic transducer, HFCT/UHF/TEV sensors, dielectrometric electrode (no models given)\",\"signals\":\"Acoustic emission/ultrasound, electromagnetic pulses (PRPD), dielectric parameters (εr, σ)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study is industrial (CNC lathe) and maintenance-focused, and it implements Random Forest on real current data (C1, C2, C3, C5 met). However, the sensor only acquires data and sends it over Wi-Fi. The model is serialized (.pkl) and served through a Python backend feeding a Laravel web dashboard, so inference runs on a server and not on an edge or embedded device, which makes C4 NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "CNC lathe (OKUMA, DMU60, MORI machines) at ATMI IGI Center",
+  "sensors": "DC Signal Isolator 50 A current sensor",
+  "signals": "electric current (ampere), machine status, duration, timestamp",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:55:03-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01154",
+  "title": "analisis predictive maintenance mesin produksi di atmi igi center menggunakan metode random forest",
+  "file": "S01154 - analisis predictive maintenance mesin produksi di atmi igi center menggunakan metode random forest.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: (text before the first heading)",
+    "method: 1. PENDAHULUAN",
+    "method: 2. TINJAUAN PUSTAKA",
+    "method: 3. METODE PENELITIAN",
+    "method: 4. HASIL DAN PEMBAHASAN",
+    "method: 5. KESIMPULAN DAN SARAN"
+  ],
+  "chars_sent": 32835,
+  "truncated": false,
+  "input_tokens": 17927,
+  "output_tokens": 378,
+  "usage": {
+    "input_tokens": 17927,
+    "output_tokens": 378,
+    "estimated_cost_usd": 0.039634,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study is industrial (CNC lathe) and maintenance-focused, and it implements Random Forest on real current data (C1, C2, C3, C5 met). However, the sensor only acquires data and sends it over Wi-Fi. The model is serialized (.pkl) and served through a Python backend feeding a Laravel web dashboard, so inference runs on a server and not on an edge or embedded device, which makes C4 NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"CNC lathe (OKUMA, DMU60, MORI machines) at ATMI IGI Center\",\"sensors\":\"DC Signal Isolator 50 A current sensor\",\"signals\":\"electric current (ampere), machine status, duration, timestamp\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

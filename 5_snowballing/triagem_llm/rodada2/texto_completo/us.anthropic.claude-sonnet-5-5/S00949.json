@@ -1,0 +1,49 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET)",
+  "justification": "The study applies SVM, random forest and DNN for tool wear prediction on the public PHM2010 CNC milling dataset, so C1, C2, C3 and C5 are met. Nothing in the text describes embedded, edge or on-device inference; the models appear to run offline on a workstation, and 'real-time monitoring' is only claimed in the conclusion. Without any edge deployment, the embedded/edge AI requirement is not satisfied.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "CNC milling machine cutting tool (6mm ball-nose tungsten carbide)",
+  "sensors": "Kistler 3-axis force sensor, vibration sensor, acoustic emission sensor; Kistler 5019A charge amplifier, NI PCI1200 DAQ",
+  "signals": "cutting force (x,y,z), vibration (x,y,z), acoustic emission",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-11T13:49:53-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00949",
+  "title": "tool wear feature extraction and result prediction based on machine learning",
+  "file": "S00949 - tool wear feature extraction and result prediction based on machine learning.pdf",
+  "sections_status": "partial_no_conclusion",
+  "sections_used": [
+    "introduction: I. INTRODUCTION",
+    "method: III. DATA PREPROCESSING",
+    "results: Tool Wear Feature Extraction and Result Prediction Based on Machine Learning"
+  ],
+  "chars_sent": 21376,
+  "truncated": false,
+  "input_tokens": 9709,
+  "output_tokens": 430,
+  "usage": {
+    "input_tokens": 9709,
+    "output_tokens": 430,
+    "estimated_cost_usd": 0.023718,
+    "latency_s": 3.1
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET)\",\"justification\":\"The study applies SVM, random forest and DNN for tool wear prediction on the public PHM2010 CNC milling dataset, so C1, C2, C3 and C5 are met. Nothing in the text describes embedded, edge or on-device inference; the models appear to run offline on a workstation, and 'real-time monitoring' is only claimed in the conclusion. Without any edge deployment, the embedded/edge AI requirement is not satisfied.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"CNC milling machine cutting tool (6mm ball-nose tungsten carbide)\",\"sensors\":\"Kistler 3-axis force sensor, vibration sensor, acoustic emission sensor; Kistler 5019A charge amplifier, NI PCI1200 DAQ\",\"signals\":\"cutting force (x,y,z), vibration (x,y,z), acoustic emission\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper deploys a pruned, distilled and quantized deep learning model on an FPGA for bearing fault diagnosis in rotating machinery, so industrial context, diagnosis, AI and embedded inference are all met. Experiments use two bearing datasets, which are likely public real data but are not explicitly described, so C5 is NR.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "FPGA (with general-purpose neural network operator IP cores; model not specified)",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real public",
+  "monitored_equipment": "rotating machinery bearings",
+  "sensors": "NR",
+  "signals": "NR (bearing datasets, likely vibration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T19:32:49-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1910,
+  "output_tokens": 325,
+  "article_id": "S00996",
+  "doi": "10.1088/1361-6501/ae02b8",
+  "title": "An FPGA-based lightweight intelligent fault diagnosis framework for rotating machinery using model pruning and knowledge fusion distillation",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper deploys a pruned, distilled and quantized deep learning model on an FPGA for bearing fault diagnosis in rotating machinery, so industrial context, diagnosis, AI and embedded inference are all met. Experiments use two bearing datasets, which are likely public real data but are not explicitly described, so C5 is NR.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"FPGA (with general-purpose neural network operator IP cores; model not specified)\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rotating machinery bearings\",\"sensors\":\"NR\",\"signals\":\"NR (bearing datasets, likely vibration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

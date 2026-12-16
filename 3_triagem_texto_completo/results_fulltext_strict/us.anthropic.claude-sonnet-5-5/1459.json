@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The study implements an ML-based anomalous sound detector for industrial machines (MIMII) for condition monitoring, but it is trained and evaluated only on an RTX 3090 workstation. Embedded latency is explicitly unprofiled, and edge deployment is mentioned only as future work, so there is no embedded or edge inference (C4 not met).",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (only an NVIDIA RTX 3090 for training/evaluation)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "fan, pump, slider (slide rail), valve",
+  "sensors": "8-microphone array (first channel used)",
+  "signals": "acoustic",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:57:04-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1459",
+  "title": "Noise-Adaptive Spectral-Temporal Feature Learning for Robust Anomalous Sound Detection in Industrial Machines",
+  "file": "noise-adaptive spectral-temporal feature learning for robust anomalous sound detection in industrial machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. PROPOSED METHOD",
+    "method: IV. EXPERIMENTAL SETUP",
+    "results: V. RESULTS AND DISCUSSION",
+    "conclusion: VI. CONCLUSION AND FUTURE WORK"
+  ],
+  "chars_sent": 20042,
+  "truncated": false,
+  "input_tokens": 9828,
+  "output_tokens": 332,
+  "usage": {
+    "input_tokens": 9828,
+    "output_tokens": 332,
+    "estimated_cost_usd": 0.022976,
+    "latency_s": 2.6
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The study implements an ML-based anomalous sound detector for industrial machines (MIMII) for condition monitoring, but it is trained and evaluated only on an RTX 3090 workstation. Embedded latency is explicitly unprofiled, and edge deployment is mentioned only as future work, so there is no embedded or edge inference (C4 not met).\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (only an NVIDIA RTX 3090 for training/evaluation)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"fan, pump, slider (slide rail), valve\",\"sensors\":\"8-microphone array (first channel used)\",\"signals\":\"acoustic\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

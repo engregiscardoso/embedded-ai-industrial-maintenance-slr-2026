@@ -1,0 +1,51 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The paper implements a CNN-LSTM RUL prognosis model for bearings (PHM 2012 experimental bench data) and prescribes replacement at a 10% RUL threshold. It is designed for IIoT and low-cost edge inference, including a compact model for embedded systems. However, no actual edge deployment or on-device testing is reported, so C4 is met only weakly on the basis of design intent. No criterion is clearly NOT_MET.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "edge",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "rolling-element bearings (PRONOSTIA/IEEE PHM 2012 accelerated degradation test platform)",
+  "sensors": "accelerometers (vertical and horizontal, 25.6 kHz); a third 45° channel emulated",
+  "signals": "vibration (spectrograms via Welch PSD)",
+  "maintenance_type": "BOTH",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:55:57-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1134",
+  "title": "bearing failure prognostics using recurrent neural networks: a spectral data based architecture",
+  "file": "Bearing_Failure_Prognostics_Using_Recurrent_Neural_Networks_A_Spectral_Data_Based_Architecture.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: III. METHODOLOGY",
+    "results: IV. EXPERIMENTS AND DISCUSSION",
+    "conclusion: V. CONCLUSION"
+  ],
+  "chars_sent": 25516,
+  "truncated": false,
+  "input_tokens": 10735,
+  "output_tokens": 400,
+  "usage": {
+    "input_tokens": 10735,
+    "output_tokens": 400,
+    "estimated_cost_usd": 0.02547,
+    "latency_s": 3.2
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The paper implements a CNN-LSTM RUL prognosis model for bearings (PHM 2012 experimental bench data) and prescribes replacement at a 10% RUL threshold. It is designed for IIoT and low-cost edge inference, including a compact model for embedded systems. However, no actual edge deployment or on-device testing is reported, so C4 is met only weakly on the basis of design intent. No criterion is clearly NOT_MET.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"edge\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"rolling-element bearings (PRONOSTIA/IEEE PHM 2012 accelerated degradation test platform)\",\"sensors\":\"accelerometers (vertical and horizontal, 25.6 kHz); a third 45° channel emulated\",\"signals\":\"vibration (spectrograms via Welch PSD)\",\"maintenance_type\":\"BOTH\"}"
+}

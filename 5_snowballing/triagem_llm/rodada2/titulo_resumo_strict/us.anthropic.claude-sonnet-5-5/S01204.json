@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C2",
+  "justification": "The system targets protection of residential, laboratory and commercial electrical devices (lamp, PoE switch, toaster). Industrial-safety validation is explicitly out of scope, so C1 is not met. The focus is electrical anomaly detection and relay protection, not equipment maintenance (diagnosis, prognosis or health monitoring), so C2 is not met either.",
+  "criteria_status": {
+    "C1": "NOT_MET",
+    "C2": "NOT_MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "M5StickC (ESP32) microcontroller",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "LED lamp, PoE network switch, toaster/heater (electrical loads)",
+  "sensors": "NR",
+  "signals": "electrical power/current measurements",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict",
+  "date": "2026-12-10T19:41:35-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1975,
+  "output_tokens": 342,
+  "article_id": "S01204",
+  "doi": "10.1016/j.array.2026.101340",
+  "title": "An intelligent IoT-Based system for real-time electrical anomaly detection and protective relay actuation using machine learning",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C2\",\"justification\":\"The system targets protection of residential, laboratory and commercial electrical devices (lamp, PoE switch, toaster). Industrial-safety validation is explicitly out of scope, so C1 is not met. The focus is electrical anomaly detection and relay protection, not equipment maintenance (diagnosis, prognosis or health monitoring), so C2 is not met either.\",\"criteria_status\":{\"C1\":\"NOT_MET\",\"C2\":\"NOT_MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"M5StickC (ESP32) microcontroller\",\"inference_location\":\"device\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"LED lamp, PoE network switch, toaster/heater (electrical loads)\",\"sensors\":\"NR\",\"signals\":\"electrical power/current measurements\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

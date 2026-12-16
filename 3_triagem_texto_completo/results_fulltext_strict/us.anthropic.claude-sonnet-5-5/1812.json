@@ -1,0 +1,52 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is an industrial pipe-clogging prognostics and health monitoring application (Orano/La Hague) that uses decision trees and random forests on real test-bench acceleration data. The text never mentions embedded, edge or on-device inference, so C4 is not reported. NR on C4 alone would not exclude, but the core of the review (embedded/edge AI) is not visible, so I exclude strictly.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "pipes (submerged bubbler pipes in a tank) with clogging",
+  "sensors": "accelerometer (model NR)",
+  "signals": "vibration/acceleration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:00:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "1812",
+  "title": "Integrating Model-Centric and Data-Centric Techniques for Pipe System Prognostics and Health Management",
+  "file": "integrating model-centric and data-centric techniques for pipe system prognostics and health management.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: Introduction",
+    "method: 1. ML approaches",
+    "method: 2. Experimental setup",
+    "method: 3. Proposed hybrid approach",
+    "conclusion: 4. Conclusion"
+  ],
+  "chars_sent": 17173,
+  "truncated": false,
+  "input_tokens": 7088,
+  "output_tokens": 335,
+  "usage": {
+    "input_tokens": 7088,
+    "output_tokens": 335,
+    "estimated_cost_usd": 0.017526,
+    "latency_s": 2.8
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is an industrial pipe-clogging prognostics and health monitoring application (Orano/La Hague) that uses decision trees and random forests on real test-bench acceleration data. The text never mentions embedded, edge or on-device inference, so C4 is not reported. NR on C4 alone would not exclude, but the core of the review (embedded/edge AI) is not visible, so I exclude strictly.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"pipes (submerged bubbler pipes in a tank) with clogging\",\"sensors\":\"accelerometer (model NR)\",\"signals\":\"vibration/acceleration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

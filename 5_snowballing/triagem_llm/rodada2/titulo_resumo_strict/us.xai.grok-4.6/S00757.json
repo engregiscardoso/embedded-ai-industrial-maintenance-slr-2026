@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3",
+  "justification": "The work targets industrial robotic arms in a manufacturing scenario and implements 1D-CNN/LSTM anomaly detection (collisions, joint velocity deviations) as on-device fault/health monitoring. Inference is explicitly run on the Nicla Sense ME edge device using real IMU data collected from the physical arm.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "Nicla Sense ME",
+  "inference_location": "device",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial robotic arm",
+  "sensors": "IMU (external), Nicla Sense ME",
+  "signals": "IMU, quaternion, motion",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T20:31:08-03:00",
+  "model": "us.xai.grok-4.6",
+  "provider": "bedrock-xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1218,
+  "output_tokens": 1746,
+  "article_id": "S00757",
+  "doi": "10.1109/jiot.2025.3569780",
+  "title": "Real-Time Anomaly Detection for Industrial Robotic Arms Using Edge Computing",
+  "raw_response": "{\n  \"decision\": \"INCLUDE\",\n  \"criterion\": \"C1,C2,C3\",\n  \"justification\": \"The work targets industrial robotic arms in a manufacturing scenario and implements 1D-CNN/LSTM anomaly detection (collisions, joint velocity deviations) as on-device fault/health monitoring. Inference is explicitly run on the Nicla Sense ME edge device using real IMU data collected from the physical arm.\",\n  \"criteria_status\": {\"C1\": \"MET\", \"C2\": \"MET\", \"C3\": \"MET\", \"C4\": \"MET\", \"C5\": \"MET\", \"C6\": \"NR\"},\n  \"embedded_hardware\": \"Nicla Sense ME\",\n  \"inference_location\": \"device\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"real industrial\",\n  \"monitored_equipment\": \"industrial robotic arm\",\n  \"sensors\": \"IMU (external), Nicla Sense ME\",\n  \"signals\": \"IMU, quaternion, motion\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C1,C4",
+  "justification": "The study is about board-level vibration reliability of electronic packages (BGA/QFN solder joints), not about maintenance of industrial machines or equipment, so C1 is not clearly met. A neural forecasting model predicts resistance evolution and RUL, but nothing indicates it runs on embedded or edge hardware, so C4 is NR. Because C1 is not shown, the core of the review is not visible and the paper is excluded.",
+  "criteria_status": {
+    "C1": "NR",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real bench",
+  "monitored_equipment": "BGA and QFN electronic packages (solder joints on PCB)",
+  "sensors": "four-wire resistance circuit (embedded damage sensor)",
+  "signals": "electrical resistance, vibration loading",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T14:53:39-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1859,
+  "output_tokens": 355,
+  "article_id": "210",
+  "doi": "10.1109/TCPMT.2026.3679983",
+  "title": "integrating a degradation-driven methodology in board level vibration testing",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C1,C4\",\"justification\":\"The study is about board-level vibration reliability of electronic packages (BGA/QFN solder joints), not about maintenance of industrial machines or equipment, so C1 is not clearly met. A neural forecasting model predicts resistance evolution and RUL, but nothing indicates it runs on embedded or edge hardware, so C4 is NR. Because C1 is not shown, the core of the review is not visible and the paper is excluded.\",\"criteria_status\":{\"C1\":\"NR\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"BGA and QFN electronic packages (solder joints on PCB)\",\"sensors\":\"four-wire resistance circuit (embedded damage sensor)\",\"signals\":\"electrical resistance, vibration loading\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

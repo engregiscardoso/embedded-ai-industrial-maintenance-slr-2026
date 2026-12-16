@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The bolt key-point detection model is deployed on a server with an NVIDIA RTX 3090 GPU and served through a Flask HTTPS API. Deployment to on-chip systems is explicitly left as future work, so inference does not run on embedded or edge hardware. Maintenance is only partly addressed: the method estimates bolt angle for looseness monitoring but does not implement diagnosis or prognosis.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR (NVIDIA RTX 3090 GPU server; on-chip deployment only as future work)",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "bolts on industrial magnetic separator",
+  "sensors": "4K CMOS line-array camera (4096x1500)",
+  "signals": "images",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:23:12-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00214",
+  "title": "a reliable bolt key-points detection method in industrial magnetic separator systems",
+  "file": "S00214 - a reliable bolt key-points detection method in industrial magnetic separator systems.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. METHODOLOGY",
+    "results: III. EXPERIMENT AND DISCUSSION",
+    "conclusion: IV. CONCLUSION"
+  ],
+  "chars_sent": 54080,
+  "truncated": false,
+  "input_tokens": 22180,
+  "output_tokens": 366,
+  "usage": {
+    "input_tokens": 22180,
+    "output_tokens": 366,
+    "estimated_cost_usd": 0.04802,
+    "latency_s": 3.7
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The bolt key-point detection model is deployed on a server with an NVIDIA RTX 3090 GPU and served through a Flask HTTPS API. Deployment to on-chip systems is explicitly left as future work, so inference does not run on embedded or edge hardware. Maintenance is only partly addressed: the method estimates bolt angle for looseness monitoring but does not implement diagnosis or prognosis.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR (NVIDIA RTX 3090 GPU server; on-chip deployment only as future work)\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"bolts on industrial magnetic separator\",\"sensors\":\"4K CMOS line-array camera (4096x1500)\",\"signals\":\"images\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5 (C6 NR)",
+  "justification": "The study implements and evaluates a CNN for roller-bearing fault detection and classification as a predictive-maintenance application, using real accelerometer data from a physical test bench. The model is converted and deployed for inference on an STM32 Cortex M7 microcontroller; the text does not explicitly report peer-review status.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "STM32 Cortex M7 microcontroller",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real public",
+  "monitored_equipment": "roller bearings on a motor test bench",
+  "sensors": "piezo accelerometers",
+  "signals": "vibration",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:17:20-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1219",
+  "title": "roller bearing failures classification with low computational cost embedded machine learning",
+  "file": "Roller Bearing Failures Classification with Low Computational Cost Embedded Machine Learning.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. DATASET DESCRIPTION",
+    "method: III. MACHINE LEARNING MODEL",
+    "results: IV. RESULTS AND DISCUSSION",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 19649,
+  "truncated": false,
+  "input_tokens": 4855,
+  "output_tokens": 635,
+  "usage": {
+    "input_tokens": 4855,
+    "output_tokens": 635,
+    "estimated_cost_usd": 0.000803,
+    "latency_s": 5.8
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5 (C6 NR)\",\"justification\":\"The study implements and evaluates a CNN for roller-bearing fault detection and classification as a predictive-maintenance application, using real accelerometer data from a physical test bench. The model is converted and deployed for inference on an STM32 Cortex M7 microcontroller; the text does not explicitly report peer-review status.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"STM32 Cortex M7 microcontroller\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real public\",\"monitored_equipment\":\"roller bearings on a motor test bench\",\"sensors\":\"piezo accelerometers\",\"signals\":\"vibration\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

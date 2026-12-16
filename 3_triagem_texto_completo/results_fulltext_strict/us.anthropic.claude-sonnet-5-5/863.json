@@ -1,0 +1,51 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4",
+  "justification": "The CNN (ResNet-50) inference runs on a central high-performance GPU server with cloud components (AWS), not on an embedded or edge device. The text explicitly states that all images are processed by a central server. The system also does detection only; predictive functions are left as future work.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "cloud",
+  "training_location": "workstation",
+  "data_origin": "real industrial",
+  "monitored_equipment": "industrial surveillance cameras (lens contamination, focus blur, misalignment) in an automotive battery plant",
+  "sensors": "4K industrial cameras",
+  "signals": "images/video",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T15:47:58-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "863",
+  "title": "ai and iot-based automated camera maintenance system: a study of improving production efficiency and safety through predictive maintenance",
+  "file": "ai and iot-based automated camera maintenance system a study of improving production efficiency and safety through predi.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1 Introduction",
+    "method: 3 AIoT-based Predictive and Autonomous Maintenance System 3.1 System Architecture",
+    "results: 4 Experiments and result",
+    "conclusion: 5 Conclusion"
+  ],
+  "chars_sent": 45455,
+  "truncated": false,
+  "input_tokens": 16299,
+  "output_tokens": 301,
+  "usage": {
+    "input_tokens": 16299,
+    "output_tokens": 301,
+    "estimated_cost_usd": 0.035608,
+    "latency_s": 2.5
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4\",\"justification\":\"The CNN (ResNet-50) inference runs on a central high-performance GPU server with cloud components (AWS), not on an embedded or edge device. The text explicitly states that all images are processed by a central server. The system also does detection only; predictive functions are left as future work.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"cloud\",\"training_location\":\"workstation\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"industrial surveillance cameras (lens contamination, focus blur, misalignment) in an automotive battery plant\",\"sensors\":\"4K industrial cameras\",\"signals\":\"images/video\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}

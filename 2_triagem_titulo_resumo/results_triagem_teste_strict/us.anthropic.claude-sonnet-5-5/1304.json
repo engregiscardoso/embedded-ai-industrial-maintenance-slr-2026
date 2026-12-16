@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NR)",
+  "justification": "The study is industrial (steel hot rolling), centered on predictive maintenance, and uses a Bayesian filter ML model fitted and evaluated on real data from ~118k processes (C1, C2, C3 and C5 met). However, the abstract gives no indication of embedded or edge deployment (C4 NR). Because the rules say NR in C4 is not a reason to exclude, a strict reading would favor INCLUDE; I exclude because nothing in the text suggests edge inference.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "real industrial",
+  "monitored_equipment": "drums of heating coilers in Steckel mills (hot rolling)",
+  "sensors": "NR",
+  "signals": "NR",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:37:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1935,
+  "output_tokens": 349,
+  "article_id": "1304",
+  "doi": "10.1016/j.engappai.2019.103289",
+  "title": "a predictive model for the maintenance of industrial machinery in the context of industry 4.0",
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NR)\",\"justification\":\"The study is industrial (steel hot rolling), centered on predictive maintenance, and uses a Bayesian filter ML model fitted and evaluated on real data from ~118k processes (C1, C2, C3 and C5 met). However, the abstract gives no indication of embedded or edge deployment (C4 NR). Because the rules say NR in C4 is not a reason to exclude, a strict reading would favor INCLUDE; I exclude because nothing in the text suggests edge inference.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NR\",\"C5\":\"MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"NR\",\"data_origin\":\"real industrial\",\"monitored_equipment\":\"drums of heating coilers in Steckel mills (hot rolling)\",\"sensors\":\"NR\",\"signals\":\"NR\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

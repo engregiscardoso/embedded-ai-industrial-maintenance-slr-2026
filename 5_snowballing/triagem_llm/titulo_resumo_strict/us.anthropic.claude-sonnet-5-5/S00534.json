@@ -1,0 +1,33 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4",
+  "justification": "The platform monitors reciprocating compressors in petrochemical settings and diagnoses faults with a 1D CNN plus a health-index early-warning method. The abstract mentions a layered edge-computing and cloud architecture, but it does not state where the CNN inference runs. C4 is therefore only weakly supported. C5 and C6 are not stated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "NR",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NI cDAQ data acquisition (front end); edge device NR",
+  "inference_location": "edge",
+  "training_location": "NR",
+  "data_origin": "NR",
+  "monitored_equipment": "reciprocating compressor (petroleum/petrochemical machinery)",
+  "sensors": "NR (NI cDAQ multi-channel synchronous acquisition)",
+  "signals": "multi-source signals with time-, frequency- and time-frequency-domain features (likely vibration)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-12-10T12:28:24-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "input_tokens": 1764,
+  "output_tokens": 377,
+  "article_id": "S00534",
+  "doi": "10.1109/meai71957.2026.11795354",
+  "title": "Design of an Intelligent Monitoring Platform for Petroleum Machinery Based on Virtual Instrumentation Technology",
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4\",\"justification\":\"The platform monitors reciprocating compressors in petrochemical settings and diagnoses faults with a 1D CNN plus a health-index early-warning method. The abstract mentions a layered edge-computing and cloud architecture, but it does not state where the CNN inference runs. C4 is therefore only weakly supported. C5 and C6 are not stated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"NR\",\"C6\":\"NR\"},\"embedded_hardware\":\"NI cDAQ data acquisition (front end); edge device NR\",\"inference_location\":\"edge\",\"training_location\":\"NR\",\"data_origin\":\"NR\",\"monitored_equipment\":\"reciprocating compressor (petroleum/petrochemical machinery)\",\"sensors\":\"NR (NI cDAQ multi-channel synchronous acquisition)\",\"signals\":\"multi-source signals with time-, frequency- and time-frequency-domain features (likely vibration)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

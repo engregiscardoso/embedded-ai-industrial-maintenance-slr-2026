@@ -1,0 +1,52 @@
+{
+  "decision": "INCLUDE",
+  "criterion": "C1,C2,C3,C4,C5,C6",
+  "justification": "The study evaluates vibration-based load classification on a physical industrial positioning-drive test bench, explicitly framing the measured operating condition as condition monitoring relevant to predictive maintenance. It implements and evaluates a trained DNN, with inference running on the sensor-board microcontroller; the text also identifies a 2019 IEEE publication.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "STM32F469AI ARM Cortex-M4 microcontroller on the STEVAL-BFA001V1B sensor board, 180 MHz",
+  "inference_location": "device",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "Lenord+Bauer positioning drive/powertrain with DC motor, gear set, shaft and ball bearing",
+  "sensors": "3D digital MEMS capacitive accelerometer on the STEVAL-BFA001V1B board; model not reported",
+  "signals": "Vibration; FFT frequency-domain data",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-11-27T16:21:43-03:00",
+  "model": "us.openai.gpt-6-luna",
+  "provider": "bedrock-openai",
+  "temperature": "model default (temperature not supported)",
+  "effort": null,
+  "article_id": "1316",
+  "title": "intelligent embedded load detection at the edge on industry 4.0 powertrains applications",
+  "file": "intelligent embedded load detection at the edge on industry 4.0 powertrains applications.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: I. INTRODUCTION",
+    "method: II. EXPERIMENTAL SETUP",
+    "method: III. GENERATION, TRAINING AND IMPLEMENTATION OF THE DEEP NEURAL NETWORK",
+    "results: IV. EXPERIMENTAL RESULTS",
+    "conclusion: V. CONCLUSIONS"
+  ],
+  "chars_sent": 16224,
+  "truncated": false,
+  "input_tokens": 4482,
+  "output_tokens": 1006,
+  "usage": {
+    "input_tokens": 4482,
+    "output_tokens": 1006,
+    "estimated_cost_usd": 0.000951,
+    "latency_s": 8.7
+  },
+  "raw_response": "{\"decision\":\"INCLUDE\",\"criterion\":\"C1,C2,C3,C4,C5,C6\",\"justification\":\"The study evaluates vibration-based load classification on a physical industrial positioning-drive test bench, explicitly framing the measured operating condition as condition monitoring relevant to predictive maintenance. It implements and evaluates a trained DNN, with inference running on the sensor-board microcontroller; the text also identifies a 2019 IEEE publication.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"STM32F469AI ARM Cortex-M4 microcontroller on the STEVAL-BFA001V1B sensor board, 180 MHz\",\"inference_location\":\"device\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"Lenord+Bauer positioning drive/powertrain with DC motor, gear set, shaft and ball bearing\",\"sensors\":\"3D digital MEMS capacitive accelerometer on the STEVAL-BFA001V1B board; model not reported\",\"signals\":\"Vibration; FFT frequency-domain data\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

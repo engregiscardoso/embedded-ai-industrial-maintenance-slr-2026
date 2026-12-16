@@ -1,0 +1,33 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C5 (NOT_MET)",
+  "justification": "The abstract explicitly states that the framework was tested on a synthetic dataset with 10,000 samples, which violates C5 requiring validation with real data from physical equipment, benches or real public datasets. C1-C3 are MET due to the industrial power converter context, central focus on fault diagnosis/RUL/predictive maintenance, and implemented autoencoder/CNN/LSTM models with reported performance metrics.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NR",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "NR",
+  "data_origin": "simulated",
+  "monitored_equipment": "power converter systems",
+  "sensors": "NR",
+  "signals": "voltage, current, temperature",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict",
+  "date": "2026-11-26T15:33:46-03:00",
+  "model": "grok-4.20-0309-reasoning",
+  "provider": "xai",
+  "temperature": 0,
+  "effort": null,
+  "input_tokens": 1291,
+  "output_tokens": 239,
+  "article_id": "466",
+  "doi": "10.1109/ICACRS67045.2025.11324272",
+  "title": "a hierarchical deep learning framework for anomaly detection, fault diagnosis, and predictive maintenance in power converter systems",
+  "raw_response": "{\n  \"decision\": \"EXCLUDE\",\n  \"criterion\": \"C5 (NOT_MET)\",\n  \"justification\": \"The abstract explicitly states that the framework was tested on a synthetic dataset with 10,000 samples, which violates C5 requiring validation with real data from physical equipment, benches or real public datasets. C1-C3 are MET due to the industrial power converter context, central focus on fault diagnosis/RUL/predictive maintenance, and implemented autoencoder/CNN/LSTM models with reported performance metrics.\",\n  \"criteria_status\": {\n    \"C1\": \"MET\",\n    \"C2\": \"MET\",\n    \"C3\": \"MET\",\n    \"C4\": \"NR\",\n    \"C5\": \"NOT_MET\",\n    \"C6\": \"NR\"\n  },\n  \"embedded_hardware\": \"NR\",\n  \"inference_location\": \"NR\",\n  \"training_location\": \"NR\",\n  \"data_origin\": \"simulated\",\n  \"monitored_equipment\": \"power converter systems\",\n  \"sensors\": \"NR\",\n  \"signals\": \"voltage, current, temperature\",\n  \"maintenance_type\": \"PREDICTIVE\"\n}"
+}

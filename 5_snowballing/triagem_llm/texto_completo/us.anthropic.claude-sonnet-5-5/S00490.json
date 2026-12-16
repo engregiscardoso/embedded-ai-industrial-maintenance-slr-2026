@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4,C5",
+  "justification": "The study uses SVM/ANN with autoencoders and RFE for robot maintenance, but no embedded or edge deployment is described. The dataset is the 'Industrial Robotics and Automation Dataset', which holds socio-economic metrics (adoption, job displacement, cost savings) rather than machine sensor data, so it does not validate fault prediction on real equipment data. Only training time and memory on a workstation are reported, with no inference on constrained hardware.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "MET",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "NOT_MET",
+    "C6": "NR"
+  },
+  "embedded_hardware": "NR",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "NR",
+  "monitored_equipment": "industrial robots (manufacturing)",
+  "sensors": "NR",
+  "signals": "temperature, vibration, pressure (described generically)",
+  "maintenance_type": "PREDICTIVE",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-10T18:29:08-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S00490",
+  "title": "predictive maintenance automation in robot manufacturing with support vector machines",
+  "file": "S00490 - Predictive Maintenance Automation in Robot Manufacturing with Support Vector Machines.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: Introduction:",
+    "method: 9. Predictive Maintenance Automation in Robot Manufacturing with Support Vector Machines",
+    "method: 3. Proposed Methdology:",
+    "results: International Journal of Research and Analysis in Science and Engineering",
+    "results: 4. Results and Discussion:",
+    "conclusion: 5. Conclusion:"
+  ],
+  "chars_sent": 24878,
+  "truncated": false,
+  "input_tokens": 9604,
+  "output_tokens": 350,
+  "usage": {
+    "input_tokens": 9604,
+    "output_tokens": 350,
+    "estimated_cost_usd": 0.022708,
+    "latency_s": 2.9
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4,C5\",\"justification\":\"The study uses SVM/ANN with autoencoders and RFE for robot maintenance, but no embedded or edge deployment is described. The dataset is the 'Industrial Robotics and Automation Dataset', which holds socio-economic metrics (adoption, job displacement, cost savings) rather than machine sensor data, so it does not validate fault prediction on real equipment data. Only training time and memory on a workstation are reported, with no inference on constrained hardware.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"MET\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"NOT_MET\",\"C6\":\"NR\"},\"embedded_hardware\":\"NR\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"NR\",\"monitored_equipment\":\"industrial robots (manufacturing)\",\"sensors\":\"NR\",\"signals\":\"temperature, vibration, pressure (described generically)\",\"maintenance_type\":\"PREDICTIVE\"}"
+}

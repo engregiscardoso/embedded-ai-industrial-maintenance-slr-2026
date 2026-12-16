@@ -1,0 +1,53 @@
+{
+  "decision": "EXCLUDE",
+  "criterion": "C4 (NOT_MET), C2 (weak)",
+  "justification": "The MLP detects current sensor faults in a PMSM drive on a lab test bench, with real experimental data. Inference runs on a dSpace DS1103 real-time controller, which is a rapid-prototyping system and not an embedded or edge device; microcontroller implementation is only cited as a possibility from the literature. The focus is sensor fault detection for fault-tolerant control rather than equipment maintenance, and the faults were injected by software. Embedded/edge deployment is therefore not demonstrated.",
+  "criteria_status": {
+    "C1": "MET",
+    "C2": "NR",
+    "C3": "MET",
+    "C4": "NOT_MET",
+    "C5": "MET",
+    "C6": "MET"
+  },
+  "embedded_hardware": "dSpace DS1103 controller (rapid prototyping real-time system)",
+  "inference_location": "NR",
+  "training_location": "workstation",
+  "data_origin": "real bench",
+  "monitored_equipment": "PMSM drive current sensors (Moog 0.894 kW PMSM)",
+  "sensors": "LEM current transducers, incremental encoder",
+  "signals": "phase currents, speed",
+  "maintenance_type": "NOT IDENTIFIED",
+  "prompt": "strict_fulltext",
+  "prompt_sha": "e0bc6dd5578a",
+  "phase": "full text",
+  "date": "2026-12-12T14:36:45-03:00",
+  "model": "us.anthropic.claude-sonnet-5-5",
+  "provider": "bedrock-anthropic",
+  "temperature": "model default (temperature not supported)",
+  "effort": "low",
+  "article_id": "S01560",
+  "title": "experimental analysis of the current sensor fault detection mechanism based on neural networks in the pmsm drive system",
+  "file": "S01560 - experimental analysis of the current sensor fault detection mechanism based on neural networks in the pmsm drive system.pdf",
+  "sections_status": "sections",
+  "sections_used": [
+    "abstract",
+    "introduction: 1. Introduction",
+    "method: 2. Neural DetectorStructure Features",
+    "method: 3. Control Basics in Simulation and Experimental Studies",
+    "results: 4. Fault DetectionSimulation Results",
+    "results: 5. Fault DetectionExperimental Results",
+    "conclusion: 6. Conclusions"
+  ],
+  "chars_sent": 41211,
+  "truncated": false,
+  "input_tokens": 15435,
+  "output_tokens": 416,
+  "usage": {
+    "input_tokens": 15435,
+    "output_tokens": 416,
+    "estimated_cost_usd": 0.03503,
+    "latency_s": 3.3
+  },
+  "raw_response": "{\"decision\":\"EXCLUDE\",\"criterion\":\"C4 (NOT_MET), C2 (weak)\",\"justification\":\"The MLP detects current sensor faults in a PMSM drive on a lab test bench, with real experimental data. Inference runs on a dSpace DS1103 real-time controller, which is a rapid-prototyping system and not an embedded or edge device; microcontroller implementation is only cited as a possibility from the literature. The focus is sensor fault detection for fault-tolerant control rather than equipment maintenance, and the faults were injected by software. Embedded/edge deployment is therefore not demonstrated.\",\"criteria_status\":{\"C1\":\"MET\",\"C2\":\"NR\",\"C3\":\"MET\",\"C4\":\"NOT_MET\",\"C5\":\"MET\",\"C6\":\"MET\"},\"embedded_hardware\":\"dSpace DS1103 controller (rapid prototyping real-time system)\",\"inference_location\":\"NR\",\"training_location\":\"workstation\",\"data_origin\":\"real bench\",\"monitored_equipment\":\"PMSM drive current sensors (Moog 0.894 kW PMSM)\",\"sensors\":\"LEM current transducers, incremental encoder\",\"signals\":\"phase currents, speed\",\"maintenance_type\":\"NOT IDENTIFIED\"}"
+}
