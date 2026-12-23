@@ -19,8 +19,12 @@ Regras de codificacao (SPQ1)
 - Raspberry Pi Pico / RP2040 / RP2350 -> Other MCUs (sao microcontroladores);
   sensores com nucleo de ML embarcado -> Other MCUs; aceleradores (Intel NCS,
   Coral, Syntiant) contam junto com a placa hospedeira; FPGAs SoC (Zynq) -> FPGA;
-  PCs industriais, gateways, servidores de borda e PLCs -> Edge computers
-  (so um estudo executa o modelo num PLC: wkoodtalang2026real; citado no texto).
+  PCs industriais, gateways e servidores de borda -> Edge computers.
+- PLC: depende do papel no estudo. Se roda o modelo sobre os sinais que ele
+  mesmo adquire -> Other MCUs, DSPs, and smart sensors (embarcado); se
+  concentra dados de varias fontes -> Edge computers. So um estudo executa o
+  modelo num PLC (wkoodtalang2026real, S7-1200 com I/O analogico proprio) e
+  foi classificado como embarcado (decisao dos autores, 23/12/2026).
 """
 
 from __future__ import annotations
@@ -41,9 +45,9 @@ CATEGORIES = [  # (rotulo no CSV, rotulo no grafico, classe do dispositivo)
     ("Other SBCs and SoC boards", "Other SBCs/SoC boards", "Single-board computers"),
     ("STM32", "STM32", "Microcontrollers"),
     ("ESP32", "ESP32", "Microcontrollers"),
-    ("Other MCUs, DSPs, and smart sensors", "Other MCUs/DSPs", "Microcontrollers"),
+    ("Other MCUs, DSPs, and smart sensors", "Other MCUs/DSPs/PLC", "Microcontrollers"),
     ("FPGAs and FPGA SoCs", "FPGAs/FPGA SoCs", "FPGAs"),
-    ("Edge computers, gateways, and servers", "PCs/gateways/PLCs", "Other"),
+    ("Edge computers, gateways, and servers", "PCs/gateways/servers", "Other"),
     ("ASICs, NPUs, and AI accelerators", "AI accelerators/ASICs", "Other"),
     ("Smartphones", "Smartphones", "Other"),
 ]

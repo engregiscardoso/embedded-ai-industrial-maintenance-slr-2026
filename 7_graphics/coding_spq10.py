@@ -45,6 +45,16 @@ def code(a):
     out=[n for n,p in CATS if re.search(p,s)]
     return out or ['Other']
 
+# Correcoes manuais conferidas no artigo (23/12/2026). Ringler_2023: a resposta lista
+# acuracia, sensibilidade, precisao, F1 e matriz de confusao, mas a oracao foi
+# descartada pela regra NEG por conter "without GPU". kim2024unsupervised: o artigo
+# reporta precisao, recall e acuracia (eq. 10-12; todas iguais a 1 no limiar escolhido),
+# mas a resposta da extracao diz so "detection performance".
+MANUAL_ADD = {
+    "Ringler_2023": ["Accuracy", "Precision, recall, or F1", "Confusion matrix"],
+    "kim2024unsupervised": ["Accuracy", "Precision, recall, or F1"],
+}
+
 OUT = "7_graphics/coding/spq10_metrics_coding.csv"
 SPQ6 = "7_graphics/coding/spq6_benefits_coding.csv"
 LAT, EN = "Latency, execution time, or throughput", "Energy or power"
@@ -73,6 +83,7 @@ def run(base: Path) -> None:
         k = s["bib_key"]; c = code(ans.get(k, ""))
         if s6[k]["spq6_latency_reported"] == "Y" and LAT not in c: c.append(LAT)
         if s6[k]["spq6_energy_reported"] == "Y" and EN not in c: c.append(EN)
+        c += [x for x in MANUAL_ADD.get(k, []) if x not in c]
         c = [x for x in order if x in c] or [x for x in c if x not in order]
         if len(c) > 1: c = [x for x in c if x not in ("Other", "Not reported")]
         rows.append(dict(study_id=s["study_id"], bib_key=k,
