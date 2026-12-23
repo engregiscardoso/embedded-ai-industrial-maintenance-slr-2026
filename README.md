@@ -67,6 +67,29 @@ The ids, titles and decisions are kept in the distributed outputs (e.g., the JSO
 `amostra_validacao_ago_2026_v3_decisoes.csv` (without abstracts). To re-run the full-text steps, use your own copies of the articles; `pdf_matching.csv` lists the file
 used for each report.
 
+### Database search queries (executed on September 9, 2026)
+
+The queries below are the same as in Appendix A of the article, as plain text for copying. The four blocks are the
+same in all databases; only the syntax and the searchable fields differ.
+
+**Scopus (TITLE-ABS-KEY):**
+
+```
+TITLE-ABS-KEY((industry* OR manufacturing OR "smart factory" OR IIoT) AND ("predictive maintenance" OR "prescriptive maintenance" OR "machine health monitoring" OR "equipment health monitoring") AND (embedded OR edge OR tiny OR IoT OR microcontroller OR "resource-constrained" OR "low-power" OR "model compression" OR tinyML OR quantization) AND (learn* OR intelligen* OR model* OR "data-driven" OR AI))
+```
+
+**IEEE Xplore (All Metadata):**
+
+```
+((industry* OR manufacturing OR "smart factory" OR IIoT) AND ("predictive maintenance" OR "prescriptive maintenance" OR "machine health monitoring" OR "equipment health monitoring") AND (embedded OR edge OR tiny OR IoT OR microcontroller OR "resource-constrained" OR "low-power" OR "model compression" OR tinyML OR quantization) AND (learn* OR intelligen* OR model* OR "data-driven" OR AI))
+```
+
+**ACM Digital Library (All fields, ACM Full-Text Collection):**
+
+```
+((industry* OR manufacturing OR "smart factory" OR IIoT) AND ("predictive maintenance" OR "prescriptive maintenance" OR "machine health monitoring" OR "equipment health monitoring") AND (embedded OR edge OR tiny OR IoT OR microcontroller OR "resource-constrained" OR "low-power" OR "model compression" OR tinyML OR quantization) AND (learn* OR intelligen* OR model* OR "data-driven" OR AI))
+```
+
 ---
 
 ## 1. Database processing (`1_triagem_bases/`)
@@ -210,7 +233,8 @@ hash in every JSON). 551 reports were assessed (64 of the 615 could not be retri
 | GPT-6 Luna | `us.openai.gpt-6-luna` | Amazon Bedrock |
 | Grok 4.6 | `us.xai.grok-4.6` (temperature 0) | Amazon Bedrock (Grok 4.20 is not offered there) |
 
-Against the authors' decisions on the reference set, Claude alone had the highest agreement (Cohen's κ = 0.68), so
+Against the authors' decisions on the reference set, Claude alone had the highest agreement among the three models (Cohen's κ = 0.68; unanimity of the three reached
+0.70, see below), so
 **Claude's full-text decision was adopted**. The κ was computed on the 99 reports of the initial list (section 4:
 records marked `Sim`, without the complementary sample and without `Nº` 1176, which was added later). For each
 configuration, a report counts as included by the pipeline only if it had at least 2 approvals in the title and

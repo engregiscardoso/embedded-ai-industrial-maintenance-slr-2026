@@ -43,9 +43,9 @@ CATEGORIES = [  # (rotulo no CSV, rotulo no grafico, classe do dispositivo)
     ("Raspberry Pi", "Raspberry Pi", "Single-board computers"),
     ("NVIDIA Jetson", "NVIDIA Jetson", "Single-board computers"),
     ("Other SBCs and SoC boards", "Other SBCs/SoC boards", "Single-board computers"),
-    ("STM32", "STM32", "Microcontrollers"),
-    ("ESP32", "ESP32", "Microcontrollers"),
-    ("Other MCUs, DSPs, and smart sensors", "Other MCUs/DSPs/PLC", "Microcontrollers"),
+    ("STM32", "STM32", "MCUs and embedded controllers"),
+    ("ESP32", "ESP32", "MCUs and embedded controllers"),
+    ("Other MCUs, DSPs, and smart sensors", "Other MCUs/DSPs/PLC", "MCUs and embedded controllers"),
     ("FPGAs and FPGA SoCs", "FPGAs/FPGA SoCs", "FPGAs"),
     ("Edge computers, gateways, and servers", "PCs/gateways/servers", "Other"),
     ("ASICs, NPUs, and AI accelerators", "AI accelerators/ASICs", "Other"),
@@ -53,7 +53,7 @@ CATEGORIES = [  # (rotulo no CSV, rotulo no grafico, classe do dispositivo)
 ]
 CLASS_COLORS = {
     "Single-board computers": g1.BASE_COLORS[0],
-    "Microcontrollers": g1.BASE_COLORS[1],
+    "MCUs and embedded controllers": g1.BASE_COLORS[1],
     "FPGAs": g1.BASE_COLORS[2],
     "Other": g1.BASE_COLORS[3],
 }

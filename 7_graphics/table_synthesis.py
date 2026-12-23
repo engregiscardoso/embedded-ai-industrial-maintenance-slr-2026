@@ -21,7 +21,7 @@ import coding_matrix as cm
 
 C = "7_graphics/coding/"
 ROWS = [  # (rotulo na tabela, categorias SPQ1)
-    ("Microcontrollers", ["STM32", "ESP32", "Other MCUs, DSPs, and smart sensors"]),
+    ("MCUs and embedded controllers", ["STM32", "ESP32", "Other MCUs, DSPs, and smart sensors"]),
     ("Raspberry Pi", ["Raspberry Pi"]),
     ("NVIDIA Jetson", ["NVIDIA Jetson"]),
     ("FPGAs", ["FPGAs and FPGA SoCs"]),
